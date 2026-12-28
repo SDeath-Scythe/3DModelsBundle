@@ -1,0 +1,26 @@
+{
+  "key": "reading-lamp",
+  "title": "Bedside reading lamp",
+  "title_a": "Reading lamp",
+  "title_b": "for the headboard",
+  "accent": "#a9894f",
+  "text": "A small white wall spotlight on a curved arm. The head turns to the page.",
+  "hero": [
+    -0.6,
+    0.25,
+    1
+  ],
+  "swatches": [],
+  "moves": [
+    {
+      "label": "Turn the head",
+      "back": "Turn it back",
+      "node": "lamp_head",
+      "turn": [
+        0,
+        -35,
+        0
+      ]
+    }
+  ]
+}
