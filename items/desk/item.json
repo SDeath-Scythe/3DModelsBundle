@@ -1,0 +1,63 @@
+{
+  "key": "desk",
+  "title": "Hotel writing desk",
+  "title_a": "Writing desk",
+  "title_b": "with three drawers",
+  "accent": "#79502f",
+  "text": "A walnut desk with drawers that slide open.",
+  "hero": [
+    -0.55,
+    0.45,
+    1
+  ],
+  "swatches": [
+    {
+      "label": "Wood",
+      "material": "wood_walnut",
+      "colors": [
+        "#ffffff",
+        "#b9a48f",
+        "#7d6a5c",
+        "#d9cfc2"
+      ],
+      "show": [
+        "#79502f",
+        "#6a5440",
+        "#4a3a2e",
+        "#8f7a66"
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "label": "Open drawer 3",
+      "back": "Close drawer 3",
+      "node": "drawer_3",
+      "slide": [
+        0,
+        0,
+        0.3
+      ]
+    },
+    {
+      "label": "Open drawer 2",
+      "back": "Close drawer 2",
+      "node": "drawer_2",
+      "slide": [
+        0,
+        0,
+        0.3
+      ]
+    },
+    {
+      "label": "Open drawer 1",
+      "back": "Close drawer 1",
+      "node": "drawer_1",
+      "slide": [
+        0,
+        0,
+        0.3
+      ]
+    }
+  ]
+}

@@ -8,7 +8,7 @@ A beige herringbone rug.
 
 **Parts:** `rug_binding`, `rug_field`.
 
-**To recolor:** . All materials: `fabric_rug_edge`, `fabric_rug`, `fabric_rug_back`.
+**To recolor:** All materials: `fabric_rug_edge`, `fabric_rug`, `fabric_rug_back`.
 
 **Guessed:** size and pile height.
 

@@ -8,7 +8,7 @@ A white split air conditioner with dark louvres.
 
 **Parts:** `display`, `end_cap_left`, `end_cap_right`, `fins`, `flap_*_blade` (2), `flap_*` (2), `front_panel`, `panel_seam`, `shell_back`, `top_grille`.
 
-**To recolor:** . All materials: `light_display`, `plastic_white`, `plastic_grey`, `plastic_louvre`, `plastic_dark`.
+**To recolor:** All materials: `light_display`, `plastic_white`, `plastic_grey`, `plastic_louvre`, `plastic_dark`.
 
 **Guessed:** inside of the vent and the pipe side. No brand.
 

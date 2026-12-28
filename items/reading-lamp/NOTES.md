@@ -9,7 +9,7 @@ A small white wall spotlight for reading in bed.
 
 **Parts:** `arm`, `arm_collar`, `head_slots`, `head_tube`, `led`, `reflector`, `head_axis`, `swivel_ball`, `lamp_head`, `switch_button`, `switch_ring`, `wall_plate`.
 
-**To recolor:** . All materials: `metal_silver`, `plastic_dark`, `metal_white`, `light_warm`.
+**To recolor:** All materials: `metal_silver`, `plastic_dark`, `metal_white`, `light_warm`.
 
 **Guessed:** size and the wall plate.
 

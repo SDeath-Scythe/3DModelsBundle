@@ -8,7 +8,7 @@ A white hotel desk telephone with a coiled cord.
 
 **Parts:** `body`, `cord`, `cradle_ear`, `cradle_mouth`, `handset_shell`, `handset`, `key_*` (10), `key_hash`, `key_marks`, `key_star`, `keypad_panel`, `label_strip`, `message_light`, `service_key_*` (3), `face`, `foot_*` (4).
 
-**To recolor:** . All materials: `plastic_white`, `plastic_key`, `plastic_dark`, `plastic_grey`, `light_message`.
+**To recolor:** All materials: `plastic_white`, `plastic_key`, `plastic_dark`, `plastic_grey`, `light_message`.
 
 **Guessed:** key layout and cord length. No brand.
 

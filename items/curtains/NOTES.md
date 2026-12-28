@@ -8,7 +8,7 @@ Pleated grey drapes with tassel tie-backs, sheers and a ceiling rail.
 
 **Parts:** `drape_left`, `drape_right`, `gliders_left`, `gliders_right`, `rail_back`, `rail_bracket_back_*` (3), `rail_bracket_front_*` (3), `rail_front`, `sheer_gliders_left`, `sheer_gliders_right`, `sheer_left`, `sheer_right`, `tassel_head_left`, `tassel_head_right`, `tassel_skirt_left`, `tassel_skirt_right`, `tie_hook_left`, `tie_hook_plate_left`, `tie_hook_plate_right`, `tie_hook_right`, `tie_rope_left_*` (2), `tie_rope_right_*` (2).
 
-**To recolor:** . All materials: `fabric_drape`, `metal_white`, `fabric_sheer`, `fabric_tie`, `metal_silver`.
+**To recolor:** All materials: `fabric_drape`, `metal_white`, `fabric_sheer`, `fabric_tie`, `metal_silver`.
 
 **Guessed:** rail, brackets and hem height.
 

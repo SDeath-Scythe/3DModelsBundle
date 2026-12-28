@@ -9,7 +9,7 @@ A grey aluminium sliding window with two sashes.
 
 **Parts:** `frame_bottom`, `frame_left`, `frame_right`, `frame_top`, `sash_fixed_bottom`, `sash_fixed_glass`, `sash_fixed_left`, `sash_fixed_right`, `sash_fixed_seal_in`, `sash_fixed_seal_out`, `sash_fixed_top`, `sash_fixed`, `lock_body`, `lock_lever`, `pull_grip`, `pull_plate`, `sash_sliding_bottom`, `sash_sliding_glass`, `sash_sliding_left`, `sash_sliding_right`, `sash_sliding_seal_in`, `sash_sliding_seal_out`, `sash_sliding_top`, `sash_sliding`, `track_bottom_*` (3), `track_top_*` (3).
 
-**To recolor:** . All materials: `metal_window_frame`, `glass_window`, `rubber_seal`, `metal_silver`.
+**To recolor:** All materials: `metal_window_frame`, `glass_window`, `rubber_seal`, `metal_silver`.
 
 **Guessed:** profile depth and handle.
 
