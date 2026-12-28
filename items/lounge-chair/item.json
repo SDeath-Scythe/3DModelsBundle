@@ -1,0 +1,34 @@
+{
+  "key": "lounge-chair",
+  "title": "Quilted lobby chair",
+  "title_a": "Lobby chair",
+  "title_b": "with a quilted shell",
+  "accent": "#9b6d47",
+  "text": "A leather tub chair with a light seat cushion.",
+  "swatches": [
+    {
+      "label": "Shell",
+      "material": "leather_tan",
+      "colors": [
+        "#9b6d47",
+        "#4b4e52",
+        "#7a2f2a",
+        "#2f4a43"
+      ]
+    },
+    {
+      "label": "Seat",
+      "material": "fabric_seat",
+      "colors": [
+        "#d9d2c5",
+        "#8d9094",
+        "#c9a88a"
+      ]
+    }
+  ],
+  "hero": [
+    -0.6,
+    0.42,
+    1
+  ]
+}
