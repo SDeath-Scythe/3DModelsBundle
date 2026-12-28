@@ -1,0 +1,26 @@
+{
+  "key": "tub-armchair",
+  "title": "Hotel tub armchair",
+  "title_a": "Tub armchair",
+  "title_b": "in green velvet",
+  "accent": "#5d7030",
+  "text": "A round-backed armchair with a loose seat cushion, piped edges and small wood feet.",
+  "hero": [
+    -0.55,
+    0.5,
+    1
+  ],
+  "swatches": [
+    {
+      "label": "Velvet",
+      "material": "fabric_velvet",
+      "colors": [
+        "#4d5a2c",
+        "#27415c",
+        "#7a3b32",
+        "#8a8378"
+      ]
+    }
+  ],
+  "moves": []
+}
