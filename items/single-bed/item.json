@@ -1,0 +1,21 @@
+{
+  "key": "single-bed",
+  "title": "Hotel single bed",
+  "title_a": "Single bed",
+  "title_b": "on a divan base",
+  "accent": "#5d7030",
+  "text": "A velvet divan base, white bedding that falls over the corners, and a runner tied in a small fan bow.",
+  "swatches": [
+    {
+      "label": "Velvet",
+      "material": "fabric_velvet",
+      "colors": [
+        "#4d5a2c",
+        "#27415c",
+        "#7a2f35",
+        "#8a6a45",
+        "#4b4a4d"
+      ]
+    }
+  ]
+}
