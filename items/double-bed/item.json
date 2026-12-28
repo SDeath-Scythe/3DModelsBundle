@@ -1,0 +1,11 @@
+{
+  "key": "double-bed",
+  "title": "Hotel double bed",
+  "title_a": "Double bed",
+  "title_b": "twin divan base",
+  "accent": "#5d7030",
+  "text": "Velvet divan base in two halves, white bedding that falls over the corners, and a runner tied in a fan bow.",
+  "swatches": [
+    { "label": "Velvet", "material": "fabric_velvet", "colors": ["#4d5a2c", "#27415c", "#7a2f35", "#8a6a45", "#4b4a4d"] }
+  ]
+}
