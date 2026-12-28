@@ -1,0 +1,15 @@
+{
+  "key": "wall-tiled",
+  "title": "Tiled bathroom wall section",
+  "title_a": "Tiled wall",
+  "title_b": "white wave tiles",
+  "accent": "#4f7f8c",
+  "text": "A 1.2 m wide wall section with white wave tiles. Sections join side by side.",
+  "hero": [
+    -0.6,
+    0.22,
+    1
+  ],
+  "swatches": [],
+  "moves": []
+}
