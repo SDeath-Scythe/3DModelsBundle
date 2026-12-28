@@ -1,0 +1,31 @@
+{
+  "key": "reception-desk",
+  "title": "Hotel reception desk",
+  "title_a": "Reception desk",
+  "title_b": "in warm wood and stone",
+  "accent": "#a9693d",
+  "text": "A front desk with wood panels, a raised stone counter and drawers on the staff side.",
+  "swatches": [
+    {
+      "label": "Wood",
+      "material": "wood_orange",
+      "colors": [
+        "#e2cdbb",
+        "#b9a48f",
+        "#8a7565",
+        "#efe3d6"
+      ],
+      "show": [
+        "#a9693d",
+        "#8a6a4d",
+        "#5b4638",
+        "#b98a66"
+      ]
+    }
+  ],
+  "hero": [
+    -0.5,
+    0.32,
+    1
+  ]
+}
