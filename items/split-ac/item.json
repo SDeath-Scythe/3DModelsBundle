@@ -1,0 +1,15 @@
+{
+  "key": "split-ac",
+  "title": "Split air conditioner",
+  "title_a": "Air conditioner",
+  "title_b": "for a bedroom wall",
+  "accent": "#3f86a6",
+  "text": "A white wall unit with a dark outlet, louvres and a small display.",
+  "hero": [
+    -0.5,
+    -0.12,
+    1
+  ],
+  "swatches": [],
+  "moves": []
+}
