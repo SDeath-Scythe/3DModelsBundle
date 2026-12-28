@@ -1,0 +1,26 @@
+{
+  "key": "mirror-shelf",
+  "title": "Bathroom mirror and shelf",
+  "title_a": "Mirror and shelf",
+  "title_b": "in a black frame",
+  "accent": "#2f3336",
+  "text": "A square mirror in a thick black frame above a glass shelf, with a cup and small bottles.",
+  "hero": [
+    -0.5,
+    0.15,
+    1
+  ],
+  "swatches": [
+    {
+      "label": "Frame",
+      "material": "wood_black",
+      "colors": [
+        "#1c1b1a",
+        "#5a3a24",
+        "#d8d4cc",
+        "#8a6b34"
+      ]
+    }
+  ],
+  "moves": []
+}
