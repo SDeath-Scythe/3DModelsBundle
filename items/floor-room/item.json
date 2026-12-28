@@ -1,0 +1,15 @@
+{
+  "key": "floor-room",
+  "title": "Bedroom floor section",
+  "title_a": "Room floor",
+  "title_b": "in polished tile",
+  "accent": "#8b8273",
+  "text": "Large off-white tiles with fine joints. The 2.4 m section repeats in both directions.",
+  "hero": [
+    -0.6,
+    0.7,
+    1
+  ],
+  "swatches": [],
+  "moves": []
+}
