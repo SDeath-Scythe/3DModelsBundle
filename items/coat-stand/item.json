@@ -1,0 +1,15 @@
+{
+  "key": "coat-stand",
+  "title": "Hotel coat stand",
+  "title_a": "Coat stand",
+  "title_b": "in turned wood",
+  "accent": "#79502f",
+  "text": "A tall wood stand with hooks for coats and bags.",
+  "hero": [
+    -0.5,
+    0.3,
+    1
+  ],
+  "swatches": [],
+  "moves": []
+}
