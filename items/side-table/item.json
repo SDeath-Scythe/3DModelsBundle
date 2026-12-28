@@ -1,0 +1,31 @@
+{
+  "key": "side-table",
+  "title": "Small lobby table",
+  "title_a": "Lobby table",
+  "title_b": "in dark wood",
+  "accent": "#5b4336",
+  "text": "A small round table that goes between two chairs.",
+  "swatches": [
+    {
+      "label": "Top",
+      "material": "wood_dark",
+      "colors": [
+        "#5b4336",
+        "#b08a68",
+        "#2b2523",
+        "#ffffff"
+      ],
+      "show": [
+        "#4a3326",
+        "#7d5a3c",
+        "#241c18",
+        "#79502f"
+      ]
+    }
+  ],
+  "hero": [
+    -0.5,
+    0.5,
+    1
+  ]
+}
