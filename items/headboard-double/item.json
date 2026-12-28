@@ -1,0 +1,31 @@
+{
+  "key": "headboard-double",
+  "title": "Hotel headboard for a double bed",
+  "title_a": "Headboard",
+  "title_b": "for the double bed",
+  "accent": "#8a5a38",
+  "text": "Walnut panels divided by slim aluminium strips, with solid end frames and a double socket above each bedside table.",
+  "hero": [
+    -0.45,
+    0.28,
+    1
+  ],
+  "swatches": [
+    {
+      "label": "Wood",
+      "material": "wood_walnut",
+      "colors": [
+        "#ffffff",
+        "#b9a48f",
+        "#7d6a5c",
+        "#d9cfc2"
+      ],
+      "show": [
+        "#79502f",
+        "#6a5440",
+        "#4a3a2e",
+        "#8f7a66"
+      ]
+    }
+  ]
+}
