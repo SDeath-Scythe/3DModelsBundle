@@ -1,0 +1,26 @@
+{
+  "key": "towel-ring",
+  "title": "Towel ring with a towel",
+  "title_a": "Towel ring",
+  "title_b": "with a hand towel",
+  "accent": "#4f7f8c",
+  "text": "A chrome ring on a wall plate, with a folded hand towel.",
+  "hero": [
+    -0.5,
+    0.12,
+    1
+  ],
+  "swatches": [
+    {
+      "label": "Towel",
+      "material": "fabric_towel",
+      "colors": [
+        "#f1efe9",
+        "#5d7a86",
+        "#5d7030",
+        "#8a5a4a"
+      ]
+    }
+  ],
+  "moves": []
+}
