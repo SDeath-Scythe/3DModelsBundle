@@ -1,0 +1,24 @@
+{
+  "key": "ceiling-corridor",
+  "title": "Corridor ceiling section",
+  "title_a": "Corridor ceiling",
+  "title_b": "with a raised middle",
+  "accent": "#8b8273",
+  "text": "A 2.4 m long section that repeats along the corridor.",
+  "swatches": [
+    {
+      "label": "Paint",
+      "material": "paint_ceiling",
+      "colors": [
+        "#f3f1ec",
+        "#e6dccb",
+        "#cfd6d6"
+      ]
+    }
+  ],
+  "hero": [
+    -0.5,
+    -0.55,
+    1
+  ]
+}
