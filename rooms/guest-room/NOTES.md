@@ -1,0 +1,18 @@
+# Hotel double room with its bathroom
+
+A bedroom and its bathroom in one model, put together only from the pieces in `items/`.
+
+- **Size inside:** bedroom 4.80 x 4.80 m, bathroom 2.40 x 2.40 m, 2.70 m high.
+- **Files:** `guest-room.glb`, `guest-room.html` (viewer), `scripts/build.py`, `renders/`, `guest-room.json` (every piece used and how many times).
+- **Origin:** on the floor in the middle of the bedroom. The bathroom is on the right, behind the back half of the right wall.
+- **Groups:** `floor`, `furniture`, `wall_back`, `wall_front`, `wall_left`, `wall_right`, `ceiling`. A viewer can hide a group to look in.
+- **Doors:** `bathroom-door_1/door_leaf` stands open at 80 degrees, `room-door_1/door_leaf` is closed. Both open on a tap in the viewer.
+- **Shared wall:** the bedroom side and the bathroom side are separate sections that together make one 12 cm wall.
+
+**Guessed:** the floor plan, the size of both rooms, where the bathroom door is, and the place of the toilet. The desk has no chair.
+
+**Left as it is:** seen from outside, the 12 cm corners between the walls are open. They can't be seen from inside.
+
+**Changed after review:** the bathroom walls, floor and ceiling now run on behind each other, so no light shows in the corners. The bed moved so there is over 60 cm to walk beside it, and it no longer stands inside the headboard. The mirror hangs higher, clear of the tap. Skirting now reaches both door frames, and the window wall has a cornice.
+
+**Checks:** the viewer passes outside, from every inside spot, walking and at both doors. Reviews are in `reviews/`.

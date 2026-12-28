@@ -1,0 +1,105 @@
+{
+  "key": "guest-room",
+  "title": "Hotel double room with its bathroom",
+  "title_a": "Hotel room",
+  "title_b": "with its bathroom",
+  "accent": "#a05f32",
+  "text": "A bedroom and bathroom put together from the separate models. Step inside, tap the floor to walk, and tap a door to open it.",
+  "hero": [
+    0.66,
+    0.72,
+    1
+  ],
+  "swatches": [],
+  "moves": [
+    {
+      "label": "Close bathroom door",
+      "back": "Open bathroom door",
+      "node": "bathroom-door_1/door_leaf",
+      "turn": [
+        0,
+        -80,
+        0
+      ]
+    },
+    {
+      "label": "Open room door",
+      "back": "Close room door",
+      "node": "room-door_1/door_leaf",
+      "turn": [
+        0,
+        80,
+        0
+      ]
+    }
+  ],
+  "cutaway": {
+    "wall_back": [
+      0,
+      0,
+      -1
+    ],
+    "wall_front": [
+      0,
+      0,
+      1
+    ],
+    "wall_left": [
+      -1,
+      0,
+      0
+    ],
+    "wall_right": [
+      1,
+      0,
+      0
+    ],
+    "ceiling": [
+      0,
+      1,
+      0
+    ]
+  },
+  "exposure": 0.82,
+  "inside": [
+    {
+      "label": "From the door",
+      "eye": [
+        1.05,
+        1.6,
+        1.75
+      ],
+      "look": [
+        -0.85,
+        1.0,
+        -1.4
+      ]
+    },
+    {
+      "label": "From the window",
+      "eye": [
+        -1.9,
+        1.6,
+        -1.9
+      ],
+      "look": [
+        1.4,
+        1.0,
+        1.6
+      ]
+    },
+    {
+      "label": "Bathroom",
+      "eye": [
+        2.85,
+        1.6,
+        -0.4
+      ],
+      "look": [
+        4.4,
+        1.0,
+        -1.9
+      ]
+    }
+  ]
+}
