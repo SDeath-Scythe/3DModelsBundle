@@ -1,0 +1,32 @@
+{
+  "key": "round-table",
+  "title": "Small round hotel table",
+  "title_a": "Round table",
+  "title_b": "on a chrome column",
+  "accent": "#79502f",
+  "text": "A small walnut table on a chrome column with a flat round base.",
+  "hero": [
+    -0.5,
+    0.5,
+    1
+  ],
+  "swatches": [
+    {
+      "label": "Wood",
+      "material": "wood_walnut",
+      "colors": [
+        "#ffffff",
+        "#b9a48f",
+        "#7d6a5c",
+        "#d9cfc2"
+      ],
+      "show": [
+        "#79502f",
+        "#6a5440",
+        "#4a3a2e",
+        "#8f7a66"
+      ]
+    }
+  ],
+  "moves": []
+}
