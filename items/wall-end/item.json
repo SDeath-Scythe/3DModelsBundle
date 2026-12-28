@@ -1,0 +1,34 @@
+{
+  "key": "wall-end",
+  "title": "Corridor end wall",
+  "title_a": "End wall",
+  "title_b": "with a framed mirror",
+  "accent": "#5b4336",
+  "text": "Closes a 1.8 m wide corridor.",
+  "swatches": [
+    {
+      "label": "Paint",
+      "material": "paint_wall",
+      "colors": [
+        "#c9c1b6",
+        "#e9e4da",
+        "#8d9a94",
+        "#a88f7c"
+      ]
+    },
+    {
+      "label": "Frame",
+      "material": "wood_dark",
+      "colors": [
+        "#5b4336",
+        "#b08a68",
+        "#1f1c1a"
+      ]
+    }
+  ],
+  "hero": [
+    -0.55,
+    0.2,
+    1
+  ]
+}
