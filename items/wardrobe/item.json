@@ -1,0 +1,43 @@
+{
+  "key": "wardrobe",
+  "title": "Hotel wardrobe",
+  "title_a": "Wardrobe",
+  "title_b": "with a sliding mirror door",
+  "accent": "#79502f",
+  "text": "A walnut wardrobe with a sliding mirror door, a hanging rail and open shelves.",
+  "hero": [
+    -0.5,
+    0.25,
+    1
+  ],
+  "swatches": [
+    {
+      "label": "Wood",
+      "material": "wood_walnut",
+      "colors": [
+        "#ffffff",
+        "#b9a48f",
+        "#7d6a5c",
+        "#d9cfc2"
+      ],
+      "show": [
+        "#79502f",
+        "#6a5440",
+        "#4a3a2e",
+        "#8f7a66"
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "label": "Slide mirror door",
+      "back": "Slide it back",
+      "node": "door_mirror",
+      "slide": [
+        0.6,
+        0,
+        0
+      ]
+    }
+  ]
+}
