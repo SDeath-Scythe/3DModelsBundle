@@ -1,0 +1,14 @@
+{
+  "key": "shower-panel",
+  "title": "Shower side panel",
+  "title_a": "Side panel",
+  "title_b": "for the shower",
+  "accent": "#4f7f8c",
+  "text": "A fixed glass panel that closes the short side of the shower.",
+  "swatches": [],
+  "hero": [
+    -0.55,
+    0.18,
+    1
+  ]
+}
