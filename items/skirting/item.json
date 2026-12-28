@@ -1,0 +1,15 @@
+{
+  "key": "skirting",
+  "title": "Marble skirting",
+  "title_a": "Skirting",
+  "title_b": "in red marble",
+  "accent": "#8a4035",
+  "text": "A 1.2 m length with square ends, so lengths join in a straight run.",
+  "hero": [
+    -0.45,
+    0.35,
+    1
+  ],
+  "swatches": [],
+  "moves": []
+}
