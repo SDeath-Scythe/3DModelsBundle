@@ -1,0 +1,26 @@
+{
+  "key": "basin",
+  "title": "Bathroom basin on a pedestal",
+  "title_a": "Pedestal basin",
+  "title_b": "with a mixer tap",
+  "accent": "#4f7f8c",
+  "text": "A white ceramic basin on its pedestal, with a chrome mixer tap. The lever lifts.",
+  "hero": [
+    -0.55,
+    0.55,
+    1
+  ],
+  "swatches": [],
+  "moves": [
+    {
+      "label": "Lift tap lever",
+      "back": "Lower tap lever",
+      "node": "tap_lever",
+      "turn": [
+        -22,
+        0,
+        0
+      ]
+    }
+  ]
+}
