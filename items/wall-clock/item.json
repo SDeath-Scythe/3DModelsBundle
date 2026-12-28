@@ -1,0 +1,24 @@
+{
+  "key": "wall-clock",
+  "title": "Round wall clock",
+  "title_a": "Wall clock",
+  "title_b": "with a steel rim",
+  "accent": "#a8322a",
+  "text": "A round clock with separate hands. Use a few in a row for world times.",
+  "swatches": [
+    {
+      "label": "Dial",
+      "material": "dial_white",
+      "colors": [
+        "#f5f3ee",
+        "#e9dfc8",
+        "#2a2b2d"
+      ]
+    }
+  ],
+  "hero": [
+    -0.5,
+    0.15,
+    1
+  ]
+}
