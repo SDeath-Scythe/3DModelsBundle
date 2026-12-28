@@ -1,0 +1,33 @@
+{
+  "key": "wall-art-panel",
+  "title": "Floral wall art panel",
+  "title_a": "Wall art",
+  "title_b": "with pressed flowers",
+  "accent": "#b5716a",
+  "text": "A framed floral panel for corridors. The picture is our own pattern.",
+  "swatches": [
+    {
+      "label": "Paper",
+      "material": "paper_mount",
+      "colors": [
+        "#efeade",
+        "#2e3a3a",
+        "#d9c7ae"
+      ]
+    },
+    {
+      "label": "Frame",
+      "material": "wood_dark",
+      "colors": [
+        "#5b4336",
+        "#b08a68",
+        "#1f1c1a"
+      ]
+    }
+  ],
+  "hero": [
+    -0.45,
+    0.15,
+    1
+  ]
+}
