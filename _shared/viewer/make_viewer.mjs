@@ -9,7 +9,7 @@ const js = buildSync({ entryPoints: [path.join(here, 'main.js')], bundle: true, 
 const font = w => fs.readFileSync(path.join(here, `node_modules/@fontsource/poppins/files/poppins-latin-${w}-normal.woff2`)).toString('base64');
 const cm = v => v >= 1 ? v.toFixed(2) + ' m' : Math.round(v * 100) + ' cm';
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-const model = { swatches: info.swatches, hero: info.hero, exposure: info.exposure, fromBelow: info.fromBelow, noContact: info.noContact, moves: info.moves, glb: glb.toString('base64') };
+const model = { swatches: info.swatches, hero: info.hero, exposure: info.exposure, fromBelow: info.fromBelow, noContact: info.noContact, moves: info.moves, cutaway: info.cutaway, inside: info.inside, glb: glb.toString('base64') };
 const html = `<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(info.title)} 3D model</title>
@@ -34,12 +34,14 @@ button{font:inherit;color:inherit;cursor:pointer;border:0}
 #views button,#spin{background:none;border-radius:99px;padding:8px 14px;font-size:13px}#views button:hover{background:#e6e1d8}
 #spin{background:#24211d;color:#fffdf9;padding:8px 18px;box-shadow:0 6px 24px #3b2f2230}#spin[aria-pressed=false]{background:#fffdf9;color:#24211d}
 button:focus-visible{outline:2px solid ${info.accent || '#6b7f3a'};outline-offset:2px}
+#views .go{font-weight:600;color:${info.accent || '#6b7f3a'}}.in #panel p,.in .size,.in #swatches{display:none}.in h1{font-size:20px;background:#fffdf9e6;border-radius:18px;padding:10px 18px;width:max-content;max-width:100%}.in h1 span{display:inline;margin-left:6px}
+#hint{display:none;position:fixed;top:clamp(14px,4vh,32px);left:50%;transform:translateX(-50%);background:#fffdf9e6;border-radius:99px;padding:8px 18px;font-size:13px;color:#5f5a52;white-space:nowrap}.in #hint{display:block}
 #msg{position:fixed;inset:0;display:grid;place-items:center;color:#7a746a}.ready #msg{display:none}
-@media(max-width:900px){#panel{top:16px;bottom:auto}p{display:none}.size{margin:10px 0}#bar{left:16px;right:16px;bottom:16px;justify-content:center}}
+@media(max-width:900px){.in #panel{top:62px}#panel{top:16px;bottom:auto}p{display:none}.size{margin:10px 0}#bar{left:16px;right:16px;bottom:16px;justify-content:center}}
 </style></head><body>
 <canvas id="c" aria-label="3D view of the ${esc(info.title)}. Drag to turn, scroll or pinch to zoom."></canvas>
 <div id="msg">Loading the model…</div>
-<section id="panel"><h1>${esc(info.title_a)}<span>${esc(info.title_b)}</span></h1><p>${esc(info.text)}</p>
+${info.inside ? '<div id="hint">Tap the floor to walk, drag to look</div>' : ''}<section id="panel"><h1>${esc(info.title_a)}<span>${esc(info.title_b)}</span></h1><p>${esc(info.text)}</p>
 <div class="size"><div><b>${cm(size.w)}</b><span>wide</span></div><div><b>${cm(size.d)}</b><span>deep</span></div><div><b>${cm(size.h)}</b><span>high</span></div></div>
 <div id="swatches"></div></section>
 <div id="bar"><div id="moves"></div><div id="views"></div><button id="spin" aria-pressed="true">Spin</button></div>
