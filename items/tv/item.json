@@ -1,0 +1,15 @@
+{
+  "key": "tv",
+  "title": "Wall TV for a hotel room",
+  "title_a": "Wall TV",
+  "title_b": "on its bracket",
+  "accent": "#3b3f45",
+  "text": "A slim flat screen on a wall bracket.",
+  "hero": [
+    -0.55,
+    0.15,
+    1
+  ],
+  "swatches": [],
+  "moves": []
+}
