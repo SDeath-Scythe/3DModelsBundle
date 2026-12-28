@@ -1,0 +1,15 @@
+{
+  "key": "floor-corridor",
+  "title": "Corridor floor section",
+  "title_a": "Corridor floor",
+  "title_b": "with marble borders",
+  "accent": "#8a4035",
+  "text": "Speckled tiles between two red marble borders. Sections join end to end.",
+  "hero": [
+    -0.55,
+    0.7,
+    1
+  ],
+  "swatches": [],
+  "moves": []
+}
