@@ -1,0 +1,3 @@
+{ "name": "hotel-item-viewer", "private": true, "type": "module",
+  "dependencies": { "three": "0.170.0", "esbuild": "0.28.2", "@fontsource/poppins": "6.0.0" },
+  "devDependencies": { "gl": "10.0.0-rc.4", "jsdom": "31.3.0", "sharp": "0.35.6" } }
