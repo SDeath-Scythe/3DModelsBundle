@@ -1,0 +1,26 @@
+{
+  "key": "window",
+  "title": "Hotel window",
+  "title_a": "Room window",
+  "title_b": "with a sliding sash",
+  "accent": "#4f7a94",
+  "text": "An aluminium window with a fixed pane and a sliding sash, sized for the window wall. The sash slides open.",
+  "hero": [
+    -0.5,
+    0.15,
+    1
+  ],
+  "swatches": [],
+  "moves": [
+    {
+      "label": "Open window",
+      "back": "Close window",
+      "node": "sash_sliding",
+      "slide": [
+        0.8,
+        0,
+        0
+      ]
+    }
+  ]
+}
