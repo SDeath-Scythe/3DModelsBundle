@@ -1,0 +1,25 @@
+{
+  "key": "wall-marble",
+  "title": "Marble feature wall",
+  "title_a": "Marble wall",
+  "title_b": "with three tall slabs",
+  "accent": "#8d8780",
+  "text": "A 2.4 m wide feature wall with grey veined marble.",
+  "swatches": [
+    {
+      "label": "Stone",
+      "material": "marble_grey",
+      "colors": [
+        "#ffffff",
+        "#e6dccb",
+        "#b9b6b2",
+        "#d8c3b4"
+      ]
+    }
+  ],
+  "hero": [
+    -0.55,
+    0.2,
+    1
+  ]
+}
