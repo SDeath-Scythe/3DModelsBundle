@@ -1,0 +1,25 @@
+{
+  "key": "planter",
+  "title": "Ribbed planter with plant",
+  "title_a": "Ribbed planter",
+  "title_b": "with a gold band",
+  "accent": "#3f6b35",
+  "text": "A white ceramic pot with a leafy striped plant.",
+  "swatches": [
+    {
+      "label": "Pot",
+      "material": "ceramic_white",
+      "colors": [
+        "#f1efea",
+        "#c9b79f",
+        "#4a5a54",
+        "#2b2a29"
+      ]
+    }
+  ],
+  "hero": [
+    -0.5,
+    0.3,
+    1
+  ]
+}
