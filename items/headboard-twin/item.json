@@ -1,0 +1,31 @@
+{
+  "key": "headboard-twin",
+  "title": "Hotel headboard for a single bed",
+  "title_a": "Headboard",
+  "title_b": "for a single bed",
+  "accent": "#8a5a38",
+  "text": "The same walnut panels and aluminium strips as the double headboard, one bed wide.",
+  "hero": [
+    -0.45,
+    0.28,
+    1
+  ],
+  "swatches": [
+    {
+      "label": "Wood",
+      "material": "wood_walnut",
+      "colors": [
+        "#ffffff",
+        "#b9a48f",
+        "#7d6a5c",
+        "#d9cfc2"
+      ],
+      "show": [
+        "#79502f",
+        "#6a5440",
+        "#4a3a2e",
+        "#8f7a66"
+      ]
+    }
+  ]
+}
