@@ -1,0 +1,25 @@
+{
+  "key": "wall-tiled-door",
+  "title": "Tiled wall with door opening",
+  "title_a": "Tiled wall",
+  "title_b": "with a door opening",
+  "accent": "#8b8273",
+  "text": "A tiled bathroom wall section that fits the bathroom door and its frame.",
+  "swatches": [
+    {
+      "label": "Tiles",
+      "material": "tile_wave",
+      "colors": [
+        "#f4f4f1",
+        "#d8e2e0",
+        "#e8dccb",
+        "#b9c4c6"
+      ]
+    }
+  ],
+  "hero": [
+    -0.6,
+    0.22,
+    1
+  ]
+}
