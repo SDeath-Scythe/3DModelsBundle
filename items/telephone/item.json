@@ -1,0 +1,15 @@
+{
+  "key": "telephone",
+  "title": "Room telephone",
+  "title_a": "Telephone",
+  "title_b": "for the bedside",
+  "accent": "#5b6f86",
+  "text": "A white desk phone with a keypad, a handset on its cradle and a coiled cord.",
+  "hero": [
+    -0.55,
+    0.6,
+    1
+  ],
+  "swatches": [],
+  "moves": []
+}
