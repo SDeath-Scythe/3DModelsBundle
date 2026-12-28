@@ -20,6 +20,7 @@ scene.environmentIntensity = 0.55;
 const cam = new THREE.PerspectiveCamera(32, 1, 0.01, 200);
 const ctl = new OrbitControls(cam, canvas);
 ctl.enableDamping = true; ctl.autoRotate = true; ctl.autoRotateSpeed = 0.9; ctl.maxPolarAngle = M.fromBelow ? Math.PI : 1.62;
+const moving = [];
 let R = 1, C = new THREE.Vector3(), root, goal = null, box;
 
 const VIEWS = { '3/4': [-.62, .5, 1], Front: [0, .1, 1], Side: [1, .1, 0], Back: [.5, .42, -1], Top: [0, 1, .001] };
@@ -87,19 +88,30 @@ new GLTFLoader().parse(bytes(M.glb), '', g => {
     const m = mats[s.material]; if (!m) continue;
     const orig = m.color.clone(), so = m.sheenColor && m.sheenColor.clone();
     s.colors.forEach((c, i) => {
-      const b = document.createElement('button'); b.className = 'dot'; b.style.background = c; b.title = c; b.setAttribute('aria-label', s.label + ' ' + c); b.setAttribute('aria-pressed', i === 0);
+      const b = document.createElement('button'); b.className = 'dot'; b.style.background = (s.show || s.colors)[i]; b.title = b.style.background; b.setAttribute('aria-label', s.label + ' ' + c); b.setAttribute('aria-pressed', i === 0);
       b.onclick = () => { if (i === 0) { m.color.copy(orig); so && m.sheenColor.copy(so); } else { m.color.set(c); so && m.sheenColor.set(c); } row.querySelectorAll('.dot').forEach(x => x.setAttribute('aria-pressed', x === b)); };
       row.append(b);
     });
     sw.append(row);
   }
+  for (const mv of M.moves || []) {
+    const nodes = (Array.isArray(mv.node) ? mv.node : [mv.node]).map(n => root.getObjectByName(n)).filter(Boolean);
+    if (!nodes.length) continue;
+    const from = nodes.map(n => ({ p: n.position.clone(), r: n.rotation.clone() }));
+    const b = document.createElement('button'); b.textContent = mv.label; b.setAttribute('aria-pressed', false); b.className = 'move';
+    const st = { t: 0, to: 0, set(t) { nodes.forEach((n, i) => { const e = t * t * (3 - 2 * t), a = (mv.turn || [0, 0, 0]).map(d => d * Math.PI / 180 * e), s = (mv.slide || [0, 0, 0]).map(d => d * e);
+      n.rotation.set(from[i].r.x + a[0], from[i].r.y + a[1], from[i].r.z + a[2]); n.position.set(from[i].p.x + s[0], from[i].p.y + s[1], from[i].p.z + s[2]); }); } };
+    b.onclick = () => { st.to = 1 - st.to; b.textContent = st.to ? mv.back : mv.label; b.setAttribute('aria-pressed', !!st.to); };
+    moving.push(st); $('#moves').append(b);
+  }
   document.body.classList.add('ready');
-  window.VIEWER = { THREE, scene, cam, ctl, renderer, place, VIEWS, box, mats };
+  window.VIEWER = { moving, THREE, scene, cam, ctl, renderer, place, VIEWS, box, mats };
 }, e => { $('#msg').textContent = 'This model could not be read: ' + e.message; });
 
 ctl.addEventListener('start', () => { goal = null; });
 function tick() {
   if (goal) { cam.position.lerp(goal, .12); if (cam.position.distanceTo(goal) < R * .004) goal = null; }
+  for (const m of moving) if (m.t !== m.to) { m.t = m.to > m.t ? Math.min(1, m.t + .022) : Math.max(0, m.t - .022); m.set(m.t); }
   ctl.update(); renderer.render(scene, cam);
   if (!window.STOP) requestAnimationFrame(tick);
 }

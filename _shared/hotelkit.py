@@ -14,7 +14,7 @@ _mats = {}
 def args():
     p = argparse.ArgumentParser()
     p.add_argument("out")
-    p.add_argument("--samples", type=int, default=32)
+    p.add_argument("--samples", type=int, default=14)
     p.add_argument("--res-scale", type=int, default=100)
     p.add_argument("--views", default="")
     p.add_argument("--no-render", action="store_true")
@@ -301,6 +301,50 @@ def bm_prism(bm, poly, y0, y1, mi=0, plane="xz"):
     return fs
 
 
+def loft(name, rings, root, m, cap=True, closed=False, dome=0, smooth=50, soft_end=0, **k):
+    """Skin over a row of same-length closed rings of points. dome bulges the two end caps outwards (metres).
+    soft_end rounds the edge between the skin and the end caps with that radius."""
+    if soft_end:
+        def turn(r, q):
+            r = [Vector(p) for p in r]; c = sum(r, Vector()) / len(r)
+            out = (c - sum((Vector(p) for p in q), Vector()) / len(q)).normalized()
+            return [[p + (c - p).normalized() * soft_end * (1 - math.cos(t)) + out * soft_end * math.sin(t) for p in r] for t in (math.radians(22 * i) for i in range(1, 5))]
+        rings = turn(rings[0], rings[1])[::-1] + list(rings) + turn(rings[-1], rings[-2])
+    bm = bmesh.new()
+    R = [[bm.verts.new(p) for p in r] for r in rings]
+    n = len(R[0])
+    for a_, b_ in zip(R, R[1:] + (R[:1] if closed else [])):
+        for i in range(n):
+            bm.faces.new([a_[i], a_[(i + 1) % n], b_[(i + 1) % n], b_[i]])
+    if cap and not closed:
+        for r, q in ((R[0], rings[1]), (R[-1], rings[-2])):
+            c = sum((v.co for v in r), Vector()) / n
+            out = (c - sum((Vector(p) for p in q), Vector()) / n).normalized()
+            last = r
+            for t, h in ((.86, .55), (.6, .85), (.3, .98)):
+                now = [bm.verts.new(c + (v.co - c) * t + out * dome * h) for v in r]
+                for i in range(n):
+                    bm.faces.new([last[i], last[(i + 1) % n], now[(i + 1) % n], now[i]])
+                last = now
+            bm.faces.new(last)
+    return from_bm(name, bm, root, m, smooth=smooth, **k)
+
+
+def dshape(w, d, z, back=0.0, e=2.3, eb=7, n=56):
+    """Ring for ceramics: a flat-ish back at y = back, a rounded front at y = back - d. e and eb = how square front and back are."""
+    out = []
+    yc = back - d * .42
+    for i in range(n):
+        t = 2 * math.pi * i / n
+        c, s_ = math.cos(t), math.sin(t)
+        q = eb if s_ > 0 else e
+        q = e + (q - e) * min(1, abs(s_) * 1.6) if s_ > 0 else e
+        x = math.copysign(abs(c) ** (2 / q), c) * w / 2
+        y = math.copysign(abs(s_) ** (2 / q), s_) * (back - yc if s_ > 0 else d - (back - yc))
+        out.append(Vector((x, yc + y, z)))
+    return out
+
+
 def rounded_rect(w, h, r, n=6, c=(0, 0)):
     out = []
     for cx, cy, a0 in ((w / 2 - r, h / 2 - r, 0), (-w / 2 + r, h / 2 - r, 90), (-w / 2 + r, -h / 2 + r, 180), (w / 2 - r, -h / 2 + r, 270)):
@@ -320,6 +364,42 @@ def prism(name, poly, d0, d1, root, m, plane="xz", bevel=0.0, seg=2, loc=(0, 0, 
     return from_bm(name, bm, root, m, loc=loc, **k)
 
 
+def empty(name, root, loc=(0, 0, 0), parent=None):
+    """Pivot for a part that moves: a door leaf on its hinge line, a drawer on its runners."""
+    e = bpy.data.objects.new(name, None)
+    e.empty_display_size = .1
+    return link(e, root, loc, None, parent)
+
+
+def bm_slab(bm, xs, zs, y0, y1, holes=(), mi=0):
+    """Upright slab cut into a grid at xs and zs; holes lists the (column, row) cells left open."""
+    nx, nz = len(xs) - 1, len(zs) - 1
+    solid = {(i, k) for i in range(nx) for k in range(nz)} - set(holes)
+    V = {}
+    def v(i, k, y):
+        if (i, k, y) not in V:
+            V[i, k, y] = bm.verts.new((xs[i], y, zs[k]))
+        return V[i, k, y]
+    for i, k in solid:
+        q = [(i, k), (i + 1, k), (i + 1, k + 1), (i, k + 1)]
+        fs = [[v(*p, y0) for p in q], [v(*p, y1) for p in q[::-1]]]
+        for (a, b), n in zip(zip(q, q[1:] + q[:1]), ((i, k - 1), (i + 1, k), (i, k + 1), (i - 1, k))):
+            if n not in solid:
+                fs.append([v(*b, y0), v(*a, y0), v(*a, y1), v(*b, y1)])
+        for f in fs:
+            bm.faces.new(f).material_index = mi
+
+
+def slab(name, xs, zs, y0, y1, root, m, holes=(), bevel=.002, seg=2, loc=(0, 0, 0), **k):
+    bm = bmesh.new()
+    bm_slab(bm, xs, zs, y0, y1, holes)
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    if bevel:
+        es = [e for e in bm.edges if e.calc_face_angle(0) > math.radians(40)]
+        bmesh.ops.bevel(bm, geom=es, offset=bevel, segments=seg, profile=.5, affect="EDGES", clamp_overlap=True)
+    return from_bm(name, bm, root, m, loc=loc, **k)
+
+
 def apply_mods(ob):
     dg = bpy.context.evaluated_depsgraph_get()
     me = bpy.data.meshes.new_from_object(ob.evaluated_get(dg), preserve_all_data_layers=True, depsgraph=dg)
@@ -330,6 +410,13 @@ def apply_mods(ob):
     if old.users == 0:
         bpy.data.meshes.remove(old)
     return ob
+
+
+def flat_faces(ob):
+    """Weight the shading by face area, so a flat face with rounded edges really reflects like a flat face."""
+    ob.modifiers.new("weighted", "WEIGHTED_NORMAL").keep_sharp = True
+    ob.modifiers["weighted"].weight = 100
+    return apply_mods(ob)
 
 
 def soft(ob, levels=1):
@@ -343,27 +430,30 @@ def cushion(name, w, h, t, root, m, loc=(0, 0, 0), rot=None, n=36, seed=1, pinch
     bm = bmesh.new()
     lay = bm.loops.layers.uv.new("UVMap")
     grid = {}
+    seam = min(.0035, t * .06)                               # half the thickness of the sewn edge
     def pt(i, j, s):
         u, v = 2 * i / n - 1, 2 * j / n - 1
         au, av = abs(u), abs(v)
         # sides pull in between the corners
         x = u * w / 2 * (1 - pinch * (1 - av ** 2) * au ** 3)
         y = v * h / 2 * (1 - pinch * (1 - au ** 2) * av ** 3)
+        cr = min(w, h) * .10                                 # corners are rounded, never needle sharp
+        cx, cy = w / 2 - cr, h / 2 - cr
+        if abs(x) > cx and abs(y) > cy:
+            a_, b_ = (abs(x) - cx) / cr, (abs(y) - cy) / cr
+            x = math.copysign(cx + cr * a_ * math.sqrt(1 - b_ * b_ / 2), x)
+            y = math.copysign(cy + cr * b_ * math.sqrt(1 - a_ * a_ / 2), y)
         e = max(0, (1 - au ** 2.4)) ** .55 * max(0, (1 - av ** 2.4)) ** .55
         rad = min(1 - au, 1 - av)
         p = Vector((x * 7 + seed * 3.1, y * 7, s * 5 + seed))
         wrk = noise.noise(p) * wr * 1.6 + noise.noise(p * 2.3) * wr * .7
         ang = math.atan2(v, u)
         crease = math.sin(ang * 26 + noise.noise(p * .8) * 5) * wr * .55 * math.exp(-rad * 9) * min(1, rad * 14)
-        return Vector((x, y, s * (e * t / 2 + (wrk + crease) * min(1, e * 1.6))))
+        return Vector((x, y, s * (seam + e * (t / 2 - seam) + (wrk + crease) * min(1, e * 1.6))))
     for s in (1, -1):
         for i in range(n + 1):
             for j in range(n + 1):
-                edge = i in (0, n) or j in (0, n)
-                if edge and s == -1:
-                    grid[s, i, j] = grid[1, i, j]
-                else:
-                    grid[s, i, j] = bm.verts.new(pt(i, j, s))
+                grid[s, i, j] = bm.verts.new(pt(i, j, s))
     for s in (1, -1):
         for i in range(n):
             for j in range(n):
@@ -373,7 +463,12 @@ def cushion(name, w, h, t, root, m, loc=(0, 0, 0), rot=None, n=36, seed=1, pinch
                 f = bm.faces.new([grid[s, a, b] for a, b in q])
                 for l, (a, b) in zip(f.loops, q):
                     l[lay].uv = (a / n * w / uv, b / n * h / uv + (s < 0) * .5)
-    return from_bm(name, bm, root, m, loc=loc, rot=rot, smooth=80, keep_uv=True, parent=parent)
+    rim = [(i, 0) for i in range(n)] + [(n, j) for j in range(n)] + [(i, n) for i in range(n, 0, -1)] + [(0, j) for j in range(n, 0, -1)]
+    for p, q in zip(rim, rim[1:] + rim[:1]):
+        f = bm.faces.new([grid[-1, *p], grid[-1, *q], grid[1, *q], grid[1, *p]])
+        for l, (a, b, k) in zip(f.loops, ((*p, 0), (*q, 0), (*q, .02), (*p, .02))):
+            l[lay].uv = ((a * w + b * h) / n / uv, k)
+    return from_bm(name, bm, root, m, loc=loc, rot=rot, smooth=100, keep_uv=True, parent=parent)
 
 
 # ---------------------------------------------------------------- output
@@ -406,7 +501,7 @@ def _area(name, loc, target, size, power, col, color=(1, 1, 1)):
     col.objects.link(o)
 
 
-def studio(lo, hi, exposure=-0.35):
+def studio(lo, hi, exposure=-0.35, lift=0):
     sc = bpy.context.scene
     col = bpy.data.collections.new("studio")
     sc.collection.children.link(col)
@@ -421,7 +516,7 @@ def studio(lo, hi, exposure=-0.35):
     bm.free()
     me.shade_smooth()
     b = bpy.data.objects.new("backdrop", me)
-    b.location = (ctr.x, ctr.y, lo.z - .0008)
+    b.location = (ctr.x, ctr.y, lo.z - .0008 - lift * R)
     col.objects.link(b)
     bm_ = mat("studio_backdrop", "#bdb7ad", .9)
     bm_.use_backface_culling = False
@@ -430,10 +525,10 @@ def studio(lo, hi, exposure=-0.35):
     sc.world = w
     w.use_nodes = True
     w.node_tree.nodes["Background"].inputs[0].default_value = (.80, .82, .86, 1)
-    w.node_tree.nodes["Background"].inputs[1].default_value = .42
+    w.node_tree.nodes["Background"].inputs[1].default_value = .55
     k = R * R
-    _area("key", ctr + Vector((-2.6, -3.0, 3.4)) * R, ctr, 1.9 * R, 300 * k, col, (1, .96, .90))
-    _area("fill", ctr + Vector((3.6, -2.0, 1.8)) * R, ctr, 3.2 * R, 55 * k, col, (.92, .96, 1))
+    _area("key", ctr + Vector((-2.6, -3.0, 3.4)) * R, ctr, 1.9 * R, 270 * k, col, (1, .96, .90))
+    _area("fill", ctr + Vector((3.6, -2.0, 1.8)) * R, ctr, 3.2 * R, 75 * k, col, (.92, .96, 1))
     _area("rim", ctr + Vector((1.6, 3.6, 3.0)) * R, ctr, 2.0 * R, 150 * k, col)
     sc.view_settings.view_transform = "AgX"
     try:
@@ -477,17 +572,21 @@ STD = {"01_hero_three_quarter": (-.62, -1, .50), "04_front": (0, -1, .10), "05_s
        "06_top_down": (0, -.02, 1), "07_back": (.55, 1, .42)}
 
 
-def finish(a, details, exposure=-0.35, hero=None, views=None):
-    """details: {'02_closeup_x': dict(direction=, box=((lo),(hi)), lens=)}. Saves .blend, GLB, renders."""
+def finish(a, details, exposure=-0.35, hero=None, views=None, lift=0):
+    """details: {'02_closeup_x': dict(direction=, box=((lo),(hi)), lens=)}. Saves .blend, GLB, renders.
+    lift floats a wall or ceiling item above the studio floor, in item radii."""
     sc = bpy.context.scene
     key = sc["item"]
     lo, hi = bounds()
     for o in item_objects():
         if o.type == "MESH":
             assert max(abs(s - 1) for s in o.scale) < 1e-6, o.name
+    for o in item_objects():
+        if o.type == "MESH" and len(o.data.polygons) < 3000 and o.data.users == 1:
+            flat_faces(o)
     bpy.ops.object.select_all(action="DESELECT") if bpy.context.mode == "OBJECT" and bpy.context.view_layer.objects.active else None
-    sc.render.resolution_x, sc.render.resolution_y = 1600, 1000
-    studio(lo, hi, exposure)
+    sc.render.resolution_x, sc.render.resolution_y = 1280, 800
+    studio(lo, hi, exposure, lift)
     V = {k: dict(direction=d) for k, d in STD.items()}
     if hero:
         V["01_hero_three_quarter"]["direction"] = hero
@@ -507,17 +606,24 @@ def finish(a, details, exposure=-0.35, hero=None, views=None):
     print(f"ITEM {key} size {d.x:.3f} x {d.y:.3f} x {d.z:.3f} m, {tris} tris, {os.path.getsize(glb)/1e6:.2f} MB, "
           f"{sum(o.type=='MESH' for o in item_objects())} parts")
     json.dump(dict(key=key, w=round(d.x, 3), d=round(d.y, 3), h=round(d.z, 3), tris=tris), open(os.path.join(a.out, key + ".json"), "w"))
-    if a.no_render:
-        return
+    if not a.no_render:
+        render(a)
+
+
+def render(a):
+    """Take every picture, or only the ones named in --views."""
+    sc = bpy.context.scene
+    cams = {o.name: o for o in sorted(bpy.data.objects, key=lambda o: o.name) if o.type == "CAMERA"}
     sc.render.engine = "CYCLES"
     cy = sc.cycles
     cy.device = "CPU"
     cy.samples = a.samples
     cy.use_adaptive_sampling = True
-    cy.adaptive_threshold = .02
+    cy.adaptive_threshold = .08
+    cy.adaptive_min_samples = 6
     cy.use_denoising = True
     cy.denoiser = "OPENIMAGEDENOISE"
-    cy.max_bounces = 7
+    cy.max_bounces = 4
     cy.sample_clamp_indirect = 3
     sc.render.use_persistent_data = True
     sc.render.resolution_percentage = a.res_scale
@@ -528,8 +634,9 @@ def finish(a, details, exposure=-0.35, hero=None, views=None):
         if want and not any(k.startswith(v) for v in want):
             continue
         sc.camera = c
-        sc.render.image_settings.file_format = "PNG"
-        sc.render.filepath = os.path.join(rd, k + ".png")
+        sc.render.image_settings.file_format = "JPEG"
+        sc.render.image_settings.quality = 92
+        sc.render.filepath = os.path.join(rd, k + ".jpg")
         bpy.ops.render.render(write_still=True)
     if not want:
         montage(rd)
@@ -537,11 +644,11 @@ def finish(a, details, exposure=-0.35, hero=None, views=None):
 
 def montage(rd):
     from PIL import Image
-    fs = sorted(f for f in os.listdir(rd) if f.endswith(".png") and not f.startswith("00"))
+    fs = sorted(f for f in os.listdir(rd) if f.endswith(".jpg") and not f.startswith("00"))
     W, H, g = 640, 400, 10
     n = 3
     rows = math.ceil(len(fs) / n)
     im = Image.new("RGB", (n * W + (n + 1) * g, rows * H + (rows + 1) * g), (240, 239, 236))
     for i, f in enumerate(fs):
         im.paste(Image.open(os.path.join(rd, f)).convert("RGB").resize((W, H)), (g + i % n * (W + g), g + i // n * (H + g)))
-    im.save(os.path.join(rd, "00_all_views.png"))
+    im.save(os.path.join(rd, "00_all_views.jpg"), quality=90)

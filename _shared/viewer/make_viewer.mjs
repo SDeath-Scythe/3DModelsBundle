@@ -9,7 +9,7 @@ const js = buildSync({ entryPoints: [path.join(here, 'main.js')], bundle: true, 
 const font = w => fs.readFileSync(path.join(here, `node_modules/@fontsource/poppins/files/poppins-latin-${w}-normal.woff2`)).toString('base64');
 const cm = v => v >= 1 ? v.toFixed(2) + ' m' : Math.round(v * 100) + ' cm';
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-const model = { swatches: info.swatches, hero: info.hero, exposure: info.exposure, fromBelow: info.fromBelow, noContact: info.noContact, glb: glb.toString('base64') };
+const model = { swatches: info.swatches, hero: info.hero, exposure: info.exposure, fromBelow: info.fromBelow, noContact: info.noContact, moves: info.moves, glb: glb.toString('base64') };
 const html = `<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(info.title)} 3D model</title>
@@ -29,6 +29,7 @@ p{margin:12px 0 16px;color:#5f5a52;max-width:34ch}
 button{font:inherit;color:inherit;cursor:pointer;border:0}
 .dot{width:24px;height:24px;border-radius:50%;box-shadow:inset 0 0 0 1px #0002;outline:2px solid transparent;outline-offset:2px}.dot[aria-pressed=true]{outline-color:#24211d}
 #bar{position:fixed;right:clamp(16px,4vw,56px);bottom:clamp(16px,6vh,56px);display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+#moves{display:flex;gap:8px}.move{background:${info.accent || '#6b7f3a'};color:#fffdf9;border-radius:99px;padding:8px 18px;font-size:13px;box-shadow:0 6px 24px #3b2f2230}
 #views{display:flex;background:#fffdf9;border-radius:99px;padding:4px;box-shadow:0 6px 24px #3b2f2218}
 #views button,#spin{background:none;border-radius:99px;padding:8px 14px;font-size:13px}#views button:hover{background:#e6e1d8}
 #spin{background:#24211d;color:#fffdf9;padding:8px 18px;box-shadow:0 6px 24px #3b2f2230}#spin[aria-pressed=false]{background:#fffdf9;color:#24211d}
@@ -41,7 +42,7 @@ button:focus-visible{outline:2px solid ${info.accent || '#6b7f3a'};outline-offse
 <section id="panel"><h1>${esc(info.title_a)}<span>${esc(info.title_b)}</span></h1><p>${esc(info.text)}</p>
 <div class="size"><div><b>${cm(size.w)}</b><span>wide</span></div><div><b>${cm(size.d)}</b><span>deep</span></div><div><b>${cm(size.h)}</b><span>high</span></div></div>
 <div id="swatches"></div></section>
-<div id="bar"><div id="views"></div><button id="spin" aria-pressed="true">Spin</button></div>
+<div id="bar"><div id="moves"></div><div id="views"></div><button id="spin" aria-pressed="true">Spin</button></div>
 <script>window.MODEL=${JSON.stringify(model).replace(/</g, '\\u003c')}</script>
 <script>${js.replace(/<\/script/g, '<\\/script')}</script>
 </body></html>`;

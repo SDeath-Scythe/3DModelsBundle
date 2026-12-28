@@ -16,7 +16,7 @@ for o in objs:
     vol = bm.calc_volume(signed=True)
     if nm or zero or loose: bad.append(f"{o.name}: non-manifold {nm}, zero-area {zero}, loose {loose}")
     if op: warn.append(f"{o.name}: {op} open edges (fine only for a flat sheet)")
-    if vol < -1e-9: bad.append(f"{o.name}: inside out (volume {vol:.6f})")
+    if not op and vol < -1e-9: bad.append(f"{o.name}: inside out (volume {vol:.6f})")
     if any(abs(s - 1) > 1e-5 for s in o.scale): bad.append(f"{o.name}: scale not applied")
     if not me.uv_layers or me.uv_layers[0].name != "UVMap": bad.append(f"{o.name}: no UVMap")
     if any(m is None for m in me.materials) or not me.materials: bad.append(f"{o.name}: missing material")
@@ -43,7 +43,7 @@ mb = len(raw) / 1e6
 if mb > 4: bad.append(f"GLB {mb:.1f} MB, over 4")
 if tris > 300000: bad.append(f"{tris} triangles, over 300k")
 nodes = [n["name"] for n in j["nodes"]]
-if any(s in n for n in nodes for s in ("backdrop", "key", "Camera")): bad.append("studio objects in the GLB")
+if {"backdrop", "key", "fill"} & set(nodes) or "cameras" in j or "KHR_lights_punctual" in j.get("extensionsUsed", []): bad.append("studio objects in the GLB")
 if len(j["scenes"][0]["nodes"]) != 1: bad.append("more than one root")
 lo = min(v.co.z for t in trees.values() for v in t[1].verts)
 if abs(lo) > .002: warn.append(f"lowest point is z={lo:.4f} (items stand on 0, wall and ceiling items may not)")
