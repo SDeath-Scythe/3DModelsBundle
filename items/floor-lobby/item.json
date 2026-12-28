@@ -1,0 +1,19 @@
+{
+  "key": "floor-lobby",
+  "title": "Marble floor section",
+  "title_a": "Marble floor",
+  "title_b": "for the lobby",
+  "accent": "#8a6f58",
+  "text": "A 2.4 m square of polished cream marble tiles that repeats.",
+  "swatches": [
+    {
+      "label": "Stone",
+      "material": "marble_cream",
+      "colors": [
+        "#ffffff",
+        "#d8d3cc",
+        "#c9b39c"
+      ]
+    }
+  ]
+}
