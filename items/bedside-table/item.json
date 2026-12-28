@@ -1,0 +1,38 @@
+{
+  "key": "bedside-table",
+  "title": "Hotel bedside table",
+  "title_a": "Bedside table",
+  "title_b": "one drawer, open shelf",
+  "accent": "#8a5a38",
+  "text": "A walnut bedside table with panel sides and a silver bar handle. The drawer slides open.",
+  "swatches": [
+    {
+      "label": "Wood",
+      "material": "wood_walnut",
+      "colors": [
+        "#ffffff",
+        "#b9a48f",
+        "#7d6a5c",
+        "#d9cfc2"
+      ],
+      "show": [
+        "#79502f",
+        "#6a5440",
+        "#4a3a2e",
+        "#8f7a66"
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "label": "Open drawer",
+      "back": "Close drawer",
+      "node": "drawer",
+      "slide": [
+        0,
+        0,
+        0.24
+      ]
+    }
+  ]
+}
