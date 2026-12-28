@@ -1,0 +1,15 @@
+{
+  "key": "rug",
+  "title": "Zigzag rug",
+  "title_a": "Bedroom rug",
+  "title_b": "in a zigzag weave",
+  "accent": "#a08760",
+  "text": "A beige woven rug with a bound edge that lies slightly uneven, the way a real one does.",
+  "hero": [
+    -0.55,
+    0.85,
+    1
+  ],
+  "swatches": [],
+  "moves": []
+}
