@@ -1,0 +1,15 @@
+{
+  "key": "ceiling-room",
+  "title": "Hotel room ceiling section",
+  "title_a": "Ceiling section",
+  "title_b": "with a round downlight",
+  "accent": "#8a8378",
+  "text": "A 2.4 m square of white ceiling with one round downlight. Its lower face is the ceiling you see.",
+  "hero": [
+    -0.55,
+    -0.6,
+    1
+  ],
+  "swatches": [],
+  "moves": []
+}
