@@ -1,0 +1,15 @@
+{
+  "key": "shower-set",
+  "title": "Hand shower set",
+  "title_a": "Shower set",
+  "title_b": "rail, mixer and hose",
+  "accent": "#4f7f8c",
+  "text": "A wall mixer, a slide rail and a hand shower on its hose, all in chrome.",
+  "hero": [
+    -0.6,
+    0.15,
+    1
+  ],
+  "swatches": [],
+  "moves": []
+}
