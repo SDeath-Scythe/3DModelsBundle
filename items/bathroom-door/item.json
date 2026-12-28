@@ -1,0 +1,43 @@
+{
+  "key": "bathroom-door",
+  "title": "Bathroom door",
+  "title_a": "Bathroom door",
+  "title_b": "with a privacy lock",
+  "accent": "#a05f32",
+  "text": "A wood door in its frame, with lever handles and a turn that locks it from inside. It swings open into the bathroom.",
+  "hero": [
+    -0.55,
+    0.16,
+    1
+  ],
+  "swatches": [
+    {
+      "label": "Leaf",
+      "material": "wood_orange",
+      "colors": [
+        "#ffffff",
+        "#b9a48f",
+        "#7d6a5c",
+        "#d9cfc2"
+      ],
+      "show": [
+        "#a05f32",
+        "#8a6a4c",
+        "#5e4a38",
+        "#a88f78"
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "label": "Open door",
+      "back": "Close door",
+      "node": "door_leaf",
+      "turn": [
+        0,
+        80,
+        0
+      ]
+    }
+  ]
+}
