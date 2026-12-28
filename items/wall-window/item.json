@@ -1,0 +1,21 @@
+{
+  "key": "wall-window",
+  "title": "Wall section with a window opening",
+  "title_a": "Wall",
+  "title_b": "with a window opening",
+  "accent": "#8c7b66",
+  "text": "An outside wall section with a window opening and a stone sill. The window is its own model.",
+  "swatches": [
+    {
+      "label": "Paint",
+      "material": "paint_wall",
+      "colors": [
+        "#c9c1b6",
+        "#efebe3",
+        "#a9a197",
+        "#8f9a86",
+        "#b98f78"
+      ]
+    }
+  ]
+}
