@@ -1,0 +1,21 @@
+{
+  "key": "wall-plain",
+  "title": "Plain wall section",
+  "title_a": "Plain wall",
+  "title_b": "1.2 m section",
+  "accent": "#8c7b66",
+  "text": "A painted wall section. Put several side by side and their faces meet flush.",
+  "swatches": [
+    {
+      "label": "Paint",
+      "material": "paint_wall",
+      "colors": [
+        "#c9c1b6",
+        "#efebe3",
+        "#a9a197",
+        "#8f9a86",
+        "#b98f78"
+      ]
+    }
+  ]
+}
