@@ -1,0 +1,31 @@
+{
+  "key": "wall-wood",
+  "title": "Wood panel wall",
+  "title_a": "Wood wall",
+  "title_b": "with black inlay lines",
+  "accent": "#a9693d",
+  "text": "A 1.2 m wall section that repeats side by side.",
+  "swatches": [
+    {
+      "label": "Wood",
+      "material": "wood_orange",
+      "colors": [
+        "#e2cdbb",
+        "#b9a48f",
+        "#8a7565",
+        "#efe3d6"
+      ],
+      "show": [
+        "#a9693d",
+        "#8a6a4d",
+        "#5b4638",
+        "#b98a66"
+      ]
+    }
+  ],
+  "hero": [
+    -0.6,
+    0.22,
+    1
+  ]
+}
