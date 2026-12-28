@@ -1,0 +1,26 @@
+{
+  "key": "toilet",
+  "title": "Bathroom toilet",
+  "title_a": "Toilet",
+  "title_b": "with seat and cistern",
+  "accent": "#4f7f8c",
+  "text": "A plain white ceramic toilet with a two button cistern. The lid opens.",
+  "hero": [
+    -0.65,
+    0.5,
+    1
+  ],
+  "swatches": [],
+  "moves": [
+    {
+      "label": "Open lid",
+      "back": "Close lid",
+      "node": "lid",
+      "turn": [
+        -95,
+        0,
+        0
+      ]
+    }
+  ]
+}
