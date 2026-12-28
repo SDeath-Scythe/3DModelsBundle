@@ -1,0 +1,15 @@
+{
+  "key": "cornice",
+  "title": "Plaster ceiling cornice",
+  "title_a": "Cornice",
+  "title_b": "ornate white plaster",
+  "accent": "#a08a5c",
+  "text": "A 1.2 m length of decorated plaster cornice for the line where the wall meets the ceiling. Lengths join end to end.",
+  "hero": [
+    -0.6,
+    -0.35,
+    1
+  ],
+  "swatches": [],
+  "moves": []
+}
