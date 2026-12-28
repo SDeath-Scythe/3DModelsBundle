@@ -1,0 +1,15 @@
+{
+  "key": "shower-tray",
+  "title": "Shower tray",
+  "title_a": "Shower tray",
+  "title_b": "with a chrome drain",
+  "accent": "#4f7f8c",
+  "text": "A white tray with a raised edge and a gentle fall to its drain.",
+  "hero": [
+    -0.55,
+    0.75,
+    1
+  ],
+  "swatches": [],
+  "moves": []
+}
