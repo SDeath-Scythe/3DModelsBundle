@@ -616,6 +616,7 @@ def render(a):
     cams = {o.name: o for o in sorted(bpy.data.objects, key=lambda o: o.name) if o.type == "CAMERA"}
     sc.render.engine = "CYCLES"
     cy = sc.cycles
+    cy.transparent_max_bounces = 24                          # clear things behind clear things, or they turn black
     cy.device = "CPU"
     cy.samples = a.samples
     cy.use_adaptive_sampling = True

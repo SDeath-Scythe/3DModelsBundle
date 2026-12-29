@@ -179,11 +179,11 @@ new GLTFLoader().parse(bytes(M.glb), '', g => {
     sw.append(row);
   }
   for (const mv of M.moves || []) {
-    // `also` lists more parts that go along with the first ones, each with its own turn and slide
+    // `also` lists more parts that go along with the first ones, each with its own turn and slide. `out` is a short slide that comes first, like a van door that pops out before it runs back
     const from = [mv, ...(mv.also || [])].flatMap(k => [k.node].flat().map(n => root.getObjectByName(THREE.PropertyBinding.sanitizeNodeName(n))).filter(Boolean).map(n => ({ n, k, p: n.position.clone(), r: n.rotation.clone() }))), nodes = from.map(f => f.n);
     if (!nodes.length) continue;
     const b = document.createElement('button'); b.textContent = mv.label; b.setAttribute('aria-pressed', false); b.className = 'move';
-    const st = { t: 0, to: 0, set(t) { from.forEach(({ n, k, p, r }) => { const e = t * t * (3 - 2 * t), a = (k.turn || [0, 0, 0]).map(d => d * Math.PI / 180 * e), s = (k.slide || [0, 0, 0]).map(d => d * e);
+    const st = { t: 0, to: 0, set(t) { from.forEach(({ n, k, p, r }) => { const e = t * t * (3 - 2 * t), a = (k.turn || [0, 0, 0]).map(d => d * Math.PI / 180 * e), q = Math.min(1, t * 3), o = k.out || [0, 0, 0], s = (k.slide || [0, 0, 0]).map((d, i) => d * e + o[i] * q * q * (3 - 2 * q));
       n.rotation.set(r.x + a[0], r.y + a[1], r.z + a[2]); n.position.set(p.x + s[0], p.y + s[1], p.z + s[2]); }); } };
     b.onclick = () => { st.to = 1 - st.to; b.textContent = st.to ? mv.back : mv.label; b.setAttribute('aria-pressed', !!st.to); };
     doors.push({ nodes, b }); moving.push(st); $('#moves').append(b);
