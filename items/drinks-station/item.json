@@ -1,0 +1,54 @@
+{
+ "key": "drinks-station",
+ "title": "Drinks station",
+ "title_a": "Drinks",
+ "title_b": "station",
+ "accent": "#8a5a33",
+ "text": "A walnut cabinet with a marble top for the coffee and juice. Three drawers, and three doors with plates and bowls behind them.",
+ "hero": [
+  -0.9,
+  0.7,
+  1.6
+ ],
+ "swatches": [
+  {
+   "label": "Marble",
+   "material": "marble_cream",
+   "colors": [
+    "#ffffff",
+    "#b9b4ad",
+    "#8f8a86"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open the doors",
+   "back": "Close the doors",
+   "node": [
+    "door_left",
+    "door_middle",
+    "door_right"
+   ],
+   "turn": [
+    0,
+    -90,
+    0
+   ]
+  },
+  {
+   "label": "Pull the drawers",
+   "back": "Push the drawers in",
+   "node": [
+    "drawer_left",
+    "drawer_middle",
+    "drawer_right"
+   ],
+   "slide": [
+    0,
+    0,
+    0.28
+   ]
+  }
+ ]
+}
