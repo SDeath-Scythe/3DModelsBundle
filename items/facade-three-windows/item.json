@@ -1,0 +1,45 @@
+{
+ "key": "facade-three-windows",
+ "title": "Outside wall section with three windows",
+ "title_a": "Wall section",
+ "title_b": "with three small windows",
+ "accent": "#8a6f42",
+ "text": "One floor high. The middle window tilts open.",
+ "swatches": [
+  {
+   "label": "Wall",
+   "material": "render_cream",
+   "colors": [
+    "#e4d3b3",
+    "#efede7",
+    "#c9a98a"
+   ]
+  },
+  {
+   "label": "Glass",
+   "material": "glass_blue",
+   "colors": [
+    "#1f63b4",
+    "#2f7f78",
+    "#4a4f55"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.2,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Open the middle window",
+   "back": "Close the window",
+   "node": "window_2_sash",
+   "turn": [
+    -28,
+    0,
+    0
+   ]
+  }
+ ]
+}
