@@ -1,0 +1,15 @@
+{
+ "key": "water-goblet",
+ "title": "Water goblet",
+ "title_a": "Water",
+ "title_b": "goblet",
+ "accent": "#3f7f8f",
+ "text": "A clear stemmed glass, two thirds full of water.",
+ "hero": [
+  -0.8,
+  0.6,
+  1.6
+ ],
+ "swatches": [],
+ "moves": []
+}
