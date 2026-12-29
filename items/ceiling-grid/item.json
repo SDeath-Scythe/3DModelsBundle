@@ -1,0 +1,15 @@
+{
+ "key": "ceiling-grid",
+ "title": "Office ceiling section",
+ "title_a": "Office ceiling",
+ "title_b": "with round downlights",
+ "accent": "#8a8378",
+ "text": "A 2.4 m square of white 60 cm ceiling tiles in a metal grid, with two round lights.",
+ "hero": [
+  -0.55,
+  -0.6,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}
