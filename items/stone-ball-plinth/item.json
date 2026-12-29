@@ -1,0 +1,24 @@
+{
+ "key": "stone-ball-plinth",
+ "title": "Stone ball on a plinth",
+ "title_a": "Stone ball",
+ "title_b": "on a granite plinth",
+ "accent": "#8a8172",
+ "text": "Put one at each side of the entrance steps.",
+ "swatches": [
+  {
+   "label": "Ball",
+   "material": "stone_beige",
+   "colors": [
+    "#c9c0ae",
+    "#a9a8a6",
+    "#e8e2d8"
+   ]
+  }
+ ],
+ "hero": [
+  -0.62,
+  0.3,
+  1
+ ]
+}
