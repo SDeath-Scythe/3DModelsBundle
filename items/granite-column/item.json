@@ -1,0 +1,24 @@
+{
+ "key": "granite-column",
+ "title": "Granite column",
+ "title_a": "Granite column",
+ "title_b": "for an entrance",
+ "accent": "#4a5058",
+ "text": "Clad in polished slabs. 1 m wide and 3.4 m high.",
+ "swatches": [
+  {
+   "label": "Stone",
+   "material": "granite_dark",
+   "colors": [
+    "#ffffff",
+    "#c9a08a",
+    "#e8e2d8"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.2,
+  1
+ ]
+}
