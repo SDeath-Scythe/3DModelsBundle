@@ -1,0 +1,62 @@
+{
+ "key": "shuttle-van",
+ "title": "Airport shuttle",
+ "title_a": "Airport",
+ "title_b": "shuttle",
+ "accent": "#4f7a2a",
+ "text": "A white high roof minibus with a driver and thirteen seats. The side door slides open.",
+ "hero": [
+  -1.2,
+  0.55,
+  1.5
+ ],
+ "swatches": [
+  {
+   "label": "Paint",
+   "material": "paint_white",
+   "colors": [
+    "#f1f1ee",
+    "#9fa3a5",
+    "#2b2e31",
+    "#c9b48f"
+   ]
+  },
+  {
+   "label": "Line",
+   "material": "paint_accent",
+   "colors": [
+    "#4f7a2a",
+    "#1f5a9c",
+    "#b3231d",
+    "#c9a45a"
+   ]
+  },
+  {
+   "label": "Seats",
+   "material": "fabric_seat",
+   "colors": [
+    "#46525c",
+    "#7a2f2a",
+    "#2f4a3d",
+    "#a89684"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open the side door",
+   "back": "Close the side door",
+   "node": "sliding_door",
+   "slide": [
+    0,
+    0,
+    -1.05
+   ],
+   "out": [
+    -0.09,
+    0,
+    0
+   ]
+  }
+ ]
+}
