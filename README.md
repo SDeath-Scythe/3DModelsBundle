@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **187 separate pieces**. The pieces are put together into **14 rooms and one building**, and you can use them again for other places.
+A hotel in 3D, made of **187 separate pieces**. The pieces are put together into **15 rooms and one building**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To use a model on a website:** take its GLB file.
@@ -8,7 +8,7 @@ A hotel in 3D, made of **187 separate pieces**. The pieces are put together into
 
 ## Contents
 
-- [Rooms and building](#rooms-and-building) (15)
+- [Rooms and building](#rooms-and-building) (16)
 - [Beds and bedroom furniture](#beds-and-bedroom-furniture) (10)
 - [Bedroom fittings and decoration](#bedroom-fittings-and-decoration) (10)
 - [Small room items](#small-room-items) (7)
@@ -39,6 +39,7 @@ A hotel in 3D, made of **187 separate pieces**. The pieces are put together into
 |---|---|
 | <a href="rooms/hotel-building"><img src="rooms/hotel-building/renders/01_front_corner.jpg" width="170" alt="Hotel building"></a> | **[Hotel building](rooms/hotel-building)**<br>A nine floor hotel from the outside. It uses 41 kinds of piece, 602 in all.<br>26.40 m wide, 14.40 m deep, 30.60 m to the roof and 32.27 m to the top of the crown.<br>[Viewer](rooms/hotel-building/hotel-building.html) or [GLB file](rooms/hotel-building/hotel-building.glb) |
 | <a href="rooms/ground-floor"><img src="rooms/ground-floor/renders/01_overview.jpg" width="170" alt="Ground floor"></a> | **[Ground floor](rooms/ground-floor)**<br>The whole ground floor in one place: the sliding entrance, a reception with a lounge and a small bar, the restaurant, the men's and women's toilets, and the way to the lifts and the stairs. It is put together only from the pieces in `items/`.<br>25.1 m wide.<br>[Viewer](rooms/ground-floor/ground-floor.html) or [GLB file](rooms/ground-floor/ground-floor.glb) |
+| <a href="rooms/middle-floor"><img src="rooms/middle-floor/renders/01_overview.jpg" width="170" alt="Middle floor"></a> | **[Middle floor](rooms/middle-floor)**<br>One floor for events and free time: a meeting room, a gym, an event hall, a library, a laundry room and a billiard room on one corridor, with the lift lobby, the stairs and a lounge in the middle. It is put together only from the pieces in `items/`.<br>25.1 x 16.7 m, 2.70 m high.<br>[Viewer](rooms/middle-floor/middle-floor.html) or [GLB file](rooms/middle-floor/middle-floor.glb) |
 | <a href="rooms/lift-lobby"><img src="rooms/lift-lobby/renders/01_overview.jpg" width="170" alt="Lift lobby"></a> | **[Lift lobby](rooms/lift-lobby)**<br>Two lifts, a floor directory, a fire door and the stairs behind it, on a piece of corridor. This part repeats on every floor and joins the floors of the hotel.<br>5.40 x 2.40 m for the lobby, open to a corridor 1.80 m wide, 2.70 m high.<br>[Viewer](rooms/lift-lobby/lift-lobby.html) or [GLB file](rooms/lift-lobby/lift-lobby.glb) |
 | <a href="rooms/guest-room"><img src="rooms/guest-room/renders/01_overview.jpg" width="170" alt="Guest room"></a> | **[Guest room](rooms/guest-room)**<br>A bedroom and its bathroom in one model.<br>Bedroom 4.80 x 4.80 m, bathroom 2.40 x 2.40 m, 2.70 m high.<br>[Viewer](rooms/guest-room/guest-room.html) or [GLB file](rooms/guest-room/guest-room.glb) |
 | <a href="rooms/twin-room"><img src="rooms/twin-room/renders/01_overview.jpg" width="170" alt="Twin room"></a> | **[Twin room](rooms/twin-room)**<br>A bedroom with two single beds and its bathroom in one model. It shares its plan with `guest-room`.<br>Bedroom 4.80 x 4.80 m, bathroom 2.40 x 2.40 m, 2.70 m high.<br>[Viewer](rooms/twin-room/twin-room.html) or [GLB file](rooms/twin-room/twin-room.glb) |
@@ -354,7 +355,6 @@ A hotel in 3D, made of **187 separate pieces**. The pieces are put together into
 
 Next, in this order:
 
-- **Middle floor:** meeting room, event hall, gym and billiard room on one corridor, with the library and laundry room.
 - **Bedroom floor:** a longer corridor with room numbers, and the apartment's bedroom and bathroom.
 - **The whole hotel:** all floors inside the building, on one page to walk through.
 - **Moroccan courtyard:** arches, a fountain and patterned tiles.

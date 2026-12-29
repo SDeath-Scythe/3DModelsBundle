@@ -1,0 +1,262 @@
+{
+ "key": "middle-floor",
+ "title": "Hotel middle floor",
+ "title_a": "Middle floor",
+ "title_b": "six rooms on one corridor",
+ "accent": "#3f6b8a",
+ "text": "A meeting room, a gym, an event hall, a billiard room, a library and a laundry, with the lifts and a lounge in the middle. Pick a room, or walk the corridor and tap a door.",
+ "hero": [
+  -0.6,
+  0.95,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Open the lift",
+   "back": "Close the lift",
+   "node": "lift_doors_2/leaf_left",
+   "slide": [
+    -0.46,
+    0,
+    0
+   ],
+   "also": [
+    {
+     "node": "lift_doors_2/leaf_right",
+     "slide": [
+      0.46,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Open door 101",
+   "back": "Close door 101",
+   "node": "room-door_1/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open door 102",
+   "back": "Close door 102",
+   "node": "room-door_2/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open door 103",
+   "back": "Close door 103",
+   "node": "room-door_3/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open door 106",
+   "back": "Close door 106",
+   "node": "room-door_4/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open door 105",
+   "back": "Close door 105",
+   "node": "room-door_5/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open door 104",
+   "back": "Close door 104",
+   "node": "room-door_6/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open the fire door",
+   "back": "Close the fire door",
+   "node": "fire_door/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  }
+ ],
+ "cutaway": {
+  "wall_back": [
+   0,
+   0,
+   -1
+  ],
+  "wall_front": [
+   0,
+   0,
+   1
+  ],
+  "wall_left": [
+   -1,
+   0,
+   0
+  ],
+  "wall_right": [
+   1,
+   0,
+   0
+  ],
+  "ceiling": [
+   0,
+   1,
+   0
+  ]
+ },
+ "exposure": 0.82,
+ "inside": [
+  {
+   "label": "Corridor",
+   "eye": [
+    -12.0,
+    1.6,
+    0
+   ],
+   "look": [
+    4,
+    1.3,
+    -0.1
+   ]
+  },
+  {
+   "label": "Lounge",
+   "eye": [
+    1.9,
+    1.6,
+    -2.6
+   ],
+   "look": [
+    -0.4,
+    1.0,
+    6.5
+   ]
+  },
+  {
+   "label": "Meeting room",
+   "eye": [
+    -11.6,
+    1.6,
+    2.0
+   ],
+   "look": [
+    -9.4,
+    0.9,
+    7
+   ]
+  },
+  {
+   "label": "Gym",
+   "eye": [
+    -7.0,
+    1.6,
+    1.9
+   ],
+   "look": [
+    -3.8,
+    0.9,
+    7
+   ]
+  },
+  {
+   "label": "Event hall",
+   "eye": [
+    3.6,
+    1.6,
+    1.7
+   ],
+   "look": [
+    11.5,
+    1.0,
+    5.4
+   ]
+  },
+  {
+   "label": "Library",
+   "eye": [
+    -8.3,
+    1.6,
+    -1.75
+   ],
+   "look": [
+    -12,
+    1.0,
+    -6.0
+   ]
+  },
+  {
+   "label": "Laundry",
+   "eye": [
+    -3.4,
+    1.6,
+    -1.7
+   ],
+   "look": [
+    -5.6,
+    1.0,
+    -8
+   ]
+  },
+  {
+   "label": "Billiard room",
+   "eye": [
+    11.6,
+    1.6,
+    -1.8
+   ],
+   "look": [
+    4.6,
+    0.9,
+    -6.4
+   ]
+  }
+ ],
+ "instance": true,
+ "floors": [
+  0.0,
+  0.1778,
+  0.3556,
+  0.5333,
+  0.7111,
+  0.8889,
+  1.0667,
+  1.2444,
+  1.4222,
+  1.6,
+  1.7778,
+  1.9556,
+  2.1333,
+  2.3111,
+  2.4889,
+  2.6667,
+  2.8444,
+  3.0222,
+  3.2
+ ]
+}
