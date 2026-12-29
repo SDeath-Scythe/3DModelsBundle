@@ -1,0 +1,24 @@
+{
+ "key": "terrace-railing",
+ "title": "Terrace railing",
+ "title_a": "Terrace railing",
+ "title_b": "in steel",
+ "accent": "#6d757c",
+ "text": "2.4 m long. Repeat it along an edge.",
+ "swatches": [
+  {
+   "label": "Metal",
+   "material": "metal_silver",
+   "colors": [
+    "#cfcfce",
+    "#31363c",
+    "#8a6f42"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.2,
+  1
+ ]
+}
