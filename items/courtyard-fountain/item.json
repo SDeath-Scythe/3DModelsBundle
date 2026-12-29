@@ -1,0 +1,25 @@
+{
+ "key": "courtyard-fountain",
+ "title": "Courtyard fountain",
+ "title_a": "Courtyard fountain",
+ "title_b": "in star tiles",
+ "accent": "#1f3f80",
+ "text": "An eight-sided fountain in star tiles with a marble edge. Water runs from a scalloped marble bowl into the basin.",
+ "hero": [
+  -0.6,
+  0.75,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Basin",
+   "material": "glaze_pool",
+   "colors": [
+    "#2f7f93",
+    "#1f4f86",
+    "#2f6b50"
+   ]
+  }
+ ],
+ "moves": []
+}
