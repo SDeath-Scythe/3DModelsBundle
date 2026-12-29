@@ -1,0 +1,26 @@
+{
+ "key": "restaurant",
+ "w": 7.52,
+ "d": 7.455,
+ "h": 3.014,
+ "tris": 871030,
+ "items": {
+  "wall-plain": 11,
+  "skirting": 19,
+  "cornice": 12,
+  "wall-window": 3,
+  "wall-wood": 6,
+  "wall-door": 1,
+  "floor-lobby": 10,
+  "ceiling-tray": 4,
+  "air-diffuser": 1,
+  "window": 3,
+  "curtains": 3,
+  "room-door": 1,
+  "buffet-counter": 2,
+  "canvas-art": 1,
+  "planter": 2,
+  "dining-table": 6,
+  "dining-chair": 24
+ }
+}

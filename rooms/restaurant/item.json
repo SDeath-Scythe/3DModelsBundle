@@ -1,0 +1,82 @@
+{
+ "key": "restaurant",
+ "title": "Hotel breakfast restaurant",
+ "title_a": "Restaurant",
+ "title_b": "with a breakfast buffet",
+ "accent": "#a05f32",
+ "text": "Six tables for four, a buffet with chafing dishes, and tall curtains, in 7.2 by 7.2 m.",
+ "hero": [
+  -0.62,
+  0.62,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Open door",
+   "back": "Close door",
+   "node": "room-door_1/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  }
+ ],
+ "cutaway": {
+  "wall_back": [
+   0,
+   0,
+   -1
+  ],
+  "wall_front": [
+   0,
+   0,
+   1
+  ],
+  "wall_left": [
+   -1,
+   0,
+   0
+  ],
+  "wall_right": [
+   1,
+   0,
+   0
+  ],
+  "ceiling": [
+   0,
+   1,
+   0
+  ]
+ },
+ "exposure": 0.82,
+ "inside": [
+  {
+   "label": "From the door",
+   "eye": [
+    3.0,
+    1.6,
+    3.1
+   ],
+   "look": [
+    -1.2,
+    1.1,
+    -1.8
+   ]
+  },
+  {
+   "label": "From the buffet",
+   "eye": [
+    0.9,
+    1.6,
+    -2.3
+   ],
+   "look": [
+    0.55,
+    0.95,
+    2.6
+   ]
+  }
+ ]
+}
