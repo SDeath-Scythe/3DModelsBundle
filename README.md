@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **161 separate pieces**. The pieces are put together into **10 rooms and one building**, and you can use them again for other places.
+A hotel in 3D, made of **174 separate pieces**. The pieces are put together into **12 rooms and one building**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To use a model on a website:** take its GLB file.
@@ -8,7 +8,7 @@ A hotel in 3D, made of **161 separate pieces**. The pieces are put together into
 
 ## Contents
 
-- [Rooms and building](#rooms-and-building) (11)
+- [Rooms and building](#rooms-and-building) (13)
 - [Beds and bedroom furniture](#beds-and-bedroom-furniture) (10)
 - [Bedroom fittings and decoration](#bedroom-fittings-and-decoration) (10)
 - [Small room items](#small-room-items) (7)
@@ -19,6 +19,8 @@ A hotel in 3D, made of **161 separate pieces**. The pieces are put together into
 - [Gym](#gym) (6)
 - [Billiard room](#billiard-room) (5)
 - [Event hall](#event-hall) (12)
+- [Library](#library) (7)
+- [Laundry and housekeeping](#laundry-and-housekeeping) (6)
 - [Inside doors and windows](#inside-doors-and-windows) (6)
 - [Lifts, stairs and safety](#lifts-stairs-and-safety) (6)
 - [Car park](#car-park) (5)
@@ -44,6 +46,8 @@ A hotel in 3D, made of **161 separate pieces**. The pieces are put together into
 | <a href="rooms/gym"><img src="rooms/gym/renders/01_overview.jpg" width="170" alt="Gym"></a> | **[Gym](rooms/gym)**<br>A gym with two treadmills, a cross trainer, a bike, a bench, dumbbells and a mirror along the whole back wall.<br>7.20 x 4.80 m, 2.70 m high.<br>[Viewer](rooms/gym/gym.html) or [GLB file](rooms/gym/gym.glb) |
 | <a href="rooms/billiard-room"><img src="rooms/billiard-room/renders/01_overview.jpg" width="170" alt="Billiard room"></a> | **[Billiard room](rooms/billiard-room)**<br>A billiard room with a pool table under a long lamp, a cue rack, two bar stools, and a corner with a leather sofa and two armchairs.<br>7.20 x 7.20 m, 2.70 m high.<br>[Viewer](rooms/billiard-room/billiard-room.html) or [GLB file](rooms/billiard-room/billiard-room.glb) |
 | <a href="rooms/event-hall"><img src="rooms/event-hall/renders/01_overview.jpg" width="170" alt="Event hall"></a> | **[Event hall](rooms/event-hall)**<br>An event hall with a low stage, a head table, a speaker's stand, a screen, and four round tables with six chairs each.<br>9.60 x 9.60 m, 2.70 m high.<br>[Viewer](rooms/event-hall/event-hall.html) or [GLB file](rooms/event-hall/event-hall.glb) |
+| <a href="rooms/library"><img src="rooms/library/renders/01_overview.jpg" width="170" alt="Library"></a> | **[Library](rooms/library)**<br>A small library with seven walnut bookcases, a rolling ladder, leather armchairs, a globe and a reading table by the window.<br>7.20 x 4.80 m, 2.70 m high.<br>[Viewer](rooms/library/library.html) or [GLB file](rooms/library/library.glb) |
+| <a href="rooms/laundry-room"><img src="rooms/laundry-room/renders/01_overview.jpg" width="170" alt="Laundry room"></a> | **[Laundry room](rooms/laundry-room)**<br>The housekeeping laundry with three washing machines, three dryers, linen shelves, a folding table, an ironing board and the carts.<br>4.80 x 4.80 m, 2.70 m high.<br>[Viewer](rooms/laundry-room/laundry-room.html) or [GLB file](rooms/laundry-room/laundry-room.glb) |
 
 ## Beds and bedroom furniture
 
@@ -184,6 +188,29 @@ A hotel in 3D, made of **161 separate pieces**. The pieces are put together into
 | <a href="items/water-cooler"><img src="items/water-cooler/renders/01_hero_three_quarter.jpg" width="170" alt="Water cooler"></a> | **[Water cooler](items/water-cooler)**<br>A white floor unit with a blue water bottle, a cold tap and a hot tap over a drip tray.<br>0.31 m wide, 0.35 m deep, 1.37 m high.<br>[Viewer](items/water-cooler/water-cooler.html) or [GLB file](items/water-cooler/water-cooler.glb) |
 | <a href="items/paper-cups"><img src="items/paper-cups/renders/01_hero_three_quarter.jpg" width="170" alt="Paper cups"></a> | **[Paper cups](items/paper-cups)**<br>Two stacks of white paper cups in clear sleeves, with one loose cup.<br>0.17 m wide, 0.19 m deep, 0.35 m high.<br>[Viewer](items/paper-cups/paper-cups.html) or [GLB file](items/paper-cups/paper-cups.glb) |
 
+## Library
+
+| Picture | Model |
+|---|---|
+| <a href="items/bookcase"><img src="items/bookcase/renders/01_hero_three_quarter.jpg" width="170" alt="Bookcase"></a> | **[Bookcase](items/bookcase)**<br>A walnut bookcase with four rows of books, two cupboard doors and a brass rail for `library-ladder`.<br>1.28 m wide, 0.47 m deep, 2.36 m high.<br>[Viewer](items/bookcase/bookcase.html) or [GLB file](items/bookcase/bookcase.glb) |
+| <a href="items/bookcase-filler"><img src="items/bookcase-filler/renders/01_hero_three_quarter.jpg" width="170" alt="Bookcase filler"></a> | **[Bookcase filler](items/bookcase-filler)**<br>A narrow walnut strip that closes the gap between two bookcases and carries the ladder rail across it.<br>0.08 m wide, 0.46 m deep, 2.28 m high.<br>[Viewer](items/bookcase-filler/bookcase-filler.html) or [GLB file](items/bookcase-filler/bookcase-filler.glb) |
+| <a href="items/library-ladder"><img src="items/library-ladder/renders/01_hero_three_quarter.jpg" width="170" alt="Library ladder"></a> | **[Library ladder](items/library-ladder)**<br>A walnut ladder with brass hooks for the rail and two wheels.<br>0.50 m wide, 0.54 m deep, 1.97 m high.<br>[Viewer](items/library-ladder/library-ladder.html) or [GLB file](items/library-ladder/library-ladder.glb) |
+| <a href="items/globe"><img src="items/globe/renders/01_hero_three_quarter.jpg" width="170" alt="Globe"></a> | **[Globe](items/globe)**<br>A floor globe with a map of the world, in a brass ring on a walnut stand with three legs.<br>0.49 m wide, 0.48 m deep, 1.12 m high.<br>[Viewer](items/globe/globe.html) or [GLB file](items/globe/globe.glb) |
+| <a href="items/newspaper-rack"><img src="items/newspaper-rack/renders/01_hero_three_quarter.jpg" width="170" alt="Newspaper rack"></a> | **[Newspaper rack](items/newspaper-rack)**<br>A walnut rack with four newspapers over brass rods.<br>0.57 m wide, 0.45 m deep, 1.02 m high.<br>[Viewer](items/newspaper-rack/newspaper-rack.html) or [GLB file](items/newspaper-rack/newspaper-rack.glb) |
+| <a href="items/book-stack"><img src="items/book-stack/renders/01_hero_three_quarter.jpg" width="170" alt="Book stack"></a> | **[Book stack](items/book-stack)**<br>Four cloth bound books with a pair of reading glasses on top.<br>0.28 m wide, 0.20 m deep, 0.18 m high.<br>[Viewer](items/book-stack/book-stack.html) or [GLB file](items/book-stack/book-stack.glb) |
+| <a href="items/open-book"><img src="items/open-book/renders/01_hero_three_quarter.jpg" width="170" alt="Open book"></a> | **[Open book](items/open-book)**<br>An open book with a red ribbon.<br>0.31 m wide, 0.26 m deep, 0.02 m high.<br>[Viewer](items/open-book/open-book.html) or [GLB file](items/open-book/open-book.glb) |
+
+## Laundry and housekeeping
+
+| Picture | Model |
+|---|---|
+| <a href="items/washing-machine"><img src="items/washing-machine/renders/01_hero_three_quarter.jpg" width="170" alt="Washing machine"></a> | **[Washing machine](items/washing-machine)**<br>A white washing machine with a glass door you can open.<br>0.60 m wide, 0.68 m deep, 0.85 m high.<br>[Viewer](items/washing-machine/washing-machine.html) or [GLB file](items/washing-machine/washing-machine.glb) |
+| <a href="items/tumble-dryer"><img src="items/tumble-dryer/renders/01_hero_three_quarter.jpg" width="170" alt="Tumble dryer"></a> | **[Tumble dryer](items/tumble-dryer)**<br>A white tumble dryer with a glass door you can open.<br>0.60 m wide, 0.66 m deep, 0.85 m high.<br>[Viewer](items/tumble-dryer/tumble-dryer.html) or [GLB file](items/tumble-dryer/tumble-dryer.glb) |
+| <a href="items/ironing-board"><img src="items/ironing-board/renders/01_hero_three_quarter.jpg" width="170" alt="Ironing board"></a> | **[Ironing board](items/ironing-board)**<br>A blue ironing board with an iron on its rest.<br>1.54 m wide, 0.38 m deep, 1.03 m high.<br>[Viewer](items/ironing-board/ironing-board.html) or [GLB file](items/ironing-board/ironing-board.glb) |
+| <a href="items/laundry-shelf"><img src="items/laundry-shelf/renders/01_hero_three_quarter.jpg" width="170" alt="Laundry shelf"></a> | **[Laundry shelf](items/laundry-shelf)**<br>A steel wire shelf with clean sheets, towels, soap and baskets.<br>1.21 m wide, 0.46 m deep, 1.81 m high.<br>[Viewer](items/laundry-shelf/laundry-shelf.html) or [GLB file](items/laundry-shelf/laundry-shelf.glb) |
+| <a href="items/laundry-cart"><img src="items/laundry-cart/renders/01_hero_three_quarter.jpg" width="170" alt="Laundry cart"></a> | **[Laundry cart](items/laundry-cart)**<br>A canvas cart on four wheels, full of linen.<br>0.85 m wide, 0.61 m deep, 0.86 m high.<br>[Viewer](items/laundry-cart/laundry-cart.html) or [GLB file](items/laundry-cart/laundry-cart.glb) |
+| <a href="items/housekeeping-cart"><img src="items/housekeeping-cart/renders/01_hero_three_quarter.jpg" width="170" alt="Housekeeping cart"></a> | **[Housekeeping cart](items/housekeeping-cart)**<br>A housekeeping cart with towels, bottles, small soaps and a red linen bag.<br>1.30 m wide, 0.52 m deep, 1.30 m high.<br>[Viewer](items/housekeeping-cart/housekeeping-cart.html) or [GLB file](items/housekeeping-cart/housekeeping-cart.glb) |
+
 ## Inside doors and windows
 
 | Picture | Model |
@@ -298,6 +325,11 @@ A hotel in 3D, made of **161 separate pieces**. The pieces are put together into
 
 ## Not done yet
 
-Only ideas for now:
+Next, in this order:
 
-- **For other hotels:** balcony, courtyard arch, fountain.
+- **Lift and stair lobby:** the place that joins the floors, with stairs that fit the building's floor heights.
+- **Ground floor:** reception, restaurant and public toilets behind the entrance.
+- **Middle floor:** meeting room, event hall, gym and billiard room on one corridor, with the library and laundry room.
+- **Bedroom floor:** a longer corridor with room numbers, and the apartment's bedroom and bathroom.
+- **The whole hotel:** all floors inside the building, on one page to walk through.
+- **Moroccan courtyard:** arches, a fountain and patterned tiles.

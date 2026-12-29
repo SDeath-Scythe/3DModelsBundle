@@ -29,6 +29,8 @@ GROUPS = [
     ("Billiard room", "pool-table cue-rack billiard-lamp leather-sofa leather-armchair"),
     ("Event hall", "stage stage-steps head-table banquet-table banquet-chair lectern projector-screen "
      "covered-chair water-bottle notepad water-cooler paper-cups"),
+    ("Library", "bookcase bookcase-filler library-ladder globe newspaper-rack book-stack open-book"),
+    ("Laundry and housekeeping", "washing-machine tumble-dryer ironing-board laundry-shelf laundry-cart housekeeping-cart"),
     ("Inside doors and windows", "room-door bathroom-door window window-blind roller-blind entrance-glass"),
     ("Lifts, stairs and safety", "lift-doors lift-cabin lift-buttons staircase fire-extinguisher exit-sign"),
     ("Car park", "shuttle-van street-lamp barrier-gate parking-sign wheel-stop"),
@@ -44,7 +46,7 @@ GROUPS = [
     ("Roof", "flat-roof roof-parapet roof-box roof-floodlight"),
 ]
 NAMES = {"ceiling-grid-led": "Ceiling grid with LED panels", "cassette-ac": "Cassette AC", "tv": "TV", "split-ac": "Split AC", "headboard-double": "Double headboard", "headboard-twin": "Twin headboard"}
-ROOMS = "hotel-building guest-room twin-room apartment corridor reception restaurant meeting-room gym billiard-room event-hall".split()
+ROOMS = "hotel-building guest-room twin-room apartment corridor reception restaurant meeting-room gym billiard-room event-hall library laundry-room".split()
 
 
 def row(folder):
