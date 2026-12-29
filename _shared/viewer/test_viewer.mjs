@@ -30,7 +30,7 @@ if (view === 'walk') {   // a room: tap the floor from every spot, tap every doo
   V.renderer.render = () => {};
   for (const p of V.spots) {
     V.enter(p); frame(); const a = V.cam.position.clone(); let best = 0;
-    for (const [x, y] of [[.5, .9], [.35, .92], [.65, .92], [.5, .75]]) { V.enter(p); frame(); V.tap(W * x, H * y); for (let i = 0; i < 200; i++) frame(); best = Math.max(best, a.distanceTo(V.cam.position)); if (!V.box.containsPoint(V.cam.position)) bad.push(p.label + ' leaves the room'); }
+    for (const [x, y] of [[.5, .9], [.35, .92], [.65, .92], [.5, .75], [.5, .68]]) { V.enter(p); frame(); V.tap(W * x, H * y); for (let i = 0; i < 200; i++) frame(); best = Math.max(best, a.distanceTo(V.cam.position)); if (!V.box.containsPoint(V.cam.position)) bad.push(p.label + ' leaves the room'); }
     console.log(`walk from "${p.label}": ${best.toFixed(2)} m`); if (best < .3) bad.push(p.label + ' cannot walk');
   }
   for (const d of V.doors) {
