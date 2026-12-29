@@ -1,0 +1,15 @@
+{
+ "key": "floor-wood",
+ "title": "Wood floor section",
+ "title_a": "Wood floor",
+ "title_b": "in honey planks",
+ "accent": "#c48a4a",
+ "text": "A 2.4 m square of light wood planks that repeats side by side.",
+ "hero": [
+  -0.6,
+  0.7,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}
