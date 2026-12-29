@@ -1,0 +1,25 @@
+{
+ "key": "bookcase-filler",
+ "title": "Bookcase filler",
+ "title_a": "Bookcase filler",
+ "title_b": "with a piece of rail",
+ "accent": "#7a4a2b",
+ "text": "A narrow walnut strip that closes the gap between two bookcases and carries the ladder rail across it.",
+ "hero": [
+  -0.55,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_walnut",
+   "colors": [
+    "#ffffff",
+    "#b98a5e",
+    "#5d4a3e"
+   ]
+  }
+ ],
+ "moves": []
+}
