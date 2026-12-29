@@ -1,0 +1,25 @@
+{
+ "key": "stage",
+ "title": "Stage",
+ "title_a": "Stage",
+ "title_b": "with a black skirt",
+ "accent": "#5a5960",
+ "text": "A 4.8 by 2.4 m stage, 40 cm high, made of four carpeted decks on metal legs.",
+ "hero": [
+  -0.6,
+  0.45,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Carpet",
+   "material": "carpet_charcoal",
+   "colors": [
+    "#4b4a4d",
+    "#7a2030",
+    "#33415e"
+   ]
+  }
+ ],
+ "moves": []
+}
