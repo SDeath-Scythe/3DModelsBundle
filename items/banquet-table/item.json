@@ -1,0 +1,25 @@
+{
+ "key": "banquet-table",
+ "title": "Round banquet table",
+ "title_a": "Banquet table",
+ "title_b": "with a gold skirt",
+ "accent": "#c9a86a",
+ "text": "A 1.5 m round table with a white top and a pleated gold skirt down to the floor.",
+ "hero": [
+  -0.6,
+  0.45,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Skirt",
+   "material": "fabric_gold",
+   "colors": [
+    "#c9a86a",
+    "#6e2233",
+    "#33415e"
+   ]
+  }
+ ],
+ "moves": []
+}
