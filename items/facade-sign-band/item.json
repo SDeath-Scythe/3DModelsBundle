@@ -1,0 +1,33 @@
+{
+ "key": "facade-sign-band",
+ "title": "Entrance wall with an empty sign",
+ "title_a": "Sign wall",
+ "title_b": "ready for a name",
+ "accent": "#6e6d6d",
+ "text": "The grey panel is empty, so any name can go on it.",
+ "swatches": [
+  {
+   "label": "Boards",
+   "material": "render_white",
+   "colors": [
+    "#efede7",
+    "#e4d3b3",
+    "#a2a1a1"
+   ]
+  },
+  {
+   "label": "Sign",
+   "material": "sign_grey",
+   "colors": [
+    "#9ea3a8",
+    "#efede7",
+    "#23344a"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.2,
+  1
+ ]
+}
