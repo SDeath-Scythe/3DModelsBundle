@@ -1,0 +1,37 @@
+{
+ "key": "lift-cabin",
+ "title": "Lift cabin",
+ "title_a": "Lift cabin",
+ "title_b": "with a mirror",
+ "accent": "#8a6248",
+ "text": "The inside of the lift: wood panels, a mirror, a hand rail, floor buttons and a lit ceiling.",
+ "hero": [
+  -0.35,
+  0.12,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_walnut",
+   "colors": [
+    "#c9a98e",
+    "#e6c79c",
+    "#7d5a45"
+   ]
+  }
+ ],
+ "moves": [],
+ "cutaway": {
+  "front": [
+   0,
+   0,
+   1
+  ],
+  "top": [
+   0,
+   1,
+   0
+  ]
+ }
+}
