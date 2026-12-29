@@ -1,0 +1,46 @@
+{
+ "key": "washing-machine",
+ "title": "Washing machine",
+ "title_a": "Washing",
+ "title_b": "machine",
+ "accent": "#4c86a8",
+ "text": "A front loader with a round glass door, a soap drawer and a steel drum inside. No brand.",
+ "hero": [
+  -0.55,
+  0.4,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Cabinet",
+   "material": "paint_white",
+   "colors": [
+    "#f2f2f0",
+    "#b9bdc0",
+    "#2b2e31"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open the door",
+   "back": "Close the door",
+   "node": "door",
+   "turn": [
+    0,
+    -110,
+    0
+   ]
+  },
+  {
+   "label": "Pull the soap drawer",
+   "back": "Push it in",
+   "node": "drawer",
+   "slide": [
+    0,
+    0,
+    0.13
+   ]
+  }
+ ]
+}
