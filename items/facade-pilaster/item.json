@@ -1,0 +1,24 @@
+{
+ "key": "facade-pilaster",
+ "title": "White pillar for an outside wall",
+ "title_a": "Wall pillar",
+ "title_b": "in white",
+ "accent": "#6e6d6d",
+ "text": "1.6 m wide and one floor high. Stack it as high as you like.",
+ "swatches": [
+  {
+   "label": "Pillar",
+   "material": "render_white",
+   "colors": [
+    "#efede7",
+    "#e4d3b3",
+    "#a2a1a1"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.2,
+  1
+ ]
+}
