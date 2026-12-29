@@ -1,0 +1,36 @@
+{
+ "key": "plate-setting",
+ "title": "Plate setting",
+ "title_a": "Plate",
+ "title_b": "setting",
+ "accent": "#8a5a33",
+ "text": "A dinner plate and a bread plate with a fine brown line, a pointed linen napkin and a woven place mat.",
+ "hero": [
+  -1,
+  0.9,
+  1.5
+ ],
+ "swatches": [
+  {
+   "label": "Mat",
+   "material": "fabric_linen",
+   "colors": [
+    "#c9b99d",
+    "#3f4a52",
+    "#7a2f2a",
+    "#5d6b4a"
+   ]
+  },
+  {
+   "label": "Napkin",
+   "material": "fabric_napkin",
+   "colors": [
+    "#f3f0e8",
+    "#7a2f2a",
+    "#2f4a3d",
+    "#c3a66f"
+   ]
+  }
+ ],
+ "moves": []
+}
