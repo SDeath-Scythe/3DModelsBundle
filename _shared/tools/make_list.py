@@ -52,12 +52,12 @@ def row(folder):
             sys.exit(f"{key} has no {ext} file")
     name = NAMES.get(key, key.replace("-", " ").capitalize())
     size = size[0].upper() + size[1:]
-    return (f'| <a href="{base}"><img src="{pic.as_posix()}" width="150" alt="{name}"></a> | **[{name}]({base})** | '
-            f"{about} | {size} | [GLB]({base}/{key}.glb), [viewer]({base}/{key}.html) |")
+    return (f'| <a href="{base}"><img src="{pic.as_posix()}" width="170" alt="{name}"></a> | **[{name}]({base})**<br>'
+            f"{about}<br>{size}.<br>[Viewer]({base}/{key}.html) or [GLB file]({base}/{key}.glb) |")
 
 
 def table(folders):
-    return ["| | Model | What it is | Size | Files |", "|---|---|---|---|---|", *map(row, folders), ""]
+    return ["| Picture | Model |", "|---|---|", *map(row, folders), ""]
 
 
 def anchor(title):
