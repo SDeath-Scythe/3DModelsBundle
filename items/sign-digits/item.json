@@ -1,0 +1,25 @@
+{
+ "key": "sign-digits",
+ "title": "Brass digits",
+ "title_a": "Brass digits",
+ "title_b": "0 to 9 and G",
+ "accent": "#c8a45c",
+ "text": "Ten digits and the letter G in brass, 5 cm high, each a part of its own. They make every room number and floor number in the hotel.",
+ "hero": [
+  -0.4,
+  0.25,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Metal",
+   "material": "brass_brushed",
+   "colors": [
+    "#c8a45c",
+    "#c9cbce",
+    "#2a2c2f"
+   ]
+  }
+ ],
+ "moves": []
+}
