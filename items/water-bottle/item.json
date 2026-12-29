@@ -1,0 +1,25 @@
+{
+ "key": "water-bottle",
+ "title": "Water bottle",
+ "title_a": "Water bottle",
+ "title_b": "with a blue cap",
+ "accent": "#2a6fc0",
+ "text": "A small clear bottle with a plain label, for the tables.",
+ "hero": [
+  -0.6,
+  0.4,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Cap",
+   "material": "plastic_blue",
+   "colors": [
+    "#2a6fc0",
+    "#f4f4f2",
+    "#2f7d46"
+   ]
+  }
+ ],
+ "moves": []
+}
