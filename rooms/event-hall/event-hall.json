@@ -1,0 +1,32 @@
+{
+ "key": "event-hall",
+ "w": 9.92,
+ "d": 9.855,
+ "h": 2.738,
+ "tris": 678686,
+ "items": {
+  "wall-plain": 27,
+  "skirting": 33,
+  "wall-window": 2,
+  "wall-door": 1,
+  "floor-lobby": 17,
+  "ceiling-grid-led": 16,
+  "window": 2,
+  "curtains": 2,
+  "room-door": 1,
+  "cassette-ac": 2,
+  "stage": 1,
+  "stage-steps": 1,
+  "projector-screen": 1,
+  "head-table": 1,
+  "banquet-chair": 26,
+  "water-bottle": 26,
+  "lectern": 1,
+  "flip-chart": 1,
+  "planter": 1,
+  "banquet-table": 4,
+  "notepad": 24,
+  "canvas-art": 1,
+  "wall-clock": 1
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "key": "event-hall",
+ "title": "Event hall",
+ "title_a": "Event hall",
+ "title_b": "with a stage",
+ "accent": "#b3202a",
+ "text": "Four round tables with gold skirts, a stage with a head table and a speaker's stand, and a projector screen, in 9.6 by 9.6 m.",
+ "hero": [
+  -0.7,
+  0.62,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Open door",
+   "back": "Close door",
+   "node": "room-door_1/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  }
+ ],
+ "cutaway": {
+  "wall_back": [
+   0,
+   0,
+   -1
+  ],
+  "wall_front": [
+   0,
+   0,
+   1
+  ],
+  "wall_left": [
+   -1,
+   0,
+   0
+  ],
+  "wall_right": [
+   1,
+   0,
+   0
+  ],
+  "ceiling": [
+   0,
+   1,
+   0
+  ]
+ },
+ "exposure": 0.82,
+ "floors": [
+  0,
+  0.4
+ ],
+ "inside": [
+  {
+   "label": "From the door",
+   "eye": [
+    0.6,
+    1.6,
+    3.7
+   ],
+   "look": [
+    -0.4,
+    0.9,
+    -1.9
+   ]
+  },
+  {
+   "label": "In front of the stage",
+   "eye": [
+    0.2,
+    1.6,
+    1
+   ],
+   "look": [
+    0,
+    1.2,
+    -4.8
+   ]
+  },
+  {
+   "label": "From the speaker's stand",
+   "eye": [
+    1.25,
+    2.0,
+    -3.7
+   ],
+   "look": [
+    -0.3,
+    0.7,
+    1.6
+   ]
+  }
+ ]
+}
