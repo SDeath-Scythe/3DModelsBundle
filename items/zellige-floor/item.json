@@ -1,0 +1,15 @@
+{
+ "key": "zellige-floor",
+ "title": "Star tile floor",
+ "title_a": "Star tile floor",
+ "title_b": "in green and terracotta",
+ "accent": "#1f6a4c",
+ "text": "A floor of hand cut star tiles, 0.90 x 0.90 m. The pattern runs on from piece to piece.",
+ "hero": [
+  -0.5,
+  1,
+  0.8
+ ],
+ "swatches": [],
+ "moves": []
+}
