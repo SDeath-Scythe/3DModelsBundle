@@ -1,0 +1,26 @@
+{
+ "key": "globe",
+ "title": "Globe",
+ "title_a": "Globe",
+ "title_b": "on a wooden stand",
+ "accent": "#a9803f",
+ "text": "A floor globe with a map of the world, in a brass ring on a walnut stand with three legs.",
+ "hero": [
+  -0.5,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Turn the globe",
+   "back": "Turn it back",
+   "node": "globe_ball",
+   "turn": [
+    0,
+    120,
+    0
+   ]
+  }
+ ]
+}
