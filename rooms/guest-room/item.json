@@ -31,6 +31,16 @@
         80,
         0
       ]
+    },
+    {
+      "label": "Open the minibar",
+      "back": "Close the minibar",
+      "node": "minibar_1/door",
+      "turn": [
+        0,
+        88,
+        0
+      ]
     }
   ],
   "cutaway": {
