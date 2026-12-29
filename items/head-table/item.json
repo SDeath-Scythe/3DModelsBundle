@@ -1,0 +1,25 @@
+{
+ "key": "head-table",
+ "title": "Head table",
+ "title_a": "Head table",
+ "title_b": "with a red skirt",
+ "accent": "#b3202a",
+ "text": "A long table with a white top and a pleated red skirt on three sides. The back is open for the chairs.",
+ "hero": [
+  -0.6,
+  0.42,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Skirt",
+   "material": "fabric_red",
+   "colors": [
+    "#b3202a",
+    "#c9a86a",
+    "#33415e"
+   ]
+  }
+ ],
+ "moves": []
+}
