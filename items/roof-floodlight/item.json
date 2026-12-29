@@ -1,0 +1,36 @@
+{
+ "key": "roof-floodlight",
+ "title": "Roof floodlight",
+ "title_a": "Floodlight",
+ "title_b": "for a roof edge",
+ "accent": "#4a4f55",
+ "text": "The lamp head tilts.",
+ "swatches": [
+  {
+   "label": "Metal",
+   "material": "metal_dark",
+   "colors": [
+    "#31363c",
+    "#cfcfce",
+    "#8a6f42"
+   ]
+  }
+ ],
+ "hero": [
+  -0.62,
+  0.3,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Tilt down",
+   "back": "Tilt back",
+   "node": "lamp_head",
+   "turn": [
+    34,
+    0,
+    0
+   ]
+  }
+ ]
+}
