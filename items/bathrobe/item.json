@@ -1,0 +1,15 @@
+{
+ "key": "bathrobe",
+ "title": "White bathrobe on its hanger",
+ "title_a": "White bathrobe",
+ "title_b": "on its hanger",
+ "accent": "#a05f32",
+ "text": "A white towelling robe with a shawl collar, a tied belt and two pockets, on a walnut hanger.",
+ "hero": [
+  -0.55,
+  0.12,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}
