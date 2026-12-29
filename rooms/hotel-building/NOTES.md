@@ -2,10 +2,10 @@
 
 A nine floor hotel from the outside, put together only from the pieces in `items/`. It uses 41 kinds of piece, 602 in all.
 
-- **Size of the building:** 26.40 m wide, 14.40 m deep, 30.60 m to the roof and 32.27 m to the top of the crown. A floor is 3.20 m high and the ground floor is 5.00 m.
+- **Size of the building:** 26.40 m wide, 17.80 m deep, 30.60 m to the roof and 32.27 m to the top of the crown. A floor is 3.20 m high and the ground floor is 5.00 m.
 - **Files:** `hotel-building.glb`, `hotel-building.html` (viewer), `scripts/build.py`, `renders/`, `hotel-building.json` (every piece used and how many times).
 - **Origin:** on the ground, in the middle of the building. The front looks towards the viewer.
-- **With its car park:** 33.60 m wide and 28.88 m deep.
+- **With its car park:** 33.60 m wide and 32.30 m deep.
 - **Groups:** `car_park`, `ground`, `entrance`, `front`, `side_left`, `side_right`, `back`, `roof`.
 - **Moving parts:** both entrance doors and the shuttle's side door slide open on a tap in the viewer.
 - **To change the size:** the sections repeat. More floors is one number in `scripts/build.py`. More width needs more sections in each row.

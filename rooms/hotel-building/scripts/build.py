@@ -1,4 +1,4 @@
-"""Hotel building, 26.4 m wide, 14.4 m deep and nine floors high, put together only from the items in this repo.
+"""Hotel building, 26.4 m wide, 17.8 m deep and nine floors high, put together only from the items in this repo.
 Its sections repeat, so a building can be made wider, deeper or higher. The front looks towards -Y and the ground is z = 0.
 Run from the repo root: python3 rooms/hotel-building/scripts/build.py rooms/hotel-building"""
 import sys, os
@@ -7,10 +7,10 @@ from assemble import *
 
 a = args()
 FL, N = 3.20, 8                                   # height of a floor, floors above the ground floor
-X, Y = 13.2, 7.2                                  # half the width and half the depth
+X, Y = 13.2, 8.9                                  # half the width and half the depth
 P, G = .80, 5.00                                  # height of the platform, top of the ground floor
 TOP = G + N * FL
-BACK = -Y + 2.40                                  # wall behind the covered walk
+BACK = -Y + 2.40                                  # wall behind the covered walk; the ground floor starts here (see _shared/hotel.py)
 R = Room("hotel-building", -X, X, -Y, Y, groups=("ground", "entrance", "front", "side_left", "side_right", "back", "roof", "car_park"))
 f = lambda n: G + (n - 1) * FL                    # the foot of floor n
 
@@ -46,19 +46,23 @@ for s in (-1, 1):
         sec("facade-ledge", s * 8.7, -Y, f(n) - .24, 0, "front", 3.0); sec("facade-ledge", s * 11.715, -Y, f(n) - .24, 0, "front", 3.0, 3.03 / 3)
 
 # ---- sides and back
-SX, SF = X - .01, 14.38 / 14.4                    # the sides sit a centimetre in from the ends of the front
+SX, SN, SF = X - .01, 7, (2 * Y - .02) / 16.8     # the sides sit a centimetre in from the ends of the front; they are SN sections long
 for n in range(1, N + 1):
-    for i in range(6):
-        y = (-6 + 2.4 * i) * SF
+    for i in range(SN):
+        y = (-7.2 + 2.4 * i) * SF
         sec("facade-one-window", -SX, y, f(n), -90, "side_left", 2.4, SF); sec("facade-one-window", SX, y, f(n), 90, "side_right", 2.4, SF)
-    for i in range(11): sec("facade-one-window", (-12 + 2.4 * i) * .9985, Y, f(n), 180, "back", 2.4, .9985)
+    for s in (-1, 1):                             # at the back every bedroom has its window; the lifts and stairs in the middle have none
+        for x in (5.22, 10.14): sec("facade-one-window", s * x, Y, f(n), 180, "back", 2.4)
+        for lo, hi, m in ((6.42, 8.94, 2), (11.34, X - .02, 2)):
+            for i in range(m): w = (hi - lo) / m; sec("facade-plain", s * (lo + w * (i + .5)), Y, f(n), 180, "back", 1.2, w / 1.2)
+    for i in range(7): sec("facade-louvre" if i == 3 else "facade-plain", (i - 3) * 8.04 / 7, Y, f(n), 180, "back", 1.2, 8.04 / 8.4)
 D0, D1 = BACK + .01, Y - .01                      # the closed part of the ground floor, front to back
 for s, group in ((-1, "side_left"), (1, "side_right")):
-    q = (D1 - D0) / 12
-    for i in range(5):
+    q = (D1 - D0) / 14.4
+    for i in range(6):
         y = D0 + 2.4 * q * (i + .5)
         foot(s * SX, y, 90 * s, group, q); sec("granite-beam", s * SX, y, 4.2, 90 * s, group, 2.4, q)
-        if i in (1, 3): sec("shopfront-glass", s * SX, y, P, 90 * s, group, 2.4, q)
+        if i in (1, 4): sec("shopfront-glass", s * SX, y, P, 90 * s, group, 2.4, q)
         else:
             for e in (-1, 1): sec("granite-wall", s * SX, y + e * .6 * q, P, 90 * s, group, 1.2, q)
     sec("granite-beam", s * SX, (D0 - Y + .04) / 2, 4.2, 90 * s, group, 2.4, (D0 + Y - .04) / 2.4)            # over the open end of the covered walk
@@ -97,12 +101,12 @@ for s in (-1, 1):
 R.put("reception-desk", 0, LB + 3.2, P, 0, "entrance")
 
 # ---- roof
-RX, RY = 26.0 / 26.4, 14.0 / 14.4                 # the tiles end inside the walls
+RX, RY = 26.0 / 26.4, 17.4 / 19.2                 # the tiles end inside the walls
 for i in range(11):
-    for j in range(3):
-        o = R.put("flat-roof", (-12 + 2.4 * i) * RX, (-4.8 + 4.8 * j) * RY, TOP, 0, "roof"); o.scale.x, o.scale.y = RX, RY
-for i in range(6):
-    y = (-6 + 2.4 * i) * SF
+    for j in range(4):
+        o = R.put("flat-roof", (-12 + 2.4 * i) * RX, (-7.2 + 4.8 * j) * RY, TOP, 0, "roof"); o.scale.x, o.scale.y = RX, RY
+for i in range(SN):
+    y = (-7.2 + 2.4 * i) * SF
     sec("roof-parapet", -SX, y, TOP, -90, "roof", 2.4, SF); sec("roof-parapet", SX, y, TOP, 90, "roof", 2.4, SF)
 for i in range(11): sec("roof-parapet", (-12 + 2.4 * i) * .9985, Y, TOP, 180, "roof", 2.4, .9985)
 for i in range(7): sec("roof-parapet", -7.2 + 2.4 * i, -Y, TOP, 0, "roof", 2.4)
@@ -116,21 +120,21 @@ for i in range(14):
     for j in range(6): R.put("pavers", -15.6 + 2.4 * i, -Y - 1.2 - 2.4 * j, 0, 0, "ground")
 
 # ---- car park: the shuttle waits with its door towards the hotel, and two parking places are on the other side
-R.put("shuttle-van", 10.6, -12.6, 0, -90, "car_park")
-for x in (-14.2, -11.5): R.put("wheel-stop", x, -10.2, 0, 0, "car_park")
-R.put("parking-sign", -12.85, -9.3, 0, 0, "car_park")
-for x in (-15.8, 15.8): R.put("street-lamp", x, -15.2, 0, 0, "car_park")
-R.put("barrier-gate", 7.2, -20.6, 0, 0, "car_park")
+R.put("shuttle-van", 10.6, -Y - 5.4, 0, -90, "car_park")
+for x in (-14.2, -11.5): R.put("wheel-stop", x, -Y - 3.0, 0, 0, "car_park")
+R.put("parking-sign", -12.85, -Y - 2.1, 0, 0, "car_park")
+for x in (-15.8, 15.8): R.put("street-lamp", x, -Y - 8.0, 0, 0, "car_park")
+R.put("barrier-gate", 7.2, -Y - 13.4, 0, 0, "car_park")
 
 finish_room(a, R, {
-    "01_front_corner": dict(eye=(-33, -56, 9), look=(.4, -2, 16.4), lens=32),
-    "02_front": dict(eye=(0, -72, 13.0), look=(0, 0, 16.6), lens=38),
-    "03_entrance": dict(eye=(-6.5, -19.5, 2.0), look=(.4, -5, 3.6), lens=24),
-    "04_covered_walk": dict(eye=(-11.6, -5.6, 2.45), look=(4, -5.7, 2.2), lens=20),
-    "05_entrance_doors": dict(eye=(-1.3, -10.6, 1.9), look=(.1, -4.8, 2.2), lens=24),
-    "06_top_floors": dict(eye=(-19, -29, 27), look=(-1.5, -5, 28.5), lens=44),
-    "07_roof": dict(eye=(-24, -31, 52), look=(0, 0, 27), lens=34),
-    "08_back_corner": dict(eye=(34, 54, 13), look=(0, 0, 16.2), lens=32),
-    "09_other_side": dict(eye=(33, -55, 5), look=(-.4, -2, 16.6), lens=32),
-    "10_car_park": dict(eye=(-3.5, -26.5, 3.4), look=(4.6, -10.5, 1.9), lens=24),
+    "01_front_corner": dict(eye=(-34, -59, 9), look=(.4, -2, 16.4), lens=32),
+    "02_front": dict(eye=(0, -73.7, 13.0), look=(0, 0, 16.6), lens=38),
+    "03_entrance": dict(eye=(-6.5, -21.2, 2.0), look=(.4, -6.7, 3.6), lens=24),
+    "04_covered_walk": dict(eye=(-11.6, -7.3, 2.45), look=(4, -7.4, 2.2), lens=20),
+    "05_entrance_doors": dict(eye=(-1.3, -12.3, 1.9), look=(.1, -6.5, 2.2), lens=24),
+    "06_top_floors": dict(eye=(-19, -30.7, 27), look=(-1.5, -6.7, 28.5), lens=44),
+    "07_roof": dict(eye=(-25, -34, 53), look=(0, 0, 27), lens=34),
+    "08_back_corner": dict(eye=(35, 57, 13), look=(0, 0, 16.2), lens=32),
+    "09_other_side": dict(eye=(34, -58, 5), look=(-.4, -2, 16.6), lens=32),
+    "10_car_park": dict(eye=(-3.5, -28.2, 3.4), look=(4.6, -12.2, 1.9), lens=24),
 }, lamps=[dict(loc=(0, LB + 2.0, P + 2.60), size=(3, 3), power=320)], exposure=-.42, sky=.85, outside=True, max_mb=40)
