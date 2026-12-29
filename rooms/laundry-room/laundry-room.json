@@ -1,0 +1,26 @@
+{
+ "key": "laundry-room",
+ "w": 5.04,
+ "d": 5.055,
+ "h": 2.738,
+ "tris": 696872,
+ "items": {
+  "wall-tiled": 4,
+  "wall-plain": 11,
+  "skirting": 13,
+  "wall-door": 1,
+  "floor-room": 5,
+  "ceiling-grid-led": 4,
+  "room-door": 1,
+  "washing-machine": 3,
+  "tumble-dryer": 3,
+  "laundry-shelf": 2,
+  "dining-table": 2,
+  "towel-stack": 2,
+  "ironing-board": 1,
+  "laundry-cart": 2,
+  "housekeeping-cart": 1,
+  "wall-clock": 1,
+  "fire-extinguisher": 1
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "key": "laundry-room",
+ "title": "Laundry room",
+ "title_a": "Laundry",
+ "title_b": "room",
+ "accent": "#2c5f86",
+ "text": "Three washing machines and three dryers, shelves with clean linen, an ironing board, and the carts for housekeeping.",
+ "hero": [
+  -0.7,
+  0.62,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Open door",
+   "back": "Close door",
+   "node": "room-door_1/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open a washing machine",
+   "back": "Close it",
+   "node": "washing-machine_2/door",
+   "turn": [
+    0,
+    -110,
+    0
+   ]
+  }
+ ],
+ "cutaway": {
+  "wall_back": [
+   0,
+   0,
+   -1
+  ],
+  "wall_front": [
+   0,
+   0,
+   1
+  ],
+  "wall_left": [
+   -1,
+   0,
+   0
+  ],
+  "wall_right": [
+   1,
+   0,
+   0
+  ],
+  "ceiling": [
+   0,
+   1,
+   0
+  ]
+ },
+ "exposure": 0.82,
+ "inside": [
+  {
+   "label": "From the door",
+   "eye": [
+    1.5,
+    1.6,
+    1.9
+   ],
+   "look": [
+    -0.6,
+    0.9,
+    -1.6
+   ]
+  },
+  {
+   "label": "At the machines",
+   "eye": [
+    -1.1,
+    1.6,
+    0.3
+   ],
+   "look": [
+    0.7,
+    0.7,
+    -2.0
+   ]
+  },
+  {
+   "label": "At the shelves",
+   "eye": [
+    0.3,
+    1.6,
+    0.5
+   ],
+   "look": [
+    -2.2,
+    1,
+    0.8
+   ]
+  }
+ ]
+}
