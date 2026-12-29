@@ -48,7 +48,7 @@ GROUPS = [
     ("Roof", "flat-roof roof-parapet roof-box roof-floodlight"),
 ]
 NAMES = {"ceiling-grid-led": "Ceiling grid with LED panels", "cassette-ac": "Cassette AC", "tv": "TV", "split-ac": "Split AC", "headboard-double": "Double headboard", "headboard-twin": "Twin headboard"}
-ROOMS = "hotel-building ground-floor middle-floor lift-lobby guest-room twin-room apartment corridor reception restaurant meeting-room gym billiard-room event-hall library laundry-room".split()
+ROOMS = "hotel-building ground-floor middle-floor bedroom-floor lift-lobby guest-room twin-room apartment corridor reception restaurant meeting-room gym billiard-room event-hall library laundry-room".split()
 
 
 def row(folder):
