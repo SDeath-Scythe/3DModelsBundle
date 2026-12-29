@@ -1,0 +1,15 @@
+{
+ "key": "zellige-dado",
+ "title": "Star tile wall",
+ "title_a": "Star tile wall",
+ "title_b": "with a stepped border",
+ "accent": "#1f3f80",
+ "text": "Star tiles for the lower part of a wall, 1.80 m wide and 1.20 m high, with a blue stepped border under a marble edge.",
+ "hero": [
+  -0.5,
+  0.2,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}
