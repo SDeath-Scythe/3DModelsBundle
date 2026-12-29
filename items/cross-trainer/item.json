@@ -1,0 +1,25 @@
+{
+ "key": "cross-trainer",
+ "title": "Cross trainer",
+ "title_a": "Cross trainer",
+ "title_b": "with long pedals",
+ "accent": "#4b6b8a",
+ "text": "A gym cross trainer with two swinging handles and big foot plates.",
+ "hero": [
+  -1,
+  0.35,
+  0.7
+ ],
+ "swatches": [
+  {
+   "label": "Frame",
+   "material": "metal_silver",
+   "colors": [
+    "#a9acb0",
+    "#2b2d31",
+    "#c9ccd0"
+   ]
+  }
+ ],
+ "moves": []
+}
