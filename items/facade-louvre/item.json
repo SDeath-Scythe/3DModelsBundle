@@ -1,0 +1,24 @@
+{
+ "key": "facade-louvre",
+ "title": "Outside wall section with white boards",
+ "title_a": "Wall section",
+ "title_b": "with white boards",
+ "accent": "#6e6d6d",
+ "text": "Horizontal boards that stack floor on floor without a break.",
+ "swatches": [
+  {
+   "label": "Boards",
+   "material": "render_white",
+   "colors": [
+    "#efede7",
+    "#e4d3b3",
+    "#a2a1a1"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.2,
+  1
+ ]
+}
