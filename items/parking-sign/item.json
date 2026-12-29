@@ -1,0 +1,26 @@
+{
+ "key": "parking-sign",
+ "title": "Parking sign",
+ "title_a": "Parking",
+ "title_b": "sign",
+ "accent": "#1f5a9c",
+ "text": "A blue parking sign on a steel post, with an arrow panel for guests.",
+ "hero": [
+  0.8,
+  0.25,
+  1.6
+ ],
+ "swatches": [
+  {
+   "label": "Sign",
+   "material": "sign_blue",
+   "colors": [
+    "#1f5a9c",
+    "#2f6b3d",
+    "#33302c",
+    "#7a2f2a"
+   ]
+  }
+ ],
+ "moves": []
+}
