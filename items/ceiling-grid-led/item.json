@@ -1,0 +1,15 @@
+{
+ "key": "ceiling-grid-led",
+ "title": "Office ceiling section with light panels",
+ "title_a": "Office ceiling",
+ "title_b": "with bright light panels",
+ "accent": "#8a8378",
+ "text": "A 2.4 m square of white 60 cm ceiling tiles in a metal grid, with two square light panels.",
+ "hero": [
+  -0.55,
+  -0.6,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}
