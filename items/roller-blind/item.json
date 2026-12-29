@@ -1,0 +1,25 @@
+{
+ "key": "roller-blind",
+ "title": "Roller blind",
+ "title_a": "Roller blind",
+ "title_b": "in plain cream",
+ "accent": "#a8926a",
+ "text": "A wide cream roller blind with a slim top case, a bottom bar and a bead chain.",
+ "hero": [
+  -0.5,
+  0.12,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Cloth",
+   "material": "fabric_cream",
+   "colors": [
+    "#d9cfb8",
+    "#9aa39c",
+    "#5f6a78"
+   ]
+  }
+ ],
+ "moves": []
+}
