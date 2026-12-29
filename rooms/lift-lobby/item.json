@@ -1,0 +1,169 @@
+{
+ "key": "lift-lobby",
+ "title": "Lift lobby and stairs",
+ "title_a": "Lift lobby",
+ "title_b": "with the stairs behind",
+ "accent": "#8a6a3b",
+ "text": "Two lifts, a floor directory and a fire door to the stairs. This part repeats on every floor of the hotel and joins them. Walk in, then tap the lift doors.",
+ "hero": [
+  -0.75,
+  0.75,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Open the lift",
+   "back": "Close the lift",
+   "node": "lift_doors_2/leaf_left",
+   "slide": [
+    -0.46,
+    0,
+    0
+   ],
+   "also": [
+    {
+     "node": "lift_doors_2/leaf_right",
+     "slide": [
+      0.46,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Open the other lift",
+   "back": "Close the other lift",
+   "node": "lift_doors_1/leaf_left",
+   "slide": [
+    -0.46,
+    0,
+    0
+   ],
+   "also": [
+    {
+     "node": "lift_doors_1/leaf_right",
+     "slide": [
+      0.46,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Open the fire door",
+   "back": "Close the fire door",
+   "node": "fire_door/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  }
+ ],
+ "cutaway": {
+  "wall_back": [
+   0,
+   0,
+   -1
+  ],
+  "wall_front": [
+   0,
+   0,
+   1
+  ],
+  "wall_left": [
+   -1,
+   0,
+   0
+  ],
+  "wall_right": [
+   1,
+   0,
+   0
+  ],
+  "ceiling": [
+   0,
+   1,
+   0
+  ]
+ },
+ "exposure": 0.82,
+ "inside": [
+  {
+   "label": "In the lobby",
+   "eye": [
+    0.6,
+    1.6,
+    0.55
+   ],
+   "look": [
+    -0.6,
+    1.35,
+    -3.3
+   ]
+  },
+  {
+   "label": "At the fire door",
+   "eye": [
+    -1.2,
+    1.6,
+    -1.2
+   ],
+   "look": [
+    1.5,
+    1.2,
+    -3.3
+   ]
+  },
+  {
+   "label": "In the lift",
+   "eye": [
+    0.45,
+    1.6,
+    -4.5
+   ],
+   "look": [
+    -0.25,
+    1.35,
+    -1.0
+   ]
+  },
+  {
+   "label": "By the stairs",
+   "eye": [
+    2.3,
+    1.6,
+    -3.8
+   ],
+   "look": [
+    -0.9,
+    1.5,
+    -8.0
+   ]
+  }
+ ],
+ "floors": [
+  0,
+  0.178,
+  0.356,
+  0.533,
+  0.711,
+  0.889,
+  1.067,
+  1.244,
+  1.422,
+  1.6,
+  1.778,
+  1.956,
+  2.133,
+  2.311,
+  2.489,
+  2.667,
+  2.844,
+  3.022,
+  3.2
+ ]
+}
