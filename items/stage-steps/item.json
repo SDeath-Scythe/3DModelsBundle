@@ -1,0 +1,25 @@
+{
+ "key": "stage-steps",
+ "title": "Stage steps",
+ "title_a": "Stage steps",
+ "title_b": "with a hand rail",
+ "accent": "#5a5960",
+ "text": "Two carpeted steps up to the stage, with a metal rail on one side.",
+ "hero": [
+  -0.7,
+  0.45,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Carpet",
+   "material": "carpet_charcoal",
+   "colors": [
+    "#4b4a4d",
+    "#7a2030",
+    "#33415e"
+   ]
+  }
+ ],
+ "moves": []
+}
