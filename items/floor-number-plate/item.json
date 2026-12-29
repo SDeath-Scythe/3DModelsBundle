@@ -1,0 +1,26 @@
+{
+ "key": "floor-number-plate",
+ "title": "Floor number plate",
+ "title_a": "Floor plate",
+ "title_b": "for beside the lifts",
+ "accent": "#c8a45c",
+ "text": "A big dark plate with the word FLOOR in brass and an empty field above it for the number.",
+ "hero": [
+  -0.5,
+  0.2,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Plate",
+   "material": "plate_dark",
+   "colors": [
+    "#22262b",
+    "#4a3426",
+    "#24443a",
+    "#efe9dc"
+   ]
+  }
+ ],
+ "moves": []
+}
