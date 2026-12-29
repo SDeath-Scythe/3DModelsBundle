@@ -3,7 +3,7 @@
  "w": 7.52,
  "d": 7.455,
  "h": 3.014,
- "tris": 871030,
+ "tris": 1620291,
  "items": {
   "wall-plain": 11,
   "skirting": 19,
@@ -21,6 +21,14 @@
   "canvas-art": 1,
   "planter": 2,
   "dining-table": 6,
-  "dining-chair": 24
+  "dining-chair": 24,
+  "plate-setting": 12,
+  "water-goblet": 12,
+  "cup-and-saucer": 12,
+  "cruet-set": 6,
+  "bud-vase": 6,
+  "drinks-station": 1,
+  "coffee-machine": 1,
+  "juice-dispenser": 1
  }
 }
