@@ -1,0 +1,46 @@
+{
+ "key": "tumble-dryer",
+ "title": "Tumble dryer",
+ "title_a": "Tumble",
+ "title_b": "dryer",
+ "accent": "#4c86a8",
+ "text": "A dryer that matches the washing machine, with a dark round door and a steel drum. No brand.",
+ "hero": [
+  -0.55,
+  0.4,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Cabinet",
+   "material": "paint_white",
+   "colors": [
+    "#f2f2f0",
+    "#b9bdc0",
+    "#2b2e31"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open the door",
+   "back": "Close the door",
+   "node": "door",
+   "turn": [
+    0,
+    -110,
+    0
+   ]
+  },
+  {
+   "label": "Pull the water drawer",
+   "back": "Push it in",
+   "node": "drawer",
+   "slide": [
+    0,
+    0,
+    0.13
+   ]
+  }
+ ]
+}
