@@ -1,0 +1,32 @@
+{
+ "key": "mirror-wall",
+ "title": "Mirror wall",
+ "title_a": "Mirror wall",
+ "title_b": "above wood boards",
+ "accent": "#b4763f",
+ "text": "A 1.2 m gym wall section that repeats side by side: wood boards, a big mirror and a double socket.",
+ "hero": [
+  -0.6,
+  0.18,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Boards",
+   "material": "wood_orange",
+   "colors": [
+    "#ffffff",
+    "#b9a48f",
+    "#8a7565",
+    "#efe3d6"
+   ],
+   "show": [
+    "#c07a45",
+    "#8a6a4d",
+    "#5b4638",
+    "#b98a66"
+   ]
+  }
+ ],
+ "moves": []
+}
