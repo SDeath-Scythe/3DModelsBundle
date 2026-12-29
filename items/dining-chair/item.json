@@ -1,0 +1,25 @@
+{
+  "key": "dining-chair",
+  "title": "Restaurant chair",
+  "title_a": "Dining chair",
+  "title_b": "with a channelled back",
+  "accent": "#2f4a3d",
+  "text": "An upholstered restaurant chair on slim dark legs.",
+  "swatches": [
+    {
+      "label": "Fabric",
+      "material": "fabric_velvet_dark",
+      "colors": [
+        "#2f4a3d",
+        "#7a2f2a",
+        "#3b4a63",
+        "#a89684"
+      ]
+    }
+  ],
+  "hero": [
+    -0.6,
+    0.42,
+    1
+  ]
+}
