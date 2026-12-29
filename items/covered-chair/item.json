@@ -1,0 +1,34 @@
+{
+ "key": "covered-chair",
+ "title": "Covered chair",
+ "title_a": "Covered chair",
+ "title_b": "with a black bow",
+ "accent": "#b08a4e",
+ "text": "A party chair under a gold satin cover down to the floor, with a black sash tied in a bow at the back.",
+ "hero": [
+  -0.7,
+  0.4,
+  -1
+ ],
+ "swatches": [
+  {
+   "label": "Cover",
+   "material": "satin_gold",
+   "colors": [
+    "#c9a56a",
+    "#f1ece2",
+    "#7a2030"
+   ]
+  },
+  {
+   "label": "Sash",
+   "material": "satin_black",
+   "colors": [
+    "#17201c",
+    "#b3202a",
+    "#c79a4b"
+   ]
+  }
+ ],
+ "moves": []
+}
