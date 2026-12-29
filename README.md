@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **187 separate pieces**. The pieces are put together into **16 rooms and one building**, and you can use them again for other places.
+A hotel in 3D, made of **202 separate pieces**. The pieces are put together into **17 rooms and one building**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To walk through the whole hotel:** see [the walkthrough](walkthrough).
@@ -9,7 +9,7 @@ A hotel in 3D, made of **187 separate pieces**. The pieces are put together into
 
 ## Contents
 
-- [Rooms and building](#rooms-and-building) (17)
+- [Rooms and building](#rooms-and-building) (18)
 - [Beds and bedroom furniture](#beds-and-bedroom-furniture) (10)
 - [Bedroom fittings and decoration](#bedroom-fittings-and-decoration) (10)
 - [Small room items](#small-room-items) (7)
@@ -22,6 +22,7 @@ A hotel in 3D, made of **187 separate pieces**. The pieces are put together into
 - [Event hall](#event-hall) (12)
 - [Library](#library) (7)
 - [Laundry and housekeeping](#laundry-and-housekeeping) (6)
+- [Moroccan courtyard](#moroccan-courtyard) (15)
 - [Inside doors and windows](#inside-doors-and-windows) (6)
 - [Lifts, stairs and safety](#lifts-stairs-and-safety) (10)
 - [Signs and numbers](#signs-and-numbers) (5)
@@ -55,6 +56,7 @@ A hotel in 3D, made of **187 separate pieces**. The pieces are put together into
 | <a href="rooms/event-hall"><img src="rooms/event-hall/renders/01_overview.jpg" width="170" alt="Event hall"></a> | **[Event hall](rooms/event-hall)**<br>An event hall with a low stage, a head table, a speaker's stand, a screen, and four round tables with six chairs each.<br>9.60 x 9.60 m, 2.70 m high.<br>[Viewer](rooms/event-hall/event-hall.html) or [GLB file](rooms/event-hall/event-hall.glb) |
 | <a href="rooms/library"><img src="rooms/library/renders/01_overview.jpg" width="170" alt="Library"></a> | **[Library](rooms/library)**<br>A small library with seven walnut bookcases, a rolling ladder, leather armchairs, a globe and a reading table by the window.<br>7.20 x 4.80 m, 2.70 m high.<br>[Viewer](rooms/library/library.html) or [GLB file](rooms/library/library.glb) |
 | <a href="rooms/laundry-room"><img src="rooms/laundry-room/renders/01_overview.jpg" width="170" alt="Laundry room"></a> | **[Laundry room](rooms/laundry-room)**<br>The housekeeping laundry with three washing machines, three dryers, linen shelves, a folding table, an ironing board and the carts.<br>4.80 x 4.80 m, 2.70 m high.<br>[Viewer](rooms/laundry-room/laundry-room.html) or [GLB file](rooms/laundry-room/laundry-room.glb) |
+| <a href="rooms/courtyard"><img src="rooms/courtyard/renders/01_overview.jpg" width="170" alt="Courtyard"></a> | **[Courtyard](rooms/courtyard)**<br>An open court with a fountain and a covered walk round it behind twenty horseshoe arches.<br>12.60 x 12.60 m between the walls.<br>[Viewer](rooms/courtyard/courtyard.html) or [GLB file](rooms/courtyard/courtyard.glb) |
 
 ## Beds and bedroom furniture
 
@@ -218,6 +220,26 @@ A hotel in 3D, made of **187 separate pieces**. The pieces are put together into
 | <a href="items/laundry-cart"><img src="items/laundry-cart/renders/01_hero_three_quarter.jpg" width="170" alt="Laundry cart"></a> | **[Laundry cart](items/laundry-cart)**<br>A canvas cart on four wheels, full of linen.<br>0.85 m wide, 0.61 m deep, 0.86 m high.<br>[Viewer](items/laundry-cart/laundry-cart.html) or [GLB file](items/laundry-cart/laundry-cart.glb) |
 | <a href="items/housekeeping-cart"><img src="items/housekeeping-cart/renders/01_hero_three_quarter.jpg" width="170" alt="Housekeeping cart"></a> | **[Housekeeping cart](items/housekeeping-cart)**<br>A housekeeping cart with towels, bottles, small soaps and a red linen bag.<br>1.30 m wide, 0.52 m deep, 1.30 m high.<br>[Viewer](items/housekeeping-cart/housekeeping-cart.html) or [GLB file](items/housekeeping-cart/housekeeping-cart.glb) |
 
+## Moroccan courtyard
+
+| Picture | Model |
+|---|---|
+| <a href="items/horseshoe-arch"><img src="items/horseshoe-arch/renders/01_hero_three_quarter.jpg" width="170" alt="Horseshoe arch"></a> | **[Horseshoe arch](items/horseshoe-arch)**<br>One horseshoe arch in carved plaster, 1.80 m wide. Put them side by side for an arcade.<br>1.80 m wide, 0.30 m deep, 1.50 m high.<br>[Viewer](items/horseshoe-arch/horseshoe-arch.html) or [GLB file](items/horseshoe-arch/horseshoe-arch.glb) |
+| <a href="items/arch-column"><img src="items/arch-column/renders/01_hero_three_quarter.jpg" width="170" alt="Arch column"></a> | **[Arch column](items/arch-column)**<br>A marble column with a carved capital, for `horseshoe-arch` and `corner-pier`.<br>0.52 m wide, 0.42 m deep, 2.10 m high.<br>[Viewer](items/arch-column/arch-column.html) or [GLB file](items/arch-column/arch-column.glb) |
+| <a href="items/corner-pier"><img src="items/corner-pier/renders/01_hero_three_quarter.jpg" width="170" alt="Corner pier"></a> | **[Corner pier](items/corner-pier)**<br>The square corner of an arcade, with star tiles at the foot and plaster above.<br>0.58 m wide, 0.58 m deep, 3.96 m high.<br>[Viewer](items/corner-pier/corner-pier.html) or [GLB file](items/corner-pier/corner-pier.glb) |
+| <a href="items/plaster-frieze"><img src="items/plaster-frieze/renders/01_hero_three_quarter.jpg" width="170" alt="Plaster frieze"></a> | **[Plaster frieze](items/plaster-frieze)**<br>A 1.80 m long carved plaster band that lies on top of the arches, carved on both sides.<br>1.80 m wide, 0.32 m deep, 0.36 m high.<br>[Viewer](items/plaster-frieze/plaster-frieze.html) or [GLB file](items/plaster-frieze/plaster-frieze.glb) |
+| <a href="items/zellige-dado"><img src="items/zellige-dado/renders/01_hero_three_quarter.jpg" width="170" alt="Zellige dado"></a> | **[Zellige dado](items/zellige-dado)**<br>A 1.80 m long band of star tiles for the foot of a wall.<br>1.80 m wide, 0.05 m deep, 1.20 m high.<br>[Viewer](items/zellige-dado/zellige-dado.html) or [GLB file](items/zellige-dado/zellige-dado.glb) |
+| <a href="items/zellige-floor"><img src="items/zellige-floor/renders/01_hero_three_quarter.jpg" width="170" alt="Zellige floor"></a> | **[Zellige floor](items/zellige-floor)**<br>A 0.90 m square of floor in green and white star tiles. The pattern runs on into the next one.<br>0.90 m wide, 0.90 m deep, 0.03 m high.<br>[Viewer](items/zellige-floor/zellige-floor.html) or [GLB file](items/zellige-floor/zellige-floor.glb) |
+| <a href="items/terracotta-floor"><img src="items/terracotta-floor/renders/01_hero_three_quarter.jpg" width="170" alt="Terracotta floor"></a> | **[Terracotta floor](items/terracotta-floor)**<br>A 0.90 m square of terracotta tiles for the walk around a courtyard.<br>0.90 m wide, 0.90 m deep, 0.03 m high.<br>[Viewer](items/terracotta-floor/terracotta-floor.html) or [GLB file](items/terracotta-floor/terracotta-floor.glb) |
+| <a href="items/courtyard-wall"><img src="items/courtyard-wall/renders/01_hero_three_quarter.jpg" width="170" alt="Courtyard wall"></a> | **[Courtyard wall](items/courtyard-wall)**<br>A plain plaster wall section, 1.80 m wide and 3.60 m high. `zellige-dado` and `lattice-screen` go on it.<br>1.80 m wide, 0.14 m deep, 3.60 m high.<br>[Viewer](items/courtyard-wall/courtyard-wall.html) or [GLB file](items/courtyard-wall/courtyard-wall.glb) |
+| <a href="items/courtyard-wall-door"><img src="items/courtyard-wall-door/renders/01_hero_three_quarter.jpg" width="170" alt="Courtyard wall door"></a> | **[Courtyard wall door](items/courtyard-wall-door)**<br>The same wall section with an opening and a carved frame for `studded-door`.<br>1.80 m wide, 0.17 m deep, 3.60 m high.<br>[Viewer](items/courtyard-wall-door/courtyard-wall-door.html) or [GLB file](items/courtyard-wall-door/courtyard-wall-door.glb) |
+| <a href="items/studded-door"><img src="items/studded-door/renders/01_hero_three_quarter.jpg" width="170" alt="Studded door"></a> | **[Studded door](items/studded-door)**<br>A cedar double door with brass studs and two knockers.<br>1.30 m wide, 0.20 m deep, 2.60 m high.<br>[Viewer](items/studded-door/studded-door.html) or [GLB file](items/studded-door/studded-door.glb) |
+| <a href="items/lattice-screen"><img src="items/lattice-screen/renders/01_hero_three_quarter.jpg" width="170" alt="Lattice screen"></a> | **[Lattice screen](items/lattice-screen)**<br>A cedar window box with a star lattice that hangs on a wall.<br>1.22 m wide, 0.31 m deep, 1.68 m high.<br>[Viewer](items/lattice-screen/lattice-screen.html) or [GLB file](items/lattice-screen/lattice-screen.glb) |
+| <a href="items/beam-ceiling"><img src="items/beam-ceiling/renders/01_hero_three_quarter.jpg" width="170" alt="Beam ceiling"></a> | **[Beam ceiling](items/beam-ceiling)**<br>A 1.80 m square of cedar ceiling with painted beams.<br>1.80 m wide, 1.80 m deep, 0.20 m high.<br>[Viewer](items/beam-ceiling/beam-ceiling.html) or [GLB file](items/beam-ceiling/beam-ceiling.glb) |
+| <a href="items/tiled-eave"><img src="items/tiled-eave/renders/01_hero_three_quarter.jpg" width="170" alt="Tiled eave"></a> | **[Tiled eave](items/tiled-eave)**<br>A 1.80 m long eave of green glazed roof tiles on cedar brackets.<br>1.85 m wide, 1.24 m deep, 0.73 m high.<br>[Viewer](items/tiled-eave/tiled-eave.html) or [GLB file](items/tiled-eave/tiled-eave.glb) |
+| <a href="items/tiled-eave-corner"><img src="items/tiled-eave-corner/renders/01_hero_three_quarter.jpg" width="170" alt="Tiled eave corner"></a> | **[Tiled eave corner](items/tiled-eave-corner)**<br>The inside corner that joins two `tiled-eave` runs.<br>1.30 m wide, 1.30 m deep, 0.73 m high.<br>[Viewer](items/tiled-eave-corner/tiled-eave-corner.html) or [GLB file](items/tiled-eave-corner/tiled-eave-corner.glb) |
+| <a href="items/courtyard-fountain"><img src="items/courtyard-fountain/renders/01_hero_three_quarter.jpg" width="170" alt="Courtyard fountain"></a> | **[Courtyard fountain](items/courtyard-fountain)**<br>An eight-sided star tile fountain with a marble bowl and running water.<br>1.99 m wide, 1.99 m deep, 1.13 m high.<br>[Viewer](items/courtyard-fountain/courtyard-fountain.html) or [GLB file](items/courtyard-fountain/courtyard-fountain.glb) |
+
 ## Inside doors and windows
 
 | Picture | Model |
@@ -355,6 +377,4 @@ A hotel in 3D, made of **187 separate pieces**. The pieces are put together into
 
 ## Not done yet
 
-Next, in this order:
-
-- **Moroccan courtyard:** arches, a fountain and patterned tiles.
+Nothing is left from the sets picked so far. The Moroccan courtyard is not joined to the hotel walkthrough.
