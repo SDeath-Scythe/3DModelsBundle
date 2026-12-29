@@ -1,0 +1,55 @@
+{
+ "key": "sliding-entrance",
+ "title": "Sliding glass entrance",
+ "title_a": "Glass entrance",
+ "title_b": "with sliding doors",
+ "accent": "#5c6a75",
+ "text": "Both doors slide open, as at a hotel entrance.",
+ "swatches": [
+  {
+   "label": "Frame",
+   "material": "metal_silver",
+   "colors": [
+    "#cfcfce",
+    "#31363c",
+    "#5a4a3c"
+   ]
+  },
+  {
+   "label": "Panel",
+   "material": "render_cream",
+   "colors": [
+    "#e4d3b3",
+    "#efede7",
+    "#a2a1a1"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.2,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Open the left door",
+   "back": "Close the left door",
+   "node": "door_left",
+   "slide": [
+    -0.5,
+    0,
+    0
+   ]
+  },
+  {
+   "label": "Open the right door",
+   "back": "Close the right door",
+   "node": "door_right",
+   "slide": [
+    0.5,
+    0,
+    0
+   ]
+  }
+ ]
+}
