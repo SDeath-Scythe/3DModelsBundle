@@ -1,0 +1,26 @@
+{
+ "key": "room-number-plate",
+ "title": "Room number plate",
+ "title_a": "Room number plate",
+ "title_b": "ready for any number",
+ "accent": "#c8a45c",
+ "text": "A dark plate with a thin brass frame, for beside a room door. The numbers are a model of their own, so every room gets its own.",
+ "hero": [
+  -0.5,
+  0.25,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Plate",
+   "material": "plate_dark",
+   "colors": [
+    "#22262b",
+    "#4a3426",
+    "#24443a",
+    "#efe9dc"
+   ]
+  }
+ ],
+ "moves": []
+}
