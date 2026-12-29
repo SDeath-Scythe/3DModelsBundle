@@ -1,0 +1,25 @@
+{
+ "key": "wall-hanging-brown",
+ "title": "Brown woven wall hanging",
+ "title_a": "Woven hanging",
+ "title_b": "in brown and sand",
+ "accent": "#6b4a30",
+ "text": "A woven panel in a dark brown wood frame, hung on its corner. The pattern is our own.",
+ "hero": [
+  -0.45,
+  0.1,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Frame",
+   "material": "wood_frame",
+   "colors": [
+    "#38251b",
+    "#5a1f1c",
+    "#b08a4e"
+   ]
+  }
+ ],
+ "moves": []
+}
