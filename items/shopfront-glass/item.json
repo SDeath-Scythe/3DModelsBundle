@@ -1,0 +1,33 @@
+{
+ "key": "shopfront-glass",
+ "title": "Shop window section",
+ "title_a": "Shop window",
+ "title_b": "in blue glass",
+ "accent": "#1f63b4",
+ "text": "2.4 m wide and 3.4 m high.",
+ "swatches": [
+  {
+   "label": "Glass",
+   "material": "glass_blue",
+   "colors": [
+    "#1f63b4",
+    "#2f7f78",
+    "#4a4f55"
+   ]
+  },
+  {
+   "label": "Frame",
+   "material": "metal_silver",
+   "colors": [
+    "#cfcfce",
+    "#31363c",
+    "#5a4a3c"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.2,
+  1
+ ]
+}
