@@ -1,0 +1,15 @@
+{
+ "key": "wall-hook",
+ "title": "Wall hook for a robe or towel",
+ "title_a": "Wall hook",
+ "title_b": "for a robe or towel",
+ "accent": "#5f7f8f",
+ "text": "A chrome hook with a long arm for a robe and a short one below it for a towel.",
+ "hero": [
+  -0.9,
+  0.45,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}
