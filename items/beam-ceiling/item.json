@@ -1,0 +1,25 @@
+{
+ "key": "beam-ceiling",
+ "title": "Beam ceiling",
+ "title_a": "Beam ceiling",
+ "title_b": "with painted stars",
+ "accent": "#8a5a34",
+ "text": "Cedar beams with painted boards between them, 1.80 x 1.80 m, for the covered walk round the courtyard.",
+ "hero": [
+  -0.6,
+  -0.75,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Stars",
+   "material": "paint_blue",
+   "colors": [
+    "#2f5d86",
+    "#2f6b50",
+    "#9b4a32"
+   ]
+  }
+ ],
+ "moves": []
+}
