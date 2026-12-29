@@ -1,0 +1,25 @@
+{
+ "key": "banquet-chair",
+ "title": "Banquet chair",
+ "title_a": "Banquet chair",
+ "title_b": "with a gold frame",
+ "accent": "#c79a4b",
+ "text": "A gold metal chair with a brown padded seat and a rounded back.",
+ "hero": [
+  -0.6,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Seat",
+   "material": "fabric_brown",
+   "colors": [
+    "#4a3228",
+    "#7a2030",
+    "#33415e"
+   ]
+  }
+ ],
+ "moves": []
+}
