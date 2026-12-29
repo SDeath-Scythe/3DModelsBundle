@@ -1,0 +1,25 @@
+{
+ "key": "book-stack",
+ "title": "Stack of books",
+ "title_a": "Stack of books",
+ "title_b": "with reading glasses",
+ "accent": "#2f5d4b",
+ "text": "Four books with gold lines on the spines, and a pair of reading glasses on top.",
+ "hero": [
+  -0.7,
+  0.6,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Top book",
+   "material": "book_blue",
+   "colors": [
+    "#2f4a6b",
+    "#7b2d2a",
+    "#2f5d4b"
+   ]
+  }
+ ],
+ "moves": []
+}
