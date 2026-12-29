@@ -1,0 +1,25 @@
+{
+ "key": "oval-mirror",
+ "title": "Oval mirror",
+ "title_a": "Oval mirror",
+ "title_b": "in a green frame",
+ "accent": "#3f5247",
+ "text": "An oval wall mirror in a dark green frame. It suits a hall, a corridor or a bathroom.",
+ "hero": [
+  -0.5,
+  0.1,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Frame",
+   "material": "paint_green",
+   "colors": [
+    "#33463c",
+    "#5a1f1c",
+    "#b08a4e"
+   ]
+  }
+ ],
+ "moves": []
+}
