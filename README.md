@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **143 separate pieces**. The pieces are put together into **10 rooms and one building**, and you can use them again for other places.
+A hotel in 3D, made of **148 separate pieces**. The pieces are put together into **10 rooms and one building**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To use a model on a website:** take its GLB file.
@@ -11,8 +11,8 @@ A hotel in 3D, made of **143 separate pieces**. The pieces are put together into
 - [Rooms and building](#rooms-and-building) (11)
 - [Beds and bedroom furniture](#beds-and-bedroom-furniture) (10)
 - [Bedroom fittings and decoration](#bedroom-fittings-and-decoration) (10)
-- [Small room items](#small-room-items) (5)
-- [Bathroom](#bathroom) (8)
+- [Small room items](#small-room-items) (7)
+- [Bathroom](#bathroom) (11)
 - [Reception, lounge and corridor](#reception-lounge-and-corridor) (10)
 - [Restaurant, bar and kitchen](#restaurant-bar-and-kitchen) (7)
 - [Meeting room](#meeting-room) (3)
@@ -83,6 +83,8 @@ A hotel in 3D, made of **143 separate pieces**. The pieces are put together into
 | <a href="items/kettle-tray"><img src="items/kettle-tray/renders/01_hero_three_quarter.jpg" width="170" alt="Kettle tray"></a> | **[Kettle tray](items/kettle-tray)**<br>A wood tray with a steel kettle, two cups with saucers and spoons, and a box of tea, coffee and sugar.<br>0.48 m wide, 0.30 m deep, 0.22 m high.<br>[Viewer](items/kettle-tray/kettle-tray.html) or [GLB file](items/kettle-tray/kettle-tray.glb) |
 | <a href="items/towel-stack"><img src="items/towel-stack/renders/01_hero_three_quarter.jpg" width="170" alt="Towel stack"></a> | **[Towel stack](items/towel-stack)**<br>Three folded white towels with two rolled ones on top.<br>0.41 m wide, 0.32 m deep, 0.26 m high.<br>[Viewer](items/towel-stack/towel-stack.html) or [GLB file](items/towel-stack/towel-stack.glb) |
 | <a href="items/luggage-rack"><img src="items/luggage-rack/renders/01_hero_three_quarter.jpg" width="170" alt="Luggage rack"></a> | **[Luggage rack](items/luggage-rack)**<br>A folding wood stand with four dark straps, for a suitcase.<br>0.62 m wide, 0.43 m deep, 0.48 m high.<br>[Viewer](items/luggage-rack/luggage-rack.html) or [GLB file](items/luggage-rack/luggage-rack.glb) |
+| <a href="items/slippers"><img src="items/slippers/renders/01_hero_three_quarter.jpg" width="170" alt="Slippers"></a> | **[Slippers](items/slippers)**<br>A pair of white terry hotel slippers with closed toes and soft soles.<br>0.22 m wide, 0.29 m deep, 0.06 m high.<br>[Viewer](items/slippers/slippers.html) or [GLB file](items/slippers/slippers.glb) |
+| <a href="items/toiletries"><img src="items/toiletries/renders/01_hero_three_quarter.jpg" width="170" alt="Toiletries"></a> | **[Toiletries](items/toiletries)**<br>Shampoo, conditioner and body lotion, a wrapped soap, a shower cap, a sewing kit and a jar of cotton pads on a walnut tray.<br>0.30 m wide, 0.14 m deep, 0.10 m high.<br>[Viewer](items/toiletries/toiletries.html) or [GLB file](items/toiletries/toiletries.glb) |
 
 ## Bathroom
 
@@ -96,6 +98,9 @@ A hotel in 3D, made of **143 separate pieces**. The pieces are put together into
 | <a href="items/shower-tray"><img src="items/shower-tray/renders/01_hero_three_quarter.jpg" width="170" alt="Shower tray"></a> | **[Shower tray](items/shower-tray)**<br>A low white shower tray with a chrome drain.<br>1.20 m wide, 0.80 m deep, 0.07 m high.<br>[Viewer](items/shower-tray/shower-tray.html) or [GLB file](items/shower-tray/shower-tray.glb) |
 | <a href="items/shower-set"><img src="items/shower-set/renders/01_hero_three_quarter.jpg" width="170" alt="Shower set"></a> | **[Shower set](items/shower-set)**<br>A slide rail with a hand shower, hose and wall mixer.<br>0.32 m wide, 0.22 m deep, 1.36 m high.<br>[Viewer](items/shower-set/shower-set.html) or [GLB file](items/shower-set/shower-set.glb) |
 | <a href="items/towel-ring"><img src="items/towel-ring/renders/01_hero_three_quarter.jpg" width="170" alt="Towel ring"></a> | **[Towel ring](items/towel-ring)**<br>A chrome towel ring with a folded towel.<br>0.18 m wide, 0.08 m deep, 0.47 m high.<br>[Viewer](items/towel-ring/towel-ring.html) or [GLB file](items/towel-ring/towel-ring.glb) |
+| <a href="items/hairdryer"><img src="items/hairdryer/renders/01_hero_three_quarter.jpg" width="170" alt="Hairdryer"></a> | **[Hairdryer](items/hairdryer)**<br>A white hairdryer in its wall holder, with a coiled cord and a black nozzle.<br>0.19 m wide, 0.13 m deep, 0.40 m high.<br>[Viewer](items/hairdryer/hairdryer.html) or [GLB file](items/hairdryer/hairdryer.glb) |
+| <a href="items/wall-hook"><img src="items/wall-hook/renders/01_hero_three_quarter.jpg" width="170" alt="Wall hook"></a> | **[Wall hook](items/wall-hook)**<br>A chrome double hook on a round plate, for a robe or a towel.<br>0.05 m wide, 0.10 m deep, 0.08 m high.<br>[Viewer](items/wall-hook/wall-hook.html) or [GLB file](items/wall-hook/wall-hook.glb) |
+| <a href="items/bathrobe"><img src="items/bathrobe/renders/01_hero_three_quarter.jpg" width="170" alt="Bathrobe"></a> | **[Bathrobe](items/bathrobe)**<br>A white terry robe on a wooden hanger, with a shawl collar, two pockets, turned up cuffs and a tied belt.<br>0.72 m wide, 0.16 m deep, 1.28 m high.<br>[Viewer](items/bathrobe/bathrobe.html) or [GLB file](items/bathrobe/bathrobe.glb) |
 
 ## Reception, lounge and corridor
 

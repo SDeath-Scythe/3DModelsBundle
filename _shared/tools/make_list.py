@@ -16,11 +16,13 @@ GROUPS = [
     ("Beds and bedroom furniture", "double-bed single-bed headboard-double headboard-twin bedside-table wardrobe desk "
      "round-table tub-armchair coat-stand"),
     ("Bedroom fittings and decoration", "curtains rug canvas-art wall-hanging-red wall-hanging-brown oval-mirror reading-lamp telephone tv split-ac"),
-    ("Small room items", "minibar room-safe kettle-tray towel-stack luggage-rack"),
-    ("Bathroom", "basin toilet mirror-shelf shower-screen shower-panel shower-tray shower-set towel-ring"),
+    ("Small room items", "minibar room-safe kettle-tray towel-stack luggage-rack slippers toiletries"),
+    ("Bathroom", "basin toilet mirror-shelf shower-screen shower-panel shower-tray shower-set towel-ring hairdryer wall-hook "
+     "bathrobe"),
     ("Reception, lounge and corridor", "reception-desk lounge-chair side-table sofa coffee-table luggage-cart planter "
      "wall-clock wall-art-panel floor-bin"),
-    ("Restaurant, bar and kitchen", "dining-table dining-chair buffet-counter bar-counter bar-stool tea-trolley "
+    ("Restaurant, bar and kitchen", "dining-table dining-chair buffet-counter plate-setting cup-and-saucer "
+     "water-goblet cruet-set bud-vase drinks-station coffee-machine juice-dispenser bar-counter bar-stool tea-trolley "
      "kitchen-units"),
     ("Meeting room", "meeting-table office-chair flip-chart"),
     ("Gym", "treadmill exercise-bike cross-trainer weight-bench dumbbell-rack exercise-ball"),
