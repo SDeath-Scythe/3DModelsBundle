@@ -9,7 +9,7 @@ const js = buildSync({ entryPoints: [path.join(here, 'main.js')], bundle: true, 
 const font = w => fs.readFileSync(path.join(here, `node_modules/@fontsource/poppins/files/poppins-latin-${w}-normal.woff2`)).toString('base64');
 const cm = v => v >= 1 ? v.toFixed(2) + ' m' : Math.round(v * 100) + ' cm';
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-const model = { swatches: info.swatches, hero: info.hero, exposure: info.exposure, fromBelow: info.fromBelow, noContact: info.noContact, moves: info.moves, cutaway: info.cutaway, inside: info.inside, outside: info.outside, floors: info.floors, instance: info.instance, glb: glb.toString('base64') };
+const model = { swatches: info.swatches, hero: info.hero, exposure: info.exposure, fromBelow: info.fromBelow, noContact: info.noContact, moves: info.moves, cutaway: info.cutaway, inside: info.inside, outside: info.outside, floors: info.floors, instance: info.instance, mirror: info.mirror, glb: glb.toString('base64') };
 const html = `<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(info.title)} 3D model</title>

@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
+import { Reflector } from 'three/examples/jsm/objects/Reflector.js';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 
 const M = window.MODEL, $ = s => document.querySelector(s);
@@ -120,6 +121,24 @@ new GLTFLoader().parse(bytes(M.glb), '', g => {
       const im = new THREE.InstancedMesh(a[0].geometry, a[0].material, a.length);
       a.forEach((o, i) => { im.setMatrixAt(i, o.matrixWorld); o.removeFromParent(); });
       im.castShadow = a[0].castShadow; im.receiveShadow = true; im.frustumCulled = false; im.name = a[0].name; root.add(im);
+    }
+  }
+  if (M.mirror) {   // a room with a mirror wall: panels in one plane become one real mirror
+    root.updateMatrixWorld(true);
+    const sets = new Map();
+    root.traverse(o => {
+      if (!o.isMesh || o.material.name !== 'mirror') return;
+      const b = new THREE.Box3().setFromObject(o), d = b.getSize(new THREE.Vector3()), m = b.getCenter(new THREE.Vector3());
+      const ax = d.x < d.z ? 'x' : 'z', sg = m[ax] < C[ax] ? 1 : -1, at = sg > 0 ? b.max[ax] : b.min[ax], k = ax + sg + at.toFixed(3);
+      o.visible = false;
+      sets.has(k) ? sets.get(k).b.union(b) : sets.set(k, { b, ax, sg, at, o });
+    });
+    for (const { b, ax, sg, at, o } of sets.values()) {
+      const d = b.getSize(new THREE.Vector3()), m = b.getCenter(new THREE.Vector3()); m[ax] = at + sg * .0008;
+      const r = new Reflector(new THREE.PlaneGeometry(ax === 'x' ? d.z : d.x, d.y), { textureWidth: 1400, textureHeight: Math.round(1400 * innerHeight / innerWidth), clipBias: .001, color: 0xbcbcbc });
+      r.position.copy(m); r.rotation.y = ax === 'x' ? sg * Math.PI / 2 : sg > 0 ? 0 : Math.PI; r.name = 'mirror_view';
+      Object.assign(r.material, { polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 });
+      scene.add(r); let g = o; while (g.parent && g.parent !== root) g = g.parent; g.attach(r);
     }
   }
   sun = new THREE.DirectionalLight('#fff1de', 2.6);

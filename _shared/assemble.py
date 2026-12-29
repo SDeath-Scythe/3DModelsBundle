@@ -127,6 +127,13 @@ class Room:
             a += w
         assert abs(a - end) < 1e-6, (side, a, end)
 
+    def leave_out(self, part, keep=()):
+        """Take a named part out of the repeated copies of an item, apart from the copies whose numbers are in keep."""
+        found = sorted((o for o in bpy.data.objects if o.name.split("/")[-1].split(".")[0] == part and o.users_scene), key=lambda o: o.name)
+        for i, o in enumerate(found):
+            if i in keep: continue
+            for q in (*o.children_recursive, o): bpy.data.objects.remove(q, do_unlink=True)
+
     def strip(self, side, key, lo, hi, z=0):
         """A shorter piece of skirting or cornice, cut to length, from lo to hi along the wall."""
         o = self.on(side, key, (lo + hi) / 2, z)

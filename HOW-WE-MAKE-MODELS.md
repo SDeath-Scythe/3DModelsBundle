@@ -250,6 +250,10 @@ The room's `item.json` has two more settings. `cutaway` hides the walls between 
 
 From those spots people can tap the floor to walk, tap a door in `moves` to open or close it, and drag to look around.
 
+For a room with a mirror wall, add `"mirror": true` to its `item.json`. The viewer then turns every surface with the material `mirror` into a real mirror.
+
+A wall section that repeats also repeats its small parts. `R.leave_out("socket", keep=(1, 4))`, right after the wall, keeps that part on the second and fifth section only.
+
 Two rooms can stand side by side as one model. `R.zone(low x, high x, low y, high y)` starts the next room, and its walls, floor and ceiling follow the new edges. The wall between them is built once for each side, and `thick` makes each side thinner so together they are one 12 cm wall. `rooms/guest-room` does this for a bedroom and its bathroom.
 
 A room with many pieces may reach 24 MB before it is made smaller. Try to keep the finished HTML under 15 MB, so it can be sent and opened on a phone.
