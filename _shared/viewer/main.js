@@ -111,7 +111,7 @@ new GLTFLoader().parse(bytes(M.glb), '', g => {
   });
   if (M.instance) {   // a building repeats the same parts hundreds of times: draw all copies of a part in one go
     root.updateMatrixWorld(true);
-    const keep = new Set((M.moves || []).flatMap(m => m.node).map(n => root.getObjectByName(THREE.PropertyBinding.sanitizeNodeName(n))).filter(Boolean)), sets = new Map();
+    const keep = new Set((M.moves || []).flatMap(m => [m, ...(m.also || [])].flatMap(k => k.node)).map(n => root.getObjectByName(THREE.PropertyBinding.sanitizeNodeName(n))).filter(Boolean)), sets = new Map();
     root.traverse(o => {
       if (!o.isMesh || o.matrixWorld.determinant() < 0) return;
       for (let q = o; q; q = q.parent) if (keep.has(q)) return;
@@ -179,12 +179,12 @@ new GLTFLoader().parse(bytes(M.glb), '', g => {
     sw.append(row);
   }
   for (const mv of M.moves || []) {
-    const nodes = (Array.isArray(mv.node) ? mv.node : [mv.node]).map(n => root.getObjectByName(THREE.PropertyBinding.sanitizeNodeName(n))).filter(Boolean);
+    // `also` lists more parts that go along with the first ones, each with its own turn and slide
+    const from = [mv, ...(mv.also || [])].flatMap(k => [k.node].flat().map(n => root.getObjectByName(THREE.PropertyBinding.sanitizeNodeName(n))).filter(Boolean).map(n => ({ n, k, p: n.position.clone(), r: n.rotation.clone() }))), nodes = from.map(f => f.n);
     if (!nodes.length) continue;
-    const from = nodes.map(n => ({ p: n.position.clone(), r: n.rotation.clone() }));
     const b = document.createElement('button'); b.textContent = mv.label; b.setAttribute('aria-pressed', false); b.className = 'move';
-    const st = { t: 0, to: 0, set(t) { nodes.forEach((n, i) => { const e = t * t * (3 - 2 * t), a = (mv.turn || [0, 0, 0]).map(d => d * Math.PI / 180 * e), s = (mv.slide || [0, 0, 0]).map(d => d * e);
-      n.rotation.set(from[i].r.x + a[0], from[i].r.y + a[1], from[i].r.z + a[2]); n.position.set(from[i].p.x + s[0], from[i].p.y + s[1], from[i].p.z + s[2]); }); } };
+    const st = { t: 0, to: 0, set(t) { from.forEach(({ n, k, p, r }) => { const e = t * t * (3 - 2 * t), a = (k.turn || [0, 0, 0]).map(d => d * Math.PI / 180 * e), s = (k.slide || [0, 0, 0]).map(d => d * e);
+      n.rotation.set(r.x + a[0], r.y + a[1], r.z + a[2]); n.position.set(p.x + s[0], p.y + s[1], p.z + s[2]); }); } };
     b.onclick = () => { st.to = 1 - st.to; b.textContent = st.to ? mv.back : mv.label; b.setAttribute('aria-pressed', !!st.to); };
     doors.push({ nodes, b }); moving.push(st); $('#moves').append(b);
   }

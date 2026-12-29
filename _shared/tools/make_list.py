@@ -15,7 +15,7 @@ KEEP = "## Not done yet"
 GROUPS = [
     ("Beds and bedroom furniture", "double-bed single-bed headboard-double headboard-twin bedside-table wardrobe desk "
      "round-table tub-armchair coat-stand"),
-    ("Bedroom fittings and decoration", "curtains rug canvas-art reading-lamp telephone tv split-ac"),
+    ("Bedroom fittings and decoration", "curtains rug canvas-art wall-hanging-red wall-hanging-brown oval-mirror reading-lamp telephone tv split-ac"),
     ("Small room items", "minibar room-safe kettle-tray towel-stack luggage-rack"),
     ("Bathroom", "basin toilet mirror-shelf shower-screen shower-panel shower-tray shower-set towel-ring"),
     ("Reception, lounge and corridor", "reception-desk lounge-chair side-table sofa coffee-table luggage-cart planter "
@@ -26,8 +26,8 @@ GROUPS = [
     ("Gym", "treadmill exercise-bike cross-trainer weight-bench dumbbell-rack exercise-ball"),
     ("Billiard room", "pool-table cue-rack billiard-lamp leather-sofa leather-armchair"),
     ("Event hall", "stage stage-steps head-table banquet-table banquet-chair lectern projector-screen "
-     "water-bottle notepad"),
-    ("Inside doors and windows", "room-door bathroom-door window entrance-glass"),
+     "covered-chair water-bottle notepad water-cooler paper-cups"),
+    ("Inside doors and windows", "room-door bathroom-door window window-blind roller-blind entrance-glass"),
     ("Lifts, stairs and safety", "lift-doors lift-cabin lift-buttons staircase fire-extinguisher exit-sign"),
     ("Inside walls", "wall-plain wall-door wall-door-narrow wall-window wall-tiled wall-tiled-door wall-wood wall-marble "
      "wall-end mirror-wall skirting cornice"),
