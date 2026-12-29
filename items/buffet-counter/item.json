@@ -1,0 +1,57 @@
+{
+  "key": "buffet-counter",
+  "title": "Breakfast buffet counter",
+  "title_a": "Buffet counter",
+  "title_b": "with chafing dishes",
+  "accent": "#84222a",
+  "text": "A 2.4 m buffet table with a red cloth, three chafing dishes and plates.",
+  "hero": [
+    -0.5,
+    0.42,
+    1
+  ],
+  "swatches": [
+    {
+      "label": "Cloth",
+      "material": "cloth_red",
+      "colors": [
+        "#84222a",
+        "#f2efe8",
+        "#2f4a3d",
+        "#2a2b2d"
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "label": "Open dish 1",
+      "back": "Close dish 1",
+      "node": "chafer_1_lid",
+      "turn": [
+        -100,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "Open dish 2",
+      "back": "Close dish 2",
+      "node": "chafer_2_lid",
+      "turn": [
+        -100,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "Open dish 3",
+      "back": "Close dish 3",
+      "node": "chafer_3_lid",
+      "turn": [
+        -100,
+        0,
+        0
+      ]
+    }
+  ]
+}
