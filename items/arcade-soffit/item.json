@@ -1,0 +1,24 @@
+{
+ "key": "arcade-soffit",
+ "title": "Outside ceiling panel",
+ "title_a": "Ceiling panel",
+ "title_b": "for a covered walk",
+ "accent": "#8a6f42",
+ "text": "2.4 m long, with two round lights.",
+ "swatches": [
+  {
+   "label": "Wall",
+   "material": "render_cream",
+   "colors": [
+    "#e4d3b3",
+    "#efede7",
+    "#c9a98a"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  -0.55,
+  1
+ ]
+}
