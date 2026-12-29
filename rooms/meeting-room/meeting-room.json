@@ -1,0 +1,25 @@
+{
+ "key": "meeting-room",
+ "w": 5.12,
+ "d": 7.455,
+ "h": 2.79,
+ "tris": 673448,
+ "items": {
+  "wall-plain": 15,
+  "skirting": 21,
+  "cornice": 14,
+  "wall-window": 2,
+  "wall-door": 1,
+  "floor-room": 7,
+  "ceiling-room": 6,
+  "window": 2,
+  "curtains": 2,
+  "room-door": 1,
+  "tv": 1,
+  "split-ac": 1,
+  "canvas-art": 1,
+  "planter": 1,
+  "meeting-table": 5,
+  "office-chair": 10
+ }
+}

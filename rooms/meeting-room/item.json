@@ -1,0 +1,82 @@
+{
+ "key": "meeting-room",
+ "title": "Hotel meeting room",
+ "title_a": "Meeting room",
+ "title_b": "for ten people",
+ "accent": "#a05f32",
+ "text": "Five skirted tables in a U shape with ten chairs, facing a screen.",
+ "hero": [
+  -0.62,
+  0.62,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Open door",
+   "back": "Close door",
+   "node": "room-door_1/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  }
+ ],
+ "cutaway": {
+  "wall_back": [
+   0,
+   0,
+   -1
+  ],
+  "wall_front": [
+   0,
+   0,
+   1
+  ],
+  "wall_left": [
+   -1,
+   0,
+   0
+  ],
+  "wall_right": [
+   1,
+   0,
+   0
+  ],
+  "ceiling": [
+   0,
+   1,
+   0
+  ]
+ },
+ "exposure": 0.82,
+ "inside": [
+  {
+   "label": "From the door",
+   "eye": [
+    1.85,
+    1.6,
+    3.2
+   ],
+   "look": [
+    -0.5,
+    1.1,
+    -1.6
+   ]
+  },
+  {
+   "label": "From the screen",
+   "eye": [
+    1.75,
+    1.6,
+    -3.25
+   ],
+   "look": [
+    1.2,
+    0.75,
+    0.2
+   ]
+  }
+ ]
+}
