@@ -1,0 +1,25 @@
+{
+ "key": "urinal-screen",
+ "title": "Urinal screen",
+ "title_a": "Urinal screen",
+ "title_b": "for some privacy",
+ "accent": "#6b4a35",
+ "text": "A walnut board with rounded corners that stands out from the wall between two urinals, on two steel brackets.",
+ "hero": [
+  -1,
+  0.3,
+  0.8
+ ],
+ "swatches": [
+  {
+   "label": "Board",
+   "material": "laminate_walnut",
+   "colors": [
+    "#6b4a35",
+    "#d8d4cc",
+    "#3c4a52"
+   ]
+  }
+ ],
+ "moves": []
+}
