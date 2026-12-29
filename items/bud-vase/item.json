@@ -1,0 +1,36 @@
+{
+ "key": "bud-vase",
+ "title": "Bud vase",
+ "title_a": "Bud",
+ "title_b": "vase",
+ "accent": "#b3202b",
+ "text": "A small white table vase with one red rose.",
+ "hero": [
+  -0.8,
+  0.6,
+  1.6
+ ],
+ "swatches": [
+  {
+   "label": "Rose",
+   "material": "petal_red",
+   "colors": [
+    "#b3202b",
+    "#f3ece0",
+    "#e2879a",
+    "#e6b63a"
+   ]
+  },
+  {
+   "label": "Vase",
+   "material": "china_white",
+   "colors": [
+    "#f5f2ec",
+    "#2f4a3d",
+    "#3b4a63",
+    "#33302c"
+   ]
+  }
+ ],
+ "moves": []
+}
