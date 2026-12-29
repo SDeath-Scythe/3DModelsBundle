@@ -23,3 +23,10 @@ def letters(name, text, size, root, m, loc=(0, 0, 0), wrap=None, rot=(90, 0, 0),
     box_uv(bm)
     me = bpy.data.meshes.new(name); bm.to_mesh(me); bm.free(); me.materials.append(m)
     return link(bpy.data.objects.new(name, me), root, loc, None, k.get("parent"))
+
+
+def one(o):
+    """Give a digit 1 its flag: the font draws it as a bare stroke, which reads as a capital I."""
+    z = [v.co.z for v in o.data.vertices]; z0, h = min(z), max(z) - min(z); bm = bmesh.new()
+    bm.faces.new([bm.verts.new((x * h, 0, z0 + t * h)) for x, t in ((-.048, 0), (.096, 0), (.096, 1), (-.008, 1), (-.200, .87), (-.200, .73), (-.048, .83))])
+    bm.normal_update(); bmesh.ops.triangulate(bm, faces=bm.faces); box_uv(bm); bm.to_mesh(o.data); bm.free()

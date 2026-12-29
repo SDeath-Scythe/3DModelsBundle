@@ -5,6 +5,7 @@ Every item keeps its own node and its own part names. Things that hang on a wall
 Copies of an item share one mesh, and items that use the same material share it too.
 """
 import os
+from contextlib import contextmanager
 import hotelkit as hk
 from hotelkit import *
 
@@ -16,11 +17,12 @@ UNDER = .012                                                     # how far walls
 
 
 class Room:
-    def __init__(self, key, x0, x1, y0, y1, h=2.70, groups=("floor", "furniture", *OUT)):
+    def __init__(self, key, x0, x1, y0, y1, h=2.70, groups=("floor", "furniture", *OUT), light=False):
+        self.light = light                                       # use the light copies of the items (see tools/light_items.mjs), for whole floors
         self.key, self.root, self.h = key, start(key), h
         self.x0, self.x1, self.y0, self.y1 = x0, x1, y0, y1
         self.col = bpy.data.collections[key]
-        self.lib, self.n, self.groups, self.same, self.trimmed = {}, {}, {}, {}, {}
+        self.lib, self.n, self.groups, self.same, self.trimmed, self.cell, self.cells = {}, {}, {}, {}, {}, None, {}
         for g in groups:
             self.groups[g] = empty(g, self.root)
 
@@ -28,11 +30,33 @@ class Room:
         """Carry on with another room next to this one. Walls, tiles and wall items use these inside edges from here on."""
         self.x0, self.x1, self.y0, self.y1 = x0, x1, y0, y1
 
+    @contextmanager
+    def at(self, cell, x, y, turn, x0, x1, y0, y1, z=0):
+        """Work on one room of a whole floor in that room's own coordinates: x, y and turn say where its middle stands on the floor
+        and which way it is turned. Everything placed inside the `with` block goes into nodes named group/cell."""
+        old = (self.cell, self.x0, self.x1, self.y0, self.y1)
+        self.cell = cell
+        self.cells.setdefault(cell, dict(x=x, y=y, z=z, turn=turn, box=[x0, x1, y0, y1], top={}))
+        self.zone(x0, x1, y0, y1)
+        yield self.cells[cell]
+        self.cell, self.x0, self.x1, self.y0, self.y1 = old
+
+    def top(self, group):
+        """The node that new items of a group go into."""
+        if self.cell is None: return self.groups[group]
+        c = self.cells[self.cell]
+        if group not in c["top"]:
+            e = empty(f"{group}/{self.cell}", self.groups[group], (c["x"], c["y"], c["z"])); e.rotation_euler = (0, 0, math.radians(c["turn"]))
+            c["top"][group] = e
+        return c["top"][group]
+
     def _load(self, key):
         """Import an item once and hand back its top node."""
         if key in self.lib: return self.lib[key]
         old = set(bpy.data.objects)
-        bpy.ops.import_scene.gltf(filepath=os.path.join(REPO, "items", key, key + ".glb"))
+        f = os.path.join(REPO, "_shared", "light", key + ".glb") if self.light else os.path.join(REPO, "items", key, key + ".glb")
+        assert os.path.exists(f), f"{f} is missing" + (": run node _shared/tools/light_items.mjs first" if self.light else "")
+        bpy.ops.import_scene.gltf(filepath=f)
         new = [o for o in bpy.data.objects if o not in old]
         for o in new:
             for c in list(o.users_collection): c.objects.unlink(o)
@@ -53,8 +77,10 @@ class Room:
         self.n[key] = self.n.get(key, 0) + 1
         nm = name or f"{key}_{self.n[key]}"
 
+        top = self.top(group)
+
         def copy(o, parent):
-            c = bpy.data.objects.new(f"{nm}/{o.name.split('.')[0]}" if parent != self.groups[group] else nm, o.data)
+            c = bpy.data.objects.new(f"{nm}/{o.name.split('.')[0]}" if parent != top else nm, o.data)
             self.col.objects.link(c)
             c.parent = parent
             c.rotation_mode = "XYZ"
@@ -63,7 +89,8 @@ class Room:
             if p: c.rotation_euler = [a + math.radians(b) for a, b in zip(c.rotation_euler, p)]
             for q in sorted(o.children, key=lambda q: q.name): copy(q, c)
             return c
-        t = copy(self._load(key), self.groups[group])
+        t = copy(self._load(key), top)
+        t["item"] = key
         t.location, t.rotation_euler = (x, y, z), (0, 0, math.radians(turn))
         return t
 
@@ -77,6 +104,68 @@ class Room:
         o = self.on(wall, key, s, out=-.06, **k)
         if inside: o.rotation_euler.z += math.pi
         return o
+
+    def number(self, wall, text, s, z, out=0, size=.05):
+        """Digits side by side, from the model with loose digits. s, z = the middle of the number, out = how far the plate stands off the wall."""
+        lib = {c.name.split(".")[0][-1]: c for c in self._load("sign-digits").children}
+        w = [max(v.co.x for v in lib[c].data.vertices) * 2 for c in text]; gap = .011
+        x = -(sum(w) + gap * (len(w) - 1)) / 2; k = size / .05
+        self.n["sign-digits"] = self.n.get("sign-digits", 0) + 1
+        top = self.top("wall_" + wall); t = empty(f"number_{text}_{self.n['sign-digits']}", top)
+        X, Y = {"back": (s, self.y1 - out), "front": (s, self.y0 + out), "left": (self.x0 + out, s), "right": (self.x1 - out, s)}[wall]
+        t.location, t.rotation_euler, t.scale = (X, Y, z), (0, 0, math.radians(ROT[wall])), (k, k, k); t["item"] = "sign-digits"
+        for i, c in enumerate(text):
+            o = bpy.data.objects.new(f"{t.name}/digit_{i+1}", lib[c].data); self.col.objects.link(o); o.parent = t; o.location = (x + w[i] / 2, 0, 0); x += w[i] + gap; o["part"] = "digit_" + c
+        return t
+
+    def fit(self, side, pieces, z=0, height=None, half=False, skirting=(), cornice=(), ends=(True, True)):
+        """A wall whose sections are made to fit. pieces = [(item, its own width, width here), ...], None for an opening; height = how high the wall is here
+        (its sections are 2.70 m); half = a wall that two rooms share, each side gets half of it; skirting and cornice = piece numbers;
+        ends = whether the wall runs on a little behind the next one at its low and high end."""
+        a = a0 = self.x0 if side in ("back", "front") else self.y0
+        end = self.x1 if side in ("back", "front") else self.y1
+        ax = 0 if side in ("back", "front") else 1
+        for i, (key, own, w) in enumerate(pieces):
+            if key:
+                o = self.on(side, key, a + w / 2, z)
+                lo, hi = ("-x", "+x") if side in ("back", "left") else ("+x", "-x")          # leave out the end faces that meet another section
+                self._join(o, (own,), ((lo,) if i and pieces[i - 1][0] else ()) + ((hi,) if i < len(pieces) - 1 and pieces[i + 1][0] else ()))
+                e0, e1 = UNDER * (i == 0 and ends[0]), UNDER * (i == len(pieces) - 1 and ends[1])
+                o.scale.x = (w + e0 + e1) / own + .001 / own; o.location[ax] += (e1 - e0) / 2
+                if height: o.scale.z = height / 2.70
+                if half: o.scale.y = half if half is not True else .5
+            for what, where, zz in (("skirting", skirting, z), ("cornice", cornice, z + (height or 2.70))):
+                on = where is True or i in (where or ())
+                if not on: continue
+                if what == "skirting" and key and "door" in key:                    # only the bits beside the door frame
+                    d = {"wall-door": .529}.get(key, .454)
+                    for lo, hi in ((a, a + w / 2 - d), (a + w / 2 + d, a + w)):
+                        if hi - lo > .004: self.piece(side, what, lo, hi, zz)
+                elif key: self.piece(side, what, a, a + w, zz)
+            a += w
+        assert abs(a - end) < 1e-6, (side, a, end)
+
+    def piece(self, side, key, lo, hi, z=0):
+        """Skirting or cornice from lo to hi, made to fit."""
+        n = max(1, round((hi - lo) / 1.2)); w = (hi - lo) / n
+        for i in range(n):
+            o = self.on(side, key, lo + w * (i + .5), z); self._join(o, (1.2,), ()); o.scale.x = w / 1.2 + .001
+        return o
+
+    def cover(self, key, step, group, z=0, skip=(), open=None):
+        """Floor or ceiling sections over the whole room, each made a little larger or smaller so that they fit. step = their own size.
+        They run on under the walls. open = {side: metres} for a side without a wall, where another floor carries on: how far to run there."""
+        open = open or {}
+        nx, ny = max(1, round((self.x1 - self.x0) / step[0])), max(1, round((self.y1 - self.y0) / step[1]))
+        w, d = (self.x1 - self.x0) / nx, (self.y1 - self.y0) / ny
+        for i in range(nx):
+            for j in range(ny):
+                if (i, j) in skip: continue
+                o = self.put(key, self.x0 + w * (i + .5), self.y0 + d * (j + .5), z, 0, group)
+                if group == "ceiling": self._join(o, step, ())
+                for ax, k, n, own, real in ((0, i, nx, step[0], w), (1, j, ny, step[1], d)):
+                    a, b = open.get(("left", "front")[ax], UNDER) * (k == 0), open.get(("right", "back")[ax], UNDER) * (k == n - 1)
+                    o.scale[ax] = (real + a + b) / own + .001 / own; o.location[ax] += (b - a) / 2
 
     def _join(self, o, sizes, cut):
         """Get a section ready to sit between others. Sections that only touch show a hairline in a web viewer, so each one laps
@@ -148,9 +237,9 @@ class Room:
             bm.to_mesh(c.data); bm.free()
         return o
 
-    def patch(self, key, size, x0, x1, y0, y1, name, z=0):
-        """A piece of floor for a doorway: the floor section made to fit from x0 to x1 and y0 to y1."""
-        o = self.put(key, (x0 + x1) / 2, (y0 + y1) / 2, z, 0, "floor", name=name)
+    def patch(self, key, size, x0, x1, y0, y1, name, z=0, group="floor"):
+        """A piece of floor for a doorway (or of ceiling): the section made to fit from x0 to x1 and y0 to y1."""
+        o = self.put(key, (x0 + x1) / 2, (y0 + y1) / 2, z, 0, group, name=name)
         o.scale.x, o.scale.y = (x1 - x0) / size[0], (y1 - y0) / size[1]
         return o
 

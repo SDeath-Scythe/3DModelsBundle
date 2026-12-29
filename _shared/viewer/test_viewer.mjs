@@ -34,6 +34,8 @@ if (view === 'walk') {   // a room: tap the floor from every spot, tap every doo
       if (best > 1) break; V.enter(p); frame(); V.tap(W * x, H * y); for (let i = 0; i < 200; i++) frame(); best = Math.max(best, a.distanceTo(V.cam.position)); if (!V.box.containsPoint(V.cam.position)) bad.push(p.label + ' leaves the room'); }
     console.log(`walk from "${p.label}": ${best.toFixed(2)} m`); if (best < .3) bad.push(p.label + ' cannot walk');
   }
+  for (const s of V.moving) s.to = 0;                          // a tap on the way may have opened one
+  for (let i = 0; i < 80; i++) frame();
   for (const d of V.doors) {
     const c = new V.THREE.Box3().setFromObject(d.nodes[0]).getCenter(new V.THREE.Vector3()), st = V.moving[V.doors.indexOf(d)], lab = d.b.textContent; let ok = false;
     for (let k = 0; k < 8 && !ok; k++) {
