@@ -1,0 +1,46 @@
+{
+ "key": "lift-doors",
+ "title": "Lift doors",
+ "title_a": "Lift doors",
+ "title_b": "that slide open",
+ "accent": "#8d9196",
+ "text": "Two steel doors in a steel frame, with the floor number above. They fit the same wall opening as the room doors.",
+ "hero": [
+  -0.6,
+  0.15,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Doors",
+   "material": "steel_brushed",
+   "colors": [
+    "#b9bcbf",
+    "#c8a968",
+    "#4a4c50"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open the left door",
+   "back": "Close the left door",
+   "node": "leaf_left",
+   "slide": [
+    -0.46,
+    0,
+    0
+   ]
+  },
+  {
+   "label": "Open the right door",
+   "back": "Close the right door",
+   "node": "leaf_right",
+   "slide": [
+    0.46,
+    0,
+    0
+   ]
+  }
+ ]
+}
