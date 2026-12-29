@@ -1,0 +1,24 @@
+{
+ "key": "facade-ledge",
+ "title": "Double ledge for an outside wall",
+ "title_a": "Double ledge",
+ "title_b": "for an outside wall",
+ "accent": "#6e6d6d",
+ "text": "3 m long. Put it between two floors.",
+ "swatches": [
+  {
+   "label": "Ledge",
+   "material": "render_white",
+   "colors": [
+    "#efede7",
+    "#e4d3b3",
+    "#a2a1a1"
+   ]
+  }
+ ],
+ "hero": [
+  -0.7,
+  0.3,
+  1
+ ]
+}
