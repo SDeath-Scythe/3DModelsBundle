@@ -1,0 +1,15 @@
+{
+ "key": "open-book",
+ "title": "Open book",
+ "title_a": "Open",
+ "title_b": "book",
+ "accent": "#8c2f2b",
+ "text": "A book lying open, with printed pages and a ribbon. The text is made up.",
+ "hero": [
+  -0.5,
+  1,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}
