@@ -1,0 +1,25 @@
+{
+ "key": "billiard-lamp",
+ "title": "Billiard lamp",
+ "title_a": "Billiard lamp",
+ "title_b": "with three green shades",
+ "accent": "#0f5a36",
+ "text": "A brass bar with three glass shades. It hangs on two chains above the pool table.",
+ "hero": [
+  -0.6,
+  -0.2,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Shades",
+   "material": "glass_green",
+   "colors": [
+    "#0f5a36",
+    "#8c1f24",
+    "#1b1b1d"
+   ]
+  }
+ ],
+ "moves": []
+}
