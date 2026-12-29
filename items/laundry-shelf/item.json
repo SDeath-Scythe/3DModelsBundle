@@ -1,0 +1,15 @@
+{
+ "key": "laundry-shelf",
+ "title": "Laundry shelf",
+ "title_a": "Laundry",
+ "title_b": "shelf",
+ "accent": "#2c5f86",
+ "text": "Chrome wire shelves with folded sheets and towels, soap, paper rolls and two baskets.",
+ "hero": [
+  -0.55,
+  0.25,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}
