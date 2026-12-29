@@ -1,0 +1,60 @@
+{
+ "key": "juice-dispenser",
+ "title": "Juice dispenser",
+ "title_a": "Juice",
+ "title_b": "dispenser",
+ "accent": "#ee8a12",
+ "text": "Two clear tanks of orange and hibiscus on a steel stand, each with a tap, an ice tube and a lift off lid.",
+ "hero": [
+  -0.9,
+  0.6,
+  1.6
+ ],
+ "swatches": [
+  {
+   "label": "Left juice",
+   "material": "juice_orange",
+   "colors": [
+    "#ee8a12",
+    "#e8d24a",
+    "#c9d36a",
+    "#b3202b"
+   ]
+  },
+  {
+   "label": "Right juice",
+   "material": "juice_red",
+   "colors": [
+    "#8f1626",
+    "#ee8a12",
+    "#7a5a2e",
+    "#4a1f45"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Lift the lids",
+   "back": "Put the lids back",
+   "node": [
+    "lid_orange",
+    "lid_hibiscus"
+   ],
+   "slide": [
+    0,
+    0.12,
+    0
+   ]
+  },
+  {
+   "label": "Pour the orange",
+   "back": "Close the tap",
+   "node": "lever_orange",
+   "turn": [
+    35,
+    0,
+    0
+   ]
+  }
+ ]
+}
