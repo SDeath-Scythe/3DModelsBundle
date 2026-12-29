@@ -1,0 +1,30 @@
+{
+ "key": "reception",
+ "w": 7.578,
+ "d": 8.52,
+ "h": 3.014,
+ "tris": 570128,
+ "items": {
+  "wall-wood": 9,
+  "wall-marble": 1,
+  "wall-window": 5,
+  "skirting": 12,
+  "wall-door": 1,
+  "entrance-glass": 1,
+  "floor-lobby": 11,
+  "ceiling-tray": 4,
+  "air-diffuser": 1,
+  "window": 5,
+  "curtains": 3,
+  "room-door": 1,
+  "reception-desk": 1,
+  "wall-clock": 3,
+  "planter": 4,
+  "tea-trolley": 1,
+  "lounge-chair": 4,
+  "side-table": 2,
+  "bar-counter": 1,
+  "bar-stool": 3,
+  "luggage-cart": 1
+ }
+}

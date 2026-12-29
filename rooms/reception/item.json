@@ -1,0 +1,92 @@
+{
+  "key": "reception",
+  "title": "Hotel reception and lounge",
+  "title_a": "Reception",
+  "title_b": "with lounge and bar",
+  "accent": "#a05f32",
+  "text": "A 7.2 by 7.2 m lobby with a marble desk wall, lounge chairs by the windows and a bar. Step inside, then tap the floor to walk.",
+  "hero": [
+    -0.62,
+    0.62,
+    1
+  ],
+  "swatches": [],
+  "moves": [
+    {
+      "label": "Open left entrance door",
+      "back": "Close left entrance door",
+      "node": "entrance-glass_1/door_left",
+      "turn": [
+        0,
+        80,
+        0
+      ]
+    },
+    {
+      "label": "Open right entrance door",
+      "back": "Close right entrance door",
+      "node": "entrance-glass_1/door_right",
+      "turn": [
+        0,
+        -80,
+        0
+      ]
+    }
+  ],
+  "cutaway": {
+    "wall_back": [
+      0,
+      0,
+      -1
+    ],
+    "wall_front": [
+      0,
+      0,
+      1
+    ],
+    "wall_left": [
+      -1,
+      0,
+      0
+    ],
+    "wall_right": [
+      1,
+      0,
+      0
+    ],
+    "ceiling": [
+      0,
+      1,
+      0
+    ]
+  },
+  "exposure": 0.82,
+  "inside": [
+    {
+      "label": "From the entrance",
+      "eye": [
+        0.55,
+        1.6,
+        3.2
+      ],
+      "look": [
+        -0.1,
+        1.4,
+        -2.2
+      ]
+    },
+    {
+      "label": "From the desk",
+      "eye": [
+        0,
+        1.6,
+        -2.6
+      ],
+      "look": [
+        -0.6,
+        1.1,
+        3
+      ]
+    }
+  ]
+}
