@@ -1,0 +1,46 @@
+{
+  "key": "entrance-glass",
+  "title": "Glass hotel entrance",
+  "title_a": "Glass entrance",
+  "title_b": "with two doors",
+  "accent": "#5a4a3c",
+  "text": "A 2.4 m wide entrance with doors that open.",
+  "swatches": [
+    {
+      "label": "Frame",
+      "material": "metal_bronze",
+      "colors": [
+        "#5a4a3c",
+        "#cfcfce",
+        "#1f1f20"
+      ]
+    }
+  ],
+  "hero": [
+    -0.55,
+    0.2,
+    1
+  ],
+  "moves": [
+    {
+      "label": "Open left door",
+      "back": "Close left door",
+      "node": "door_left",
+      "turn": [
+        0,
+        80,
+        0
+      ]
+    },
+    {
+      "label": "Open right door",
+      "back": "Close right door",
+      "node": "door_right",
+      "turn": [
+        0,
+        -80,
+        0
+      ]
+    }
+  ]
+}
