@@ -1,0 +1,46 @@
+{
+ "key": "studded-door",
+ "title": "Studded door",
+ "title_a": "Studded door",
+ "title_b": "in cedar and brass",
+ "accent": "#8a5a34",
+ "text": "A double cedar door with stars of brass studs, ring knockers and long hinges. Both leaves swing open.",
+ "hero": [
+  -0.5,
+  0.12,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Brass",
+   "material": "brass",
+   "colors": [
+    "#b98a3e",
+    "#8c8f92",
+    "#3a3733"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open left leaf",
+   "back": "Close left leaf",
+   "node": "leaf_left",
+   "turn": [
+    0,
+    95,
+    0
+   ]
+  },
+  {
+   "label": "Open right leaf",
+   "back": "Close right leaf",
+   "node": "leaf_right",
+   "turn": [
+    0,
+    -95,
+    0
+   ]
+  }
+ ]
+}
