@@ -103,6 +103,7 @@ def main():
            f"**{len(rooms_done) - 1} rooms and one building**, and you can use them again for other places.", "",
            "- **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in "
            "your browser.",
+           *(["- **To walk through the whole hotel:** see [the walkthrough](walkthrough)."] if (ROOT / "walkthrough/README.md").exists() else []),
            "- **To use a model on a website:** take its GLB file.",
            "- **To make a new one:** follow [How we make the models](HOW-WE-MAKE-MODELS.md).", "",
            "## Contents", "",

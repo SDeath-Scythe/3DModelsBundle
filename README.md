@@ -3,6 +3,7 @@
 A hotel in 3D, made of **187 separate pieces**. The pieces are put together into **16 rooms and one building**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
+- **To walk through the whole hotel:** see [the walkthrough](walkthrough).
 - **To use a model on a website:** take its GLB file.
 - **To make a new one:** follow [How we make the models](HOW-WE-MAKE-MODELS.md).
 
@@ -37,7 +38,7 @@ A hotel in 3D, made of **187 separate pieces**. The pieces are put together into
 
 | Picture | Model |
 |---|---|
-| <a href="rooms/hotel-building"><img src="rooms/hotel-building/renders/01_front_corner.jpg" width="170" alt="Hotel building"></a> | **[Hotel building](rooms/hotel-building)**<br>A nine floor hotel from the outside. It uses 41 kinds of piece, 602 in all.<br>26.40 m wide, 14.40 m deep, 30.60 m to the roof and 32.27 m to the top of the crown.<br>[Viewer](rooms/hotel-building/hotel-building.html) or [GLB file](rooms/hotel-building/hotel-building.glb) |
+| <a href="rooms/hotel-building"><img src="rooms/hotel-building/renders/01_front_corner.jpg" width="170" alt="Hotel building"></a> | **[Hotel building](rooms/hotel-building)**<br>A nine floor hotel from the outside. It uses 41 kinds of piece, 602 in all.<br>26.40 m wide, 17.80 m deep, 30.60 m to the roof and 32.27 m to the top of the crown.<br>[Viewer](rooms/hotel-building/hotel-building.html) or [GLB file](rooms/hotel-building/hotel-building.glb) |
 | <a href="rooms/ground-floor"><img src="rooms/ground-floor/renders/01_overview.jpg" width="170" alt="Ground floor"></a> | **[Ground floor](rooms/ground-floor)**<br>The whole ground floor in one place: the sliding entrance, a reception with a lounge and a small bar, the restaurant, the men's and women's toilets, and the way to the lifts and the stairs. It is put together only from the pieces in `items/`.<br>25.1 m wide.<br>[Viewer](rooms/ground-floor/ground-floor.html) or [GLB file](rooms/ground-floor/ground-floor.glb) |
 | <a href="rooms/middle-floor"><img src="rooms/middle-floor/renders/01_overview.jpg" width="170" alt="Middle floor"></a> | **[Middle floor](rooms/middle-floor)**<br>One floor for events and free time: a meeting room, a gym, an event hall, a library, a laundry room and a billiard room on one corridor, with the lift lobby, the stairs and a lounge in the middle. It is put together only from the pieces in `items/`.<br>25.1 x 16.7 m, 2.70 m high.<br>[Viewer](rooms/middle-floor/middle-floor.html) or [GLB file](rooms/middle-floor/middle-floor.glb) |
 | <a href="rooms/bedroom-floor"><img src="rooms/bedroom-floor/renders/01_overview.jpg" width="170" alt="Bedroom floor"></a> | **[Bedroom floor](rooms/bedroom-floor)**<br>Six rooms and an apartment on one corridor, numbered 201 to 207, each with its own bathroom. The lift lobby, the stairs and a small lounge are in the middle. It is put together only from the pieces in `items/`, and it can be used again for every floor above.<br>25.1 x 16.7 m, 2.70 m high.<br>[Viewer](rooms/bedroom-floor/bedroom-floor.html) or [GLB file](rooms/bedroom-floor/bedroom-floor.glb) |
@@ -356,5 +357,4 @@ A hotel in 3D, made of **187 separate pieces**. The pieces are put together into
 
 Next, in this order:
 
-- **The whole hotel:** all floors inside the building, on one page to walk through.
 - **Moroccan courtyard:** arches, a fountain and patterned tiles.
