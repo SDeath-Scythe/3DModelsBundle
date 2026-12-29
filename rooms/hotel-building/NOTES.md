@@ -1,6 +1,6 @@
 # Hotel building
 
-A nine floor hotel from the outside, put together only from the pieces in `items/`: 36 kinds, used 547 times.
+A nine floor hotel from the outside, put together only from the pieces in `items/`. It uses 36 kinds of piece, 547 in all.
 
 - **Size:** 26.40 m wide, 14.40 m deep, 30.60 m to the roof and 32.27 m to the top of the crown. A floor is 3.20 m high and the ground floor is 5.00 m.
 - **Files:** `hotel-building.glb`, `hotel-building.html` (viewer), `scripts/build.py`, `renders/`, `hotel-building.json` (every piece used and how many times).

@@ -7,6 +7,7 @@ This is the step by step we follow for every model in this repo. Follow it from 
 ## What's in the repo
 
 ```
+README.md                  the list of every model, and what isn't done yet
 HOW-WE-MAKE-MODELS.md      this guide
 _shared/
   hotelkit.py              Blender helpers every item uses (shapes, materials, studio, export)
@@ -20,6 +21,7 @@ _shared/
   tools/make_item.sh       build, checks, viewer and viewer test in one go
   tools/make_room.sh       the same for a whole room
   tools/shrink.mjs         makes a room's GLB smaller by keeping repeated pieces once
+  tools/make_list.py       writes the model list in README.md
   tools/render_views.py    takes the pictures again without building again
   viewer/                  turns a GLB into one HTML file, and tests it
 items/
@@ -207,10 +209,13 @@ bash _shared/tools/make_item.sh double-bed headboard-double
 
 `NOTES.md` holds the item's size, its parts, where its origin is, what was guessed, and the check results.
 
+Then put the item's name in a group in `_shared/tools/make_list.py`, run that script, and take the item off the "Not done yet" part of `README.md`. The script writes the list from every item's `NOTES.md`, so its first line has to say what the item is.
+
 Push each item as soon as it is finished, in a commit of its own:
 
 ```bash
-git add items/double-bed
+python3 _shared/tools/make_list.py
+git add items/double-bed README.md _shared/tools/make_list.py
 git commit -m "Add double bed"
 git push
 ```
@@ -292,7 +297,7 @@ Three settings in `item.json` are for buildings. `outside` keeps the sun on when
 - [ ] `check_item.py` says PASS
 - [ ] Reviewed by someone else, fix round done
 - [ ] HTML viewer made, tested and looked at
-- [ ] `NOTES.md` written
+- [ ] `NOTES.md` written, and the item is in the list in `README.md`
 - [ ] Pushed
 
 If we change how we do a step, we change this file in the same push.
