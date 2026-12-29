@@ -1,0 +1,26 @@
+{
+ "key": "minibar",
+ "title": "Minibar",
+ "title_a": "Minibar",
+ "title_b": "with drinks inside",
+ "accent": "#2a6fc0",
+ "text": "A small black fridge with two glass shelves, door racks, and bottles and cans inside.",
+ "hero": [
+  -0.75,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Close the door",
+   "back": "Open the door",
+   "node": "door",
+   "turn": [
+    0,
+    -88,
+    0
+   ]
+  }
+ ]
+}
