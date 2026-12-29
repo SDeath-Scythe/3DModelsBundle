@@ -1,0 +1,24 @@
+{
+  "key": "tea-trolley",
+  "title": "Tea trolley",
+  "title_a": "Tea trolley",
+  "title_b": "on four castors",
+  "accent": "#7d7f80",
+  "text": "A three tier trolley for tea and coffee service.",
+  "swatches": [
+    {
+      "label": "Trays",
+      "material": "laminate_white",
+      "colors": [
+        "#f2f0ec",
+        "#b88a5e",
+        "#3a3533"
+      ]
+    }
+  ],
+  "hero": [
+    -0.6,
+    0.45,
+    1
+  ]
+}
