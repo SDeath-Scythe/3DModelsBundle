@@ -1,0 +1,25 @@
+{
+ "key": "luggage-rack",
+ "title": "Luggage rack",
+ "title_a": "Luggage rack",
+ "title_b": "with straps",
+ "accent": "#8a6248",
+ "text": "A folding wooden stand with four straps, for a suitcase.",
+ "hero": [
+  -0.6,
+  0.5,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Straps",
+   "material": "fabric_strap",
+   "colors": [
+    "#2b2a2c",
+    "#7a5a3c",
+    "#6e2233"
+   ]
+  }
+ ],
+ "moves": []
+}
