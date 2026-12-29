@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **128 separate pieces**. The pieces are put together into **8 rooms and one building**, and you can use them again for other places.
+A hotel in 3D, made of **131 separate pieces**. The pieces are put together into **8 rooms and one building**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To use a model on a website:** take its GLB file.
@@ -11,13 +11,14 @@ A hotel in 3D, made of **128 separate pieces**. The pieces are put together into
 - [Rooms and building](#rooms-and-building) (9)
 - [Beds and bedroom furniture](#beds-and-bedroom-furniture) (10)
 - [Bedroom fittings and decoration](#bedroom-fittings-and-decoration) (7)
+- [Small room items](#small-room-items) (1)
 - [Bathroom](#bathroom) (8)
 - [Reception, lounge and corridor](#reception-lounge-and-corridor) (10)
 - [Restaurant, bar and kitchen](#restaurant-bar-and-kitchen) (7)
 - [Meeting room](#meeting-room) (3)
 - [Gym](#gym) (6)
 - [Billiard room](#billiard-room) (5)
-- [Event hall](#event-hall) (7)
+- [Event hall](#event-hall) (9)
 - [Inside doors and windows](#inside-doors-and-windows) (4)
 - [Lifts, stairs and safety](#lifts-stairs-and-safety) (6)
 - [Inside walls](#inside-walls) (12)
@@ -67,6 +68,12 @@ A hotel in 3D, made of **128 separate pieces**. The pieces are put together into
 | <a href="items/telephone"><img src="items/telephone/renders/01_hero_three_quarter.jpg" width="170" alt="Telephone"></a> | **[Telephone](items/telephone)**<br>A white hotel desk telephone with a coiled cord.<br>0.21 m wide, 0.25 m deep, 0.11 m high.<br>[Viewer](items/telephone/telephone.html) or [GLB file](items/telephone/telephone.glb) |
 | <a href="items/tv"><img src="items/tv/renders/01_hero_three_quarter.jpg" width="170" alt="TV"></a> | **[TV](items/tv)**<br>A slim flat television on a wall bracket.<br>0.97 m wide, 0.06 m deep, 0.57 m high.<br>[Viewer](items/tv/tv.html) or [GLB file](items/tv/tv.glb) |
 | <a href="items/split-ac"><img src="items/split-ac/renders/01_hero_three_quarter.jpg" width="170" alt="Split AC"></a> | **[Split AC](items/split-ac)**<br>A white split air conditioner with dark louvres.<br>0.90 m wide, 0.22 m deep, 0.30 m high.<br>[Viewer](items/split-ac/split-ac.html) or [GLB file](items/split-ac/split-ac.glb) |
+
+## Small room items
+
+| Picture | Model |
+|---|---|
+| <a href="items/minibar"><img src="items/minibar/renders/01_hero_three_quarter.jpg" width="170" alt="Minibar"></a> | **[Minibar](items/minibar)**<br>A small black fridge with a door that opens, two glass shelves, door racks, bottles, cans and snacks.<br>0.45 m wide, 0.77 m deep, 0.57 m high.<br>[Viewer](items/minibar/minibar.html) or [GLB file](items/minibar/minibar.glb) |
 
 ## Bathroom
 
@@ -142,11 +149,13 @@ A hotel in 3D, made of **128 separate pieces**. The pieces are put together into
 | Picture | Model |
 |---|---|
 | <a href="items/stage"><img src="items/stage/renders/01_hero_three_quarter.jpg" width="170" alt="Stage"></a> | **[Stage](items/stage)**<br>A low stage of four carpeted decks, 4.80 x 2.40 m, on metal legs with a pleated black skirt.<br>4.84 m wide, 2.42 m deep, 0.40 m high.<br>[Viewer](items/stage/stage.html) or [GLB file](items/stage/stage.glb) |
+| <a href="items/stage-steps"><img src="items/stage-steps/renders/01_hero_three_quarter.jpg" width="170" alt="Stage steps"></a> | **[Stage steps](items/stage-steps)**<br>Two carpeted steps up to `stage`, with a metal rail on one side.<br>0.94 m wide, 0.56 m deep, 1.15 m high.<br>[Viewer](items/stage-steps/stage-steps.html) or [GLB file](items/stage-steps/stage-steps.glb) |
 | <a href="items/head-table"><img src="items/head-table/renders/01_hero_three_quarter.jpg" width="170" alt="Head table"></a> | **[Head table](items/head-table)**<br>A long table with a white top and a pleated red skirt on three sides. The back is open.<br>1.92 m wide, 0.82 m deep, 0.75 m high.<br>[Viewer](items/head-table/head-table.html) or [GLB file](items/head-table/head-table.glb) |
 | <a href="items/banquet-table"><img src="items/banquet-table/renders/01_hero_three_quarter.jpg" width="170" alt="Banquet table"></a> | **[Banquet table](items/banquet-table)**<br>A round 1.5 m banquet table with a white top and a pleated gold skirt.<br>1.61 m wide, 1.61 m deep, 0.75 m high.<br>[Viewer](items/banquet-table/banquet-table.html) or [GLB file](items/banquet-table/banquet-table.glb) |
 | <a href="items/banquet-chair"><img src="items/banquet-chair/renders/01_hero_three_quarter.jpg" width="170" alt="Banquet chair"></a> | **[Banquet chair](items/banquet-chair)**<br>A gold metal banquet chair with a brown padded seat and a rounded back.<br>0.44 m wide, 0.51 m deep, 0.94 m high.<br>[Viewer](items/banquet-chair/banquet-chair.html) or [GLB file](items/banquet-chair/banquet-chair.glb) |
 | <a href="items/lectern"><img src="items/lectern/renders/01_hero_three_quarter.jpg" width="170" alt="Lectern"></a> | **[Lectern](items/lectern)**<br>A wood stand for a speaker, with a slanted top, a crest, two shelves and a bendy microphone.<br>0.74 m wide, 0.51 m deep, 1.45 m high.<br>[Viewer](items/lectern/lectern.html) or [GLB file](items/lectern/lectern.glb) |
 | <a href="items/projector-screen"><img src="items/projector-screen/renders/01_hero_three_quarter.jpg" width="170" alt="Projector screen"></a> | **[Projector screen](items/projector-screen)**<br>A pull-down screen, 2.4 m wide, in a white case.<br>2.60 m wide, 0.10 m deep, 1.77 m high.<br>[Viewer](items/projector-screen/projector-screen.html) or [GLB file](items/projector-screen/projector-screen.glb) |
+| <a href="items/water-bottle"><img src="items/water-bottle/renders/01_hero_three_quarter.jpg" width="170" alt="Water bottle"></a> | **[Water bottle](items/water-bottle)**<br>A small clear water bottle with a blue cap and a plain label.<br>0.06 m wide, 0.06 m deep, 0.19 m high.<br>[Viewer](items/water-bottle/water-bottle.html) or [GLB file](items/water-bottle/water-bottle.glb) |
 | <a href="items/notepad"><img src="items/notepad/renders/01_hero_three_quarter.jpg" width="170" alt="Notepad"></a> | **[Notepad](items/notepad)**<br>A yellow lined notepad with a black pen.<br>0.15 m wide, 0.21 m deep, 0.02 m high.<br>[Viewer](items/notepad/notepad.html) or [GLB file](items/notepad/notepad.glb) |
 
 ## Inside doors and windows
@@ -254,8 +263,8 @@ A hotel in 3D, made of **128 separate pieces**. The pieces are put together into
 Being built now, in this order:
 
 - [ ] **Billiard room:** the room itself.
-- [ ] **Event hall:** stage steps, water bottle, and the room itself.
-- [ ] **Small room items:** minibar, safe, kettle tray, bath towels, luggage rack.
+- [ ] **Event hall:** the room itself.
+- [ ] **Small room items:** safe, kettle tray, bath towels, luggage rack.
 
 Only ideas for now:
 
