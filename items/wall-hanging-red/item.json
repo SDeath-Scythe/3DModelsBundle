@@ -1,0 +1,25 @@
+{
+ "key": "wall-hanging-red",
+ "title": "Red woven wall hanging",
+ "title_a": "Woven hanging",
+ "title_b": "in red and cream",
+ "accent": "#8e2b2b",
+ "text": "A woven panel in a dark red wood frame, hung on its corner. The pattern is our own.",
+ "hero": [
+  -0.45,
+  0.1,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Frame",
+   "material": "wood_frame",
+   "colors": [
+    "#5a1f1c",
+    "#3b2a20",
+    "#b08a4e"
+   ]
+  }
+ ],
+ "moves": []
+}
