@@ -1,0 +1,25 @@
+{
+ "key": "wheel-stop",
+ "title": "Wheel stop",
+ "title_a": "Wheel",
+ "title_b": "stop",
+ "accent": "#e2b01c",
+ "text": "A rubber block with yellow marks that stops the wheels at the end of a parking space.",
+ "hero": [
+  -1,
+  0.8,
+  1.5
+ ],
+ "swatches": [
+  {
+   "label": "Marks",
+   "material": "tape_yellow",
+   "colors": [
+    "#e2b01c",
+    "#f0efea",
+    "#b3231d"
+   ]
+  }
+ ],
+ "moves": []
+}
