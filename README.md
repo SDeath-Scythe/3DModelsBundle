@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **186 separate pieces**. The pieces are put together into **13 rooms and one building**, and you can use them again for other places.
+A hotel in 3D, made of **187 separate pieces**. The pieces are put together into **14 rooms and one building**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To use a model on a website:** take its GLB file.
@@ -8,7 +8,7 @@ A hotel in 3D, made of **186 separate pieces**. The pieces are put together into
 
 ## Contents
 
-- [Rooms and building](#rooms-and-building) (14)
+- [Rooms and building](#rooms-and-building) (15)
 - [Beds and bedroom furniture](#beds-and-bedroom-furniture) (10)
 - [Bedroom fittings and decoration](#bedroom-fittings-and-decoration) (10)
 - [Small room items](#small-room-items) (7)
@@ -24,7 +24,7 @@ A hotel in 3D, made of **186 separate pieces**. The pieces are put together into
 - [Inside doors and windows](#inside-doors-and-windows) (6)
 - [Lifts, stairs and safety](#lifts-stairs-and-safety) (10)
 - [Signs and numbers](#signs-and-numbers) (5)
-- [Public toilets](#public-toilets) (3)
+- [Public toilets](#public-toilets) (4)
 - [Car park](#car-park) (5)
 - [Inside walls](#inside-walls) (12)
 - [Floors and ceilings](#floors-and-ceilings) (12)
@@ -38,6 +38,7 @@ A hotel in 3D, made of **186 separate pieces**. The pieces are put together into
 | Picture | Model |
 |---|---|
 | <a href="rooms/hotel-building"><img src="rooms/hotel-building/renders/01_front_corner.jpg" width="170" alt="Hotel building"></a> | **[Hotel building](rooms/hotel-building)**<br>A nine floor hotel from the outside. It uses 41 kinds of piece, 602 in all.<br>26.40 m wide, 14.40 m deep, 30.60 m to the roof and 32.27 m to the top of the crown.<br>[Viewer](rooms/hotel-building/hotel-building.html) or [GLB file](rooms/hotel-building/hotel-building.glb) |
+| <a href="rooms/ground-floor"><img src="rooms/ground-floor/renders/01_overview.jpg" width="170" alt="Ground floor"></a> | **[Ground floor](rooms/ground-floor)**<br>The whole ground floor in one place: the sliding entrance, a reception with a lounge and a small bar, the restaurant, the men's and women's toilets, and the way to the lifts and the stairs. It is put together only from the pieces in `items/`.<br>25.1 m wide.<br>[Viewer](rooms/ground-floor/ground-floor.html) or [GLB file](rooms/ground-floor/ground-floor.glb) |
 | <a href="rooms/lift-lobby"><img src="rooms/lift-lobby/renders/01_overview.jpg" width="170" alt="Lift lobby"></a> | **[Lift lobby](rooms/lift-lobby)**<br>Two lifts, a floor directory, a fire door and the stairs behind it, on a piece of corridor. This part repeats on every floor and joins the floors of the hotel.<br>5.40 x 2.40 m for the lobby, open to a corridor 1.80 m wide, 2.70 m high.<br>[Viewer](rooms/lift-lobby/lift-lobby.html) or [GLB file](rooms/lift-lobby/lift-lobby.glb) |
 | <a href="rooms/guest-room"><img src="rooms/guest-room/renders/01_overview.jpg" width="170" alt="Guest room"></a> | **[Guest room](rooms/guest-room)**<br>A bedroom and its bathroom in one model.<br>Bedroom 4.80 x 4.80 m, bathroom 2.40 x 2.40 m, 2.70 m high.<br>[Viewer](rooms/guest-room/guest-room.html) or [GLB file](rooms/guest-room/guest-room.glb) |
 | <a href="rooms/twin-room"><img src="rooms/twin-room/renders/01_overview.jpg" width="170" alt="Twin room"></a> | **[Twin room](rooms/twin-room)**<br>A bedroom with two single beds and its bathroom in one model. It shares its plan with `guest-room`.<br>Bedroom 4.80 x 4.80 m, bathroom 2.40 x 2.40 m, 2.70 m high.<br>[Viewer](rooms/twin-room/twin-room.html) or [GLB file](rooms/twin-room/twin-room.glb) |
@@ -256,6 +257,7 @@ A hotel in 3D, made of **186 separate pieces**. The pieces are put together into
 |---|---|
 | <a href="items/toilet-cubicle"><img src="items/toilet-cubicle/renders/01_hero_three_quarter.jpg" width="170" alt="Toilet cubicle"></a> | **[Toilet cubicle](items/toilet-cubicle)**<br>One toilet cubicle: a side panel, a door with a lock that turns red or green, and steel feet. Put them side by side to make a row.<br>1.22 m wide, 1.54 m deep, 2.04 m high.<br>[Viewer](items/toilet-cubicle/toilet-cubicle.html) or [GLB file](items/toilet-cubicle/toilet-cubicle.glb) |
 | <a href="items/urinal"><img src="items/urinal/renders/01_hero_three_quarter.jpg" width="170" alt="Urinal"></a> | **[Urinal](items/urinal)**<br>A white wall urinal with a steel flush valve.<br>0.35 m wide, 0.35 m deep, 0.83 m high.<br>[Viewer](items/urinal/urinal.html) or [GLB file](items/urinal/urinal.glb) |
+| <a href="items/urinal-screen"><img src="items/urinal-screen/renders/01_hero_three_quarter.jpg" width="170" alt="Urinal screen"></a> | **[Urinal screen](items/urinal-screen)**<br>A privacy screen between two urinals: a wood grain panel with dark edges on two steel brackets.<br>0.08 m wide, 0.63 m deep, 1.30 m high.<br>[Viewer](items/urinal-screen/urinal-screen.html) or [GLB file](items/urinal-screen/urinal-screen.glb) |
 | <a href="items/hand-dryer"><img src="items/hand-dryer/renders/01_hero_three_quarter.jpg" width="170" alt="Hand dryer"></a> | **[Hand dryer](items/hand-dryer)**<br>A brushed steel hand dryer with a small blue light.<br>0.27 m wide, 0.15 m deep, 0.33 m high.<br>[Viewer](items/hand-dryer/hand-dryer.html) or [GLB file](items/hand-dryer/hand-dryer.glb) |
 
 ## Car park
@@ -352,7 +354,6 @@ A hotel in 3D, made of **186 separate pieces**. The pieces are put together into
 
 Next, in this order:
 
-- **Ground floor:** reception, restaurant and public toilets behind the entrance.
 - **Middle floor:** meeting room, event hall, gym and billiard room on one corridor, with the library and laundry room.
 - **Bedroom floor:** a longer corridor with room numbers, and the apartment's bedroom and bathroom.
 - **The whole hotel:** all floors inside the building, on one page to walk through.

@@ -1,0 +1,222 @@
+{
+ "key": "ground-floor",
+ "title": "Hotel ground floor",
+ "title_a": "Ground floor",
+ "title_b": "from the door to the lifts",
+ "accent": "#a05f32",
+ "text": "The entrance, the reception with a lounge and a bar, the restaurant, the public toilets, and the way to the lifts. Pick a place, then tap the floor to walk.",
+ "hero": [
+  -0.6,
+  0.95,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Open the entrance",
+   "back": "Close the entrance",
+   "node": "entrance/door_left",
+   "slide": [
+    -0.5,
+    0,
+    0
+   ],
+   "also": [
+    {
+     "node": "entrance/door_right",
+     "slide": [
+      0.5,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Open the lift",
+   "back": "Close the lift",
+   "node": "lift_doors_2/leaf_left",
+   "slide": [
+    -0.46,
+    0,
+    0
+   ],
+   "also": [
+    {
+     "node": "lift_doors_2/leaf_right",
+     "slide": [
+      0.46,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Open the men's toilet",
+   "back": "Close the men's toilet",
+   "node": "bathroom-door_1/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open the women's toilet",
+   "back": "Close the women's toilet",
+   "node": "bathroom-door_2/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open the fire door",
+   "back": "Close the fire door",
+   "node": "fire_door/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  }
+ ],
+ "cutaway": {
+  "wall_back": [
+   0,
+   0,
+   -1
+  ],
+  "wall_front": [
+   0,
+   0,
+   1
+  ],
+  "wall_left": [
+   -1,
+   0,
+   0
+  ],
+  "wall_right": [
+   1,
+   0,
+   0
+  ],
+  "ceiling": [
+   0,
+   1,
+   0
+  ]
+ },
+ "exposure": 0.82,
+ "inside": [
+  {
+   "label": "At the entrance",
+   "eye": [
+    0.2,
+    1.6,
+    5.4
+   ],
+   "look": [
+    -1.6,
+    1.35,
+    -2
+   ]
+  },
+  {
+   "label": "Lounge",
+   "eye": [
+    -3.2,
+    1.6,
+    2.0
+   ],
+   "look": [
+    -10.5,
+    1.0,
+    4.0
+   ]
+  },
+  {
+   "label": "Restaurant",
+   "eye": [
+    3.6,
+    1.6,
+    1.6
+   ],
+   "look": [
+    10,
+    1.0,
+    4.2
+   ]
+  },
+  {
+   "label": "At the lifts",
+   "eye": [
+    0.4,
+    1.6,
+    0.2
+   ],
+   "look": [
+    -0.5,
+    1.4,
+    -3.3
+   ]
+  },
+  {
+   "label": "Men's toilet",
+   "eye": [
+    -11.3,
+    1.6,
+    -1.5
+   ],
+   "look": [
+    -11.2,
+    1.1,
+    -5.5
+   ]
+  },
+  {
+   "label": "By the stairs",
+   "eye": [
+    2.3,
+    1.6,
+    -3.8
+   ],
+   "look": [
+    -0.9,
+    1.5,
+    -8.0
+   ]
+  }
+ ],
+ "instance": true,
+ "floors": [
+  0.0,
+  0.175,
+  0.35,
+  0.525,
+  0.7,
+  0.875,
+  1.05,
+  1.225,
+  1.4,
+  1.575,
+  1.75,
+  1.925,
+  2.1,
+  2.275,
+  2.45,
+  2.625,
+  2.8,
+  2.975,
+  3.15,
+  3.325,
+  3.5,
+  3.675,
+  3.85,
+  4.025,
+  4.2
+ ]
+}
