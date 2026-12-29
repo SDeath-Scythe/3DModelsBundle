@@ -1,0 +1,26 @@
+{
+ "key": "exercise-ball",
+ "title": "Exercise ball",
+ "title_a": "Exercise ball",
+ "title_b": "65 cm wide",
+ "accent": "#1f6fb5",
+ "text": "A big soft ball for stretching, flat where it sits on the floor.",
+ "hero": [
+  -0.5,
+  0.4,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Colour",
+   "material": "rubber_blue",
+   "colors": [
+    "#1f6fb5",
+    "#c9342b",
+    "#6a6e74",
+    "#3f7a4c"
+   ]
+  }
+ ],
+ "moves": []
+}
