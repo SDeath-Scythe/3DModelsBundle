@@ -1,0 +1,26 @@
+{
+ "key": "courtyard-wall-door",
+ "title": "Wall with a doorway",
+ "title_a": "Wall with a doorway",
+ "title_b": "in a carved frame",
+ "accent": "#8a5a34",
+ "text": "The courtyard wall with an opening for the studded door. A carved band and a strip of star tiles run round it.",
+ "hero": [
+  -0.5,
+  0.15,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Wall",
+   "material": "lime_plaster",
+   "colors": [
+    "#dcc3a0",
+    "#d9a07a",
+    "#e9e0cf",
+    "#b9c3b0"
+   ]
+  }
+ ],
+ "moves": []
+}
