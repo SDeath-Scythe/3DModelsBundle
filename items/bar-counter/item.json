@@ -1,0 +1,31 @@
+{
+  "key": "bar-counter",
+  "title": "Lounge bar counter",
+  "title_a": "Bar counter",
+  "title_b": "with a brass foot rail",
+  "accent": "#a9693d",
+  "text": "A wood and stone counter with shelves on the staff side.",
+  "swatches": [
+    {
+      "label": "Wood",
+      "material": "wood_orange",
+      "colors": [
+        "#e2cdbb",
+        "#b9a48f",
+        "#8a7565",
+        "#efe3d6"
+      ],
+      "show": [
+        "#a9693d",
+        "#8a6a4d",
+        "#5b4638",
+        "#b98a66"
+      ]
+    }
+  ],
+  "hero": [
+    -0.5,
+    0.28,
+    1
+  ]
+}
