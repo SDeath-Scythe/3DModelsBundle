@@ -12,4 +12,6 @@ A 1.2 m wood panel wall with thin black inlay lines. It repeats side by side.
 
 **Guessed:** heights of the lines.
 
-**Checks:** `check_item.py` passes (14 parts, 840 triangles, 0.33 MB) and the viewer test passes. Reviews are in `reviews/`.
+**Checks:** `check_item.py` passes (14 parts, 168 triangles, 0.31 MB) and the viewer test passes. Reviews are in `reviews/`.
+
+**Changed after review:** The boards end exactly at the edge of the section with no rounding, so a row of sections shows no joints.
