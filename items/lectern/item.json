@@ -1,0 +1,15 @@
+{
+ "key": "lectern",
+ "title": "Lectern",
+ "title_a": "Speaker's stand",
+ "title_b": "with a microphone",
+ "accent": "#b5713a",
+ "text": "A wooden stand with a slanted top, a gold crest and a bendy microphone.",
+ "hero": [
+  -0.6,
+  0.28,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}
