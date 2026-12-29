@@ -1,0 +1,25 @@
+{
+ "key": "towel-stack",
+ "title": "Towels",
+ "title_a": "Towels",
+ "title_b": "folded and rolled",
+ "accent": "#b9a27e",
+ "text": "Three folded towels with two rolled ones on top.",
+ "hero": [
+  -0.7,
+  0.5,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Towels",
+   "material": "fabric_towel",
+   "colors": [
+    "#f4f2ec",
+    "#d9c9ae",
+    "#8fa3ad"
+   ]
+  }
+ ],
+ "moves": []
+}
