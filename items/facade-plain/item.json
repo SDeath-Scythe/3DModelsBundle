@@ -1,0 +1,24 @@
+{
+ "key": "facade-plain",
+ "title": "Plain outside wall section",
+ "title_a": "Wall section",
+ "title_b": "plain",
+ "accent": "#8a6f42",
+ "text": "One floor high and 1.2 m wide.",
+ "swatches": [
+  {
+   "label": "Wall",
+   "material": "render_cream",
+   "colors": [
+    "#e4d3b3",
+    "#efede7",
+    "#c9a98a"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.2,
+  1
+ ]
+}
