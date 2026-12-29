@@ -1,0 +1,36 @@
+{
+ "key": "dumbbell-rack",
+ "title": "Dumbbell rack",
+ "title_a": "Dumbbell rack",
+ "title_b": "with twelve dumbbells",
+ "accent": "#4a4d52",
+ "text": "A small tower with six pairs of hex dumbbells, the heavy ones at the bottom.",
+ "hero": [
+  -0.7,
+  0.4,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Rack",
+   "material": "steel_dark",
+   "colors": [
+    "#4a4d52",
+    "#a9acb0",
+    "#1f6fb5"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Lift one out",
+   "back": "Put it back",
+   "node": "dumbbell_front_6",
+   "slide": [
+    0,
+    0.13,
+    0.02
+   ]
+  }
+ ]
+}
