@@ -1,0 +1,25 @@
+{
+ "key": "housekeeping-cart",
+ "title": "Housekeeping cart",
+ "title_a": "Housekeeping",
+ "title_b": "cart",
+ "accent": "#7e2f2a",
+ "text": "The cart for cleaning the rooms: sheets, towels and paper on the shelves, small bottles on top, and a bag for used linen.",
+ "hero": [
+  -0.55,
+  0.38,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Bag",
+   "material": "fabric_canvas",
+   "colors": [
+    "#7e2f2a",
+    "#35506b",
+    "#6d7466"
+   ]
+  }
+ ],
+ "moves": []
+}
