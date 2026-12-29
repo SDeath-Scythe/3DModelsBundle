@@ -1,0 +1,26 @@
+{
+ "key": "cup-and-saucer",
+ "title": "Cup and saucer",
+ "title_a": "Cup and",
+ "title_b": "saucer",
+ "accent": "#6b3d1e",
+ "text": "A white china cup of black coffee on its saucer.",
+ "hero": [
+  -1,
+  1,
+  1.6
+ ],
+ "swatches": [
+  {
+   "label": "China",
+   "material": "china_white",
+   "colors": [
+    "#f7f5f0",
+    "#2f4a3d",
+    "#3b4a63",
+    "#33302c"
+   ]
+  }
+ ],
+ "moves": []
+}
