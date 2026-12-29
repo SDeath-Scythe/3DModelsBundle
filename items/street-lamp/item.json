@@ -1,0 +1,26 @@
+{
+ "key": "street-lamp",
+ "title": "Street lamp",
+ "title_a": "Street",
+ "title_b": "lamp",
+ "accent": "#c08a3a",
+ "text": "A five metre car park lamp with two flat light heads.",
+ "hero": [
+  1,
+  0.25,
+  1.6
+ ],
+ "swatches": [
+  {
+   "label": "Post",
+   "material": "metal_charcoal",
+   "colors": [
+    "#33373a",
+    "#dcdad4",
+    "#2f4a3d",
+    "#6b4a2f"
+   ]
+  }
+ ],
+ "moves": []
+}
