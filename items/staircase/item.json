@@ -1,0 +1,25 @@
+{
+ "key": "staircase",
+ "title": "Staircase",
+ "title_a": "Staircase",
+ "title_b": "with a half turn",
+ "accent": "#8a6248",
+ "text": "Two flights of nine steps with a landing between them, metal bars and a wooden hand rail. It climbs one 3 m floor.",
+ "hero": [
+  -0.75,
+  0.45,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Hand rail",
+   "material": "wood_walnut",
+   "colors": [
+    "#c9a98e",
+    "#e6c79c",
+    "#6d4a38"
+   ]
+  }
+ ],
+ "moves": []
+}
