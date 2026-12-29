@@ -31,6 +31,7 @@ GROUPS = [
      "covered-chair water-bottle notepad water-cooler paper-cups"),
     ("Inside doors and windows", "room-door bathroom-door window window-blind roller-blind entrance-glass"),
     ("Lifts, stairs and safety", "lift-doors lift-cabin lift-buttons staircase fire-extinguisher exit-sign"),
+    ("Car park", "shuttle-van street-lamp barrier-gate parking-sign wheel-stop"),
     ("Inside walls", "wall-plain wall-door wall-door-narrow wall-window wall-tiled wall-tiled-door wall-wood wall-marble "
      "wall-end mirror-wall skirting cornice"),
     ("Floors and ceilings", "floor-room floor-corridor floor-lobby floor-wood ceiling-room ceiling-corridor ceiling-tray "

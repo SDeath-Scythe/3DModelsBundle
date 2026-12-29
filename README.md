@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **156 separate pieces**. The pieces are put together into **10 rooms and one building**, and you can use them again for other places.
+A hotel in 3D, made of **161 separate pieces**. The pieces are put together into **10 rooms and one building**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To use a model on a website:** take its GLB file.
@@ -21,6 +21,7 @@ A hotel in 3D, made of **156 separate pieces**. The pieces are put together into
 - [Event hall](#event-hall) (12)
 - [Inside doors and windows](#inside-doors-and-windows) (6)
 - [Lifts, stairs and safety](#lifts-stairs-and-safety) (6)
+- [Car park](#car-park) (5)
 - [Inside walls](#inside-walls) (12)
 - [Floors and ceilings](#floors-and-ceilings) (12)
 - [Outside walls and windows](#outside-walls-and-windows) (15)
@@ -32,7 +33,7 @@ A hotel in 3D, made of **156 separate pieces**. The pieces are put together into
 
 | Picture | Model |
 |---|---|
-| <a href="rooms/hotel-building"><img src="rooms/hotel-building/renders/01_front_corner.jpg" width="170" alt="Hotel building"></a> | **[Hotel building](rooms/hotel-building)**<br>A nine floor hotel from the outside. It uses 36 kinds of piece, 547 in all.<br>26.40 m wide, 14.40 m deep, 30.60 m to the roof and 32.27 m to the top of the crown.<br>[Viewer](rooms/hotel-building/hotel-building.html) or [GLB file](rooms/hotel-building/hotel-building.glb) |
+| <a href="rooms/hotel-building"><img src="rooms/hotel-building/renders/01_front_corner.jpg" width="170" alt="Hotel building"></a> | **[Hotel building](rooms/hotel-building)**<br>A nine floor hotel from the outside. It uses 41 kinds of piece, 602 in all.<br>26.40 m wide, 14.40 m deep, 30.60 m to the roof and 32.27 m to the top of the crown.<br>[Viewer](rooms/hotel-building/hotel-building.html) or [GLB file](rooms/hotel-building/hotel-building.glb) |
 | <a href="rooms/guest-room"><img src="rooms/guest-room/renders/01_overview.jpg" width="170" alt="Guest room"></a> | **[Guest room](rooms/guest-room)**<br>A bedroom and its bathroom in one model.<br>Bedroom 4.80 x 4.80 m, bathroom 2.40 x 2.40 m, 2.70 m high.<br>[Viewer](rooms/guest-room/guest-room.html) or [GLB file](rooms/guest-room/guest-room.glb) |
 | <a href="rooms/twin-room"><img src="rooms/twin-room/renders/01_overview.jpg" width="170" alt="Twin room"></a> | **[Twin room](rooms/twin-room)**<br>A bedroom with two single beds and its bathroom in one model. It shares its plan with `guest-room`.<br>Bedroom 4.80 x 4.80 m, bathroom 2.40 x 2.40 m, 2.70 m high.<br>[Viewer](rooms/twin-room/twin-room.html) or [GLB file](rooms/twin-room/twin-room.glb) |
 | <a href="rooms/apartment"><img src="rooms/apartment/renders/01_overview.jpg" width="170" alt="Apartment"></a> | **[Apartment](rooms/apartment)**<br>A living room with a sofa corner, a table for three and an open kitchen.<br>4.80 x 4.80 m, 2.70 m high.<br>[Viewer](rooms/apartment/apartment.html) or [GLB file](rooms/apartment/apartment.glb) |
@@ -204,6 +205,16 @@ A hotel in 3D, made of **156 separate pieces**. The pieces are put together into
 | <a href="items/staircase"><img src="items/staircase/renders/01_hero_three_quarter.jpg" width="170" alt="Staircase"></a> | **[Staircase](items/staircase)**<br>Two flights of nine steps with a landing between them, metal bars and a wood hand rail. It climbs one floor of 3 m.<br>2.41 m wide, 3.54 m deep, 3.99 m high.<br>[Viewer](items/staircase/staircase.html) or [GLB file](items/staircase/staircase.glb) |
 | <a href="items/fire-extinguisher"><img src="items/fire-extinguisher/renders/01_hero_three_quarter.jpg" width="170" alt="Fire extinguisher"></a> | **[Fire extinguisher](items/fire-extinguisher)**<br>A red fire extinguisher with a hose, a gauge and a safety pin, on a wall bracket.<br>0.19 m wide, 0.23 m deep, 0.59 m high.<br>[Viewer](items/fire-extinguisher/fire-extinguisher.html) or [GLB file](items/fire-extinguisher/fire-extinguisher.glb) |
 | <a href="items/exit-sign"><img src="items/exit-sign/renders/01_hero_three_quarter.jpg" width="170" alt="Exit sign"></a> | **[Exit sign](items/exit-sign)**<br>A lit green exit sign with a running figure, a door and an arrow.<br>0.38 m wide, 0.04 m deep, 0.20 m high.<br>[Viewer](items/exit-sign/exit-sign.html) or [GLB file](items/exit-sign/exit-sign.glb) |
+
+## Car park
+
+| Picture | Model |
+|---|---|
+| <a href="items/shuttle-van"><img src="items/shuttle-van/renders/01_hero_three_quarter.jpg" width="170" alt="Shuttle van"></a> | **[Shuttle van](items/shuttle-van)**<br>A white high roof minibus with a driver's seat and thirteen more, for the ride to the airport.<br>2.35 m wide, 5.34 m deep, 2.52 m high.<br>[Viewer](items/shuttle-van/shuttle-van.html) or [GLB file](items/shuttle-van/shuttle-van.glb) |
+| <a href="items/street-lamp"><img src="items/street-lamp/renders/01_hero_three_quarter.jpg" width="170" alt="Street lamp"></a> | **[Street lamp](items/street-lamp)**<br>A 5 m car park lamp with two flat light heads.<br>1.77 m wide, 0.46 m deep, 5.15 m high.<br>[Viewer](items/street-lamp/street-lamp.html) or [GLB file](items/street-lamp/street-lamp.glb) |
+| <a href="items/barrier-gate"><img src="items/barrier-gate/renders/01_hero_three_quarter.jpg" width="170" alt="Barrier gate"></a> | **[Barrier gate](items/barrier-gate)**<br>An orange cabinet with a red and white arm, and a post where the arm rests.<br>3.71 m wide, 0.51 m deep, 1.05 m high.<br>[Viewer](items/barrier-gate/barrier-gate.html) or [GLB file](items/barrier-gate/barrier-gate.glb) |
+| <a href="items/parking-sign"><img src="items/parking-sign/renders/01_hero_three_quarter.jpg" width="170" alt="Parking sign"></a> | **[Parking sign](items/parking-sign)**<br>A blue parking sign on a steel post, with an arrow panel for guests.<br>0.50 m wide, 0.30 m deep, 2.44 m high.<br>[Viewer](items/parking-sign/parking-sign.html) or [GLB file](items/parking-sign/parking-sign.glb) |
+| <a href="items/wheel-stop"><img src="items/wheel-stop/renders/01_hero_three_quarter.jpg" width="170" alt="Wheel stop"></a> | **[Wheel stop](items/wheel-stop)**<br>A black rubber block with yellow marks, for the end of a parking space.<br>1.81 m wide, 0.15 m deep, 0.10 m high.<br>[Viewer](items/wheel-stop/wheel-stop.html) or [GLB file](items/wheel-stop/wheel-stop.glb) |
 
 ## Inside walls
 
