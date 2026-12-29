@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **131 separate pieces**. The pieces are put together into **8 rooms and one building**, and you can use them again for other places.
+A hotel in 3D, made of **132 separate pieces**. The pieces are put together into **9 rooms and one building**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To use a model on a website:** take its GLB file.
@@ -8,10 +8,10 @@ A hotel in 3D, made of **131 separate pieces**. The pieces are put together into
 
 ## Contents
 
-- [Rooms and building](#rooms-and-building) (9)
+- [Rooms and building](#rooms-and-building) (10)
 - [Beds and bedroom furniture](#beds-and-bedroom-furniture) (10)
 - [Bedroom fittings and decoration](#bedroom-fittings-and-decoration) (7)
-- [Small room items](#small-room-items) (1)
+- [Small room items](#small-room-items) (2)
 - [Bathroom](#bathroom) (8)
 - [Reception, lounge and corridor](#reception-lounge-and-corridor) (10)
 - [Restaurant, bar and kitchen](#restaurant-bar-and-kitchen) (7)
@@ -41,6 +41,7 @@ A hotel in 3D, made of **131 separate pieces**. The pieces are put together into
 | <a href="rooms/restaurant"><img src="rooms/restaurant/renders/01_overview.jpg" width="170" alt="Restaurant"></a> | **[Restaurant](rooms/restaurant)**<br>A breakfast room with six tables for four and a buffet.<br>7.20 x 7.20 m, 2.70 m to the lowest part of the stepped ceiling.<br>[Viewer](rooms/restaurant/restaurant.html) or [GLB file](rooms/restaurant/restaurant.glb) |
 | <a href="rooms/meeting-room"><img src="rooms/meeting-room/renders/01_overview.jpg" width="170" alt="Meeting room"></a> | **[Meeting room](rooms/meeting-room)**<br>Five skirted tables in a U shape with ten chairs, facing a screen.<br>4.80 x 7.20 m, 2.70 m high.<br>[Viewer](rooms/meeting-room/meeting-room.html) or [GLB file](rooms/meeting-room/meeting-room.glb) |
 | <a href="rooms/gym"><img src="rooms/gym/renders/01_overview.jpg" width="170" alt="Gym"></a> | **[Gym](rooms/gym)**<br>A gym with two treadmills, a cross trainer, a bike, a bench, dumbbells and a mirror along the whole back wall.<br>7.20 x 4.80 m, 2.70 m high.<br>[Viewer](rooms/gym/gym.html) or [GLB file](rooms/gym/gym.glb) |
+| <a href="rooms/billiard-room"><img src="rooms/billiard-room/renders/01_overview.jpg" width="170" alt="Billiard room"></a> | **[Billiard room](rooms/billiard-room)**<br>A billiard room with a pool table under a long lamp, a cue rack, two bar stools, and a corner with a leather sofa and two armchairs.<br>7.20 x 7.20 m, 2.70 m high.<br>[Viewer](rooms/billiard-room/billiard-room.html) or [GLB file](rooms/billiard-room/billiard-room.glb) |
 
 ## Beds and bedroom furniture
 
@@ -74,6 +75,7 @@ A hotel in 3D, made of **131 separate pieces**. The pieces are put together into
 | Picture | Model |
 |---|---|
 | <a href="items/minibar"><img src="items/minibar/renders/01_hero_three_quarter.jpg" width="170" alt="Minibar"></a> | **[Minibar](items/minibar)**<br>A small black fridge with a door that opens, two glass shelves, door racks, bottles, cans and snacks.<br>0.45 m wide, 0.77 m deep, 0.57 m high.<br>[Viewer](items/minibar/minibar.html) or [GLB file](items/minibar/minibar.glb) |
+| <a href="items/room-safe"><img src="items/room-safe/renders/01_hero_three_quarter.jpg" width="170" alt="Room safe"></a> | **[Room safe](items/room-safe)**<br>A small grey steel safe with number keys, a display and a round handle.<br>0.40 m wide, 0.39 m deep, 0.24 m high.<br>[Viewer](items/room-safe/room-safe.html) or [GLB file](items/room-safe/room-safe.glb) |
 
 ## Bathroom
 
@@ -262,9 +264,8 @@ A hotel in 3D, made of **131 separate pieces**. The pieces are put together into
 
 Being built now, in this order:
 
-- [ ] **Billiard room:** the room itself.
 - [ ] **Event hall:** the room itself.
-- [ ] **Small room items:** safe, kettle tray, bath towels, luggage rack.
+- [ ] **Small room items:** kettle tray, bath towels, luggage rack.
 
 Only ideas for now:
 
