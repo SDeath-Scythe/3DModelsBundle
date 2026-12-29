@@ -1,0 +1,24 @@
+{
+ "key": "facade-canopy",
+ "title": "Sloping canopy over a window",
+ "title_a": "Sloping canopy",
+ "title_b": "in two boards",
+ "accent": "#6e6d6d",
+ "text": "Two boards that open like a wedge, 4 m wide.",
+ "swatches": [
+  {
+   "label": "Boards",
+   "material": "render_white",
+   "colors": [
+    "#efede7",
+    "#e4d3b3",
+    "#a2a1a1"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.2,
+  1
+ ]
+}
