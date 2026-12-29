@@ -1,0 +1,25 @@
+{
+ "key": "leather-armchair",
+ "title": "Leather armchair",
+ "title_a": "Leather armchair",
+ "title_b": "to match the sofa",
+ "accent": "#4a4d52",
+ "text": "A black armchair with a buttoned back cushion and slim chrome legs.",
+ "hero": [
+  -0.55,
+  0.38,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Leather",
+   "material": "leather_black",
+   "colors": [
+    "#19191b",
+    "#5b3423",
+    "#c9bda8"
+   ]
+  }
+ ],
+ "moves": []
+}
