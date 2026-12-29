@@ -1,0 +1,25 @@
+{
+ "key": "library-ladder",
+ "title": "Library ladder",
+ "title_a": "Library",
+ "title_b": "ladder",
+ "accent": "#7a4a2b",
+ "text": "A walnut ladder with six steps, two wheels, and brass hooks that slide along the bookcase's rail.",
+ "hero": [
+  -0.65,
+  0.3,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_walnut",
+   "colors": [
+    "#ffffff",
+    "#b98a5e",
+    "#5d4a3e"
+   ]
+  }
+ ],
+ "moves": []
+}
