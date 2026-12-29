@@ -1,0 +1,25 @@
+{
+ "key": "hand-dryer",
+ "title": "Hand dryer",
+ "title_a": "Hand dryer",
+ "title_b": "for a public toilet",
+ "accent": "#6c7f8c",
+ "text": "A rounded steel case with an air outlet underneath, a small light and three waves of air on the front.",
+ "hero": [
+  -0.6,
+  0.2,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Case",
+   "material": "steel_brushed",
+   "colors": [
+    "#b9bcbf",
+    "#f0f0ee",
+    "#3a3d40"
+   ]
+  }
+ ],
+ "moves": []
+}
