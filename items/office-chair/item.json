@@ -1,0 +1,37 @@
+{
+  "key": "office-chair",
+  "title": "Office chair",
+  "title_a": "Office chair",
+  "title_b": "that turns",
+  "accent": "#2d4a78",
+  "text": "A blue office chair on five castors, for the meeting room.",
+  "hero": [
+    -0.6,
+    0.35,
+    1
+  ],
+  "swatches": [
+    {
+      "label": "Fabric",
+      "material": "fabric_blue",
+      "colors": [
+        "#2d4a78",
+        "#33363b",
+        "#7a2f2a",
+        "#3f6b55"
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "label": "Turn the seat",
+      "back": "Turn it back",
+      "node": "swivel",
+      "turn": [
+        0,
+        60,
+        0
+      ]
+    }
+  ]
+}
