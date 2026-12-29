@@ -1,0 +1,25 @@
+{
+ "key": "stairs-upper",
+ "title": "Stairs between floors",
+ "title_a": "Stairs between floors",
+ "title_b": "with a half turn",
+ "accent": "#8a6248",
+ "text": "Eighteen steps in two flights with a landing between them. It climbs one upper floor, 3.20 m, and has no railing across the top, so the next stairs carry on from it.",
+ "hero": [
+  -0.75,
+  0.45,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Hand rail",
+   "material": "wood_walnut",
+   "colors": [
+    "#c9a98e",
+    "#e6c79c",
+    "#6d4a38"
+   ]
+  }
+ ],
+ "moves": []
+}
