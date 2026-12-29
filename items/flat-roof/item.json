@@ -1,0 +1,24 @@
+{
+ "key": "flat-roof",
+ "title": "Flat roof section",
+ "title_a": "Flat roof",
+ "title_b": "in concrete tiles",
+ "accent": "#6e6d6d",
+ "text": "2.4 by 4.8 m. It repeats in both directions.",
+ "swatches": [
+  {
+   "label": "Tiles",
+   "material": "tile_concrete",
+   "colors": [
+    "#b9b5ad",
+    "#cfc4b0",
+    "#8f9499"
+   ]
+  }
+ ],
+ "hero": [
+  -0.7,
+  0.7,
+  1
+ ]
+}
