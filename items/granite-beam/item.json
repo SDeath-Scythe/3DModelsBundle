@@ -1,0 +1,24 @@
+{
+ "key": "granite-beam",
+ "title": "Granite beam",
+ "title_a": "Granite beam",
+ "title_b": "for columns or a wall foot",
+ "accent": "#4a5058",
+ "text": "2.4 m long. It also works as the foot of a wall.",
+ "swatches": [
+  {
+   "label": "Stone",
+   "material": "granite_dark",
+   "colors": [
+    "#ffffff",
+    "#c9a08a",
+    "#e8e2d8"
+   ]
+  }
+ ],
+ "hero": [
+  -0.65,
+  0.4,
+  1
+ ]
+}
