@@ -206,6 +206,8 @@ def bm_lathe(bm, prof, n=32, c=(0, 0, 0), mi=0, axis="z"):
             rings.append([bm.verts.new(P(r, z, 2 * math.pi * i / n)) for i in range(n)])
     fs = []
     for a, b in zip(rings, rings[1:]):
+        if len(a) == len(b) == 1:
+            continue                                         # two points on the axis, nothing to fill
         for i in range(n):
             j = (i + 1) % n
             q = [a[0], b[j], b[i]] if len(a) == 1 else [a[i], a[j], b[0]] if len(b) == 1 else [a[i], a[j], b[j], b[i]]
