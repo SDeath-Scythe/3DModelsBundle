@@ -1,0 +1,15 @@
+{
+ "key": "terracotta-floor",
+ "title": "Terracotta floor",
+ "title_a": "Terracotta floor",
+ "title_b": "in a herringbone",
+ "accent": "#a4502e",
+ "text": "Fired clay bricks laid in a herringbone, 0.90 x 0.90 m, for the covered walk round the courtyard.",
+ "hero": [
+  -0.5,
+  1,
+  0.8
+ ],
+ "swatches": [],
+ "moves": []
+}
