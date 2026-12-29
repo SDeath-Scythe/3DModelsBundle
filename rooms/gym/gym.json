@@ -1,0 +1,30 @@
+{
+ "key": "gym",
+ "w": 7.52,
+ "d": 5.055,
+ "h": 2.79,
+ "tris": 440474,
+ "items": {
+  "mirror-wall": 6,
+  "cornice": 16,
+  "wall-plain": 11,
+  "skirting": 15,
+  "wall-window": 1,
+  "wall-door": 1,
+  "floor-wood": 7,
+  "ceiling-room": 6,
+  "window": 1,
+  "curtains": 1,
+  "room-door": 1,
+  "split-ac": 1,
+  "wall-clock": 1,
+  "canvas-art": 1,
+  "treadmill": 2,
+  "cross-trainer": 1,
+  "exercise-bike": 1,
+  "weight-bench": 1,
+  "dumbbell-rack": 1,
+  "exercise-ball": 1,
+  "planter": 1
+ }
+}

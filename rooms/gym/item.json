@@ -1,0 +1,83 @@
+{
+ "key": "gym",
+ "title": "Hotel gym",
+ "title_a": "Hotel gym",
+ "title_b": "with a mirror wall",
+ "accent": "#a05f32",
+ "text": "Two treadmills, a cross trainer, a bike, a bench and dumbbells in front of a wide mirror.",
+ "hero": [
+  -0.7,
+  0.62,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Open door",
+   "back": "Close door",
+   "node": "room-door_1/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  }
+ ],
+ "cutaway": {
+  "wall_back": [
+   0,
+   0,
+   -1
+  ],
+  "wall_front": [
+   0,
+   0,
+   1
+  ],
+  "wall_left": [
+   -1,
+   0,
+   0
+  ],
+  "wall_right": [
+   1,
+   0,
+   0
+  ],
+  "ceiling": [
+   0,
+   1,
+   0
+  ]
+ },
+ "exposure": 0.82,
+ "inside": [
+  {
+   "label": "From the door",
+   "eye": [
+    -1.9,
+    1.6,
+    2.0
+   ],
+   "look": [
+    1.1,
+    1.0,
+    -1.6
+   ]
+  },
+  {
+   "label": "By the treadmills",
+   "eye": [
+    -0.4,
+    1.6,
+    1.5
+   ],
+   "look": [
+    2.2,
+    0.9,
+    -1.4
+   ]
+  }
+ ],
+ "mirror": true
+}
