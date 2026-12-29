@@ -1,0 +1,46 @@
+{
+ "key": "lattice-screen",
+ "title": "Lattice window",
+ "title_a": "Lattice window",
+ "title_b": "in cedar",
+ "accent": "#8a5a34",
+ "text": "A window box that hangs on the wall, closed with a star lattice. Its two small shutters open.",
+ "hero": [
+  -0.6,
+  0.15,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Knobs and hinges",
+   "material": "brass",
+   "colors": [
+    "#b98a3e",
+    "#8c8f92",
+    "#3a3733"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open left shutter",
+   "back": "Close left shutter",
+   "node": "shutter_left",
+   "turn": [
+    0,
+    -100,
+    0
+   ]
+  },
+  {
+   "label": "Open right shutter",
+   "back": "Close right shutter",
+   "node": "shutter_right",
+   "turn": [
+    0,
+    100,
+    0
+   ]
+  }
+ ]
+}
