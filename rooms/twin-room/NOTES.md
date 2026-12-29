@@ -1,0 +1,17 @@
+# Hotel twin room with its bathroom
+
+A bedroom with two single beds and its bathroom in one model, put together only from the pieces in `items/`. It shares its plan with `guest-room`.
+
+- **Size inside:** bedroom 4.80 x 4.80 m, bathroom 2.40 x 2.40 m, 2.70 m high.
+- **Files:** `twin-room.glb`, `twin-room.html` (viewer), `scripts/build.py`, `renders/`, `twin-room.json` (every piece used and how many times).
+- **Origin:** on the floor in the middle of the bedroom. The bathroom is on the right.
+- **Groups:** `floor`, `furniture`, `wall_back`, `wall_front`, `wall_left`, `wall_right`, `ceiling`. A viewer can hide a group to look in.
+- **Doors:** `bathroom-door_1/door_leaf` stands open at 80 degrees, `room-door_1/door_leaf` is closed. Both open on a tap in the viewer.
+
+**Guessed:** the floor plan, both room sizes, and the place of the toilet and the wardrobe.
+
+**Left as it is:** the desk has no chair. Seen from outside, the corners between the walls are open.
+
+**Changed after review:** the beds moved to the left, so there is 64 cm to walk to the bathroom, and the armchairs no longer touch the bed.
+
+**Checks:** the viewer passes outside, from every inside spot, walking and at the doors. Reviews are in `reviews/`.
