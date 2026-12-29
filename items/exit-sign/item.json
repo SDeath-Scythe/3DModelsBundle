@@ -1,0 +1,15 @@
+{
+ "key": "exit-sign",
+ "title": "Exit sign",
+ "title_a": "Exit sign",
+ "title_b": "with a running figure",
+ "accent": "#0f9a55",
+ "text": "A lit green sign that shows the way out, for a wall or over a door.",
+ "hero": [
+  -0.5,
+  0.15,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}
