@@ -1,0 +1,15 @@
+{
+ "key": "plaster-frieze",
+ "title": "Carved frieze",
+ "title_a": "Carved frieze",
+ "title_b": "over the arches",
+ "accent": "#8a5a34",
+ "text": "A band of carved plaster that lies on top of the arches and carries the roof, 1.80 m wide.",
+ "hero": [
+  -0.5,
+  0.3,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}
