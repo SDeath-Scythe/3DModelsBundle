@@ -1,0 +1,24 @@
+{
+ "key": "entrance-steps",
+ "title": "Granite entrance steps",
+ "title_a": "Entrance steps",
+ "title_b": "in dark granite",
+ "accent": "#4a5058",
+ "text": "Four steps, 2.4 m wide. The platform makes the fifth. Repeat it for wider stairs.",
+ "swatches": [
+  {
+   "label": "Stone",
+   "material": "granite_dark",
+   "colors": [
+    "#ffffff",
+    "#c9a08a",
+    "#e8e2d8"
+   ]
+  }
+ ],
+ "hero": [
+  -0.7,
+  0.5,
+  1
+ ]
+}
