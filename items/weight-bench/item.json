@@ -1,0 +1,33 @@
+{
+ "key": "weight-bench",
+ "title": "Weight bench",
+ "title_a": "Weight bench",
+ "title_b": "with leg rollers",
+ "accent": "#6b6f75",
+ "text": "A padded bench with its back tipped up and foam rollers for your legs.",
+ "hero": [
+  -1,
+  0.5,
+  0.8
+ ],
+ "swatches": [
+  {
+   "label": "Pads",
+   "material": "leather_black",
+   "colors": [
+    "#1c1c1e",
+    "#7a2f2a",
+    "#2d4a78"
+   ]
+  },
+  {
+   "label": "Frame",
+   "material": "steel_grey",
+   "colors": [
+    "#a3a6aa",
+    "#2b2d31"
+   ]
+  }
+ ],
+ "moves": []
+}
