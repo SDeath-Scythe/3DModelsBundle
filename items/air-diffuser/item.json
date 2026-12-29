@@ -1,0 +1,24 @@
+{
+  "key": "air-diffuser",
+  "title": "Round air diffuser",
+  "title_a": "Air diffuser",
+  "title_b": "with concentric rings",
+  "accent": "#6f7a80",
+  "text": "A large round ceiling vent.",
+  "swatches": [
+    {
+      "label": "Metal",
+      "material": "metal_white",
+      "colors": [
+        "#eceae6",
+        "#b9b9b7",
+        "#2d2d2d"
+      ]
+    }
+  ],
+  "hero": [
+    -0.45,
+    -0.75,
+    1
+  ]
+}
