@@ -1,0 +1,15 @@
+{
+ "key": "fire-extinguisher",
+ "title": "Fire extinguisher",
+ "title_a": "Fire extinguisher",
+ "title_b": "on a wall bracket",
+ "accent": "#c0161c",
+ "text": "A red extinguisher with a hose, a gauge and a pin, held on the wall by a bracket.",
+ "hero": [
+  -0.6,
+  0.3,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}
