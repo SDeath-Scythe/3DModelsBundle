@@ -1,0 +1,25 @@
+{
+  "key": "bar-stool",
+  "title": "Bar stool",
+  "title_a": "Bar stool",
+  "title_b": "with a low back",
+  "accent": "#5b4336",
+  "text": "A dark upholstered stool with a steel foot rail.",
+  "swatches": [
+    {
+      "label": "Seat",
+      "material": "leather_dark",
+      "colors": [
+        "#2f2a28",
+        "#a8713f",
+        "#6e1f22",
+        "#4b5a50"
+      ]
+    }
+  ],
+  "hero": [
+    -0.55,
+    0.35,
+    1
+  ]
+}
