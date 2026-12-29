@@ -1,0 +1,24 @@
+{
+ "key": "pavers",
+ "title": "Outside pavers",
+ "title_a": "Ground pavers",
+ "title_b": "with six sides",
+ "accent": "#6e6d6d",
+ "text": "2.4 by 2.4 m. It repeats in both directions.",
+ "swatches": [
+  {
+   "label": "Main stone",
+   "material": "paver_1",
+   "colors": [
+    "#8f8f8f",
+    "#b9a78e",
+    "#a0604a"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.7,
+  1
+ ]
+}
