@@ -1,0 +1,24 @@
+{
+ "key": "wall-lantern",
+ "title": "Outside wall lamp",
+ "title_a": "Wall lamp",
+ "title_b": "for outside",
+ "accent": "#4a4f55",
+ "text": "It shines up and down. For columns and walls.",
+ "swatches": [
+  {
+   "label": "Metal",
+   "material": "metal_dark",
+   "colors": [
+    "#31363c",
+    "#cfcfce",
+    "#8a6f42"
+   ]
+  }
+ ],
+ "hero": [
+  -0.62,
+  0.3,
+  1
+ ]
+}
