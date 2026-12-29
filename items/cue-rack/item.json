@@ -1,0 +1,36 @@
+{
+ "key": "cue-rack",
+ "title": "Cue rack",
+ "title_a": "Cue rack",
+ "title_b": "with six cues",
+ "accent": "#6b4a38",
+ "text": "A wooden wall rack with six cues, a green felt shelf and two cubes of chalk.",
+ "hero": [
+  -0.5,
+  0.2,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_dark",
+   "colors": [
+    "#6b4a38",
+    "#2b2522",
+    "#a8764a"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Take a cue",
+   "back": "Put it back",
+   "node": "cue_2",
+   "slide": [
+    0,
+    0.06,
+    0.22
+   ]
+  }
+ ]
+}
