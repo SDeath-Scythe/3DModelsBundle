@@ -1,0 +1,25 @@
+{
+ "key": "tiled-eave",
+ "title": "Tiled eave",
+ "title_a": "Tiled eave",
+ "title_b": "on carved brackets",
+ "accent": "#1f6a4c",
+ "text": "A small roof of green glazed tiles that stands out over the courtyard on carved cedar brackets, 1.80 m wide.",
+ "hero": [
+  -0.6,
+  0.45,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Tiles",
+   "material": "glaze_green",
+   "colors": [
+    "#1f6a4c",
+    "#1f4f86",
+    "#a4502e"
+   ]
+  }
+ ],
+ "moves": []
+}
