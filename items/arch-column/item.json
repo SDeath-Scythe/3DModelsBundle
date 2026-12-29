@@ -1,0 +1,15 @@
+{
+ "key": "arch-column",
+ "title": "Marble column",
+ "title_a": "Marble column",
+ "title_b": "for the arches",
+ "accent": "#8a5a34",
+ "text": "A round marble column with two rows of leaves and a carved band on top. It carries the ends of two horseshoe arches.",
+ "hero": [
+  -0.6,
+  0.25,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}
