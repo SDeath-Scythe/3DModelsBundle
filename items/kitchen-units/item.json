@@ -1,0 +1,57 @@
+{
+  "key": "kitchen-units",
+  "title": "Kitchen run with sink and hob",
+  "title_a": "Kitchen units",
+  "title_b": "in black gloss",
+  "accent": "#4a4a4c",
+  "text": "A 2.4 m kitchen run: sink, hob, drawers, wall cupboards and a hood.",
+  "hero": [
+    -0.5,
+    0.28,
+    1
+  ],
+  "swatches": [
+    {
+      "label": "Fronts",
+      "material": "gloss_black",
+      "colors": [
+        "#1b1b1d",
+        "#f2f0ec",
+        "#7a2f2a",
+        "#2f4a43"
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "label": "Open a drawer",
+      "back": "Close the drawer",
+      "node": "drawer_2",
+      "slide": [
+        0,
+        0,
+        0.38
+      ]
+    },
+    {
+      "label": "Open a cupboard",
+      "back": "Close the cupboard",
+      "node": "door_wall_1",
+      "turn": [
+        0,
+        -100,
+        0
+      ]
+    },
+    {
+      "label": "Open the sink cupboard",
+      "back": "Close it",
+      "node": "door_base_1",
+      "turn": [
+        0,
+        -100,
+        0
+      ]
+    }
+  ]
+}
