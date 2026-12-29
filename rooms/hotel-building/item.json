@@ -4,7 +4,7 @@
  "title_a": "Hotel building",
  "title_b": "from the outside",
  "accent": "#1f63b4",
- "text": "Nine floors with an entrance, a covered walk and a flat roof. Every wall, window and step is its own piece. Stand outside, then tap the ground to walk.",
+ "text": "Nine floors with an entrance, a covered walk, a flat roof and a car park with the airport shuttle. Every wall, window and step is its own piece. Stand outside, then tap the ground to walk.",
  "hero": [
   -0.55,
   0.08,
@@ -66,6 +66,21 @@
     0,
     0
    ]
+  },
+  {
+   "label": "Open the shuttle",
+   "back": "Close the shuttle",
+   "node": "shuttle-van_1/sliding_door",
+   "slide": [
+    0,
+    0,
+    -1.05
+   ],
+   "out": [
+    -0.09,
+    0,
+    0
+   ]
   }
  ],
  "inside": [
@@ -93,6 +108,19 @@
     -0.35,
     1.35,
     4.6
+   ]
+  },
+  {
+   "label": "Car park",
+   "eye": [
+    2.0,
+    1.6,
+    17.5
+   ],
+   "look": [
+    10.0,
+    1.2,
+    12.4
    ]
   }
  ]

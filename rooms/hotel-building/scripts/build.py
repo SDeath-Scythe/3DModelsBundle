@@ -11,7 +11,7 @@ X, Y = 13.2, 7.2                                  # half the width and half the 
 P, G = .80, 5.00                                  # height of the platform, top of the ground floor
 TOP = G + N * FL
 BACK = -Y + 2.40                                  # wall behind the covered walk
-R = Room("hotel-building", -X, X, -Y, Y, groups=("ground", "entrance", "front", "side_left", "side_right", "back", "roof"))
+R = Room("hotel-building", -X, X, -Y, Y, groups=("ground", "entrance", "front", "side_left", "side_right", "back", "roof", "car_park"))
 f = lambda n: G + (n - 1) * FL                    # the foot of floor n
 
 
@@ -112,8 +112,15 @@ for s in (-1, 1):
     for x in (9.2, 12.4): R.put("roof-floodlight", s * x, -Y + .13, f(7) + 8.1, 0, "roof")
 
 # ---- ground
-for i in range(12):
-    for j in range(3): R.put("pavers", -13.2 + 2.4 * i, -Y - 1.2 - 2.4 * j, 0, 0, "ground")
+for i in range(14):
+    for j in range(6): R.put("pavers", -15.6 + 2.4 * i, -Y - 1.2 - 2.4 * j, 0, 0, "ground")
+
+# ---- car park: the shuttle waits with its door towards the hotel, and two parking places are on the other side
+R.put("shuttle-van", 10.6, -12.6, 0, -90, "car_park")
+for x in (-14.2, -11.5): R.put("wheel-stop", x, -10.2, 0, 0, "car_park")
+R.put("parking-sign", -12.85, -9.3, 0, 0, "car_park")
+for x in (-15.8, 15.8): R.put("street-lamp", x, -15.2, 0, 0, "car_park")
+R.put("barrier-gate", 7.2, -20.6, 0, 0, "car_park")
 
 finish_room(a, R, {
     "01_front_corner": dict(eye=(-33, -56, 9), look=(.4, -2, 16.4), lens=32),
@@ -125,4 +132,5 @@ finish_room(a, R, {
     "07_roof": dict(eye=(-24, -31, 52), look=(0, 0, 27), lens=34),
     "08_back_corner": dict(eye=(34, 54, 13), look=(0, 0, 16.2), lens=32),
     "09_other_side": dict(eye=(33, -55, 5), look=(-.4, -2, 16.6), lens=32),
+    "10_car_park": dict(eye=(-3.5, -26.5, 3.4), look=(4.6, -10.5, 1.9), lens=24),
 }, lamps=[dict(loc=(0, LB + 2.0, P + 2.60), size=(3, 3), power=320)], exposure=-.42, sky=.85, outside=True, max_mb=40)

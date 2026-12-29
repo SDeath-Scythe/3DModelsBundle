@@ -1,9 +1,9 @@
 {
  "key": "hotel-building",
- "w": 28.8,
- "d": 21.68,
+ "w": 33.6,
+ "d": 28.88,
  "h": 33.297,
- "tris": 542272,
+ "tris": 799120,
  "items": {
   "facade-sign-band": 1,
   "glass-curtain-wall": 7,
@@ -40,6 +40,11 @@
   "facade-crown": 1,
   "roof-box": 1,
   "roof-floodlight": 4,
-  "pavers": 36
+  "pavers": 84,
+  "shuttle-van": 1,
+  "wheel-stop": 2,
+  "parking-sign": 1,
+  "street-lamp": 2,
+  "barrier-gate": 1
  }
 }
