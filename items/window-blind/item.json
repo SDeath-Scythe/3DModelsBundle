@@ -1,0 +1,118 @@
+{
+ "key": "window-blind",
+ "title": "Slatted window blind",
+ "title_a": "Slatted blind",
+ "title_b": "grey and cream",
+ "accent": "#4b4d52",
+ "text": "A tall narrow blind with grey and cream slats in turn, for a narrow window. The slats tilt shut.",
+ "hero": [
+  -0.5,
+  0.12,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Slats",
+   "material": "slat_grey",
+   "colors": [
+    "#4b4d52",
+    "#7a5a3e",
+    "#6f8290"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Tilt the slats shut",
+   "back": "Tilt the slats open",
+   "node": [
+    "slat_01",
+    "slat_02",
+    "slat_03",
+    "slat_04",
+    "slat_05",
+    "slat_06",
+    "slat_07",
+    "slat_08",
+    "slat_09",
+    "slat_10",
+    "slat_11",
+    "slat_12",
+    "slat_13",
+    "slat_14",
+    "slat_15",
+    "slat_16",
+    "slat_17",
+    "slat_18",
+    "slat_19",
+    "slat_20",
+    "slat_21",
+    "slat_22",
+    "slat_23",
+    "slat_24",
+    "slat_25",
+    "slat_26",
+    "slat_27",
+    "slat_28",
+    "slat_29",
+    "slat_30",
+    "slat_31",
+    "slat_32",
+    "slat_33",
+    "slat_34",
+    "slat_35",
+    "slat_36",
+    "slat_37",
+    "slat_38",
+    "slat_39",
+    "slat_40",
+    "slat_41",
+    "slat_42",
+    "slat_43",
+    "slat_44",
+    "slat_45",
+    "slat_46",
+    "slat_47",
+    "slat_48",
+    "slat_49",
+    "slat_50",
+    "slat_51",
+    "slat_52",
+    "slat_53",
+    "slat_54",
+    "slat_55",
+    "slat_56",
+    "slat_57",
+    "slat_58",
+    "slat_59",
+    "slat_60",
+    "slat_61",
+    "slat_62",
+    "slat_63"
+   ],
+   "turn": [
+    42,
+    0,
+    0
+   ],
+   "also": [
+    {
+     "node": "ladder_front",
+     "slide": [
+      0,
+      0,
+      -0.016
+     ]
+    },
+    {
+     "node": "ladder_back",
+     "slide": [
+      0,
+      0,
+      0.0118
+     ]
+    }
+   ]
+  }
+ ]
+}
