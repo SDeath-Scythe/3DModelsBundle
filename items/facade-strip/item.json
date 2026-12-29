@@ -1,0 +1,42 @@
+{
+ "key": "facade-strip",
+ "title": "Outside wall section with a tall glass strip",
+ "title_a": "Wall section",
+ "title_b": "with a tall glass strip",
+ "accent": "#1f63b4",
+ "text": "Four floors high, with one strip of blue glass.",
+ "swatches": [
+  {
+   "label": "Wall",
+   "material": "render_cream",
+   "colors": [
+    "#e4d3b3",
+    "#efede7",
+    "#c9a98a"
+   ]
+  },
+  {
+   "label": "Panel",
+   "material": "render_grey",
+   "colors": [
+    "#a2a1a1",
+    "#c4b7a3",
+    "#5d646c"
+   ]
+  },
+  {
+   "label": "Glass",
+   "material": "glass_blue",
+   "colors": [
+    "#1f63b4",
+    "#2f7f78",
+    "#4a4f55"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.2,
+  1
+ ]
+}
