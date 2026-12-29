@@ -1,0 +1,25 @@
+{
+ "key": "paper-cups",
+ "title": "Paper cups",
+ "title_a": "Paper cups",
+ "title_b": "for the water cooler",
+ "accent": "#7b8794",
+ "text": "Two stacks of white paper cups in clear sleeves, with one loose cup beside them.",
+ "hero": [
+  -0.6,
+  0.45,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Cups",
+   "material": "paper_white",
+   "colors": [
+    "#f6f5f1",
+    "#c9a27a",
+    "#9fc3d9"
+   ]
+  }
+ ],
+ "moves": []
+}
