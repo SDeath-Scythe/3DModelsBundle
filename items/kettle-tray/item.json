@@ -1,0 +1,25 @@
+{
+ "key": "kettle-tray",
+ "title": "Kettle tray",
+ "title_a": "Kettle tray",
+ "title_b": "for tea and coffee",
+ "accent": "#8a6248",
+ "text": "A wooden tray with a steel kettle, two cups, spoons and a box of tea, coffee and sugar.",
+ "hero": [
+  -0.45,
+  0.55,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Tray",
+   "material": "wood_walnut",
+   "colors": [
+    "#c9a98e",
+    "#e6c79c",
+    "#6d4a38"
+   ]
+  }
+ ],
+ "moves": []
+}
