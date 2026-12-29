@@ -1,0 +1,46 @@
+{
+ "key": "fire-door",
+ "title": "Fire door",
+ "title_a": "Fire door",
+ "title_b": "for the stairs",
+ "accent": "#b3262a",
+ "text": "A grey steel door with a tall narrow window, a red push bar on one side, a lever on the other and a closer on top. It swings open.",
+ "hero": [
+  -0.55,
+  0.16,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Leaf",
+   "material": "paint_steel_grey",
+   "colors": [
+    "#8e969c",
+    "#d9d6cc",
+    "#7d8f86",
+    "#a34a3a"
+   ]
+  },
+  {
+   "label": "Push bar",
+   "material": "paint_red",
+   "colors": [
+    "#b3262a",
+    "#2f6b45",
+    "#3a3d40"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open door",
+   "back": "Close door",
+   "node": "door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  }
+ ]
+}
