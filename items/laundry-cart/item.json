@@ -1,0 +1,25 @@
+{
+ "key": "laundry-cart",
+ "title": "Laundry cart",
+ "title_a": "Laundry",
+ "title_b": "cart",
+ "accent": "#8a7a55",
+ "text": "A canvas bag on a steel frame with four wheels, full of sheets for the wash.",
+ "hero": [
+  -0.6,
+  0.5,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Bag",
+   "material": "fabric_canvas",
+   "colors": [
+    "#d9d3c4",
+    "#5d7486",
+    "#7e2f2a"
+   ]
+  }
+ ],
+ "moves": []
+}
