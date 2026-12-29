@@ -1,0 +1,25 @@
+{
+  "key": "sofa",
+  "title": "Tufted three seat sofa",
+  "title_a": "Tufted sofa",
+  "title_b": "for three",
+  "accent": "#5f6b78",
+  "text": "A grey sofa with a buttoned back for the apartment lounge.",
+  "swatches": [
+    {
+      "label": "Fabric",
+      "material": "fabric_sofa",
+      "colors": [
+        "#8b8d90",
+        "#3f5360",
+        "#b5a48e",
+        "#5a6b50"
+      ]
+    }
+  ],
+  "hero": [
+    -0.5,
+    0.38,
+    1
+  ]
+}
