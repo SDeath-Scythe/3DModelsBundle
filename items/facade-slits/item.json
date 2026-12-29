@@ -1,0 +1,33 @@
+{
+ "key": "facade-slits",
+ "title": "Outside wall block with tall slits",
+ "title_a": "Wall block",
+ "title_b": "with tall slits",
+ "accent": "#6e6d6d",
+ "text": "Two floors high and 4.8 m wide, for the foot of a building.",
+ "swatches": [
+  {
+   "label": "Panel",
+   "material": "render_grey",
+   "colors": [
+    "#a2a1a1",
+    "#c4b7a3",
+    "#5d646c"
+   ]
+  },
+  {
+   "label": "Glass",
+   "material": "glass_blue",
+   "colors": [
+    "#1f63b4",
+    "#2f7f78",
+    "#4a4f55"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.2,
+  1
+ ]
+}
