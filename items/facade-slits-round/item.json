@@ -1,0 +1,33 @@
+{
+ "key": "facade-slits-round",
+ "title": "Outside wall block with round top slits",
+ "title_a": "Wall block",
+ "title_b": "with round top slits",
+ "accent": "#6e6d6d",
+ "text": "The top corner of a building. It rises 1.6 m above the roof.",
+ "swatches": [
+  {
+   "label": "Panel",
+   "material": "render_grey",
+   "colors": [
+    "#a2a1a1",
+    "#c4b7a3",
+    "#5d646c"
+   ]
+  },
+  {
+   "label": "Glass",
+   "material": "glass_blue",
+   "colors": [
+    "#1f63b4",
+    "#2f7f78",
+    "#4a4f55"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.2,
+  1
+ ]
+}
