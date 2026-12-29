@@ -1,0 +1,25 @@
+{
+ "key": "lift-buttons",
+ "title": "Lift call buttons",
+ "title_a": "Call buttons",
+ "title_b": "for the lift",
+ "accent": "#e0a93a",
+ "text": "A steel plate with an up and a down button. The up button is lit.",
+ "hero": [
+  -0.6,
+  0.2,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Plate",
+   "material": "steel_brushed",
+   "colors": [
+    "#b9bcbf",
+    "#c8a968",
+    "#4a4c50"
+   ]
+  }
+ ],
+ "moves": []
+}
