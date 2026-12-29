@@ -1,0 +1,31 @@
+{
+  "key": "coffee-table",
+  "title": "Coffee table",
+  "title_a": "Coffee table",
+  "title_b": "with a lower shelf",
+  "accent": "#5b4336",
+  "text": "A low dark wood table for the apartment lounge.",
+  "swatches": [
+    {
+      "label": "Wood",
+      "material": "wood_dark",
+      "colors": [
+        "#5b4336",
+        "#b08a68",
+        "#2b2523",
+        "#ffffff"
+      ],
+      "show": [
+        "#4a3326",
+        "#7d5a3c",
+        "#241c18",
+        "#79502f"
+      ]
+    }
+  ],
+  "hero": [
+    -0.5,
+    0.42,
+    1
+  ]
+}
