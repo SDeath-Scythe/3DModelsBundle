@@ -1,0 +1,95 @@
+{
+ "key": "billiard-room",
+ "title": "Billiard room",
+ "title_a": "Billiard room",
+ "title_b": "with a sitting corner",
+ "accent": "#3f7d2a",
+ "text": "A pool table under a green lamp, a cue rack on the wall, and black leather seats round a coffee table.",
+ "hero": [
+  -0.7,
+  0.62,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Open door",
+   "back": "Close door",
+   "node": "room-door_1/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  }
+ ],
+ "cutaway": {
+  "wall_back": [
+   0,
+   0,
+   -1
+  ],
+  "wall_front": [
+   0,
+   0,
+   1
+  ],
+  "wall_left": [
+   -1,
+   0,
+   0
+  ],
+  "wall_right": [
+   1,
+   0,
+   0
+  ],
+  "ceiling": [
+   0,
+   1,
+   0
+  ]
+ },
+ "exposure": 0.82,
+ "inside": [
+  {
+   "label": "From the door",
+   "eye": [
+    2.9,
+    1.6,
+    2.5
+   ],
+   "look": [
+    -1.2,
+    0.8,
+    -0.8
+   ]
+  },
+  {
+   "label": "By the sofa",
+   "eye": [
+    1.3,
+    1.6,
+    0.1
+   ],
+   "look": [
+    -1.6,
+    0.8,
+    -2.9
+   ]
+  },
+  {
+   "label": "At the pool table",
+   "eye": [
+    -2.7,
+    1.6,
+    2.6
+   ],
+   "look": [
+    0.2,
+    0.9,
+    0.5
+   ]
+  }
+ ]
+}

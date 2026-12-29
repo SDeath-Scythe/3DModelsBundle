@@ -1,0 +1,30 @@
+{
+ "key": "billiard-room",
+ "w": 7.52,
+ "d": 7.455,
+ "h": 2.799,
+ "tris": 328354,
+ "items": {
+  "wall-plain": 21,
+  "skirting": 25,
+  "wall-window": 1,
+  "wall-door": 1,
+  "floor-lobby": 10,
+  "ceiling-grid": 9,
+  "window": 1,
+  "curtains": 1,
+  "room-door": 1,
+  "cassette-ac": 2,
+  "pool-table": 1,
+  "billiard-lamp": 1,
+  "cue-rack": 1,
+  "rug": 1,
+  "leather-sofa": 1,
+  "leather-armchair": 2,
+  "coffee-table": 1,
+  "canvas-art": 1,
+  "planter": 1,
+  "bar-stool": 2,
+  "wall-clock": 1
+ }
+}
