@@ -1,0 +1,46 @@
+{
+ "key": "bookcase",
+ "title": "Bookcase",
+ "title_a": "Bookcase",
+ "title_b": "with a brass rail",
+ "accent": "#7a4a2b",
+ "text": "A walnut bookcase with four rows of books, two cupboard doors, and a brass rail for the library ladder.",
+ "hero": [
+  -0.55,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_walnut",
+   "colors": [
+    "#ffffff",
+    "#b98a5e",
+    "#5d4a3e"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open the doors",
+   "back": "Close the doors",
+   "node": "door_left",
+   "turn": [
+    0,
+    -95,
+    0
+   ],
+   "also": [
+    {
+     "node": "door_right",
+     "turn": [
+      0,
+      95,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}
