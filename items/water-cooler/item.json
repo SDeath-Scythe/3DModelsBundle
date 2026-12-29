@@ -1,0 +1,36 @@
+{
+ "key": "water-cooler",
+ "title": "Water cooler",
+ "title_a": "Water cooler",
+ "title_b": "with a blue bottle",
+ "accent": "#2a6fc0",
+ "text": "A white floor unit with a big blue water bottle, a cold tap and a hot tap over a drip tray.",
+ "hero": [
+  -0.6,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Press the cold tap",
+   "back": "Let the cold tap go",
+   "node": "tap_lever_cold",
+   "turn": [
+    14,
+    0,
+    0
+   ]
+  },
+  {
+   "label": "Press the hot tap",
+   "back": "Let the hot tap go",
+   "node": "tap_lever_hot",
+   "turn": [
+    14,
+    0,
+    0
+   ]
+  }
+ ]
+}
