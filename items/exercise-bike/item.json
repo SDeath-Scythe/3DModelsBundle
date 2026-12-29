@@ -1,0 +1,37 @@
+{
+ "key": "exercise-bike",
+ "title": "Exercise bike",
+ "title_a": "Exercise bike",
+ "title_b": "with turning pedals",
+ "accent": "#c9342b",
+ "text": "An upright white bike with a padded saddle and foot straps.",
+ "hero": [
+  -1,
+  0.35,
+  -0.75
+ ],
+ "swatches": [
+  {
+   "label": "Body",
+   "material": "body_white",
+   "colors": [
+    "#dfe1e2",
+    "#2b2d31",
+    "#1f6fb5",
+    "#c9342b"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Turn the pedals",
+   "back": "Turn them back",
+   "node": "cranks",
+   "turn": [
+    360,
+    0,
+    0
+   ]
+  }
+ ]
+}
