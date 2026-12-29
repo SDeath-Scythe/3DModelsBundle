@@ -1,0 +1,24 @@
+{
+ "key": "facade-crown",
+ "title": "Curved crown for a building front",
+ "title_a": "Building crown",
+ "title_b": "with curved bands",
+ "accent": "#6e6d6d",
+ "text": "Five curved bands for the top of a building front.",
+ "swatches": [
+  {
+   "label": "Bands",
+   "material": "render_white",
+   "colors": [
+    "#efede7",
+    "#e4d3b3",
+    "#8a6f42"
+   ]
+  }
+ ],
+ "hero": [
+  -0.45,
+  0.2,
+  1
+ ]
+}
