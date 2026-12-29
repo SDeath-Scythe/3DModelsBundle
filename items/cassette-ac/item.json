@@ -1,0 +1,15 @@
+{
+ "key": "cassette-ac",
+ "title": "Ceiling air conditioner",
+ "title_a": "Ceiling air con",
+ "title_b": "blowing four ways",
+ "accent": "#5b87a6",
+ "text": "A white air conditioner that takes the place of one ceiling tile and blows to all four sides.",
+ "hero": [
+  -0.5,
+  -0.8,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}
