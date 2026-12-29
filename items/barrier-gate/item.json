@@ -1,0 +1,46 @@
+{
+ "key": "barrier-gate",
+ "title": "Car park barrier",
+ "title_a": "Car park",
+ "title_b": "barrier",
+ "accent": "#d9731a",
+ "text": "An orange cabinet with a red and white arm that lifts to let cars in.",
+ "hero": [
+  -0.9,
+  0.6,
+  1.7
+ ],
+ "swatches": [
+  {
+   "label": "Cabinet",
+   "material": "metal_orange",
+   "colors": [
+    "#d9731a",
+    "#e6e4de",
+    "#e2b01c",
+    "#2f4a3d"
+   ]
+  },
+  {
+   "label": "Stripes",
+   "material": "paint_red",
+   "colors": [
+    "#b3231d",
+    "#1b1c1e",
+    "#e2b01c"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Lift the arm",
+   "back": "Lower the arm",
+   "node": "arm",
+   "turn": [
+    0,
+    0,
+    -86
+   ]
+  }
+ ]
+}
