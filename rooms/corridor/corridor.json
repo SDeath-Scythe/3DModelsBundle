@@ -1,0 +1,21 @@
+{
+ "key": "corridor",
+ "w": 2.156,
+ "d": 9.84,
+ "h": 2.798,
+ "tris": 318180,
+ "items": {
+  "wall-plain": 12,
+  "skirting": 20,
+  "cornice": 16,
+  "wall-door": 4,
+  "wall-end": 2,
+  "floor-corridor": 4,
+  "ceiling-corridor": 4,
+  "room-door": 4,
+  "floor-room": 4,
+  "ceiling-light": 4,
+  "wall-art-panel": 4,
+  "floor-bin": 2
+ }
+}

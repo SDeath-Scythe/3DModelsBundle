@@ -1,0 +1,71 @@
+{
+  "key": "corridor",
+  "title": "Hotel corridor",
+  "title_a": "Corridor",
+  "title_b": "that repeats",
+  "accent": "#a05f32",
+  "text": "A 9.6 m stretch with four room doors, marble borders and ceiling lights. Its sections repeat, so it can run longer. Walk in, then tap the floor to move.",
+  "hero": [
+    -0.62,
+    0.62,
+    1
+  ],
+  "swatches": [],
+  "moves": [],
+  "cutaway": {
+    "wall_back": [
+      0,
+      0,
+      -1
+    ],
+    "wall_front": [
+      0,
+      0,
+      1
+    ],
+    "wall_left": [
+      -1,
+      0,
+      0
+    ],
+    "wall_right": [
+      1,
+      0,
+      0
+    ],
+    "ceiling": [
+      0,
+      1,
+      0
+    ]
+  },
+  "exposure": 0.82,
+  "inside": [
+    {
+      "label": "Walk in",
+      "eye": [
+        0,
+        1.6,
+        4.4
+      ],
+      "look": [
+        0,
+        1.4,
+        -4
+      ]
+    },
+    {
+      "label": "From the far end",
+      "eye": [
+        0,
+        1.6,
+        -4.3
+      ],
+      "look": [
+        0,
+        1.3,
+        4
+      ]
+    }
+  ]
+}
