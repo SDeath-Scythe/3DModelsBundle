@@ -1,0 +1,25 @@
+{
+  "key": "meeting-table",
+  "title": "Skirted meeting table",
+  "title_a": "Meeting table",
+  "title_b": "with a pleated skirt",
+  "accent": "#6b1f2c",
+  "text": "A white table with a pleated burgundy skirt, open on the staff side.",
+  "hero": [
+    -0.5,
+    0.35,
+    1
+  ],
+  "swatches": [
+    {
+      "label": "Skirt",
+      "material": "cloth_burgundy",
+      "colors": [
+        "#6b1f2c",
+        "#2b3a55",
+        "#d9cfc2",
+        "#2a2b2d"
+      ]
+    }
+  ]
+}
