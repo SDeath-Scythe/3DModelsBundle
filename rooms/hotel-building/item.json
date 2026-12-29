@@ -1,0 +1,99 @@
+{
+ "key": "hotel-building",
+ "title": "Hotel building",
+ "title_a": "Hotel building",
+ "title_b": "from the outside",
+ "accent": "#1f63b4",
+ "text": "Nine floors with an entrance, a covered walk and a flat roof. Every wall, window and step is its own piece. Stand outside, then tap the ground to walk.",
+ "hero": [
+  -0.55,
+  0.08,
+  1
+ ],
+ "exposure": 0.9,
+ "outside": true,
+ "instance": true,
+ "floors": [
+  0,
+  0.8
+ ],
+ "swatches": [
+  {
+   "label": "Walls",
+   "material": "render_cream",
+   "colors": [
+    "#e4d3b3",
+    "#efede7",
+    "#c9a98a"
+   ]
+  },
+  {
+   "label": "Panels",
+   "material": "render_grey",
+   "colors": [
+    "#a2a1a1",
+    "#c4b7a3",
+    "#5d646c"
+   ]
+  },
+  {
+   "label": "Glass",
+   "material": "glass_blue",
+   "colors": [
+    "#1f63b4",
+    "#2f7f78",
+    "#4a4f55"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open left entrance door",
+   "back": "Close left entrance door",
+   "node": "entrance_doors/door_left",
+   "slide": [
+    -0.5,
+    0,
+    0
+   ]
+  },
+  {
+   "label": "Open right entrance door",
+   "back": "Close right entrance door",
+   "node": "entrance_doors/door_right",
+   "slide": [
+    0.5,
+    0,
+    0
+   ]
+  }
+ ],
+ "inside": [
+  {
+   "label": "In front",
+   "eye": [
+    -4.0,
+    1.6,
+    13.0
+   ],
+   "look": [
+    1.0,
+    3.4,
+    4.0
+   ]
+  },
+  {
+   "label": "At the door",
+   "eye": [
+    1.0,
+    2.4,
+    7.1
+   ],
+   "look": [
+    -0.35,
+    1.35,
+    4.6
+   ]
+  }
+ ]
+}

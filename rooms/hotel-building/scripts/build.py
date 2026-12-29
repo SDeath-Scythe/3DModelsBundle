@@ -1,0 +1,128 @@
+"""Hotel building, 26.4 m wide, 14.4 m deep and nine floors high, put together only from the items in this repo.
+Its sections repeat, so a building can be made wider, deeper or higher. The front looks towards -Y and the ground is z = 0.
+Run from the repo root: python3 rooms/hotel-building/scripts/build.py rooms/hotel-building"""
+import sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "_shared"))
+from assemble import *
+
+a = args()
+FL, N = 3.20, 8                                   # height of a floor, floors above the ground floor
+X, Y = 13.2, 7.2                                  # half the width and half the depth
+P, G = .80, 5.00                                  # height of the platform, top of the ground floor
+TOP = G + N * FL
+BACK = -Y + 2.40                                  # wall behind the covered walk
+R = Room("hotel-building", -X, X, -Y, Y, groups=("ground", "entrance", "front", "side_left", "side_right", "back", "roof"))
+f = lambda n: G + (n - 1) * FL                    # the foot of floor n
+
+
+def sec(key, x, y, z, turn, group, w, fit=1, flip=False, **k):
+    """A wall section. Each one laps half a millimetre over the next, so no hairline shows between them. fit makes a row a little shorter."""
+    o = R.put(key, x, y, z, turn, group, **k)
+    o.scale.x = (fit + .001 / w) * (-1 if flip else 1)
+    return o
+
+
+def foot(x, y, turn, group, fit):
+    """The stone foot of a wall. It goes down to the underside of the pavers, so the building does not float."""
+    sec("granite-beam", x, y, -.061, turn, group, 2.4, fit).scale.z = .858 / .8
+
+
+# ---- front: middle, then the same on both sides
+sec("facade-sign-band", 0, -Y, f(1), 0, "front", 6.4)
+for n in range(2, N + 1):
+    sec("glass-curtain-wall", 0, -Y, f(n), 0, "front", 3.2)
+    for s in (-1, 1): sec("facade-pilaster", s * 2.4, -Y, f(n), 0, "front", 1.6)
+for s in (-1, 1):
+    wing, bay, slim = s * 10.8, s * 5.2, s * 7.8
+    sec("facade-slits", wing, -Y, f(1), 0, "front", 4.8)
+    for n in range(3, 7): sec("facade-three-windows", wing, -Y, f(n), 0, "front", 4.8)
+    sec("facade-slits-round", wing, -Y, f(7), 0, "front", 4.8)
+    for n in (1, 2): sec("facade-window", bay, -Y, f(n), 0, "front", 4.0)
+    sec("facade-strip", bay, -Y, f(3), 0, "front", 4.0)
+    sec("facade-two-windows", bay, -Y, f(7), 0, "front", 4.0)
+    for n in (2, 3, 7): sec("facade-canopy", bay, -Y, f(n) - .32, 0, "front", 4.0, .97, flip=s < 0)
+    for n in range(1, N + 1): sec("facade-plain" if 4 <= n <= 6 else "facade-louvre", slim, -Y, f(n), 0, "front", 1.2)
+    for n in range(3, 8):
+        sec("facade-ledge", s * 8.7, -Y, f(n) - .24, 0, "front", 3.0); sec("facade-ledge", s * 11.715, -Y, f(n) - .24, 0, "front", 3.0, 3.03 / 3)
+
+# ---- sides and back
+SX, SF = X - .01, 14.38 / 14.4                    # the sides sit a centimetre in from the ends of the front
+for n in range(1, N + 1):
+    for i in range(6):
+        y = (-6 + 2.4 * i) * SF
+        sec("facade-one-window", -SX, y, f(n), -90, "side_left", 2.4, SF); sec("facade-one-window", SX, y, f(n), 90, "side_right", 2.4, SF)
+    for i in range(11): sec("facade-one-window", (-12 + 2.4 * i) * .9985, Y, f(n), 180, "back", 2.4, .9985)
+D0, D1 = BACK + .01, Y - .01                      # the closed part of the ground floor, front to back
+for s, group in ((-1, "side_left"), (1, "side_right")):
+    q = (D1 - D0) / 12
+    for i in range(5):
+        y = D0 + 2.4 * q * (i + .5)
+        foot(s * SX, y, 90 * s, group, q); sec("granite-beam", s * SX, y, 4.2, 90 * s, group, 2.4, q)
+        if i in (1, 3): sec("shopfront-glass", s * SX, y, P, 90 * s, group, 2.4, q)
+        else:
+            for e in (-1, 1): sec("granite-wall", s * SX, y + e * .6 * q, P, 90 * s, group, 1.2, q)
+    sec("granite-beam", s * SX, (D0 - Y + .04) / 2, 4.2, 90 * s, group, 2.4, (D0 + Y - .04) / 2.4)            # over the open end of the covered walk
+    foot(s * SX, (D0 - Y + .04) / 2, 90 * s, group, (D0 + Y - .04) / 2.4)
+for i in range(11):
+    x = (-12 + 2.4 * i) * .9985
+    foot(x, Y, 180, "back", .9985); sec("granite-beam", x, Y, 4.2, 180, "back", 2.4, .9985)
+    if i % 2: sec("shopfront-glass", x, Y, P, 180, "back", 2.4, .9985)
+    else:
+        for e in (-.6, .6): sec("granite-wall", x + e, Y, P, 180, "back", 1.2, .9985)
+
+# ---- entrance: platform, columns, the wall behind them, steps
+for i in range(11):
+    x = (-12 + 2.4 * i) * .9985
+    sec("granite-platform", x, -Y, 0, 0, "entrance", 2.4, .9985); sec("granite-beam", x, -Y, 4.2, 0, "entrance", 2.4, .9985)
+    sec("arcade-soffit", (-12 + 2.4 * i) * 24.39 / 26.4, (BACK - Y + 1) / 2, 4.2, 0, "entrance", 2.4, 24.39 / 26.4)
+for x in (-12.7, -7.7, -2.2, 2.2, 7.7, 12.7):
+    R.put("granite-column", x, -Y + .5, P, 0, "entrance"); R.put("wall-lantern", x, -Y, P + 2.0, 0, "entrance")
+R.put("sliding-entrance", 0, BACK, P, 0, "entrance", name="entrance_doors")
+for s in (-1, 1):
+    for x in (1.8, 7.8): sec("granite-wall", s * x, BACK, P, 0, "entrance", 1.2)
+    for x in (3.6, 6.0, 9.6): sec("shopfront-glass", s * x, BACK - .05, P, 0, "entrance", 2.4)
+    sec("shopfront-glass", s * 11.99, BACK - .05, P, 0, "entrance", 2.4, 2.38 / 2.4)
+    for i in range(3): sec("entrance-steps", s * (1.2 + 2.4 * i), -Y, 0, 0, "entrance", 2.4)
+    R.put("stone-ball-plinth", s * 7.55, -Y - .60, 0, 0, "entrance")
+    R.put("planter", s * 1.95, BACK - .38, P, 0, "entrance")
+    for x in (9.2, 11.2): sec("terrace-railing", s * x, -Y + .12, P, 0, "entrance", 2.4, 2 / 2.4)
+    sec("terrace-railing", s * (X - .12), (BACK - Y + 1) / 2, P, 90, "entrance", 2.4, 1.36 / 2.4)
+# a small lobby, so there is something to see through the glass doors
+LB = BACK + .16
+for x in (-1.2, 1.2):
+    for y in (1.2, 3.6): R.put("floor-lobby", x, LB + y, P, 0, "entrance"); R.put("ceiling-room", x, LB + y, P + 2.7, 0, "entrance")
+for x in (-1.8, -.6, .6, 1.8): R.put("wall-wood", x, LB + 4.8, P, 0, "entrance")
+for s in (-1, 1):
+    for y in (.6, 1.8, 3.0, 4.2): R.put("wall-wood", s * 2.4, LB + y, P, 90 * -s, "entrance")
+R.put("reception-desk", 0, LB + 3.2, P, 0, "entrance")
+
+# ---- roof
+RX, RY = 26.0 / 26.4, 14.0 / 14.4                 # the tiles end inside the walls
+for i in range(11):
+    for j in range(3):
+        o = R.put("flat-roof", (-12 + 2.4 * i) * RX, (-4.8 + 4.8 * j) * RY, TOP, 0, "roof"); o.scale.x, o.scale.y = RX, RY
+for i in range(6):
+    y = (-6 + 2.4 * i) * SF
+    sec("roof-parapet", -SX, y, TOP, -90, "roof", 2.4, SF); sec("roof-parapet", SX, y, TOP, 90, "roof", 2.4, SF)
+for i in range(11): sec("roof-parapet", (-12 + 2.4 * i) * .9985, Y, TOP, 180, "roof", 2.4, .9985)
+for i in range(7): sec("roof-parapet", -7.2 + 2.4 * i, -Y, TOP, 0, "roof", 2.4)
+R.put("facade-crown", 0, -Y, TOP, 0, "roof")
+R.put("roof-box", 0, -1.5, TOP, 0, "roof")
+for s in (-1, 1):
+    for x in (9.2, 12.4): R.put("roof-floodlight", s * x, -Y + .13, f(7) + 8.1, 0, "roof")
+
+# ---- ground
+for i in range(12):
+    for j in range(3): R.put("pavers", -13.2 + 2.4 * i, -Y - 1.2 - 2.4 * j, 0, 0, "ground")
+
+finish_room(a, R, {
+    "01_front_corner": dict(eye=(-33, -56, 9), look=(.4, -2, 16.4), lens=32),
+    "02_front": dict(eye=(0, -72, 13.0), look=(0, 0, 16.6), lens=38),
+    "03_entrance": dict(eye=(-6.5, -19.5, 2.0), look=(.4, -5, 3.6), lens=24),
+    "04_covered_walk": dict(eye=(-11.6, -5.6, 2.45), look=(4, -5.7, 2.2), lens=20),
+    "05_entrance_doors": dict(eye=(-1.3, -10.6, 1.9), look=(.1, -4.8, 2.2), lens=24),
+    "06_top_floors": dict(eye=(-19, -29, 27), look=(-1.5, -5, 28.5), lens=44),
+    "07_roof": dict(eye=(-24, -31, 52), look=(0, 0, 27), lens=34),
+    "08_back_corner": dict(eye=(34, 54, 13), look=(0, 0, 16.2), lens=32),
+    "09_other_side": dict(eye=(33, -55, 5), look=(-.4, -2, 16.6), lens=32),
+}, lamps=[dict(loc=(0, LB + 2.0, P + 2.60), size=(3, 3), power=320)], exposure=-.42, sky=.85, outside=True, max_mb=40)
