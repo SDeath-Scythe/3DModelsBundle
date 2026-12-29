@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **174 separate pieces**. The pieces are put together into **12 rooms and one building**, and you can use them again for other places.
+A hotel in 3D, made of **186 separate pieces**. The pieces are put together into **13 rooms and one building**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To use a model on a website:** take its GLB file.
@@ -8,7 +8,7 @@ A hotel in 3D, made of **174 separate pieces**. The pieces are put together into
 
 ## Contents
 
-- [Rooms and building](#rooms-and-building) (13)
+- [Rooms and building](#rooms-and-building) (14)
 - [Beds and bedroom furniture](#beds-and-bedroom-furniture) (10)
 - [Bedroom fittings and decoration](#bedroom-fittings-and-decoration) (10)
 - [Small room items](#small-room-items) (7)
@@ -22,7 +22,9 @@ A hotel in 3D, made of **174 separate pieces**. The pieces are put together into
 - [Library](#library) (7)
 - [Laundry and housekeeping](#laundry-and-housekeeping) (6)
 - [Inside doors and windows](#inside-doors-and-windows) (6)
-- [Lifts, stairs and safety](#lifts-stairs-and-safety) (6)
+- [Lifts, stairs and safety](#lifts-stairs-and-safety) (10)
+- [Signs and numbers](#signs-and-numbers) (5)
+- [Public toilets](#public-toilets) (3)
 - [Car park](#car-park) (5)
 - [Inside walls](#inside-walls) (12)
 - [Floors and ceilings](#floors-and-ceilings) (12)
@@ -36,6 +38,7 @@ A hotel in 3D, made of **174 separate pieces**. The pieces are put together into
 | Picture | Model |
 |---|---|
 | <a href="rooms/hotel-building"><img src="rooms/hotel-building/renders/01_front_corner.jpg" width="170" alt="Hotel building"></a> | **[Hotel building](rooms/hotel-building)**<br>A nine floor hotel from the outside. It uses 41 kinds of piece, 602 in all.<br>26.40 m wide, 14.40 m deep, 30.60 m to the roof and 32.27 m to the top of the crown.<br>[Viewer](rooms/hotel-building/hotel-building.html) or [GLB file](rooms/hotel-building/hotel-building.glb) |
+| <a href="rooms/lift-lobby"><img src="rooms/lift-lobby/renders/01_overview.jpg" width="170" alt="Lift lobby"></a> | **[Lift lobby](rooms/lift-lobby)**<br>Two lifts, a floor directory, a fire door and the stairs behind it, on a piece of corridor. This part repeats on every floor and joins the floors of the hotel.<br>5.40 x 4.94 m for the lobby and its corridor, 3.30 m high, with 5.40 x 4.80 m of stairs behind.<br>[Viewer](rooms/lift-lobby/lift-lobby.html) or [GLB file](rooms/lift-lobby/lift-lobby.glb) |
 | <a href="rooms/guest-room"><img src="rooms/guest-room/renders/01_overview.jpg" width="170" alt="Guest room"></a> | **[Guest room](rooms/guest-room)**<br>A bedroom and its bathroom in one model.<br>Bedroom 4.80 x 4.80 m, bathroom 2.40 x 2.40 m, 2.70 m high.<br>[Viewer](rooms/guest-room/guest-room.html) or [GLB file](rooms/guest-room/guest-room.glb) |
 | <a href="rooms/twin-room"><img src="rooms/twin-room/renders/01_overview.jpg" width="170" alt="Twin room"></a> | **[Twin room](rooms/twin-room)**<br>A bedroom with two single beds and its bathroom in one model. It shares its plan with `guest-room`.<br>Bedroom 4.80 x 4.80 m, bathroom 2.40 x 2.40 m, 2.70 m high.<br>[Viewer](rooms/twin-room/twin-room.html) or [GLB file](rooms/twin-room/twin-room.glb) |
 | <a href="rooms/apartment"><img src="rooms/apartment/renders/01_overview.jpg" width="170" alt="Apartment"></a> | **[Apartment](rooms/apartment)**<br>A living room with a sofa corner, a table for three and an open kitchen.<br>4.80 x 4.80 m, 2.70 m high.<br>[Viewer](rooms/apartment/apartment.html) or [GLB file](rooms/apartment/apartment.glb) |
@@ -229,9 +232,31 @@ A hotel in 3D, made of **174 separate pieces**. The pieces are put together into
 | <a href="items/lift-doors"><img src="items/lift-doors/renders/01_hero_three_quarter.jpg" width="170" alt="Lift doors"></a> | **[Lift doors](items/lift-doors)**<br>Two steel lift doors in a steel frame, with a floor display above. They fit the opening in `wall-door`.<br>1.90 m wide, 0.19 m deep, 2.22 m high.<br>[Viewer](items/lift-doors/lift-doors.html) or [GLB file](items/lift-doors/lift-doors.glb) |
 | <a href="items/lift-cabin"><img src="items/lift-cabin/renders/01_hero_three_quarter.jpg" width="170" alt="Lift cabin"></a> | **[Lift cabin](items/lift-cabin)**<br>The inside of a lift: wood panels, a mirror, a hand rail, floor buttons and a lit ceiling. It is 1.60 m wide and 1.40 m deep inside.<br>1.66 m wide, 1.46 m deep, 2.37 m high.<br>[Viewer](items/lift-cabin/lift-cabin.html) or [GLB file](items/lift-cabin/lift-cabin.glb) |
 | <a href="items/lift-buttons"><img src="items/lift-buttons/renders/01_hero_three_quarter.jpg" width="170" alt="Lift buttons"></a> | **[Lift buttons](items/lift-buttons)**<br>A steel plate with an up and a down button. The up button is lit.<br>0.09 m wide, 0.01 m deep, 0.22 m high.<br>[Viewer](items/lift-buttons/lift-buttons.html) or [GLB file](items/lift-buttons/lift-buttons.glb) |
+| <a href="items/lift-directory"><img src="items/lift-directory/renders/01_hero_three_quarter.jpg" width="170" alt="Lift directory"></a> | **[Lift directory](items/lift-directory)**<br>A framed board that says what is on each floor.<br>0.46 m wide, 0.03 m deep, 0.64 m high.<br>[Viewer](items/lift-directory/lift-directory.html) or [GLB file](items/lift-directory/lift-directory.glb) |
+| <a href="items/fire-door"><img src="items/fire-door/renders/01_hero_three_quarter.jpg" width="170" alt="Fire door"></a> | **[Fire door](items/fire-door)**<br>A grey steel fire door with a red push bar, a narrow window and a door closer.<br>1.03 m wide, 0.19 m deep, 2.12 m high.<br>[Viewer](items/fire-door/fire-door.html) or [GLB file](items/fire-door/fire-door.glb) |
 | <a href="items/staircase"><img src="items/staircase/renders/01_hero_three_quarter.jpg" width="170" alt="Staircase"></a> | **[Staircase](items/staircase)**<br>Two flights of nine steps with a landing between them, metal bars and a wood hand rail. It climbs one floor of 3 m.<br>2.41 m wide, 3.54 m deep, 3.99 m high.<br>[Viewer](items/staircase/staircase.html) or [GLB file](items/staircase/staircase.glb) |
+| <a href="items/stairs-upper"><img src="items/stairs-upper/renders/01_hero_three_quarter.jpg" width="170" alt="Stairs upper"></a> | **[Stairs upper](items/stairs-upper)**<br>Stairs that turn back on themselves, for a floor 3.20 m high: two flights of marble steps, a landing, and black railings with a wood handrail.<br>2.41 m wide, 3.54 m deep, 4.19 m high.<br>[Viewer](items/stairs-upper/stairs-upper.html) or [GLB file](items/stairs-upper/stairs-upper.glb) |
+| <a href="items/stairs-ground"><img src="items/stairs-ground/renders/01_hero_three_quarter.jpg" width="170" alt="Stairs ground"></a> | **[Stairs ground](items/stairs-ground)**<br>The longer stairs from the ground floor, 4.20 m high, in the same marble and railings as `stairs-upper`.<br>2.41 m wide, 4.10 m deep, 5.19 m high.<br>[Viewer](items/stairs-ground/stairs-ground.html) or [GLB file](items/stairs-ground/stairs-ground.glb) |
 | <a href="items/fire-extinguisher"><img src="items/fire-extinguisher/renders/01_hero_three_quarter.jpg" width="170" alt="Fire extinguisher"></a> | **[Fire extinguisher](items/fire-extinguisher)**<br>A red fire extinguisher with a hose, a gauge and a safety pin, on a wall bracket.<br>0.19 m wide, 0.23 m deep, 0.59 m high.<br>[Viewer](items/fire-extinguisher/fire-extinguisher.html) or [GLB file](items/fire-extinguisher/fire-extinguisher.glb) |
 | <a href="items/exit-sign"><img src="items/exit-sign/renders/01_hero_three_quarter.jpg" width="170" alt="Exit sign"></a> | **[Exit sign](items/exit-sign)**<br>A lit green exit sign with a running figure, a door and an arrow.<br>0.38 m wide, 0.04 m deep, 0.20 m high.<br>[Viewer](items/exit-sign/exit-sign.html) or [GLB file](items/exit-sign/exit-sign.glb) |
+
+## Signs and numbers
+
+| Picture | Model |
+|---|---|
+| <a href="items/room-number-plate"><img src="items/room-number-plate/renders/01_hero_three_quarter.jpg" width="170" alt="Room number plate"></a> | **[Room number plate](items/room-number-plate)**<br>A dark door plate with a thin brass line. Put `sign-digits` on it for the number.<br>0.17 m wide, 0.01 m deep, 0.12 m high.<br>[Viewer](items/room-number-plate/room-number-plate.html) or [GLB file](items/room-number-plate/room-number-plate.glb) |
+| <a href="items/floor-number-plate"><img src="items/floor-number-plate/renders/01_hero_three_quarter.jpg" width="170" alt="Floor number plate"></a> | **[Floor number plate](items/floor-number-plate)**<br>A larger dark plate with the word FLOOR. Put one of `sign-digits` above it.<br>0.30 m wide, 0.02 m deep, 0.38 m high.<br>[Viewer](items/floor-number-plate/floor-number-plate.html) or [GLB file](items/floor-number-plate/floor-number-plate.glb) |
+| <a href="items/sign-digits"><img src="items/sign-digits/renders/01_hero_three_quarter.jpg" width="170" alt="Sign digits"></a> | **[Sign digits](items/sign-digits)**<br>Brass figures 0 to 9 and the letter G, each its own part, for room and floor plates.<br>0.31 m wide, 0.00 m deep, 0.12 m high.<br>[Viewer](items/sign-digits/sign-digits.html) or [GLB file](items/sign-digits/sign-digits.glb) |
+| <a href="items/sign-men"><img src="items/sign-men/renders/01_hero_three_quarter.jpg" width="170" alt="Sign men"></a> | **[Sign men](items/sign-men)**<br>A round sign with a man on it, for the toilet door.<br>0.16 m wide, 0.01 m deep, 0.22 m high.<br>[Viewer](items/sign-men/sign-men.html) or [GLB file](items/sign-men/sign-men.glb) |
+| <a href="items/sign-women"><img src="items/sign-women/renders/01_hero_three_quarter.jpg" width="170" alt="Sign women"></a> | **[Sign women](items/sign-women)**<br>A round sign with a woman on it, for the toilet door.<br>0.16 m wide, 0.01 m deep, 0.22 m high.<br>[Viewer](items/sign-women/sign-women.html) or [GLB file](items/sign-women/sign-women.glb) |
+
+## Public toilets
+
+| Picture | Model |
+|---|---|
+| <a href="items/toilet-cubicle"><img src="items/toilet-cubicle/renders/01_hero_three_quarter.jpg" width="170" alt="Toilet cubicle"></a> | **[Toilet cubicle](items/toilet-cubicle)**<br>One toilet cubicle: a side panel, a door with a lock that turns red or green, and steel feet. Put them side by side to make a row.<br>1.22 m wide, 1.54 m deep, 2.04 m high.<br>[Viewer](items/toilet-cubicle/toilet-cubicle.html) or [GLB file](items/toilet-cubicle/toilet-cubicle.glb) |
+| <a href="items/urinal"><img src="items/urinal/renders/01_hero_three_quarter.jpg" width="170" alt="Urinal"></a> | **[Urinal](items/urinal)**<br>A white wall urinal with a steel flush valve.<br>0.35 m wide, 0.35 m deep, 0.83 m high.<br>[Viewer](items/urinal/urinal.html) or [GLB file](items/urinal/urinal.glb) |
+| <a href="items/hand-dryer"><img src="items/hand-dryer/renders/01_hero_three_quarter.jpg" width="170" alt="Hand dryer"></a> | **[Hand dryer](items/hand-dryer)**<br>A brushed steel hand dryer with a small blue light.<br>0.27 m wide, 0.15 m deep, 0.33 m high.<br>[Viewer](items/hand-dryer/hand-dryer.html) or [GLB file](items/hand-dryer/hand-dryer.glb) |
 
 ## Car park
 
@@ -327,7 +352,6 @@ A hotel in 3D, made of **174 separate pieces**. The pieces are put together into
 
 Next, in this order:
 
-- **Lift and stair lobby:** the place that joins the floors, with stairs that fit the building's floor heights.
 - **Ground floor:** reception, restaurant and public toilets behind the entrance.
 - **Middle floor:** meeting room, event hall, gym and billiard room on one corridor, with the library and laundry room.
 - **Bedroom floor:** a longer corridor with room numbers, and the apartment's bedroom and bathroom.
