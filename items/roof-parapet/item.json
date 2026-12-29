@@ -1,0 +1,24 @@
+{
+ "key": "roof-parapet",
+ "title": "Low wall for a roof edge",
+ "title_a": "Roof edge wall",
+ "title_b": "with a cap",
+ "accent": "#8a6f42",
+ "text": "2.4 m long and 1 m high.",
+ "swatches": [
+  {
+   "label": "Wall",
+   "material": "render_cream",
+   "colors": [
+    "#e4d3b3",
+    "#efede7",
+    "#c9a98a"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.2,
+  1
+ ]
+}
