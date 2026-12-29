@@ -1,0 +1,33 @@
+{
+ "key": "glass-curtain-wall",
+ "title": "Glass wall",
+ "title_a": "Glass wall",
+ "title_b": "in blue",
+ "accent": "#1f63b4",
+ "text": "Three panes across and one floor high. Stack it as high as you like.",
+ "swatches": [
+  {
+   "label": "Glass",
+   "material": "glass_blue",
+   "colors": [
+    "#1f63b4",
+    "#2f7f78",
+    "#4a4f55"
+   ]
+  },
+  {
+   "label": "Bars",
+   "material": "metal_dark",
+   "colors": [
+    "#31363c",
+    "#cfcfce",
+    "#8a6f42"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.2,
+  1
+ ]
+}
