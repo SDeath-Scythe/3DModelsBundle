@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **118 separate pieces**. The pieces are put together into **8 rooms and one building**, and you can use them again for other places.
+A hotel in 3D, made of **125 separate pieces**. The pieces are put together into **8 rooms and one building**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To use a model on a website:** take its GLB file.
@@ -16,10 +16,10 @@ A hotel in 3D, made of **118 separate pieces**. The pieces are put together into
 - [Restaurant, bar and kitchen](#restaurant-bar-and-kitchen) (7)
 - [Meeting room](#meeting-room) (3)
 - [Gym](#gym) (6)
-- [Billiard room](#billiard-room) (2)
-- [Event hall](#event-hall) (4)
+- [Billiard room](#billiard-room) (5)
+- [Event hall](#event-hall) (6)
 - [Inside doors and windows](#inside-doors-and-windows) (4)
-- [Lifts, stairs and safety](#lifts-stairs-and-safety) (2)
+- [Lifts, stairs and safety](#lifts-stairs-and-safety) (4)
 - [Inside walls](#inside-walls) (12)
 - [Floors and ceilings](#floors-and-ceilings) (12)
 - [Outside walls and windows](#outside-walls-and-windows) (15)
@@ -131,15 +131,20 @@ A hotel in 3D, made of **118 separate pieces**. The pieces are put together into
 
 | Picture | Model |
 |---|---|
+| <a href="items/pool-table"><img src="items/pool-table/renders/01_hero_three_quarter.jpg" width="170" alt="Pool table"></a> | **[Pool table](items/pool-table)**<br>A pool table with green cloth, black sides, metal corners, fifteen balls in a triangle, a white ball and two cues.<br>2.45 m wide, 1.34 m deep, 0.84 m high.<br>[Viewer](items/pool-table/pool-table.html) or [GLB file](items/pool-table/pool-table.glb) |
 | <a href="items/cue-rack"><img src="items/cue-rack/renders/01_hero_three_quarter.jpg" width="170" alt="Cue rack"></a> | **[Cue rack](items/cue-rack)**<br>A wood cue rack for the wall with six cues.<br>0.82 m wide, 0.14 m deep, 1.52 m high.<br>[Viewer](items/cue-rack/cue-rack.html) or [GLB file](items/cue-rack/cue-rack.glb) |
 | <a href="items/billiard-lamp"><img src="items/billiard-lamp/renders/01_hero_three_quarter.jpg" width="170" alt="Billiard lamp"></a> | **[Billiard lamp](items/billiard-lamp)**<br>A long lamp with three green shades, for over the pool table.<br>1.18 m wide, 0.34 m deep, 1.05 m high.<br>[Viewer](items/billiard-lamp/billiard-lamp.html) or [GLB file](items/billiard-lamp/billiard-lamp.glb) |
+| <a href="items/leather-sofa"><img src="items/leather-sofa/renders/01_hero_three_quarter.jpg" width="170" alt="Leather sofa"></a> | **[Leather sofa](items/leather-sofa)**<br>A black leather sofa for two with a tufted back and metal legs.<br>1.64 m wide, 0.83 m deep, 0.81 m high.<br>[Viewer](items/leather-sofa/leather-sofa.html) or [GLB file](items/leather-sofa/leather-sofa.glb) |
+| <a href="items/leather-armchair"><img src="items/leather-armchair/renders/01_hero_three_quarter.jpg" width="170" alt="Leather armchair"></a> | **[Leather armchair](items/leather-armchair)**<br>A black leather armchair with a tufted back and metal legs. It goes with `leather-sofa`.<br>0.92 m wide, 0.83 m deep, 0.81 m high.<br>[Viewer](items/leather-armchair/leather-armchair.html) or [GLB file](items/leather-armchair/leather-armchair.glb) |
 
 ## Event hall
 
 | Picture | Model |
 |---|---|
 | <a href="items/stage"><img src="items/stage/renders/01_hero_three_quarter.jpg" width="170" alt="Stage"></a> | **[Stage](items/stage)**<br>A low stage of four carpeted decks, 4.80 x 2.40 m, on metal legs with a pleated black skirt.<br>4.84 m wide, 2.42 m deep, 0.40 m high.<br>[Viewer](items/stage/stage.html) or [GLB file](items/stage/stage.glb) |
+| <a href="items/head-table"><img src="items/head-table/renders/01_hero_three_quarter.jpg" width="170" alt="Head table"></a> | **[Head table](items/head-table)**<br>A long table with a white top and a pleated red skirt on three sides. The back is open.<br>1.92 m wide, 0.82 m deep, 0.75 m high.<br>[Viewer](items/head-table/head-table.html) or [GLB file](items/head-table/head-table.glb) |
 | <a href="items/banquet-table"><img src="items/banquet-table/renders/01_hero_three_quarter.jpg" width="170" alt="Banquet table"></a> | **[Banquet table](items/banquet-table)**<br>A round 1.5 m banquet table with a white top and a pleated gold skirt.<br>1.61 m wide, 1.61 m deep, 0.75 m high.<br>[Viewer](items/banquet-table/banquet-table.html) or [GLB file](items/banquet-table/banquet-table.glb) |
+| <a href="items/banquet-chair"><img src="items/banquet-chair/renders/01_hero_three_quarter.jpg" width="170" alt="Banquet chair"></a> | **[Banquet chair](items/banquet-chair)**<br>A gold metal banquet chair with a brown padded seat and a rounded back.<br>0.44 m wide, 0.51 m deep, 0.94 m high.<br>[Viewer](items/banquet-chair/banquet-chair.html) or [GLB file](items/banquet-chair/banquet-chair.glb) |
 | <a href="items/projector-screen"><img src="items/projector-screen/renders/01_hero_three_quarter.jpg" width="170" alt="Projector screen"></a> | **[Projector screen](items/projector-screen)**<br>A pull-down screen, 2.4 m wide, in a white case.<br>2.60 m wide, 0.10 m deep, 1.77 m high.<br>[Viewer](items/projector-screen/projector-screen.html) or [GLB file](items/projector-screen/projector-screen.glb) |
 | <a href="items/notepad"><img src="items/notepad/renders/01_hero_three_quarter.jpg" width="170" alt="Notepad"></a> | **[Notepad](items/notepad)**<br>A yellow lined notepad with a black pen.<br>0.15 m wide, 0.21 m deep, 0.02 m high.<br>[Viewer](items/notepad/notepad.html) or [GLB file](items/notepad/notepad.glb) |
 
@@ -158,6 +163,8 @@ A hotel in 3D, made of **118 separate pieces**. The pieces are put together into
 |---|---|
 | <a href="items/lift-doors"><img src="items/lift-doors/renders/01_hero_three_quarter.jpg" width="170" alt="Lift doors"></a> | **[Lift doors](items/lift-doors)**<br>Two steel lift doors in a steel frame, with a floor display above. They fit the opening in `wall-door`.<br>1.90 m wide, 0.19 m deep, 2.22 m high.<br>[Viewer](items/lift-doors/lift-doors.html) or [GLB file](items/lift-doors/lift-doors.glb) |
 | <a href="items/lift-cabin"><img src="items/lift-cabin/renders/01_hero_three_quarter.jpg" width="170" alt="Lift cabin"></a> | **[Lift cabin](items/lift-cabin)**<br>The inside of a lift: wood panels, a mirror, a hand rail, floor buttons and a lit ceiling. It is 1.60 m wide and 1.40 m deep inside.<br>1.66 m wide, 1.46 m deep, 2.37 m high.<br>[Viewer](items/lift-cabin/lift-cabin.html) or [GLB file](items/lift-cabin/lift-cabin.glb) |
+| <a href="items/lift-buttons"><img src="items/lift-buttons/renders/01_hero_three_quarter.jpg" width="170" alt="Lift buttons"></a> | **[Lift buttons](items/lift-buttons)**<br>A steel plate with an up and a down button. The up button is lit.<br>0.09 m wide, 0.01 m deep, 0.22 m high.<br>[Viewer](items/lift-buttons/lift-buttons.html) or [GLB file](items/lift-buttons/lift-buttons.glb) |
+| <a href="items/staircase"><img src="items/staircase/renders/01_hero_three_quarter.jpg" width="170" alt="Staircase"></a> | **[Staircase](items/staircase)**<br>Two flights of nine steps with a landing between them, metal bars and a wood hand rail. It climbs one floor of 3 m.<br>2.41 m wide, 3.54 m deep, 3.99 m high.<br>[Viewer](items/staircase/staircase.html) or [GLB file](items/staircase/staircase.glb) |
 
 ## Inside walls
 
@@ -243,9 +250,9 @@ A hotel in 3D, made of **118 separate pieces**. The pieces are put together into
 
 Being built now, in this order:
 
-- [ ] **Billiard room:** pool table, leather sofa and armchair, and the room itself.
-- [ ] **Event hall:** banquet chair, head table, lectern, stage steps, water bottle, and the room itself.
-- [ ] **Lifts and stairs:** lift buttons, staircase, fire extinguisher, exit sign.
+- [ ] **Billiard room:** the room itself.
+- [ ] **Event hall:** lectern, stage steps, water bottle, and the room itself.
+- [ ] **Lifts and stairs:** fire extinguisher, exit sign.
 - [ ] **Small room items:** minibar, safe, kettle tray, bath towels, luggage rack.
 
 Only ideas for now:
