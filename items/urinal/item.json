@@ -1,0 +1,25 @@
+{
+ "key": "urinal",
+ "title": "Urinal",
+ "title_a": "Urinal",
+ "title_b": "with a flush sensor",
+ "accent": "#7a8a92",
+ "text": "A white ceramic urinal that hangs on the wall, with a steel sensor plate above it that flushes by itself.",
+ "hero": [
+  -0.65,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Ceramic",
+   "material": "ceramic_white",
+   "colors": [
+    "#f3f3f0",
+    "#e6dfd0",
+    "#3a3d40"
+   ]
+  }
+ ],
+ "moves": []
+}
