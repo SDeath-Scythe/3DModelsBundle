@@ -1,0 +1,25 @@
+{
+ "key": "cruet-set",
+ "title": "Cruet set",
+ "title_a": "Cruet",
+ "title_b": "set",
+ "accent": "#5f6b73",
+ "text": "Salt, pepper and toothpicks in a steel carrier with a ring to lift it by.",
+ "hero": [
+  -0.9,
+  0.8,
+  1.5
+ ],
+ "swatches": [
+  {
+   "label": "Metal",
+   "material": "metal_silver",
+   "colors": [
+    "#cfcfce",
+    "#c9a45a",
+    "#b5765a"
+   ]
+  }
+ ],
+ "moves": []
+}
