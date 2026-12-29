@@ -1,0 +1,15 @@
+{
+ "key": "horseshoe-arch",
+ "title": "Horseshoe arch",
+ "title_a": "Horseshoe arch",
+ "title_b": "with carved stars",
+ "accent": "#8a5a34",
+ "text": "A plaster arch with a carved star pattern and a moulded edge, 1.80 m wide. It stands on a column on either side, and arches stand side by side to make a row.",
+ "hero": [
+  -0.55,
+  0.2,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}
