@@ -1,0 +1,25 @@
+{
+ "key": "newspaper-rack",
+ "title": "Newspaper rack",
+ "title_a": "Newspaper",
+ "title_b": "rack",
+ "accent": "#7a4a2b",
+ "text": "A walnut stand with four brass rods and a newspaper over each one. The newspaper is made up.",
+ "hero": [
+  -0.65,
+  0.4,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_walnut",
+   "colors": [
+    "#ffffff",
+    "#b98a5e",
+    "#5d4a3e"
+   ]
+  }
+ ],
+ "moves": []
+}
