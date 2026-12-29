@@ -12,6 +12,6 @@ A framed board that says what is on each floor.
 
 **Guessed:** the whole piece. No photo shows one. The floors are the ones of our own model hotel.
 
-**Checks:** `check_item.py` passes (18 parts, 5,533 triangles, 0.23 MB) and the viewer test passes. Reviews are in `reviews/`.
+**Checks:** `check_item.py` passes (18 parts, 5,455 triangles, 0.23 MB) and the viewer test passes. Reviews are in `reviews/`.
 
 **Changed after review:** The letters stand clear of the board, and the frame is closed at the corners.

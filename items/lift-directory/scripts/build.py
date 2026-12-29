@@ -19,7 +19,7 @@ def left(name, text, size, m, x, z, **k):              # lettering that starts a
     o.location = (x - min(v.co.x for v in o.data.vertices), -.0210, z)
 left("title", "HOTEL FLOORS", .030, brass, -.180, .236, spacing=1.2)
 box("line_top", (.360, .0012, .0022), (0, -.0206, .200), root, brass, bevel=0)
-rows = (("2 - 8", "Bedrooms", "Rooms 201 to 808"), ("1", "Events and leisure", "Event hall, meeting room, gym, billiards, library"), ("G", "Reception", "Restaurant, lounge, public toilets"))
+rows = (("2 - 8", "Bedrooms", "Rooms 201 to 807"), ("1", "Events and leisure", "Event hall, meeting room, gym, billiards, library"), ("G", "Reception", "Restaurant, lounge, public toilets"))
 for i, (n, t, s) in enumerate(rows):
     z = .110 - i * .150
     left(f"floor_{i+1}", n, .046, brass, -.180, z)
