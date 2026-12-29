@@ -1,0 +1,33 @@
+{
+  "key": "luggage-cart",
+  "title": "Hotel luggage cart",
+  "title_a": "Luggage cart",
+  "title_b": "in polished brass",
+  "accent": "#b5863a",
+  "text": "A bellman's cart with a hanging rail and a carpeted deck.",
+  "swatches": [
+    {
+      "label": "Metal",
+      "material": "metal_brass",
+      "colors": [
+        "#c79a4b",
+        "#cfcfce",
+        "#2b2a29"
+      ]
+    },
+    {
+      "label": "Carpet",
+      "material": "carpet_red",
+      "colors": [
+        "#6e1f22",
+        "#2f4a43",
+        "#33363b"
+      ]
+    }
+  ],
+  "hero": [
+    -0.6,
+    0.28,
+    1
+  ]
+}
