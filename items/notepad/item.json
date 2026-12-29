@@ -1,0 +1,25 @@
+{
+ "key": "notepad",
+ "title": "Notepad",
+ "title_a": "Notepad",
+ "title_b": "with a pen",
+ "accent": "#c9a227",
+ "text": "A yellow lined pad with a black pen, one for each guest.",
+ "hero": [
+  -0.5,
+  0.9,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Paper",
+   "material": "paper_yellow",
+   "colors": [
+    "#f3d56a",
+    "#f8f6ef",
+    "#cfe0ee"
+   ]
+  }
+ ],
+ "moves": []
+}
