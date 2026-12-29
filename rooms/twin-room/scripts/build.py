@@ -34,10 +34,17 @@ R.put("wardrobe", R.x1 - .32, .10, 0, -90)
 R.put("desk", -.45, R.y0 + .27, 0, 180)
 R.on("front", "tv", -.45, 1.10)
 R.on("front", "split-ac", -1.6, 2.18)
-R.put("coat-stand", .75, R.y0 + .30)
+R.put("coat-stand", .88, R.y0 + .30)
 R.put("tub-armchair", -1.68, -.22, 0, 40)
 R.put("tub-armchair", -1.68, -1.66, 0, 140)
 R.put("round-table", -1.80, -.94)
+
+# small things for the guest
+R.put("kettle-tray", -.12, R.y0 + .27, .7505, 180)
+R.put("minibar", .42, R.y0 + .235, 0, 180, pose={"door": (0, 0, -88)})   # closed; the viewer opens it
+R.put("slippers", -.25, 1.12)                                      # between the beds
+def shelf(key, i, out=0): R.put(key, R.x1 - .32 - out, .10 - .664, .092 + .356 * i + (.0115 if i else 0), -90)     # in the open shelves of the wardrobe
+shelf("towel-stack", 1); shelf("room-safe", 2); shelf("toiletries", 3, .12)
 
 # ---------------------------------------------------------------- bathroom, behind the back half of the right wall
 BX = R.x1 + .12
@@ -59,6 +66,8 @@ R.put("toilet", R.x1, R.y0 + .58, 0, -90)
 R.put("basin", BX + .85, R.y0, 0, 180)
 R.on("front", "mirror-shelf", BX + .85, 1.22)
 R.on("front", "towel-ring", BX + .30, 1.30)
+R.on("front", "hairdryer", BX + 1.40, 1.42)
+for k in ("wall-hook", "bathrobe"): R.on("left", k, .60, 1.78)
 
 CUT = ("ceiling", "wall_front", "wall_right")
 finish_room(a, R, {
@@ -70,5 +79,6 @@ finish_room(a, R, {
     "06_top_down": dict(eye=(1.25, -.01, 11.5), look=(1.25, 0, 0), lens=40, hide=("ceiling",)),
     "07_basin": dict(eye=(BX + 1.0, 1.95, 1.55), look=(BX + 1.1, 0, 1.0), lens=18),
     "08_shower": dict(eye=(BX + .25, .35, 1.55), look=(BX + 1.9, 2.1, .95), lens=18),
+    "10_shelves": dict(eye=(.75, -.75, 1.45), look=(2.3, -.56, .95), lens=26),
     "09_desk_wall": dict(eye=(1.35, 1.3, 1.6), look=(-.5, -2.4, 1.2), lens=19),
 }, lamps=[dict(loc=(0, 0, 2.62), size=(3.6, 3.6), power=95), dict(loc=(BX + 1.2, 1.2, 2.62), size=(1.8, 1.8), power=30)], exposure=.2, sky=1.2)

@@ -8,7 +8,9 @@ A bedroom with two single beds and its bathroom in one model, put together only 
 - **Groups:** `floor`, `furniture`, `wall_back`, `wall_front`, `wall_left`, `wall_right`, `ceiling`. A viewer can hide a group to look in.
 - **Doors:** `bathroom-door_1/door_leaf` stands open at 80 degrees, `room-door_1/door_leaf` is closed. Both open on a tap in the viewer.
 
-**Guessed:** the floor plan, both room sizes, and the place of the toilet and the wardrobe.
+**Small things in it:** the minibar and the kettle tray are at the desk. The wardrobe's open shelves hold towels, the safe and the toiletries. Slippers are between the beds. The bathroom has a hairdryer, and a robe on a wall hook. `minibar_1/door` opens on a tap.
+
+**Guessed:** where the small things go, the floor plan, both room sizes, and the place of the toilet and the wardrobe.
 
 **Left as it is:** the desk has no chair. Seen from outside, the corners between the walls are open.
 

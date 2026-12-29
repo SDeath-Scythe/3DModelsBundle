@@ -3,7 +3,7 @@
  "w": 7.64,
  "d": 5.055,
  "h": 2.79,
- "tris": 1103340,
+ "tris": 1273658,
  "items": {
   "wall-plain": 12,
   "skirting": 16,
@@ -31,6 +31,12 @@
   "coat-stand": 1,
   "tub-armchair": 2,
   "round-table": 1,
+  "kettle-tray": 1,
+  "minibar": 1,
+  "slippers": 1,
+  "towel-stack": 1,
+  "room-safe": 1,
+  "toiletries": 1,
   "wall-tiled": 7,
   "wall-tiled-door": 1,
   "shower-tray": 1,
@@ -40,6 +46,9 @@
   "toilet": 1,
   "basin": 1,
   "mirror-shelf": 1,
-  "towel-ring": 1
+  "towel-ring": 1,
+  "hairdryer": 1,
+  "wall-hook": 1,
+  "bathrobe": 1
  }
 }
