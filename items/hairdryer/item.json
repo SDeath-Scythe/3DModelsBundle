@@ -1,0 +1,15 @@
+{
+ "key": "hairdryer",
+ "title": "Hairdryer with its wall unit",
+ "title_a": "Hairdryer",
+ "title_b": "with its wall unit",
+ "accent": "#4f8f6a",
+ "text": "A white hairdryer that hangs in a fork on its wall unit, with a coiled cord and a flat nozzle.",
+ "hero": [
+  -0.7,
+  0.25,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}
