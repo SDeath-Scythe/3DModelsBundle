@@ -1,0 +1,25 @@
+{
+ "key": "sign-women",
+ "title": "Women's toilet sign",
+ "title_a": "Women's sign",
+ "title_b": "for a toilet door",
+ "accent": "#c8a45c",
+ "text": "A dark plate with round corners and a brass figure in a dress.",
+ "hero": [
+  -0.5,
+  0.2,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Plate",
+   "material": "plate_dark",
+   "colors": [
+    "#22262b",
+    "#4a3426",
+    "#24443a"
+   ]
+  }
+ ],
+ "moves": []
+}
