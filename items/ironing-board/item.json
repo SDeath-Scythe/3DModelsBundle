@@ -1,0 +1,36 @@
+{
+ "key": "ironing-board",
+ "title": "Ironing board",
+ "title_a": "Ironing board",
+ "title_b": "with an iron",
+ "accent": "#2c5f86",
+ "text": "A folding board with a blue cover, and a steam iron on its wire rest.",
+ "hero": [
+  -0.45,
+  0.4,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Cover",
+   "material": "fabric_cover",
+   "colors": [
+    "#a9c3d6",
+    "#d9d3c4",
+    "#8f9a86"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Lift the iron",
+   "back": "Put it back",
+   "node": "iron",
+   "slide": [
+    0,
+    0.16,
+    0
+   ]
+  }
+ ]
+}
