@@ -1,0 +1,36 @@
+{
+ "key": "pool-table",
+ "title": "Pool table",
+ "title_a": "Pool table",
+ "title_b": "with balls and cues",
+ "accent": "#3f7d2a",
+ "text": "A black pool table with green cloth, six pockets, a racked set of balls and two cues.",
+ "hero": [
+  -0.7,
+  0.6,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Cloth",
+   "material": "cloth_green",
+   "colors": [
+    "#3f7d2a",
+    "#1f5fa8",
+    "#8c2230"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Roll the cue ball",
+   "back": "Set it back",
+   "node": "ball_cue",
+   "slide": [
+    0.55,
+    0,
+    0.04
+   ]
+  }
+ ]
+}
