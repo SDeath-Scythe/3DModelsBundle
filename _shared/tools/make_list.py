@@ -2,7 +2,7 @@
 """Writes the model list in README.md from each model's NOTES.md.
 
 Run from the repo root after adding a model: python3 _shared/tools/make_list.py
-Put a new item's name in GROUPS first. The part from "## Not done yet" on is
+Put a new item's name in GROUPS first. A model without notes or a viewer is left out. The part from "## Not done yet" on is
 written by hand, and this script keeps it as it is.
 """
 import pathlib
@@ -16,17 +16,23 @@ GROUPS = [
     ("Beds and bedroom furniture", "double-bed single-bed headboard-double headboard-twin bedside-table wardrobe desk "
      "round-table tub-armchair coat-stand"),
     ("Bedroom fittings and decoration", "curtains rug canvas-art reading-lamp telephone tv split-ac"),
+    ("Small room items", "minibar room-safe kettle-tray towel-stack luggage-rack"),
     ("Bathroom", "basin toilet mirror-shelf shower-screen shower-panel shower-tray shower-set towel-ring"),
     ("Reception, lounge and corridor", "reception-desk lounge-chair side-table sofa coffee-table luggage-cart planter "
      "wall-clock wall-art-panel floor-bin"),
     ("Restaurant, bar and kitchen", "dining-table dining-chair buffet-counter bar-counter bar-stool tea-trolley "
      "kitchen-units"),
-    ("Meeting room", "meeting-table office-chair"),
+    ("Meeting room", "meeting-table office-chair flip-chart"),
+    ("Gym", "treadmill exercise-bike cross-trainer weight-bench dumbbell-rack exercise-ball"),
+    ("Billiard room", "pool-table cue-rack billiard-lamp leather-sofa leather-armchair"),
+    ("Event hall", "stage stage-steps head-table banquet-table banquet-chair lectern projector-screen "
+     "water-bottle notepad"),
     ("Inside doors and windows", "room-door bathroom-door window entrance-glass"),
+    ("Lifts, stairs and safety", "lift-doors lift-cabin lift-buttons staircase fire-extinguisher exit-sign"),
     ("Inside walls", "wall-plain wall-door wall-door-narrow wall-window wall-tiled wall-tiled-door wall-wood wall-marble "
-     "wall-end skirting cornice"),
-    ("Floors and ceilings", "floor-room floor-corridor floor-lobby ceiling-room ceiling-corridor ceiling-tray "
-     "ceiling-light air-diffuser"),
+     "wall-end mirror-wall skirting cornice"),
+    ("Floors and ceilings", "floor-room floor-corridor floor-lobby floor-wood ceiling-room ceiling-corridor ceiling-tray "
+     "ceiling-light ceiling-grid ceiling-grid-led cassette-ac air-diffuser"),
     ("Outside walls and windows", "facade-plain facade-one-window facade-three-windows facade-two-windows "
      "facade-window facade-slits facade-slits-round facade-strip facade-louvre facade-pilaster glass-curtain-wall "
      "facade-ledge facade-canopy facade-sign-band facade-crown"),
@@ -34,8 +40,8 @@ GROUPS = [
      "granite-platform entrance-steps arcade-soffit terrace-railing stone-ball-plinth wall-lantern pavers"),
     ("Roof", "flat-roof roof-parapet roof-box roof-floodlight"),
 ]
-NAMES = {"tv": "TV", "split-ac": "Split AC", "headboard-double": "Double headboard", "headboard-twin": "Twin headboard"}
-ROOMS = "hotel-building guest-room twin-room apartment corridor reception restaurant meeting-room".split()
+NAMES = {"ceiling-grid-led": "Ceiling grid with LED panels", "cassette-ac": "Cassette AC", "tv": "TV", "split-ac": "Split AC", "headboard-double": "Double headboard", "headboard-twin": "Twin headboard"}
+ROOMS = "hotel-building guest-room twin-room apartment corridor reception restaurant meeting-room gym billiard-room event-hall".split()
 
 
 def row(folder):
@@ -56,6 +62,11 @@ def row(folder):
             f"{about}<br>{size}.<br>[Viewer]({base}/{key}.html) or [GLB file]({base}/{key}.glb) |")
 
 
+def ready(kind):
+    """the finished models: the ones with notes and a viewer"""
+    return {p.name for p in (ROOT / kind).iterdir() if (p / "NOTES.md").exists() and (p / f"{p.name}.html").exists()}
+
+
 def table(folders):
     return ["| Picture | Model |", "|---|---|", *map(row, folders), ""]
 
@@ -67,10 +78,14 @@ def anchor(title):
 def main():
     listed = [k for _, keys in GROUPS for k in keys.split()]
     for name, want in (("items", listed), ("rooms", ROOMS)):
-        have = {p.name for p in (ROOT / name).iterdir() if (p / "NOTES.md").exists()}
-        if len(want) != len(set(want)) or have != set(want):
-            sys.exit(f"{name}: not in the list {sorted(have - set(want))}, no such model {sorted(set(want) - have)}, "
-                     f"or a name is there twice")
+        if len(want) != len(set(want)) or ready(name) - set(want):
+            sys.exit(f"{name}: not in the list {sorted(ready(name) - set(want))}, or a name is there twice")
+        if set(want) - ready(name):
+            print(f"{name} left out, not finished yet:", *sorted(set(want) - ready(name)))
+    listed = [k for k in listed if k in ready("items")]
+    rooms_done = [k for k in ROOMS if k in ready("rooms")]
+    groups = [(t, [k for k in keys.split() if k in listed]) for t, keys in GROUPS]
+    groups = [(t, keys) for t, keys in groups if keys]
     readme = ROOT / "README.md"
     old = readme.read_text() if readme.exists() else ""
     keep = old[old.index(KEEP):] if KEEP in old else KEEP + "\n"
@@ -78,20 +93,20 @@ def main():
     rooms = "Rooms and building"
     out = ["# 3D models bundle", "",
            f"A hotel in 3D, made of **{len(listed)} separate pieces**. The pieces are put together into "
-           f"**{len(ROOMS) - 1} rooms and one building**, and you can use them again for other places.", "",
+           f"**{len(rooms_done) - 1} rooms and one building**, and you can use them again for other places.", "",
            "- **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in "
            "your browser.",
            "- **To use a model on a website:** take its GLB file.",
            "- **To make a new one:** follow [How we make the models](HOW-WE-MAKE-MODELS.md).", "",
            "## Contents", "",
-           f"- [{rooms}](#{anchor(rooms)}) ({len(ROOMS)})"]
-    out += [f"- [{t}](#{anchor(t)}) ({len(k.split())})" for t, k in GROUPS]
+           f"- [{rooms}](#{anchor(rooms)}) ({len(rooms_done)})"]
+    out += [f"- [{t}](#{anchor(t)}) ({len(k)})" for t, k in groups]
     out += [f"- [Not done yet](#{anchor(KEEP[3:])})", "", f"## {rooms}", ""]
-    out += table([ROOT / "rooms" / k for k in ROOMS])
-    for title, keys in GROUPS:
-        out += [f"## {title}", "", *table([ROOT / "items" / k for k in keys.split()])]
+    out += table([ROOT / "rooms" / k for k in rooms_done])
+    for title, keys in groups:
+        out += [f"## {title}", "", *table([ROOT / "items" / k for k in keys])]
     readme.write_text("\n".join(out) + "\n" + keep)
-    print(f"README.md: {len(listed)} pieces, {len(ROOMS)} rooms and buildings")
+    print(f"README.md: {len(listed)} pieces, {len(rooms_done)} rooms and buildings")
 
 
 if __name__ == "__main__":

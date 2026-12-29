@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **98 separate pieces**. The pieces are put together into **7 rooms and one building**, and you can use them again for other places.
+A hotel in 3D, made of **118 separate pieces**. The pieces are put together into **8 rooms and one building**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To use a model on a website:** take its GLB file.
@@ -8,16 +8,20 @@ A hotel in 3D, made of **98 separate pieces**. The pieces are put together into 
 
 ## Contents
 
-- [Rooms and building](#rooms-and-building) (8)
+- [Rooms and building](#rooms-and-building) (9)
 - [Beds and bedroom furniture](#beds-and-bedroom-furniture) (10)
 - [Bedroom fittings and decoration](#bedroom-fittings-and-decoration) (7)
 - [Bathroom](#bathroom) (8)
 - [Reception, lounge and corridor](#reception-lounge-and-corridor) (10)
 - [Restaurant, bar and kitchen](#restaurant-bar-and-kitchen) (7)
-- [Meeting room](#meeting-room) (2)
+- [Meeting room](#meeting-room) (3)
+- [Gym](#gym) (6)
+- [Billiard room](#billiard-room) (2)
+- [Event hall](#event-hall) (4)
 - [Inside doors and windows](#inside-doors-and-windows) (4)
-- [Inside walls](#inside-walls) (11)
-- [Floors and ceilings](#floors-and-ceilings) (8)
+- [Lifts, stairs and safety](#lifts-stairs-and-safety) (2)
+- [Inside walls](#inside-walls) (12)
+- [Floors and ceilings](#floors-and-ceilings) (12)
 - [Outside walls and windows](#outside-walls-and-windows) (15)
 - [Entrance and ground floor](#entrance-and-ground-floor) (12)
 - [Roof](#roof) (4)
@@ -35,6 +39,7 @@ A hotel in 3D, made of **98 separate pieces**. The pieces are put together into 
 | <a href="rooms/reception"><img src="rooms/reception/renders/01_overview.jpg" width="170" alt="Reception"></a> | **[Reception](rooms/reception)**<br>A reception with a desk, two lounge corners, a bar and a glass entrance.<br>7.20 x 7.20 m, 2.70 m to the lowest part of the stepped ceiling.<br>[Viewer](rooms/reception/reception.html) or [GLB file](rooms/reception/reception.glb) |
 | <a href="rooms/restaurant"><img src="rooms/restaurant/renders/01_overview.jpg" width="170" alt="Restaurant"></a> | **[Restaurant](rooms/restaurant)**<br>A breakfast room with six tables for four and a buffet.<br>7.20 x 7.20 m, 2.70 m to the lowest part of the stepped ceiling.<br>[Viewer](rooms/restaurant/restaurant.html) or [GLB file](rooms/restaurant/restaurant.glb) |
 | <a href="rooms/meeting-room"><img src="rooms/meeting-room/renders/01_overview.jpg" width="170" alt="Meeting room"></a> | **[Meeting room](rooms/meeting-room)**<br>Five skirted tables in a U shape with ten chairs, facing a screen.<br>4.80 x 7.20 m, 2.70 m high.<br>[Viewer](rooms/meeting-room/meeting-room.html) or [GLB file](rooms/meeting-room/meeting-room.glb) |
+| <a href="rooms/gym"><img src="rooms/gym/renders/01_overview.jpg" width="170" alt="Gym"></a> | **[Gym](rooms/gym)**<br>A gym with two treadmills, a cross trainer, a bike, a bench, dumbbells and a mirror along the whole back wall.<br>7.20 x 4.80 m, 2.70 m high.<br>[Viewer](rooms/gym/gym.html) or [GLB file](rooms/gym/gym.glb) |
 
 ## Beds and bedroom furniture
 
@@ -109,6 +114,34 @@ A hotel in 3D, made of **98 separate pieces**. The pieces are put together into 
 |---|---|
 | <a href="items/meeting-table"><img src="items/meeting-table/renders/01_hero_three_quarter.jpg" width="170" alt="Meeting table"></a> | **[Meeting table](items/meeting-table)**<br>A white table with a pleated burgundy skirt on three sides. The staff side is open.<br>1.85 m wide, 0.82 m deep, 0.75 m high.<br>[Viewer](items/meeting-table/meeting-table.html) or [GLB file](items/meeting-table/meeting-table.glb) |
 | <a href="items/office-chair"><img src="items/office-chair/renders/01_hero_three_quarter.jpg" width="170" alt="Office chair"></a> | **[Office chair](items/office-chair)**<br>A blue office chair with arms on five castors.<br>0.59 m wide, 0.56 m deep, 0.95 m high.<br>[Viewer](items/office-chair/office-chair.html) or [GLB file](items/office-chair/office-chair.glb) |
+| <a href="items/flip-chart"><img src="items/flip-chart/renders/01_hero_three_quarter.jpg" width="170" alt="Flip chart"></a> | **[Flip chart](items/flip-chart)**<br>A white flip chart on three metal legs, with a pen tray and one sheet partly turned.<br>0.87 m wide, 0.82 m deep, 1.83 m high.<br>[Viewer](items/flip-chart/flip-chart.html) or [GLB file](items/flip-chart/flip-chart.glb) |
+
+## Gym
+
+| Picture | Model |
+|---|---|
+| <a href="items/treadmill"><img src="items/treadmill/renders/01_hero_three_quarter.jpg" width="170" alt="Treadmill"></a> | **[Treadmill](items/treadmill)**<br>A gym treadmill with a silver frame, a wide console and curved foam handles. You step on from the front.<br>0.89 m wide, 1.94 m deep, 1.29 m high.<br>[Viewer](items/treadmill/treadmill.html) or [GLB file](items/treadmill/treadmill.glb) |
+| <a href="items/exercise-bike"><img src="items/exercise-bike/renders/01_hero_three_quarter.jpg" width="170" alt="Exercise bike"></a> | **[Exercise bike](items/exercise-bike)**<br>An upright gym bike in white with a black saddle and a small console.<br>0.49 m wide, 0.98 m deep, 1.25 m high.<br>[Viewer](items/exercise-bike/exercise-bike.html) or [GLB file](items/exercise-bike/exercise-bike.glb) |
+| <a href="items/cross-trainer"><img src="items/cross-trainer/renders/01_hero_three_quarter.jpg" width="170" alt="Cross trainer"></a> | **[Cross trainer](items/cross-trainer)**<br>A gym cross trainer with two swinging handles, two long pedals and a black wheel cover.<br>0.60 m wide, 1.60 m deep, 1.69 m high.<br>[Viewer](items/cross-trainer/cross-trainer.html) or [GLB file](items/cross-trainer/cross-trainer.glb) |
+| <a href="items/weight-bench"><img src="items/weight-bench/renders/01_hero_three_quarter.jpg" width="170" alt="Weight bench"></a> | **[Weight bench](items/weight-bench)**<br>A padded weight bench with its back tipped up and four foam leg rollers.<br>0.57 m wide, 1.29 m deep, 0.94 m high.<br>[Viewer](items/weight-bench/weight-bench.html) or [GLB file](items/weight-bench/weight-bench.glb) |
+| <a href="items/dumbbell-rack"><img src="items/dumbbell-rack/renders/01_hero_three_quarter.jpg" width="170" alt="Dumbbell rack"></a> | **[Dumbbell rack](items/dumbbell-rack)**<br>A small dumbbell tower with six pairs of black hex dumbbells, heavy at the bottom and light at the top.<br>0.42 m wide, 0.44 m deep, 1.13 m high.<br>[Viewer](items/dumbbell-rack/dumbbell-rack.html) or [GLB file](items/dumbbell-rack/dumbbell-rack.glb) |
+| <a href="items/exercise-ball"><img src="items/exercise-ball/renders/01_hero_three_quarter.jpg" width="170" alt="Exercise ball"></a> | **[Exercise ball](items/exercise-ball)**<br>A big blue exercise ball with shallow rings.<br>0.65 m wide, 0.65 m deep, 0.64 m high.<br>[Viewer](items/exercise-ball/exercise-ball.html) or [GLB file](items/exercise-ball/exercise-ball.glb) |
+
+## Billiard room
+
+| Picture | Model |
+|---|---|
+| <a href="items/cue-rack"><img src="items/cue-rack/renders/01_hero_three_quarter.jpg" width="170" alt="Cue rack"></a> | **[Cue rack](items/cue-rack)**<br>A wood cue rack for the wall with six cues.<br>0.82 m wide, 0.14 m deep, 1.52 m high.<br>[Viewer](items/cue-rack/cue-rack.html) or [GLB file](items/cue-rack/cue-rack.glb) |
+| <a href="items/billiard-lamp"><img src="items/billiard-lamp/renders/01_hero_three_quarter.jpg" width="170" alt="Billiard lamp"></a> | **[Billiard lamp](items/billiard-lamp)**<br>A long lamp with three green shades, for over the pool table.<br>1.18 m wide, 0.34 m deep, 1.05 m high.<br>[Viewer](items/billiard-lamp/billiard-lamp.html) or [GLB file](items/billiard-lamp/billiard-lamp.glb) |
+
+## Event hall
+
+| Picture | Model |
+|---|---|
+| <a href="items/stage"><img src="items/stage/renders/01_hero_three_quarter.jpg" width="170" alt="Stage"></a> | **[Stage](items/stage)**<br>A low stage of four carpeted decks, 4.80 x 2.40 m, on metal legs with a pleated black skirt.<br>4.84 m wide, 2.42 m deep, 0.40 m high.<br>[Viewer](items/stage/stage.html) or [GLB file](items/stage/stage.glb) |
+| <a href="items/banquet-table"><img src="items/banquet-table/renders/01_hero_three_quarter.jpg" width="170" alt="Banquet table"></a> | **[Banquet table](items/banquet-table)**<br>A round 1.5 m banquet table with a white top and a pleated gold skirt.<br>1.61 m wide, 1.61 m deep, 0.75 m high.<br>[Viewer](items/banquet-table/banquet-table.html) or [GLB file](items/banquet-table/banquet-table.glb) |
+| <a href="items/projector-screen"><img src="items/projector-screen/renders/01_hero_three_quarter.jpg" width="170" alt="Projector screen"></a> | **[Projector screen](items/projector-screen)**<br>A pull-down screen, 2.4 m wide, in a white case.<br>2.60 m wide, 0.10 m deep, 1.77 m high.<br>[Viewer](items/projector-screen/projector-screen.html) or [GLB file](items/projector-screen/projector-screen.glb) |
+| <a href="items/notepad"><img src="items/notepad/renders/01_hero_three_quarter.jpg" width="170" alt="Notepad"></a> | **[Notepad](items/notepad)**<br>A yellow lined notepad with a black pen.<br>0.15 m wide, 0.21 m deep, 0.02 m high.<br>[Viewer](items/notepad/notepad.html) or [GLB file](items/notepad/notepad.glb) |
 
 ## Inside doors and windows
 
@@ -118,6 +151,13 @@ A hotel in 3D, made of **98 separate pieces**. The pieces are put together into 
 | <a href="items/bathroom-door"><img src="items/bathroom-door/renders/01_hero_three_quarter.jpg" width="170" alt="Bathroom door"></a> | **[Bathroom door](items/bathroom-door)**<br>The bathroom door: orange wood leaf, frame and lever handles.<br>0.91 m wide, 0.19 m deep, 2.13 m high.<br>[Viewer](items/bathroom-door/bathroom-door.html) or [GLB file](items/bathroom-door/bathroom-door.glb) |
 | <a href="items/window"><img src="items/window/renders/01_hero_three_quarter.jpg" width="170" alt="Window"></a> | **[Window](items/window)**<br>A grey aluminium sliding window with two sashes.<br>1.80 m wide, 0.09 m deep, 1.68 m high.<br>[Viewer](items/window/window.html) or [GLB file](items/window/window.glb) |
 | <a href="items/entrance-glass"><img src="items/entrance-glass/renders/01_hero_three_quarter.jpg" width="170" alt="Entrance glass"></a> | **[Entrance glass](items/entrance-glass)**<br>A 2.4 m wide glass entrance with two doors, side panels and a glass strip on top.<br>2.40 m wide, 0.14 m deep, 2.70 m high.<br>[Viewer](items/entrance-glass/entrance-glass.html) or [GLB file](items/entrance-glass/entrance-glass.glb) |
+
+## Lifts, stairs and safety
+
+| Picture | Model |
+|---|---|
+| <a href="items/lift-doors"><img src="items/lift-doors/renders/01_hero_three_quarter.jpg" width="170" alt="Lift doors"></a> | **[Lift doors](items/lift-doors)**<br>Two steel lift doors in a steel frame, with a floor display above. They fit the opening in `wall-door`.<br>1.90 m wide, 0.19 m deep, 2.22 m high.<br>[Viewer](items/lift-doors/lift-doors.html) or [GLB file](items/lift-doors/lift-doors.glb) |
+| <a href="items/lift-cabin"><img src="items/lift-cabin/renders/01_hero_three_quarter.jpg" width="170" alt="Lift cabin"></a> | **[Lift cabin](items/lift-cabin)**<br>The inside of a lift: wood panels, a mirror, a hand rail, floor buttons and a lit ceiling. It is 1.60 m wide and 1.40 m deep inside.<br>1.66 m wide, 1.46 m deep, 2.37 m high.<br>[Viewer](items/lift-cabin/lift-cabin.html) or [GLB file](items/lift-cabin/lift-cabin.glb) |
 
 ## Inside walls
 
@@ -132,6 +172,7 @@ A hotel in 3D, made of **98 separate pieces**. The pieces are put together into 
 | <a href="items/wall-wood"><img src="items/wall-wood/renders/01_hero_three_quarter.jpg" width="170" alt="Wall wood"></a> | **[Wall wood](items/wall-wood)**<br>A 1.2 m wood panel wall with thin black inlay lines. It repeats side by side.<br>1.20 m wide, 0.12 m deep, 2.70 m high.<br>[Viewer](items/wall-wood/wall-wood.html) or [GLB file](items/wall-wood/wall-wood.glb) |
 | <a href="items/wall-marble"><img src="items/wall-marble/renders/01_hero_three_quarter.jpg" width="170" alt="Wall marble"></a> | **[Wall marble](items/wall-marble)**<br>A 2.4 m feature wall of three tall marble slabs.<br>2.40 m wide, 0.12 m deep, 2.70 m high.<br>[Viewer](items/wall-marble/wall-marble.html) or [GLB file](items/wall-marble/wall-marble.glb) |
 | <a href="items/wall-end"><img src="items/wall-end/renders/01_hero_three_quarter.jpg" width="170" alt="Wall end"></a> | **[Wall end](items/wall-end)**<br>A 1.8 m wide wall that closes a corridor, with a dark framed mirror.<br>1.80 m wide, 0.15 m deep, 2.78 m high.<br>[Viewer](items/wall-end/wall-end.html) or [GLB file](items/wall-end/wall-end.glb) |
+| <a href="items/mirror-wall"><img src="items/mirror-wall/renders/01_hero_three_quarter.jpg" width="170" alt="Mirror wall"></a> | **[Mirror wall](items/mirror-wall)**<br>A gym wall section with wood boards below, a big mirror above and a double socket. It repeats side by side.<br>1.20 m wide, 0.16 m deep, 2.70 m high.<br>[Viewer](items/mirror-wall/mirror-wall.html) or [GLB file](items/mirror-wall/mirror-wall.glb) |
 | <a href="items/skirting"><img src="items/skirting/renders/01_hero_three_quarter.jpg" width="170" alt="Skirting"></a> | **[Skirting](items/skirting)**<br>A 1.2 m skirting board. It repeats along a wall.<br>1.20 m wide, 0.01 m deep, 0.10 m high.<br>[Viewer](items/skirting/skirting.html) or [GLB file](items/skirting/skirting.glb) |
 | <a href="items/cornice"><img src="items/cornice/renders/01_hero_three_quarter.jpg" width="170" alt="Cornice"></a> | **[Cornice](items/cornice)**<br>A 1.2 m ornate plaster cornice. It repeats along a wall.<br>1.20 m wide, 0.12 m deep, 0.14 m high.<br>[Viewer](items/cornice/cornice.html) or [GLB file](items/cornice/cornice.glb) |
 
@@ -142,10 +183,14 @@ A hotel in 3D, made of **98 separate pieces**. The pieces are put together into 
 | <a href="items/floor-room"><img src="items/floor-room/renders/01_hero_three_quarter.jpg" width="170" alt="Floor room"></a> | **[Floor room](items/floor-room)**<br>A 2.4 m square of large glossy tiles. It repeats in both directions.<br>2.40 m wide, 2.40 m deep, 0.01 m high.<br>[Viewer](items/floor-room/floor-room.html) or [GLB file](items/floor-room/floor-room.glb) |
 | <a href="items/floor-corridor"><img src="items/floor-corridor/renders/01_hero_three_quarter.jpg" width="170" alt="Floor corridor"></a> | **[Floor corridor](items/floor-corridor)**<br>A 2.4 m long corridor floor, 1.80 m wide, with a dark marble border.<br>1.80 m wide, 2.40 m deep, 0.01 m high.<br>[Viewer](items/floor-corridor/floor-corridor.html) or [GLB file](items/floor-corridor/floor-corridor.glb) |
 | <a href="items/floor-lobby"><img src="items/floor-lobby/renders/01_hero_three_quarter.jpg" width="170" alt="Floor lobby"></a> | **[Floor lobby](items/floor-lobby)**<br>A 2.4 m square of polished cream marble tiles. It repeats in both directions.<br>2.40 m wide, 2.40 m deep, 0.01 m high.<br>[Viewer](items/floor-lobby/floor-lobby.html) or [GLB file](items/floor-lobby/floor-lobby.glb) |
+| <a href="items/floor-wood"><img src="items/floor-wood/renders/01_hero_three_quarter.jpg" width="170" alt="Floor wood"></a> | **[Floor wood](items/floor-wood)**<br>A 2.4 m square of honey wood planks. It repeats in both directions.<br>2.40 m wide, 2.40 m deep, 0.01 m high.<br>[Viewer](items/floor-wood/floor-wood.html) or [GLB file](items/floor-wood/floor-wood.glb) |
 | <a href="items/ceiling-room"><img src="items/ceiling-room/renders/01_hero_three_quarter.jpg" width="170" alt="Ceiling room"></a> | **[Ceiling room](items/ceiling-room)**<br>A bedroom ceiling section with a round light.<br>2.40 m wide, 2.40 m deep, 0.08 m high.<br>[Viewer](items/ceiling-room/ceiling-room.html) or [GLB file](items/ceiling-room/ceiling-room.glb) |
 | <a href="items/ceiling-corridor"><img src="items/ceiling-corridor/renders/01_hero_three_quarter.jpg" width="170" alt="Ceiling corridor"></a> | **[Ceiling corridor](items/ceiling-corridor)**<br>A 1.8 x 2.4 m corridor ceiling with a raised middle. It repeats along the corridor.<br>1.80 m wide, 2.40 m deep, 0.08 m high.<br>[Viewer](items/ceiling-corridor/ceiling-corridor.html) or [GLB file](items/ceiling-corridor/ceiling-corridor.glb) |
 | <a href="items/ceiling-tray"><img src="items/ceiling-tray/renders/01_hero_three_quarter.jpg" width="170" alt="Ceiling tray"></a> | **[Ceiling tray](items/ceiling-tray)**<br>A 3.6 m stepped ceiling with warm cove light, beams and downlights.<br>3.60 m wide, 3.60 m deep, 0.30 m high.<br>[Viewer](items/ceiling-tray/ceiling-tray.html) or [GLB file](items/ceiling-tray/ceiling-tray.glb) |
 | <a href="items/ceiling-light"><img src="items/ceiling-light/renders/01_hero_three_quarter.jpg" width="170" alt="Ceiling light"></a> | **[Ceiling light](items/ceiling-light)**<br>A frosted round ceiling light with a chrome rim.<br>0.33 m wide, 0.33 m deep, 0.08 m high.<br>[Viewer](items/ceiling-light/ceiling-light.html) or [GLB file](items/ceiling-light/ceiling-light.glb) |
+| <a href="items/ceiling-grid"><img src="items/ceiling-grid/renders/01_hero_three_quarter.jpg" width="170" alt="Ceiling grid"></a> | **[Ceiling grid](items/ceiling-grid)**<br>A 2.4 m square of office ceiling: 60 cm tiles in a white metal grid with two round lights. It repeats in both directions.<br>2.40 m wide, 2.40 m deep, 0.09 m high.<br>[Viewer](items/ceiling-grid/ceiling-grid.html) or [GLB file](items/ceiling-grid/ceiling-grid.glb) |
+| <a href="items/ceiling-grid-led"><img src="items/ceiling-grid-led/renders/01_hero_three_quarter.jpg" width="170" alt="Ceiling grid with LED panels"></a> | **[Ceiling grid with LED panels](items/ceiling-grid-led)**<br>A 2.4 m square of office ceiling: 60 cm tiles in a white metal grid with two flat light panels. It repeats in both directions.<br>2.40 m wide, 2.40 m deep, 0.03 m high.<br>[Viewer](items/ceiling-grid-led/ceiling-grid-led.html) or [GLB file](items/ceiling-grid-led/ceiling-grid-led.glb) |
+| <a href="items/cassette-ac"><img src="items/cassette-ac/renders/01_hero_three_quarter.jpg" width="170" alt="Cassette AC"></a> | **[Cassette AC](items/cassette-ac)**<br>A square ceiling air conditioner with a grille and four air flaps. It covers one 60 cm ceiling tile.<br>0.62 m wide, 0.62 m deep, 0.05 m high.<br>[Viewer](items/cassette-ac/cassette-ac.html) or [GLB file](items/cassette-ac/cassette-ac.glb) |
 | <a href="items/air-diffuser"><img src="items/air-diffuser/renders/01_hero_three_quarter.jpg" width="170" alt="Air diffuser"></a> | **[Air diffuser](items/air-diffuser)**<br>A big round air vent with concentric rings.<br>0.72 m wide, 0.72 m deep, 0.07 m high.<br>[Viewer](items/air-diffuser/air-diffuser.html) or [GLB file](items/air-diffuser/air-diffuser.glb) |
 
 ## Outside walls and windows
@@ -196,12 +241,11 @@ A hotel in 3D, made of **98 separate pieces**. The pieces are put together into 
 
 ## Not done yet
 
-Being built next, in this order:
+Being built now, in this order:
 
-- [ ] **Gym:** treadmill, exercise bike, dumbbell rack, weight bench, mirror wall, and the room itself.
-- [ ] **Billiard room:** pool table, cue rack, hanging table lamp, and the room itself.
-- [ ] **Event hall:** stage, round banquet table, banquet chair, lectern, projector screen, and the room itself.
-- [ ] **Lifts and stairs:** lift doors, lift cabin, staircase, fire extinguisher, exit sign.
+- [ ] **Billiard room:** pool table, leather sofa and armchair, and the room itself.
+- [ ] **Event hall:** banquet chair, head table, lectern, stage steps, water bottle, and the room itself.
+- [ ] **Lifts and stairs:** lift buttons, staircase, fire extinguisher, exit sign.
 - [ ] **Small room items:** minibar, safe, kettle tray, bath towels, luggage rack.
 
 Only ideas for now:
