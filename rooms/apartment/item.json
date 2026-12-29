@@ -1,0 +1,92 @@
+{
+  "key": "apartment",
+  "title": "Hotel apartment lounge",
+  "title_a": "Apartment lounge",
+  "title_b": "with an open kitchen",
+  "accent": "#a05f32",
+  "text": "A sofa corner, a table for three and a full kitchen run, in 4.8 by 4.8 m.",
+  "hero": [
+    -0.62,
+    0.62,
+    1
+  ],
+  "swatches": [],
+  "moves": [
+    {
+      "label": "Open room door",
+      "back": "Close room door",
+      "node": "room-door_1/door_leaf",
+      "turn": [
+        0,
+        80,
+        0
+      ]
+    },
+    {
+      "label": "Open bathroom door",
+      "back": "Close bathroom door",
+      "node": "bathroom-door_1/door_leaf",
+      "turn": [
+        0,
+        80,
+        0
+      ]
+    }
+  ],
+  "cutaway": {
+    "wall_back": [
+      0,
+      0,
+      -1
+    ],
+    "wall_front": [
+      0,
+      0,
+      1
+    ],
+    "wall_left": [
+      -1,
+      0,
+      0
+    ],
+    "wall_right": [
+      1,
+      0,
+      0
+    ],
+    "ceiling": [
+      0,
+      1,
+      0
+    ]
+  },
+  "exposure": 0.82,
+  "inside": [
+    {
+      "label": "From the door",
+      "eye": [
+        1.9,
+        1.6,
+        2.1
+      ],
+      "look": [
+        -0.9,
+        1.1,
+        -1.6
+      ]
+    },
+    {
+      "label": "From the kitchen",
+      "eye": [
+        0.2,
+        1.6,
+        -1.6
+      ],
+      "look": [
+        -1.2,
+        1.0,
+        2
+      ]
+    }
+  ]
+}

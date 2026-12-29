@@ -1,0 +1,32 @@
+{
+ "key": "apartment",
+ "w": 5.12,
+ "d": 5.094,
+ "h": 2.79,
+ "tris": 399180,
+ "items": {
+  "wall-plain": 12,
+  "skirting": 16,
+  "cornice": 12,
+  "wall-window": 1,
+  "wall-door-narrow": 1,
+  "wall-door": 1,
+  "floor-room": 6,
+  "ceiling-room": 4,
+  "window": 1,
+  "curtains": 1,
+  "room-door": 1,
+  "bathroom-door": 1,
+  "kitchen-units": 1,
+  "dining-table": 1,
+  "dining-chair": 3,
+  "rug": 1,
+  "sofa": 1,
+  "coffee-table": 1,
+  "tv": 1,
+  "planter": 1,
+  "tub-armchair": 1,
+  "split-ac": 1,
+  "canvas-art": 1
+ }
+}
