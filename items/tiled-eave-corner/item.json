@@ -1,0 +1,25 @@
+{
+ "key": "tiled-eave-corner",
+ "title": "Eave corner",
+ "title_a": "Eave corner",
+ "title_b": "where two roofs meet",
+ "accent": "#1f6a4c",
+ "text": "The inside corner of the green tiled eave. Two roofs meet in it along a tiled valley.",
+ "hero": [
+  -1,
+  0.6,
+  0.8
+ ],
+ "swatches": [
+  {
+   "label": "Tiles",
+   "material": "glaze_green",
+   "colors": [
+    "#1f6a4c",
+    "#1f4f86",
+    "#a4502e"
+   ]
+  }
+ ],
+ "moves": []
+}
