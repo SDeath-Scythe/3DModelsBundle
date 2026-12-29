@@ -1,0 +1,15 @@
+{
+ "key": "corner-pier",
+ "title": "Corner pier",
+ "title_a": "Corner pier",
+ "title_b": "for the courtyard",
+ "accent": "#1f3f80",
+ "text": "The corner where two rows of arches meet, with star tiles at the foot and a carved band where the arches start.",
+ "hero": [
+  -1,
+  0.25,
+  0.9
+ ],
+ "swatches": [],
+ "moves": []
+}
