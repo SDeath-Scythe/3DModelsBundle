@@ -45,7 +45,7 @@ function enter(p) {
   const e = new THREE.Vector3(...p.eye), d = new THREE.Vector3(...p.look).sub(e).normalize();
   ctl.minDistance = 0; ctl.enableZoom = ctl.enablePan = false; ctl.rotateSpeed = -.35; ctl.maxPolarAngle = Math.PI * .85;
   cam.fov = 62; cam.near = .06; ctl.target.copy(e).addScaledVector(d, .02); cam.position.copy(e);
-  sun.castShadow = false; sun.intensity = .7; scene.environmentIntensity = .95;
+  if (!M.outside) { sun.castShadow = false; sun.intensity = .7; scene.environmentIntensity = .95; }
   document.body.classList.add('in'); resize(); ctl.update();
 }
 function leave() {
@@ -65,7 +65,10 @@ function tap(x, y) {
   const p = new THREE.Vector3(x / innerWidth * 2 - 1, 1 - y / innerHeight * 2, .5).unproject(cam), d = p.sub(cam.position).normalize(), h = first(cam.position, d);
   if (!h) return;
   for (let o = h.object; o; o = o.parent) { const q = doors.find(q => q.nodes.includes(o)); if (q) return q.b.click(); }
-  if (h.point.y < box.min.y + .08) walk = new THREE.Vector3(h.point.x, cam.position.y, h.point.z);
+  // floors = heights you can stand on, for a place with a raised platform
+  const f = (M.floors || []).find(f => Math.abs(h.point.y - f) < .08);
+  if (f !== undefined) walk = new THREE.Vector3(h.point.x, f + 1.6, h.point.z);
+  else if (!M.floors && h.point.y < box.min.y + .08) walk = new THREE.Vector3(h.point.x, cam.position.y, h.point.z);
 }
 let down = null;
 canvas.addEventListener('pointerdown', e => { down = [e.clientX, e.clientY, Date.now()]; });
@@ -80,7 +83,7 @@ function step() {
     if (L < .02) { walk = null; return; }
     m.setLength(Math.min(L, .045));
   } else for (const k of keys) {
-    const d = new THREE.Vector3().subVectors(ctl.target, cam.position).setY(0).normalize().multiplyScalar(k), low = cam.position.clone(); low.y = box.min.y + .9;
+    const d = new THREE.Vector3().subVectors(ctl.target, cam.position).setY(0).normalize().multiplyScalar(k), low = cam.position.clone(); low.y -= .7;
     if (!first(low, d, .4) && !first(cam.position, d, .4)) m.addScaledVector(d, .035);
   }
   cam.position.add(m); ctl.target.add(m);
@@ -105,6 +108,20 @@ new GLTFLoader().parse(bytes(M.glb), '', g => {
     mats[o.material.name] = o.material;
     for (const t of ['map', 'normalMap', 'roughnessMap']) if (o.material[t]) o.material[t].anisotropy = 8;
   });
+  if (M.instance) {   // a building repeats the same parts hundreds of times: draw all copies of a part in one go
+    root.updateMatrixWorld(true);
+    const keep = new Set((M.moves || []).flatMap(m => m.node).map(n => root.getObjectByName(THREE.PropertyBinding.sanitizeNodeName(n))).filter(Boolean)), sets = new Map();
+    root.traverse(o => {
+      if (!o.isMesh || o.matrixWorld.determinant() < 0) return;
+      for (let q = o; q; q = q.parent) if (keep.has(q)) return;
+      const k = o.geometry.uuid + o.material.uuid; sets.has(k) ? sets.get(k).push(o) : sets.set(k, [o]);
+    });
+    for (const a of sets.values()) if (a.length > 2) {
+      const im = new THREE.InstancedMesh(a[0].geometry, a[0].material, a.length);
+      a.forEach((o, i) => { im.setMatrixAt(i, o.matrixWorld); o.removeFromParent(); });
+      im.castShadow = a[0].castShadow; im.receiveShadow = true; im.frustumCulled = false; im.name = a[0].name; root.add(im);
+    }
+  }
   sun = new THREE.DirectionalLight('#fff1de', 2.6);
   sun.position.copy(C).add(new THREE.Vector3(-1.6, 2.6, 1.9).multiplyScalar(R)); sun.target.position.copy(C);
   sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.radius = 5;

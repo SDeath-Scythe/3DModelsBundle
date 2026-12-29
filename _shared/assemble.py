@@ -16,12 +16,12 @@ UNDER = .012                                                     # how far walls
 
 
 class Room:
-    def __init__(self, key, x0, x1, y0, y1, h=2.70):
+    def __init__(self, key, x0, x1, y0, y1, h=2.70, groups=("floor", "furniture", *OUT)):
         self.key, self.root, self.h = key, start(key), h
         self.x0, self.x1, self.y0, self.y1 = x0, x1, y0, y1
         self.col = bpy.data.collections[key]
         self.lib, self.n, self.groups, self.same, self.trimmed = {}, {}, {}, {}, {}
-        for g in ("floor", "furniture", *OUT):
+        for g in groups:
             self.groups[g] = empty(g, self.root)
 
     def zone(self, x0, x1, y0, y1):
@@ -182,8 +182,9 @@ def lamp(name, loc, size, power, color=(1, .93, .84), down=True):
     return o
 
 
-def finish_room(a, room, shots, lamps=(), exposure=0, sky=1.0, max_mb=24):
-    """shots = {name: dict(eye=, look=, lens=, hide=[groups])}; the walls named in hide stay out of that picture."""
+def finish_room(a, room, shots, lamps=(), exposure=0, sky=1.0, max_mb=24, outside=False):
+    """shots = {name: dict(eye=, look=, lens=, hide=[groups])}; the walls named in hide stay out of that picture.
+    outside = a building: it stands on open ground in the sun."""
     sc = bpy.context.scene
     key = room.key
     bpy.context.view_layer.update()
@@ -205,6 +206,12 @@ def finish_room(a, room, shots, lamps=(), exposure=0, sky=1.0, max_mb=24):
     w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True
     w.node_tree.nodes["Background"].inputs[0].default_value = (.86, .90, 1, 1); w.node_tree.nodes["Background"].inputs[1].default_value = sky
     for i, l in enumerate(lamps): lamp(f"lamp_{i}", **l)
+    if outside:
+        li = bpy.data.lights.new("sun", "SUN"); li.energy, li.angle, li.color = 3.2, .012, (1, .93, .82)
+        o = bpy.data.objects.new("sun", li); st.objects.link(o); o.rotation_euler = (Vector((0, 0, 0)) - Vector((-.75, -1, 1.05))).to_track_quat("-Z", "Y").to_euler()
+        me = bpy.data.meshes.new("ground"); q = 300
+        me.from_pydata([(-q, -q, -.062), (q, -q, -.062), (q, q, -.062), (-q, q, -.062)], [], [(0, 1, 2, 3)]); o = bpy.data.objects.new("ground", me); st.objects.link(o)
+        m = bpy.data.materials.new("ground"); m.use_nodes = True; m.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (.50, .46, .40, 1); m.node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = 1; me.materials.append(m)
     sc.render.resolution_x, sc.render.resolution_y = 1280, 800
     sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Medium High Contrast"; sc.view_settings.exposure = exposure
     want = [v for v in a.views.split(",") if v]
@@ -212,7 +219,7 @@ def finish_room(a, room, shots, lamps=(), exposure=0, sky=1.0, max_mb=24):
     for k, s in shots.items():
         shot(k, **s)
         if want and not any(k.startswith(v) for v in want): continue
-        for g in OUT:
+        for g in room.groups:
             for o in room.groups[g].children_recursive: o.hide_render = g in s.get("hide", ())
         aa = argparse.Namespace(**{**vars(a), "views": k})
         hk.render(aa)

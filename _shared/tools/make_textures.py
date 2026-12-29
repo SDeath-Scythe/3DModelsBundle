@@ -81,3 +81,9 @@ def marble(name, base, vein_c, seed, amt, q=88):
 marble("marble_red.jpg", [(0, (74, 34, 30)), (.5, (104, 50, 42)), (1, (138, 76, 62))], (206, 176, 160), 220, .75)
 marble("marble_grey.jpg", [(0, (190, 188, 186)), (.5, (216, 214, 211)), (1, (234, 232, 228))], (120, 118, 120), 260, .8)
 marble("marble_cream.jpg", [(0, (208, 196, 178)), (.5, (226, 217, 202)), (1, (238, 232, 220))], (142, 108, 78), 300, .7)
+# polished dark granite for the outside of buildings, tile = 1 m
+s1, s2, s3 = (tile_noise(1024, k, k, 400 + k) for k in (230, 300, 380))
+c = ramp(fbm(1024, 9, 9, 405, 5), [(0, (34, 38, 44)), (1, (50, 55, 62))])
+for s_, th, col in ((s1, .78, (22, 24, 28)), (s2, .84, (92, 98, 106)), (s3, .90, (136, 140, 146))):
+    k = np.clip((s_ - th) / .07, 0, 1)[..., None]; c = c * (1 - k) + np.array(col) * k
+save(c, "granite_dark.jpg", 86)
