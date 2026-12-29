@@ -1,0 +1,36 @@
+{
+ "key": "toilet-cubicle",
+ "title": "Toilet cubicle",
+ "title_a": "Toilet cubicle",
+ "title_b": "for a public toilet",
+ "accent": "#8a5a3c",
+ "text": "A wood front with a door and one side wall on short steel feet, with a lock, a coat hook and a paper holder. Put several side by side for a row.",
+ "hero": [
+  -0.7,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Panels",
+   "material": "laminate_walnut",
+   "colors": [
+    "#c9a98e",
+    "#ffffff",
+    "#8a7668"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open door",
+   "back": "Close door",
+   "node": "door_leaf",
+   "turn": [
+    0,
+    75,
+    0
+   ]
+  }
+ ]
+}
