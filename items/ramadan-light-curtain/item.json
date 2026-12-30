@@ -1,0 +1,33 @@
+{
+ "key": "ramadan-light-curtain",
+ "title": "Ramadan light curtain",
+ "title_a": "Ramadan light curtain",
+ "title_b": "for a wall or window",
+ "accent": "#a8742a",
+ "text": "Twelve strings of small lights on a brass rod. Each one ends in a lit crescent or star.",
+ "hero": [
+  -0.4,
+  0.05,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Light",
+   "material": "light_warm",
+   "colors": [
+    "#ffe2ae",
+    "#ffffff",
+    "#a9c8ff"
+   ]
+  },
+  {
+   "label": "Frames",
+   "material": "gold_light",
+   "colors": [
+    "#e2b862",
+    "#8c8f92",
+    "#a5613a"
+   ]
+  }
+ ]
+}
