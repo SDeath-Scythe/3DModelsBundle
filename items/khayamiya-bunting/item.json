@@ -1,0 +1,33 @@
+{
+ "key": "khayamiya-bunting",
+ "title": "Khayamiya bunting",
+ "title_a": "Khayamiya bunting",
+ "title_b": "patchwork tent flags",
+ "accent": "#a3271f",
+ "text": "Eight cloth flags with layered stars, in the style of the patchwork tents of Ramadan. Hang several in a row: the ends meet.",
+ "hero": [
+  -0.35,
+  0.05,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Red cloth",
+   "material": "fabric_red",
+   "colors": [
+    "#a3271f",
+    "#6d2347",
+    "#23694a"
+   ]
+  },
+  {
+   "label": "Blue cloth",
+   "material": "fabric_navy",
+   "colors": [
+    "#1d3566",
+    "#1d5254",
+    "#3c3a3d"
+   ]
+  }
+ ]
+}
