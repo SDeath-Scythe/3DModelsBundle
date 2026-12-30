@@ -1,0 +1,34 @@
+{
+ "key": "ramadan-fanous",
+ "title": "Ramadan fanous",
+ "title_a": "Ramadan fanous",
+ "title_b": "in coloured glass",
+ "accent": "#a8742a",
+ "text": "A table lantern in brass and coloured glass, with a glass roof, a carrying handle and a crescent on top.",
+ "hero": [
+  -0.45,
+  0.22,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Metal",
+   "material": "brass",
+   "colors": [
+    "#b98a3e",
+    "#8c8f92",
+    "#a5613a",
+    "#3a3733"
+   ]
+  },
+  {
+   "label": "Diamonds",
+   "material": "glass_amber",
+   "colors": [
+    "#e8a02c",
+    "#d9d2bd",
+    "#1f7a4a"
+   ]
+  }
+ ]
+}
