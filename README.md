@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **204 separate pieces**. The pieces are put together into **17 rooms and one building**, and you can use them again for other places.
+A hotel in 3D, made of **208 separate pieces**. The pieces are put together into **17 rooms and one building**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To walk through the whole hotel:** see [the walkthrough](walkthrough).
@@ -24,6 +24,7 @@ A hotel in 3D, made of **204 separate pieces**. The pieces are put together into
 - [Laundry and housekeeping](#laundry-and-housekeeping) (6)
 - [Moroccan courtyard](#moroccan-courtyard) (15)
 - [Moroccan guest room](#moroccan-guest-room) (2)
+- [Ramadan decorations](#ramadan-decorations) (4)
 - [Inside doors and windows](#inside-doors-and-windows) (6)
 - [Lifts, stairs and safety](#lifts-stairs-and-safety) (10)
 - [Signs and numbers](#signs-and-numbers) (5)
@@ -247,6 +248,15 @@ A hotel in 3D, made of **204 separate pieces**. The pieces are put together into
 |---|---|
 | <a href="items/riad-bed"><img src="items/riad-bed/renders/01_hero_three_quarter.jpg" width="170" alt="Riad bed"></a> | **[Riad bed](items/riad-bed)**<br>A cedar double bed with three horseshoe arches in the headboard, star lattice on painted boards and a striped throw.<br>2.13 m wide, 2.19 m deep, 1.91 m high.<br>[Viewer](items/riad-bed/riad-bed.html) or [GLB file](items/riad-bed/riad-bed.glb) |
 | <a href="items/riad-lantern"><img src="items/riad-lantern/renders/01_hero_three_quarter.jpg" width="170" alt="Riad lantern"></a> | **[Riad lantern](items/riad-lantern)**<br>An eight-sided hanging lantern in pierced brass, with star lattice over coloured glass.<br>0.33 m wide, 0.33 m deep, 1.18 m high with its chain.<br>[Viewer](items/riad-lantern/riad-lantern.html) or [GLB file](items/riad-lantern/riad-lantern.glb) |
+
+## Ramadan decorations
+
+| Picture | Model |
+|---|---|
+| <a href="items/ramadan-fanous"><img src="items/ramadan-fanous/renders/01_hero_three_quarter.jpg" width="170" alt="Ramadan fanous"></a> | **[Ramadan fanous](items/ramadan-fanous)**<br>A table lantern in brass and coloured glass, with a glass roof, a carrying handle and a crescent on top.<br>0.30 m wide, 0.25 m deep, 0.61 m high.<br>[Viewer](items/ramadan-fanous/ramadan-fanous.html) or [GLB file](items/ramadan-fanous/ramadan-fanous.glb) |
+| <a href="items/ramadan-garland"><img src="items/ramadan-garland/renders/01_hero_three_quarter.jpg" width="170" alt="Ramadan garland"></a> | **[Ramadan garland](items/ramadan-garland)**<br>A 1.80 m string of lights with golden crescents and stars.<br>1.80 m wide, 0.04 m deep, 0.36 m high.<br>[Viewer](items/ramadan-garland/ramadan-garland.html) or [GLB file](items/ramadan-garland/ramadan-garland.glb) |
+| <a href="items/ramadan-mobile"><img src="items/ramadan-mobile/renders/01_hero_three_quarter.jpg" width="170" alt="Ramadan mobile"></a> | **[Ramadan mobile](items/ramadan-mobile)**<br>A brass ring for the ceiling with crescents, stars and small lanterns at different heights.<br>0.69 m wide, 0.64 m deep, 1.03 m high.<br>[Viewer](items/ramadan-mobile/ramadan-mobile.html) or [GLB file](items/ramadan-mobile/ramadan-mobile.glb) |
+| <a href="items/ramadan-light-curtain"><img src="items/ramadan-light-curtain/renders/01_hero_three_quarter.jpg" width="170" alt="Ramadan light curtain"></a> | **[Ramadan light curtain](items/ramadan-light-curtain)**<br>Twelve strings of small lights on a brass rod, for a wall or a window. Each one ends in a crescent or a star.<br>1.86 m wide, 0.06 m deep, 1.39 m high.<br>[Viewer](items/ramadan-light-curtain/ramadan-light-curtain.html) or [GLB file](items/ramadan-light-curtain/ramadan-light-curtain.glb) |
 
 ## Inside doors and windows
 
