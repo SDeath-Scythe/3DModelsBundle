@@ -33,6 +33,7 @@ GROUPS = [
     ("Laundry and housekeeping", "washing-machine tumble-dryer ironing-board laundry-shelf laundry-cart housekeeping-cart"),
     ("Moroccan courtyard", "horseshoe-arch arch-column corner-pier plaster-frieze zellige-dado zellige-floor terracotta-floor courtyard-wall courtyard-wall-door studded-door lattice-screen beam-ceiling tiled-eave tiled-eave-corner courtyard-fountain"),
     ("Moroccan guest room", "riad-bed riad-lantern"),
+    ("Ramadan decorations", "ramadan-fanous ramadan-garland ramadan-mobile ramadan-light-curtain khayamiya-bunting ramadan-crescent ramadan-sign ramadan-calendar iftar-cannon iftar-tray"),
     ("Inside doors and windows", "room-door bathroom-door window window-blind roller-blind entrance-glass"),
     ("Lifts, stairs and safety", "lift-doors lift-cabin lift-buttons lift-directory fire-door staircase stairs-upper stairs-ground fire-extinguisher exit-sign"),
     ("Signs and numbers", "room-number-plate floor-number-plate sign-digits sign-men sign-women"),
