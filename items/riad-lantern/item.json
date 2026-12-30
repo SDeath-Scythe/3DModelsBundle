@@ -1,0 +1,13 @@
+{
+  "key": "riad-lantern",
+  "title": "Riad lantern",
+  "title_a": "Riad lantern",
+  "title_b": "in pierced brass",
+  "accent": "#a8742a",
+  "text": "An eight-sided hanging lantern with star lattice over coloured glass. Light comes through the star holes in its dome and bowl.",
+  "hero": [-0.6, -0.12, 1],
+  "swatches": [
+    { "label": "Metal", "material": "brass", "colors": ["#b98a3e", "#8c8f92", "#a5613a", "#3a3733"] },
+    { "label": "Amber glass", "material": "glass_amber", "colors": ["#e8a02c", "#d9d2bd", "#1f7a4a", "#1f4f9c"] }
+  ]
+}
