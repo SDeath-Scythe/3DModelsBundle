@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **208 separate pieces**. The pieces are put together into **17 rooms and one building**, and you can use them again for other places.
+A hotel in 3D, made of **214 separate pieces**. The pieces are put together into **17 rooms and one building**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To walk through the whole hotel:** see [the walkthrough](walkthrough).
@@ -24,7 +24,7 @@ A hotel in 3D, made of **208 separate pieces**. The pieces are put together into
 - [Laundry and housekeeping](#laundry-and-housekeeping) (6)
 - [Moroccan courtyard](#moroccan-courtyard) (15)
 - [Moroccan guest room](#moroccan-guest-room) (2)
-- [Ramadan decorations](#ramadan-decorations) (4)
+- [Ramadan decorations](#ramadan-decorations) (10)
 - [Inside doors and windows](#inside-doors-and-windows) (6)
 - [Lifts, stairs and safety](#lifts-stairs-and-safety) (10)
 - [Signs and numbers](#signs-and-numbers) (5)
@@ -257,6 +257,12 @@ A hotel in 3D, made of **208 separate pieces**. The pieces are put together into
 | <a href="items/ramadan-garland"><img src="items/ramadan-garland/renders/01_hero_three_quarter.jpg" width="170" alt="Ramadan garland"></a> | **[Ramadan garland](items/ramadan-garland)**<br>A 1.80 m string of lights with golden crescents and stars.<br>1.80 m wide, 0.04 m deep, 0.36 m high.<br>[Viewer](items/ramadan-garland/ramadan-garland.html) or [GLB file](items/ramadan-garland/ramadan-garland.glb) |
 | <a href="items/ramadan-mobile"><img src="items/ramadan-mobile/renders/01_hero_three_quarter.jpg" width="170" alt="Ramadan mobile"></a> | **[Ramadan mobile](items/ramadan-mobile)**<br>A brass ring for the ceiling with crescents, stars and small lanterns at different heights.<br>0.69 m wide, 0.64 m deep, 1.03 m high.<br>[Viewer](items/ramadan-mobile/ramadan-mobile.html) or [GLB file](items/ramadan-mobile/ramadan-mobile.glb) |
 | <a href="items/ramadan-light-curtain"><img src="items/ramadan-light-curtain/renders/01_hero_three_quarter.jpg" width="170" alt="Ramadan light curtain"></a> | **[Ramadan light curtain](items/ramadan-light-curtain)**<br>Twelve strings of small lights on a brass rod, for a wall or a window. Each one ends in a crescent or a star.<br>1.86 m wide, 0.06 m deep, 1.39 m high.<br>[Viewer](items/ramadan-light-curtain/ramadan-light-curtain.html) or [GLB file](items/ramadan-light-curtain/ramadan-light-curtain.glb) |
+| <a href="items/khayamiya-bunting"><img src="items/khayamiya-bunting/renders/01_hero_three_quarter.jpg" width="170" alt="Khayamiya bunting"></a> | **[Khayamiya bunting](items/khayamiya-bunting)**<br>A 1.80 m row of eight cloth flags with layered stars, in the patchwork style of Ramadan tents.<br>1.83 m wide, 0.04 m deep, 0.37 m high.<br>[Viewer](items/khayamiya-bunting/khayamiya-bunting.html) or [GLB file](items/khayamiya-bunting/khayamiya-bunting.glb) |
+| <a href="items/ramadan-crescent"><img src="items/ramadan-crescent/renders/01_hero_three_quarter.jpg" width="170" alt="Ramadan crescent"></a> | **[Ramadan crescent](items/ramadan-crescent)**<br>A large standing crescent with lights on both sides, a hanging lantern and a star, for a lobby or a photo corner.<br>1.20 m wide, 0.52 m deep, 1.42 m high.<br>[Viewer](items/ramadan-crescent/ramadan-crescent.html) or [GLB file](items/ramadan-crescent/ramadan-crescent.glb) |
+| <a href="items/ramadan-sign"><img src="items/ramadan-sign/renders/01_hero_three_quarter.jpg" width="170" alt="Ramadan sign"></a> | **[Ramadan sign](items/ramadan-sign)**<br>A standing sign with the words Ramadan Kareem in raised gold letters, under a cedar arch with small lights.<br>0.79 m wide, 0.19 m deep, 1.03 m high.<br>[Viewer](items/ramadan-sign/ramadan-sign.html) or [GLB file](items/ramadan-sign/ramadan-sign.glb) |
+| <a href="items/ramadan-calendar"><img src="items/ramadan-calendar/renders/01_hero_three_quarter.jpg" width="170" alt="Ramadan calendar"></a> | **[Ramadan calendar](items/ramadan-calendar)**<br>A small mosque front with thirty numbered drawers for sweets, one for every day of Ramadan.<br>0.67 m wide, 0.17 m deep, 0.77 m high.<br>[Viewer](items/ramadan-calendar/ramadan-calendar.html) or [GLB file](items/ramadan-calendar/ramadan-calendar.glb) |
+| <a href="items/iftar-cannon"><img src="items/iftar-cannon/renders/01_hero_three_quarter.jpg" width="170" alt="Iftar cannon"></a> | **[Iftar cannon](items/iftar-cannon)**<br>A small decorative cannon on a wooden carriage, like the ones fired at sunset to end the fast.<br>0.54 m wide, 0.97 m deep, 0.49 m high.<br>[Viewer](items/iftar-cannon/iftar-cannon.html) or [GLB file](items/iftar-cannon/iftar-cannon.glb) |
+| <a href="items/iftar-tray"><img src="items/iftar-tray/renders/01_hero_three_quarter.jpg" width="170" alt="Iftar tray"></a> | **[Iftar tray](items/iftar-tray)**<br>A round brass tray with a bowl of dates, a coffee pot, four small cups and a little lantern.<br>0.47 m wide, 0.47 m deep, 0.23 m high.<br>[Viewer](items/iftar-tray/iftar-tray.html) or [GLB file](items/iftar-tray/iftar-tray.glb) |
 
 ## Inside doors and windows
 
