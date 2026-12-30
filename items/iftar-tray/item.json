@@ -1,0 +1,34 @@
+{
+ "key": "iftar-tray",
+ "title": "Iftar tray",
+ "title_a": "Iftar tray",
+ "title_b": "dates and coffee",
+ "accent": "#5e2e14",
+ "text": "A brass tray with a bowl of dates, a coffee pot, four small cups and a little lantern.",
+ "hero": [
+  -0.35,
+  0.62,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Bowl",
+   "material": "paint_navy",
+   "colors": [
+    "#1b2a50",
+    "#1d5254",
+    "#6d2347",
+    "#ece2c8"
+   ]
+  },
+  {
+   "label": "Metal",
+   "material": "brass",
+   "colors": [
+    "#b98a3e",
+    "#8c8f92",
+    "#a5613a"
+   ]
+  }
+ ]
+}
