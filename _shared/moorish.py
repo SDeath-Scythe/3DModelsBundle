@@ -88,18 +88,21 @@ def clip(a, b, x0, x1, z0, z1):
             continue
         u, v = sorted(((lo - p) / d, (hi - p) / d)); t0, t1 = max(t0, u), min(t1, v)
     return None if t1 - t0 < 1e-4 else tuple((a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t) for t in (t0, t1))
-def star_grille(name, x0, x1, z0, z1, y, rep, w, d, root, m, parent=None):
-    """grille of flat strips in the star net, w wide and d deep, inside a rectangle"""
-    bm = bmesh.new(); cx = (x0 + x1) / 2; cz = (z0 + z1) / 2
+def star_grille(name, x0, x1, z0, z1, y, rep, w, d, root, m, parent=None, light=False):
+    """grille of flat strips in the star net, w wide and d deep, inside a rectangle. light = for a grille with a board right behind it:
+    it has no back faces, and every strip has its own depth so that no two lie in the same plane where they meet"""
+    bm = bmesh.new(); cx = (x0 + x1) / 2; cz = (z0 + z1) / 2; used = {}
     for i in range(-12, 13):
         for j in range(-12, 13):
             for a, b in rays_():
                 q = clip((cx + (a[0] + i - .5) * rep, cz + (a[1] + j - .5) * rep), (cx + (b[0] + i - .5) * rep, cz + (b[1] + j - .5) * rep), x0, x1, z0, z1)
                 if not q: continue
+                ends = [used.setdefault((round((p[0] + i) * 500), round((p[1] + j) * 500)), set()) for p in (a, b)]; lv = next(n for n in range(99) if n not in ends[0] | ends[1]); [e.add(lv) for e in ends]
                 (ax, az), (bx, bz) = q; L = math.hypot(bx - ax, bz - az)
                 if L < w * .6: continue
                 M = Matrix.Translation(((ax + bx) / 2, y, (az + bz) / 2)) @ Matrix.Rotation(-math.atan2(bz - az, bx - ax), 4, "Y")
-                n0 = len(bm.verts); bm_box(bm, (L + w * .9, d + .0006 * (round(math.degrees(math.atan2(bz - az, bx - ax)) / 22.5) % 8), w)); bm.verts.ensure_lookup_table()
+                n0 = len(bm.verts); fs = bm_box(bm, (L + w * .9, d + .0006 * (round(math.degrees(math.atan2(bz - az, bx - ax)) / 22.5) % 8) if not light else d + .0008 * lv, w)); bm.verts.ensure_lookup_table()
+                if light: bm.normal_update(); bmesh.ops.delete(bm, geom=[f for f in fs if f.normal.y > .9], context="FACES_ONLY"); bm.verts.ensure_lookup_table()
                 for v in bm.verts[n0:]: v.co = M @ v.co
     return from_bm(name, bm, root, m, uv=.8, parent=parent)
 _rays = []

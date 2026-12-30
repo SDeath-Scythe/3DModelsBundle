@@ -1,0 +1,13 @@
+{
+  "key": "riad-bed",
+  "title": "Riad bed",
+  "title_a": "Riad bed",
+  "title_b": "in carved cedar",
+  "accent": "#8c3524",
+  "text": "A cedar double bed with three horseshoe arches in the headboard, star lattice on painted boards, and a striped throw with tassels.",
+  "hero": [-0.62, 0.4, 1],
+  "swatches": [
+    { "label": "Painted boards", "material": "paint_teal", "colors": ["#1d5254", "#23406b", "#7a2a20", "#2f5a35", "#d8ccb0"] },
+    { "label": "Throw and cushions", "material": "fabric_throw", "colors": ["#8c3524", "#23406b", "#1d5254", "#3c3a3d"] }
+  ]
+}

@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **202 separate pieces**. The pieces are put together into **17 rooms and one building**, and you can use them again for other places.
+A hotel in 3D, made of **203 separate pieces**. The pieces are put together into **17 rooms and one building**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To walk through the whole hotel:** see [the walkthrough](walkthrough).
@@ -23,6 +23,7 @@ A hotel in 3D, made of **202 separate pieces**. The pieces are put together into
 - [Library](#library) (7)
 - [Laundry and housekeeping](#laundry-and-housekeeping) (6)
 - [Moroccan courtyard](#moroccan-courtyard) (15)
+- [Moroccan guest room](#moroccan-guest-room) (1)
 - [Inside doors and windows](#inside-doors-and-windows) (6)
 - [Lifts, stairs and safety](#lifts-stairs-and-safety) (10)
 - [Signs and numbers](#signs-and-numbers) (5)
@@ -240,6 +241,12 @@ A hotel in 3D, made of **202 separate pieces**. The pieces are put together into
 | <a href="items/tiled-eave-corner"><img src="items/tiled-eave-corner/renders/01_hero_three_quarter.jpg" width="170" alt="Tiled eave corner"></a> | **[Tiled eave corner](items/tiled-eave-corner)**<br>The inside corner that joins two `tiled-eave` runs.<br>1.30 m wide, 1.30 m deep, 0.73 m high.<br>[Viewer](items/tiled-eave-corner/tiled-eave-corner.html) or [GLB file](items/tiled-eave-corner/tiled-eave-corner.glb) |
 | <a href="items/courtyard-fountain"><img src="items/courtyard-fountain/renders/01_hero_three_quarter.jpg" width="170" alt="Courtyard fountain"></a> | **[Courtyard fountain](items/courtyard-fountain)**<br>An eight-sided star tile fountain with a marble bowl and running water.<br>1.99 m wide, 1.99 m deep, 1.13 m high.<br>[Viewer](items/courtyard-fountain/courtyard-fountain.html) or [GLB file](items/courtyard-fountain/courtyard-fountain.glb) |
 
+## Moroccan guest room
+
+| Picture | Model |
+|---|---|
+| <a href="items/riad-bed"><img src="items/riad-bed/renders/01_hero_three_quarter.jpg" width="170" alt="Riad bed"></a> | **[Riad bed](items/riad-bed)**<br>A cedar double bed with three horseshoe arches in the headboard, star lattice on painted boards and a striped throw.<br>2.13 m wide, 2.19 m deep, 1.91 m high.<br>[Viewer](items/riad-bed/riad-bed.html) or [GLB file](items/riad-bed/riad-bed.glb) |
+
 ## Inside doors and windows
 
 | Picture | Model |
@@ -377,4 +384,15 @@ A hotel in 3D, made of **202 separate pieces**. The pieces are put together into
 
 ## Not done yet
 
-Nothing is left from the sets picked so far. The Moroccan courtyard is not joined to the hotel walkthrough.
+Next is a Moroccan guest room behind the door of the courtyard, in this order:
+
+- pierced brass lantern
+- low banquette sofa with cushions
+- brass tray table
+- leather pouf
+- tea set
+- Moroccan rug
+- carved wall niche or painted chest
+- the room itself, joined to the courtyard
+
+The Moroccan courtyard is not joined to the hotel walkthrough.
