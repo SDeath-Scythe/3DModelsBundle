@@ -1,0 +1,25 @@
+{
+ "key": "iftar-cannon",
+ "title": "Iftar cannon",
+ "title_a": "Iftar cannon",
+ "title_b": "the sound of sunset",
+ "accent": "#8a5a34",
+ "text": "A small decorative cannon on a wooden carriage, like the ones fired at sunset to end the fast.",
+ "hero": [
+  -0.75,
+  0.38,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Barrel",
+   "material": "brass",
+   "colors": [
+    "#b98a3e",
+    "#3a3733",
+    "#a5613a",
+    "#8c8f92"
+   ]
+  }
+ ]
+}
