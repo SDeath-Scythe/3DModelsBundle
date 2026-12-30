@@ -1,0 +1,33 @@
+{
+ "key": "ramadan-garland",
+ "title": "Ramadan garland",
+ "title_a": "Ramadan garland",
+ "title_b": "crescents and stars",
+ "accent": "#a8742a",
+ "text": "A string of lights with golden crescents and stars. Hang several in a row: the ends meet.",
+ "hero": [
+  -0.35,
+  0.05,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Frames",
+   "material": "gold_light",
+   "colors": [
+    "#e2b862",
+    "#8c8f92",
+    "#a5613a"
+   ]
+  },
+  {
+   "label": "Light",
+   "material": "light_warm",
+   "colors": [
+    "#ffe2ae",
+    "#ffffff",
+    "#a9c8ff"
+   ]
+  }
+ ]
+}
