@@ -396,3 +396,5 @@ Next is a Moroccan guest room behind the door of the courtyard, in this order:
 - the room itself, joined to the courtyard
 
 The Moroccan courtyard is not joined to the hotel walkthrough.
+
+For the Ramadan decorations: the lettering of `ramadan-sign` and `ramadan-calendar` in the final font, and a decorated room.
