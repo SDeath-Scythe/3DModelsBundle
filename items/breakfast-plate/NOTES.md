@@ -15,3 +15,5 @@ A white plate with a cooked breakfast on it.
 **Checks:** `check_item.py` passes (4 parts, 8,324 triangles, 0.32 MB) and the viewer test passes. Reviews are in `reviews/`.
 
 **Changed after review:** The cheese ran through the egg and the cucumber. There are fewer slices now and the cheese has its own place.
+
+**Changed later:** some faces pointed inwards or were one-sided, so a web page left them out, though the pictures showed them. Every face can now be seen from its front.

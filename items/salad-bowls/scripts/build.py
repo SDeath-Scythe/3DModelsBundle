@@ -44,4 +44,6 @@ def stick(x, y, m, t, h):
 for i in range(52):
     t = i * 2.39996; d = .064 * math.sqrt((i + .5) / 52); x, y = d * math.cos(t), d * math.sin(t); s = math.degrees(math.atan2(y, x)) % 360; stick(X[2] + x, y, 8 if s < 120 else 4 if s < 240 else 9, r.uniform(0, 90), r.uniform(.075, .095))
 from_bm("salads", bm, root, M, smooth=60, uv=.10)
+outward("salads")
+both_sides("salads")
 finish(a, {"02_salad": dict(direction=(-.2, -1, .9), box=((-.30, -.09, .03), (-.02, .09, .12)), lens=70), "03_vegetables": dict(direction=(.3, -1, .8), box=((.10, -.09, .03), (.31, .09, .13)), lens=70)}, hero=(-.35, -1, .7))

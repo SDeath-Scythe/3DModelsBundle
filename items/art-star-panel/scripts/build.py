@@ -70,4 +70,5 @@ box("backing", (S + .010, .0060, S + .010), (0, -.0045, W / 2), root, mat("board
 D = .034
 moulding("frame", W, W, [(0, -.0008), (0, -D + .003), (.0008, -D + .001), (.003, -D), (F - .010, -D), (F - .004, -D + .0016), (F, -.0265), (F, -.0100), (F - .017, -.0100), (F - .017, -.0008)], root, walnut)
 hangers(root, W, W)
+outward("lattice")
 finish(a, shots(W, W, D), hero=(-.5, -1, .15), lift=1.2)

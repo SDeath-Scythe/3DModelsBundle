@@ -15,3 +15,5 @@ Three white bowls of salad, hummus and vegetables on a walnut board.
 **Checks:** `check_item.py` passes (5 parts, 19,832 triangles, 0.98 MB) and the viewer test passes. Reviews are in `reviews/`.
 
 **Changed after review:** Leaves and vegetables came through the outside of two bowls. They now stay inside.
+
+**Changed later:** some faces pointed inwards or were one-sided, so a web page left them out, though the pictures showed them. Every face can now be seen from its front.

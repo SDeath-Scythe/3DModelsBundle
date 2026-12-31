@@ -15,3 +15,5 @@ An eight-sided star tile fountain with a marble bowl and running water.
 **Checks:** `check_item.py` passes (49 parts, 18,250 triangles, 0.91 MB) and the viewer test passes. Reviews are in `reviews/`.
 
 **Changed after review:** A dark line under the marble rim is gone, the star row sits in the middle of the wall and the water threads differ in thickness.
+
+**Changed later:** some faces pointed inwards or were one-sided, so a web page left them out, though the pictures showed them. Every face can now be seen from its front.

@@ -4,6 +4,8 @@ Run from the repo root: python3 rooms/twin-room/scripts/build.py rooms/twin-room
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "_shared"))
 from assemble import *
+from guestroom import small_things
+from looks import LOOKS
 
 a = args()
 OPEN = 80                                                          # the bathroom door stands open
@@ -17,6 +19,7 @@ R.wall("front", [P, P, P, D], skirting=(0, 1, 2))
 for side, lo, hi in (("right", 1.2, 1.346), ("right", 2.254, 2.4), ("front", 1.2, 1.271), ("front", 2.329, 2.4)): R.strip(side, "skirting", lo, hi)   # beside the doors
 R.tiles("floor-room", 0, (2.4, 2.4), "floor")
 R.tiles("ceiling-room", R.h, (2.4, 2.4), "ceiling")
+R.look = LOOKS["terracotta"]
 R.on("left", "window", 0, .6205, out=-.066)
 R.on("left", "curtains", 0)
 R.door("front", "room-door", 1.8, inside=True)
@@ -28,13 +31,13 @@ for x in (-1.10, .60):
     R.on("back", "headboard-twin", x, out=HB); R.put("single-bed", x, BED); R.on("back", "reading-lamp", x, 1.32)
 R.put("bedside-table", -.25, R.y1 - HB - .075 - .24)
 R.put("telephone", -.25, R.y1 - HB - .29, .5205)
-R.on("back", "canvas-art", -.25, 1.50)
-R.put("rug", -.25, -.62)
+R.art("back", "art-arches", -.25, 1.90)
+R.put("rug", .02, -.50)
 R.put("wardrobe", R.x1 - .32, .10, 0, -90)
-R.put("desk", -.45, R.y0 + .27, 0, 180)
-R.on("front", "tv", -.45, 1.10)
+R.put("desk", -.45, R.y0 + .27, 0, 180); R.put("dining-chair", -.75, R.y0 + .72)
+R.on("front", "tv", -.45, 1.10); small_things(R, "bedroom")
 R.on("front", "split-ac", -1.6, 2.18)
-R.put("coat-stand", .88, R.y0 + .30)
+R.put("coat-stand", .84, R.y0 + .28)
 R.put("tub-armchair", -1.68, -.22, 0, 40)
 R.put("tub-armchair", -1.68, -1.66, 0, 140)
 R.put("round-table", -1.80, -.94)
@@ -45,6 +48,8 @@ R.put("minibar", .42, R.y0 + .235, 0, 180, pose={"door": (0, 0, -88)})   # close
 R.put("slippers", -.25, 1.12)                                      # between the beds
 def shelf(key, i, out=0): R.put(key, R.x1 - .32 - out, .10 - .664, .092 + .356 * i + (.0115 if i else 0), -90)     # in the open shelves of the wardrobe
 shelf("towel-stack", 1); shelf("room-safe", 2); shelf("toiletries", 3, .12)
+
+R.look = None
 
 # ---------------------------------------------------------------- bathroom, behind the back half of the right wall
 BX = R.x1 + .12
@@ -66,7 +71,7 @@ R.put("toilet", R.x1, R.y0 + .58, 0, -90)
 R.put("basin", BX + .85, R.y0, 0, 180)
 R.on("front", "mirror-shelf", BX + .85, 1.22)
 R.on("front", "towel-ring", BX + .30, 1.30)
-R.on("front", "hairdryer", BX + 1.40, 1.42)
+R.on("front", "hairdryer", BX + 1.40, 1.42); small_things(R, "bathroom")
 for k in ("wall-hook", "bathrobe"): R.on("left", k, .60, 1.78)
 
 CUT = ("ceiling", "wall_front", "wall_right")

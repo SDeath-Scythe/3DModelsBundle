@@ -17,7 +17,7 @@ GROUPS = [
      "round-table tub-armchair coat-stand"),
     ("Bedroom fittings and decoration", "curtains rug wall-hanging-red wall-hanging-brown oval-mirror reading-lamp telephone tv split-ac light-switch key-card-switch"),
     ("Small room items", "minibar room-safe kettle-tray towel-stack luggage-rack slippers toiletries bedroom-bin door-hanger"),
-    ("Bathroom", "basin toilet mirror-shelf shower-screen shower-panel shower-tray shower-set towel-ring hairdryer wall-hook "
+    ("Bathroom", "basin toilet mirror-shelf shower-screen shower-panel shower-tray shower-set towel-ring bath-towel-rail hairdryer wall-hook "
      "bathrobe toilet-roll-holder toilet-brush bath-mat pedal-bin"),
     ("Reception, lounge and corridor", "reception-desk lounge-chair side-table sofa coffee-table luggage-cart planter "
      "wall-clock floor-bin check-in-terminal key-card-tray card-encoder desk-bell card-reader leaflet-stand reception-sign"),
@@ -37,7 +37,7 @@ GROUPS = [
     ("Inside doors and windows", "room-door bathroom-door swing-door hall-door window window-blind roller-blind entrance-glass"),
     ("Lifts, stairs and safety", "lift-doors lift-cabin lift-buttons lift-directory fire-door staircase stairs-upper stairs-ground fire-extinguisher exit-sign exit-sign-door smoke-detector ceiling-sprinkler"),
     ("Pictures and wall art", "canvas-art wall-art-panel art-dunes art-arches art-fan-palm art-date-palm art-banana-leaf art-sea art-old-town art-star-panel art-brass-discs art-woven"),
-    ("Signs and numbers", "room-number-plate floor-number-plate sign-digits sign-men sign-women sign-staff sign-gym sign-billiards sign-meeting sign-events sign-library"),
+    ("Signs and numbers", "room-number-plate floor-number-plate sign-digits sign-men sign-women sign-staff sign-gym sign-billiards sign-meeting sign-events sign-library sign-courtyard"),
     ("Public toilets", "toilet-cubicle urinal urinal-screen hand-dryer"),
     ("Car park", "shuttle-van street-lamp barrier-gate parking-sign wheel-stop"),
     ("Street and town outside", "road-straight road-crossing kerb pavement driveway-ramp drain-grate street-bollard litter-bin crossing-sign "

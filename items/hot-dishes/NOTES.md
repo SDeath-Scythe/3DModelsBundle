@@ -16,3 +16,5 @@ Three steel pans of hot food that fit the chafing dishes on the buffet.
 **Checks:** `check_item.py` passes (9 parts, 45,020 triangles, 1.64 MB) and the viewer test passes. Reviews are in `reviews/`.
 
 **Changed after review:** The food had square corners that came through the round corners of the pans. It follows them now, and each pan has a floor.
+
+**Changed later:** some faces pointed inwards or were one-sided, so a web page left them out, though the pictures showed them. Every face can now be seen from its front.

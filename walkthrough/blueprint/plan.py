@@ -18,6 +18,8 @@ HALF = .90                                   # half the corridor
 STAFF_STAIRS = (-12.54, 1.02, -10.04, 8.34)
 SERVICE_ROOM = (-9.92, 1.02, -7.74, 6.42)
 SERVICE_LIFT = (-9.92, 6.54, -7.74, 8.34)
+COURTYARD = (-6.20, 9.06, 6.40, 21.66)       # behind the hotel, one storey high; the gallery round its open middle is 1.80 m deep
+COURT_OUT = (-6.45, 8.9, 6.65, 21.91)        # with its outer walls
 FOOD_LIFT = (7.74, 7.44, 8.64, 8.34)         # kitchen below, event pantry above
 
 
@@ -31,7 +33,7 @@ CORE_DOORS = [(-11.29, .96, 'h', .9, 'staff'), (-8.83, .96, 'h', .9, 'staff'), (
               (1.50, 3.36, 'h', .9, 'guest'), (1.8, 5.78, 'h', .9, 'guest')]
 
 GROUND = {
-    'title': 'Ground floor', 'about': 'Arrive, check in, eat', 'front': -6.44,
+    'title': 'Ground floor', 'about': 'Arrive, check in, eat, sit in the courtyard', 'front': -6.44,
     'rooms': core('Service hall') + [
         ('Lounge and bar', -12.54, -6.44, -7.68, .90, 'guest'),
         ('Reception', -7.68, -6.44, 2.70, .90, 'guest'),
@@ -39,13 +41,13 @@ GROUND = {
         ('Front office', -7.62, 1.02, -2.82, 3.60, 'staff'), ('Laundry', -7.62, 3.72, -2.82, 8.34, 'staff'),
         ('Hall', 2.82, 1.02, 7.62, 2.62, 'guest'),
         ('Men', 2.82, 2.74, 5.16, 7.52, 'guest'), ('Women', 5.28, 2.74, 7.62, 7.52, 'guest'),
-        ('Kitchen', 7.74, 1.02, 12.54, 8.34, 'staff')],
+        ('Kitchen', 7.74, 1.02, 12.54, 8.34, 'staff'), ('Courtyard', *COURTYARD, 'guest')],
     'open': [(-7.68, -6.44, -7.68, .90), (-2.7, .96, 2.7, .96)],
     'doors': CORE_DOORS + [
         (0, -6.44, 'h', 2.0, 'guest'), (2.76, -2.70, 'v', 2.6, 'guest'), (2.76, 1.82, 'v', .9, 'guest'),
         (3.99, 2.68, 'h', .9, 'guest'), (6.45, 2.68, 'h', .9, 'guest'),
         (-7.00, .96, 'h', .8, 'staff'), (-7.68, 4.7, 'v', 1.0, 'staff'), (-3.5, 3.66, 'h', .9, 'staff'),
-        (11.34, .96, 'h', 1.0, 'staff'), (-12.87, 2.48, 'v', 1.0, 'staff'), (12.87, 7.61, 'v', 1.0, 'staff')],
+        (11.34, .96, 'h', 1.0, 'staff'), (-12.87, 2.48, 'v', 1.0, 'staff'), (12.87, 7.61, 'v', 1.0, 'staff'), (1.90, 8.70, 'h', 1.3, 'guest')],
 }
 MIDDLE = {
     'title': 'Floor 1', 'about': 'Events on one side, leisure on the other', 'front': -8.34,

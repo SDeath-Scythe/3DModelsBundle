@@ -13,3 +13,5 @@ A wall sculpture of eleven hammered discs in brass, bronze and cream, one in fro
 **Guessed:** the design. It is our own, not from a photo.
 
 **Checks:** `check_item.py` passes (37 parts, 51,948 triangles, 1.19 MB) and the viewer test passes. Reviews are in `reviews/`.
+
+**Changed later:** some faces pointed inwards or were one-sided, so a web page left them out, though the pictures showed them. Every face can now be seen from its front.

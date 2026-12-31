@@ -14,4 +14,5 @@ from_bm("stitches", bm, root, thread)
 lathe("ring", [(R(H) - .0065, H - .004), (R(H) - .0065, H + .0035), (R(H) + .0020, H + .0045), (R(H) + .0032, H + .0030), (R(H) + .0032, H - .0010), (R(H) + .0024, H - .0010), (R(H) + .0020, H + .0022), (R(H) - .0052, H + .0016), (R(H) - .0052, H - .004), (R(H) - .0065, H - .004)], root, steel, 80, smooth=40)
 rings = [[Vector(((R(z) - .0080 - g + .0016 * math.sin(9 * t + z * 50) + .0011 * math.sin(23 * t)) * math.cos(t), (R(z) - .0080 - g + .0016 * math.sin(9 * t + z * 50) + .0011 * math.sin(23 * t)) * math.sin(t), z)) for t in (2 * math.pi * i / 96 for i in range(96))] for z, g in ((H + .002, .0012), (.16, .003), (.05, .004), (.022, .012), (.018, .050))]
 loft("bag", rings, root, bag, smooth=60, cap=False); lathe("bag_floor", [(0, .0168), (.052, .0170), (.052, .0180), (0, .0178)], root, bag, 48)
+outward("bag")
 finish(a, {"02_edge": dict(direction=(-.4, -1, .6), box=((-.12, -.12, .20), (.12, .0, .28)), lens=70)}, hero=(-.5, -1, .55))

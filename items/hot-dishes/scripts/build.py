@@ -45,4 +45,6 @@ for i, x in enumerate((-.60, 0, .60)):
     for v in bm.verts: keep(v)
     box(f"pan_{i + 1}_floor", (W - .040, D - .040, .001), (0, 0, -.0295), root, steel, bevel=0, parent=p)
     from_bm(f"pan_{i + 1}_food", bm, root, M, smooth=60, uv=.10, parent=p)
+outward("pan_1_food", "pan_2_food")
+both_sides("pan_1_steel", "pan_2_steel", "pan_3_steel")
 finish(a, {"02_rice": dict(direction=(-.2, -1, .9), box=((-.85, -.16, -.03), (-.35, .16, .03)), lens=70), "03_eggs": dict(direction=(0, -1, .9), box=((-.25, -.16, -.03), (.25, .16, .03)), lens=70), "04_vegetables": dict(direction=(.2, -1, .9), box=((.35, -.16, -.03), (.85, .16, .03)), lens=70)}, hero=(-.2, -1, .8), lift=.04)

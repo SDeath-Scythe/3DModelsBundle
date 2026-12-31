@@ -9,10 +9,10 @@ def ell(g=0): return [(C + g, C + g), (-A_ - g, C + g), (-A_ - g, -C - g), (-C -
 def band(name, z0, z1, g, m, uv=.4, bevel=.003):
     return prism(name, ell(g), z0, z1, root, m, plane="xy", bevel=bevel, uv=uv, smooth=30)
 band("plinth", 0, .10, .014, mat("marble_cream", "#ffffff", .28, tex="marble_cream.jpg", coat=.3), .8)
-core = band("core", .10, 2.02, -.004, ws)
+core = band("core", .10, 2.02, -.004, ws); band("plain_wall", 1.201, 1.689, -.003, ws, bevel=0)      # the bare part has corners of its own, so the shade in its corners is right
 def faces(name, z0, z1, g, m, uv):
     """pictures on every side of the L, lined up on the corners"""
-    P = ell(g)[::-1]; bm = bmesh.new(); lay = bm.loops.layers.uv.new("UVMap"); s = 0
+    P = ell(g); bm = bmesh.new(); lay = bm.loops.layers.uv.new("UVMap"); s = 0
     for (x0, y0), (x1, y1) in zip(P, P[1:] + P[:1]):
         L = math.dist((x0, y0), (x1, y1)); f = bm.faces.new([bm.verts.new(p) for p in ((x0, y0, z0), (x1, y1, z0), (x1, y1, z1), (x0, y0, z1))])
         for l, u in zip(f.loops, ((0, 0), (L, 0), (L, z1 - z0), (0, z1 - z0))): l[lay].uv = ((u[0] - L / 2) / uv, u[1] / uv)

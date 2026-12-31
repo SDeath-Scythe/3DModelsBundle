@@ -13,3 +13,5 @@ A carved walnut panel of eight pointed stars and crosses in front of a cream boa
 **Guessed:** the design. It is our own, not from a photo.
 
 **Checks:** `check_item.py` passes (6 parts, 1,992 triangles, 0.36 MB) and the viewer test passes. Reviews are in `reviews/`.
+
+**Changed later:** some faces pointed inwards or were one-sided, so a web page left them out, though the pictures showed them. Every face can now be seen from its front.

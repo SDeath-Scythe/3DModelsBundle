@@ -40,3 +40,7 @@ None. Checked for what the fixes could have broken:
 Verdict: FIX THEN PASS
 
 **After this review:** the corner line was fixed with the change above (`thick` on the right bedroom wall), the model was built again and picture 07 taken again. The line is gone, and the outside, inside, walking and door tests of the viewer pass.
+
+## Checked again after the new pieces went in
+
+The final pictures were looked at once more: the carved star panel over the bed, bath towels on their rail, the paper, the bath mat, the bins, the switches, the key card switch and the smoke detector are in place, and nothing covers a door or a socket. The bin and the towel ring were built again, because their curved parts showed their inside in a web page.

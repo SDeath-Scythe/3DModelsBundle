@@ -3,15 +3,15 @@ from assemble import *
 from looks import LOOKS
 
 
-def small_things(R, where):
+def small_things(R, where, bin_x=-1.22):
     """The small real things of a room: switches by the doors, a card switch, a bin, a smoke detector; and in the bathroom paper, brush, mat and a bin."""
     if where == "bedroom":
-        R.on("front", "key-card-switch", 1.02, 1.15); R.on("front", "light-switch", 1.16, 1.15); R.on("right", "light-switch", 1.02, 1.10)
-        R.put("bedroom-bin", -1.38, R.y0 + .20); R.put("smoke-detector", .30, .30, R.h, 0, "ceiling")
+        R.on("right", "key-card-switch", -1.27, 1.15); R.on("right", "light-switch", -1.13, 1.15); R.on("right", "light-switch", 1.19, 1.10)     # clear of the opened door and of the wardrobe
+        R.put("bedroom-bin", bin_x, R.y0 + .20); R.put("luggage-rack", R.x1 - .26, -1.14, 0, -90); R.put("smoke-detector", .30, .30, R.h, 0, "ceiling")
         for x in (-1.2, 1.5): R.put("ceiling-sprinkler", x, .30, R.h, 0, "ceiling")
     else:
         R.on("front", "toilet-roll-holder", R.x1 - .52, .72); R.put("toilet-brush", R.x1 - .09, R.y0 + .13)
-        R.put("bath-mat", R.x1 - 1.10, R.y1 - .66, 0, 90); R.put("pedal-bin", R.x0 + .14, R.y0 + .52, 0, 90)
+        R.on("right", "bath-towel-rail", R.y0 + .58, 1.52); R.put("bath-mat", R.x1 - 1.10, R.y1 - .66, 0, 90); R.put("pedal-bin", R.x0 + .14, R.y0 + .52, 0, 90)
         R.put("smoke-detector", (R.x0 + R.x1) / 2 - .2, 1.2, R.h, 0, "ceiling")
 
 
@@ -41,19 +41,19 @@ def guest_room(a, key, look, art):
     R.put("telephone", BX0 + 1.235, R.y1 - HB - .27, .5205)
     for s in (-1, 1): R.on("back", "reading-lamp", BX0 + s * 1.02, 1.32, pose={"lamp_head": (0, 0, -28)} if s > 0 else None)   # both turn to the bed
     R.art("back", art, BX0, 1.90)
-    R.put("rug", BX0, -.62)
+    R.put("rug", BX0, -.50)
     R.put("wardrobe", R.x1 - .32, .10, 0, -90)
-    R.put("desk", -.45, R.y0 + .27, 0, 180); R.put("dining-chair", -.75, R.y0 + .72)
-    R.on("front", "tv", -.45, 1.10); small_things(R, "bedroom")
+    R.put("desk", -.15, R.y0 + .27, 0, 180); R.put("dining-chair", -.45, R.y0 + .72)
+    R.on("front", "tv", -.15, 1.10); small_things(R, "bedroom", -.93)
     R.on("front", "split-ac", -1.6, 2.18)
-    R.put("coat-stand", .88, R.y0 + .30)
+    R.put("coat-stand", 1.06, R.y0 + .26)
     R.put("tub-armchair", -1.72, -.10, 0, 30)
     R.put("tub-armchair", -1.72, -1.75, 0, 150)
     R.put("round-table", -1.84, -.925)
 
     # small things for the guest
-    R.put("kettle-tray", -.12, R.y0 + .27, .7505, 180)
-    R.put("minibar", .42, R.y0 + .235, 0, 180, pose={"door": (0, 0, -88)})   # closed; the viewer opens it
+    R.put("kettle-tray", .18, R.y0 + .27, .7505, 180)
+    R.put("minibar", .68, R.y0 + .235, 0, 180, pose={"door": (0, 0, -88)})   # closed; the viewer opens it
     R.put("slippers", BX0 - 1.24, .98, 0, -90)                        # beside the bed
     def shelf(key, i, out=0): R.put(key, R.x1 - .32 - out, .10 - .664, .092 + .356 * i + (.0115 if i else 0), -90)     # in the open shelves of the wardrobe
     shelf("towel-stack", 1); shelf("room-safe", 2); shelf("toiletries", 3, .12)

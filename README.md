@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **307 separate pieces**. The pieces are put together into **17 rooms, a hotel building and the town around it**, and you can use them again for other places.
+A hotel in 3D, made of **309 separate pieces**. The pieces are put together into **19 rooms, a hotel building and the town around it**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To walk through the whole hotel:** see [the walkthrough](walkthrough).
@@ -9,11 +9,11 @@ A hotel in 3D, made of **307 separate pieces**. The pieces are put together into
 
 ## Contents
 
-- [Rooms and building](#rooms-and-building) (19)
+- [Rooms and building](#rooms-and-building) (21)
 - [Beds and bedroom furniture](#beds-and-bedroom-furniture) (10)
 - [Bedroom fittings and decoration](#bedroom-fittings-and-decoration) (11)
 - [Small room items](#small-room-items) (9)
-- [Bathroom](#bathroom) (15)
+- [Bathroom](#bathroom) (16)
 - [Reception, lounge and corridor](#reception-lounge-and-corridor) (16)
 - [Restaurant, bar and kitchen](#restaurant-bar-and-kitchen) (16)
 - [Food on the tables and the buffet](#food-on-the-tables-and-the-buffet) (9)
@@ -28,7 +28,7 @@ A hotel in 3D, made of **307 separate pieces**. The pieces are put together into
 - [Inside doors and windows](#inside-doors-and-windows) (8)
 - [Lifts, stairs and safety](#lifts-stairs-and-safety) (13)
 - [Pictures and wall art](#pictures-and-wall-art) (12)
-- [Signs and numbers](#signs-and-numbers) (11)
+- [Signs and numbers](#signs-and-numbers) (12)
 - [Public toilets](#public-toilets) (4)
 - [Car park](#car-park) (5)
 - [Street and town outside](#street-and-town-outside) (31)
@@ -45,11 +45,13 @@ A hotel in 3D, made of **307 separate pieces**. The pieces are put together into
 |---|---|
 | <a href="rooms/hotel-building"><img src="rooms/hotel-building/renders/01_front_corner.jpg" width="170" alt="Hotel building"></a> | **[Hotel building](rooms/hotel-building)**<br>A nine floor hotel from the outside. It uses 52 kinds of piece, 919 in all.<br>26.40 m wide, 17.80 m deep, 30.60 m to the roof and 32.27 m to the top of the crown.<br>[Viewer](rooms/hotel-building/hotel-building.html) or [GLB file](rooms/hotel-building/hotel-building.glb) |
 | <a href="rooms/street"><img src="rooms/street/renders/01_from_the_hotel.jpg" width="170" alt="Street"></a> | **[Street](rooms/street)**<br>The street in front of the hotel and the town around it. It uses 32 kinds of piece, 1,411 in all.<br>367.41 m wide and deep with the hills, 27.17 m high; the front street is about 114 m long. 6.2 MB, 770,324 triangles.<br>[Viewer](rooms/street/street.html) or [GLB file](rooms/street/street.glb) |
-| <a href="rooms/ground-floor"><img src="rooms/ground-floor/renders/01_overview.jpg" width="170" alt="Ground floor"></a> | **[Ground floor](rooms/ground-floor)**<br>The whole ground floor in one place. Guests have the front: the sliding entrance, a reception with a lounge and a small bar, the restaurant, the toilets, and the lifts and stairs straight ahead. Staff have the back: a front office behind the desk, the laundry, a hall with the service lift, their own stairs, and the kitchen behind the restaurant. It is put together only from the pieces in `items/`.<br>25.1 m wide.<br>[Viewer](rooms/ground-floor/ground-floor.html) or [GLB file](rooms/ground-floor/ground-floor.glb) |
+| <a href="rooms/ground-floor"><img src="rooms/ground-floor/renders/01_overview.jpg" width="170" alt="Ground floor"></a> | **[Ground floor](rooms/ground-floor)**<br>The whole ground floor in one place. Guests have the front: the sliding entrance, a reception with a lounge and a small bar, the restaurant, the toilets, and the lifts and stairs straight ahead. Staff have the back: a front office behind the desk, the laundry, a hall with the service lift, their own stairs, and the kitchen behind the restaurant. Behind the guest stairs a studded door leads out to a Moroccan courtyard with a fountain, open to the sky. It is put together only from the pieces in `items/`.<br>25.1 m wide.<br>[Viewer](rooms/ground-floor/ground-floor.html) or [GLB file](rooms/ground-floor/ground-floor.glb) |
 | <a href="rooms/middle-floor"><img src="rooms/middle-floor/renders/01_overview.jpg" width="170" alt="Middle floor"></a> | **[Middle floor](rooms/middle-floor)**<br>One floor for events on one side and free time on the other. On the right: an event hall with two double doors, a pantry behind it with a food lift from the kitchen, and a meeting room. On the left: a gym in the far corner, a billiard room, and toilets. The library is the lounge in the middle, across from the lifts. It is put together only from the pieces in `items/`.<br>25.1 x 16.7 m, 2.70 m high.<br>[Viewer](rooms/middle-floor/middle-floor.html) or [GLB file](rooms/middle-floor/middle-floor.glb) |
 | <a href="rooms/bedroom-floor"><img src="rooms/bedroom-floor/renders/01_overview.jpg" width="170" alt="Bedroom floor"></a> | **[Bedroom floor](rooms/bedroom-floor)**<br>Five rooms and an apartment on one corridor, numbered 201 to 206, each with its own bathroom. The lift lobby, the stairs and a small lounge are in the middle. At the left end stand the staff stairs, the service lift and a linen room, so carts and laundry never wait at the guests' lifts. It is put together only from the pieces in `items/`, and it can be used again for every floor above.<br>25.1 x 16.7 m, 2.70 m high.<br>[Viewer](rooms/bedroom-floor/bedroom-floor.html) or [GLB file](rooms/bedroom-floor/bedroom-floor.glb) |
 | <a href="rooms/lift-lobby"><img src="rooms/lift-lobby/renders/01_overview.jpg" width="170" alt="Lift lobby"></a> | **[Lift lobby](rooms/lift-lobby)**<br>Two lifts, a floor directory, a fire door and the stairs behind it, on a piece of corridor. This part repeats on every floor and joins the floors of the hotel.<br>5.40 x 2.40 m for the lobby, open to a corridor 1.80 m wide, 2.70 m high.<br>[Viewer](rooms/lift-lobby/lift-lobby.html) or [GLB file](rooms/lift-lobby/lift-lobby.glb) |
 | <a href="rooms/guest-room"><img src="rooms/guest-room/renders/01_overview.jpg" width="170" alt="Guest room"></a> | **[Guest room](rooms/guest-room)**<br>A bedroom and its bathroom in one model.<br>Bedroom 4.80 x 4.80 m, bathroom 2.40 x 2.40 m, 2.70 m high.<br>[Viewer](rooms/guest-room/guest-room.html) or [GLB file](rooms/guest-room/guest-room.glb) |
+| <a href="rooms/guest-room-blue"><img src="rooms/guest-room-blue/renders/01_overview.jpg" width="170" alt="Guest room blue"></a> | **[Guest room blue](rooms/guest-room-blue)**<br>A bedroom and its bathroom in one model.<br>Bedroom 4.80 x 4.80 m, bathroom 2.40 x 2.40 m, 2.70 m high.<br>[Viewer](rooms/guest-room-blue/guest-room-blue.html) or [GLB file](rooms/guest-room-blue/guest-room-blue.glb) |
+| <a href="rooms/guest-room-terracotta"><img src="rooms/guest-room-terracotta/renders/01_overview.jpg" width="170" alt="Guest room terracotta"></a> | **[Guest room terracotta](rooms/guest-room-terracotta)**<br>A bedroom and its bathroom in one model.<br>Bedroom 4.80 x 4.80 m, bathroom 2.40 x 2.40 m, 2.70 m high.<br>[Viewer](rooms/guest-room-terracotta/guest-room-terracotta.html) or [GLB file](rooms/guest-room-terracotta/guest-room-terracotta.glb) |
 | <a href="rooms/twin-room"><img src="rooms/twin-room/renders/01_overview.jpg" width="170" alt="Twin room"></a> | **[Twin room](rooms/twin-room)**<br>A bedroom with two single beds and its bathroom in one model. It shares its plan with `guest-room`.<br>Bedroom 4.80 x 4.80 m, bathroom 2.40 x 2.40 m, 2.70 m high.<br>[Viewer](rooms/twin-room/twin-room.html) or [GLB file](rooms/twin-room/twin-room.glb) |
 | <a href="rooms/apartment"><img src="rooms/apartment/renders/01_overview.jpg" width="170" alt="Apartment"></a> | **[Apartment](rooms/apartment)**<br>A living room with a sofa corner, a table for three and an open kitchen.<br>4.80 x 4.80 m, 2.70 m high.<br>[Viewer](rooms/apartment/apartment.html) or [GLB file](rooms/apartment/apartment.glb) |
 | <a href="rooms/corridor"><img src="rooms/corridor/renders/01_overview.jpg" width="170" alt="Corridor"></a> | **[Corridor](rooms/corridor)**<br>A straight corridor with four room doors.<br>1.80 m wide, 9.60 m long, 2.70 m high.<br>[Viewer](rooms/corridor/corridor.html) or [GLB file](rooms/corridor/corridor.glb) |
@@ -120,6 +122,7 @@ A hotel in 3D, made of **307 separate pieces**. The pieces are put together into
 | <a href="items/shower-tray"><img src="items/shower-tray/renders/01_hero_three_quarter.jpg" width="170" alt="Shower tray"></a> | **[Shower tray](items/shower-tray)**<br>A low white shower tray with a chrome drain.<br>1.20 m wide, 0.80 m deep, 0.07 m high.<br>[Viewer](items/shower-tray/shower-tray.html) or [GLB file](items/shower-tray/shower-tray.glb) |
 | <a href="items/shower-set"><img src="items/shower-set/renders/01_hero_three_quarter.jpg" width="170" alt="Shower set"></a> | **[Shower set](items/shower-set)**<br>A slide rail with a hand shower, hose and wall mixer.<br>0.32 m wide, 0.22 m deep, 1.36 m high.<br>[Viewer](items/shower-set/shower-set.html) or [GLB file](items/shower-set/shower-set.glb) |
 | <a href="items/towel-ring"><img src="items/towel-ring/renders/01_hero_three_quarter.jpg" width="170" alt="Towel ring"></a> | **[Towel ring](items/towel-ring)**<br>A chrome towel ring with a folded towel.<br>0.18 m wide, 0.08 m deep, 0.47 m high.<br>[Viewer](items/towel-ring/towel-ring.html) or [GLB file](items/towel-ring/towel-ring.glb) |
+| <a href="items/bath-towel-rail"><img src="items/bath-towel-rail/renders/01_hero_three_quarter.jpg" width="170" alt="Bath towel rail"></a> | **[Bath towel rail](items/bath-towel-rail)**<br>A chrome towel rail with two folded bath towels.<br>0.66 m wide, 0.12 m deep, 0.58 m high.<br>[Viewer](items/bath-towel-rail/bath-towel-rail.html) or [GLB file](items/bath-towel-rail/bath-towel-rail.glb) |
 | <a href="items/hairdryer"><img src="items/hairdryer/renders/01_hero_three_quarter.jpg" width="170" alt="Hairdryer"></a> | **[Hairdryer](items/hairdryer)**<br>A white hairdryer in its wall holder, with a coiled cord and a black nozzle.<br>0.19 m wide, 0.13 m deep, 0.40 m high.<br>[Viewer](items/hairdryer/hairdryer.html) or [GLB file](items/hairdryer/hairdryer.glb) |
 | <a href="items/wall-hook"><img src="items/wall-hook/renders/01_hero_three_quarter.jpg" width="170" alt="Wall hook"></a> | **[Wall hook](items/wall-hook)**<br>A chrome double hook on a round plate, for a robe or a towel.<br>0.05 m wide, 0.10 m deep, 0.08 m high.<br>[Viewer](items/wall-hook/wall-hook.html) or [GLB file](items/wall-hook/wall-hook.glb) |
 | <a href="items/bathrobe"><img src="items/bathrobe/renders/01_hero_three_quarter.jpg" width="170" alt="Bathrobe"></a> | **[Bathrobe](items/bathrobe)**<br>A white terry robe on a wooden hanger, with a shawl collar, two pockets, turned up cuffs and a tied belt.<br>0.72 m wide, 0.16 m deep, 1.28 m high.<br>[Viewer](items/bathrobe/bathrobe.html) or [GLB file](items/bathrobe/bathrobe.glb) |
@@ -147,7 +150,7 @@ A hotel in 3D, made of **307 separate pieces**. The pieces are put together into
 | <a href="items/desk-bell"><img src="items/desk-bell/renders/01_hero_three_quarter.jpg" width="170" alt="Desk bell"></a> | **[Desk bell](items/desk-bell)**<br>A brass counter bell on a dark wooden foot.<br>0.09 m wide, 0.09 m deep, 0.06 m high.<br>[Viewer](items/desk-bell/desk-bell.html) or [GLB file](items/desk-bell/desk-bell.glb) |
 | <a href="items/card-reader"><img src="items/card-reader/renders/01_hero_three_quarter.jpg" width="170" alt="Card reader"></a> | **[Card reader](items/card-reader)**<br>A card payment machine on a slanted stand, with no brand on it.<br>0.09 m wide, 0.17 m deep, 0.13 m high.<br>[Viewer](items/card-reader/card-reader.html) or [GLB file](items/card-reader/card-reader.glb) |
 | <a href="items/leaflet-stand"><img src="items/leaflet-stand/renders/01_hero_three_quarter.jpg" width="170" alt="Leaflet stand"></a> | **[Leaflet stand](items/leaflet-stand)**<br>A clear stand with four stacks of leaflets about trips.<br>0.24 m wide, 0.15 m deep, 0.28 m high.<br>[Viewer](items/leaflet-stand/leaflet-stand.html) or [GLB file](items/leaflet-stand/leaflet-stand.glb) |
-| <a href="items/reception-sign"><img src="items/reception-sign/renders/01_hero_three_quarter.jpg" width="170" alt="Reception sign"></a> | **[Reception sign](items/reception-sign)**<br>The word RECEPTION in lit brass letters for the wall behind the desk.<br>1.45 m wide, 0.06 m deep, 0.24 m high.<br>[Viewer](items/reception-sign/reception-sign.html) or [GLB file](items/reception-sign/reception-sign.glb) |
+| <a href="items/reception-sign"><img src="items/reception-sign/renders/01_hero_three_quarter.jpg" width="170" alt="Reception sign"></a> | **[Reception sign](items/reception-sign)**<br>The word RECEPTION in lit letters on a dark panel, for the wall behind the desk.<br>1.67 m wide, 0.07 m deep, 0.39 m high.<br>[Viewer](items/reception-sign/reception-sign.html) or [GLB file](items/reception-sign/reception-sign.glb) |
 
 ## Restaurant, bar and kitchen
 
@@ -354,6 +357,7 @@ A hotel in 3D, made of **307 separate pieces**. The pieces are put together into
 | <a href="items/sign-meeting"><img src="items/sign-meeting/renders/01_hero_three_quarter.jpg" width="170" alt="Sign meeting"></a> | **[Sign meeting](items/sign-meeting)**<br>A dark door sign with a table with eight chairs in brass and the word MEETING, for the door of the meeting room.<br>0.16 m wide, 0.01 m deep, 0.22 m high.<br>[Viewer](items/sign-meeting/sign-meeting.html) or [GLB file](items/sign-meeting/sign-meeting.glb) |
 | <a href="items/sign-events"><img src="items/sign-events/renders/01_hero_three_quarter.jpg" width="170" alt="Sign events"></a> | **[Sign events](items/sign-events)**<br>A dark door sign with a microphone in brass and the word EVENT HALL, for the door of the event hall.<br>0.16 m wide, 0.01 m deep, 0.22 m high.<br>[Viewer](items/sign-events/sign-events.html) or [GLB file](items/sign-events/sign-events.glb) |
 | <a href="items/sign-library"><img src="items/sign-library/renders/01_hero_three_quarter.jpg" width="170" alt="Sign library"></a> | **[Sign library](items/sign-library)**<br>A dark door sign with an open book in brass and the word LIBRARY, for the door of the library.<br>0.16 m wide, 0.01 m deep, 0.22 m high.<br>[Viewer](items/sign-library/sign-library.html) or [GLB file](items/sign-library/sign-library.glb) |
+| <a href="items/sign-courtyard"><img src="items/sign-courtyard/renders/01_hero_three_quarter.jpg" width="170" alt="Sign courtyard"></a> | **[Sign courtyard](items/sign-courtyard)**<br>A dark sign with a horseshoe arch and a small fountain in brass and the word COURTYARD, for the wall beside the way to the courtyard.<br>0.16 m wide, 0.01 m deep, 0.22 m high.<br>[Viewer](items/sign-courtyard/sign-courtyard.html) or [GLB file](items/sign-courtyard/sign-courtyard.glb) |
 
 ## Public toilets
 
@@ -507,12 +511,11 @@ A hotel in 3D, made of **307 separate pieces**. The pieces are put together into
 
 ## Not done yet
 
-The three floors follow the [blueprint](walkthrough/blueprint/README.md). The pieces for the next five steps are made and are in the lists above. They still have to go into the rooms, in this order:
+The three floors follow the [blueprint](walkthrough/blueprint/README.md). The four bedrooms have their color sets and wall art. The pieces for the next four steps are made and are in the lists above. They still have to go into the rooms, in this order:
 
-1. The new wall art and three color sets for the bedrooms.
-2. The reception desk: check-in screens, key cards, a bell and a lit sign.
-3. The food in the restaurant, and the kitchen behind it. The kitchen is an empty tiled room until then.
-4. Evening light inside, and TVs that turn on.
-5. The small real things: toilet paper, bath mats, bins, light switches and smoke detectors.
+1. The reception desk: check-in screens, key cards, a bell and a lit sign.
+2. The food in the restaurant, and the kitchen behind it. The kitchen is an empty tiled room until then.
+3. Evening light inside, and TVs that turn on.
+4. The small real things on the floors: they are in the four bedrooms, and still have to go into the other rooms.
 
 The Moroccan courtyard is not joined to the hotel walkthrough.

@@ -11,8 +11,8 @@ bm = bmesh.new(); n = 72                                                    # th
 rows = [(R_ + .012, T), (R_ + .003, T - .003), (R_, T - .012), (R_, -T + .012), (R_ + .003, -T + .003), (R_ + .012, -T)]
 V = [[bm.verts.new((x, -y, z)) for x, z in arc(r, CZ, n)] for r, y in rows]
 for p, q in zip(V, V[1:]):
-    for i in range(n): bm.faces.new((p[i], p[i + 1], q[i + 1], q[i]))
-from_bm("arch_underside", bm, root, ws, smooth=50, uv=.4)
+    for i in range(n): bm.faces.new((q[i], q[i + 1], p[i + 1], p[i]))
+from_bm("arch_underside", bm, root, ws, smooth=50, uv=.4).data.flip_normals()      # seen from below, inside the arch
 prof = [(.012, T), (.040, T), (.046, T - .010), (.058, T - .010), (.064, T), (.100, T), (.106, T - .004), (.110, T - .020)]
 strips("arch_ring", [(arc(R_ + d, CZ, n), y) for d, y in prof], root, ws, smooth=50, uv=.4)
 hw, top = BAY / 2, TOP; o = arc(R_ + .110, CZ, n)

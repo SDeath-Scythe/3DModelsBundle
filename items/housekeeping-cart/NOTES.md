@@ -15,3 +15,5 @@ A housekeeping cart with towels, bottles, small soaps and a red linen bag.
 **Checks:** `check_item.py` passes (92 parts, 88,112 triangles, 3.01 MB) and the viewer test passes. Reviews are in `reviews/`.
 
 **Changed after review:** What the review found is fixed; the points are in `reviews/`.
+
+**Changed later:** some faces pointed inwards or were one-sided, so a web page left them out, though the pictures showed them. Every face can now be seen from its front.

@@ -15,3 +15,5 @@ A canvas cart on four wheels, full of linen.
 **Checks:** `check_item.py` passes (39 parts, 43,170 triangles, 1.25 MB) and the viewer test passes. Reviews are in `reviews/`.
 
 **Changed after review:** What the review found is fixed; the points are in `reviews/`.
+
+**Changed later:** some faces pointed inwards or were one-sided, so a web page left them out, though the pictures showed them. Every face can now be seen from its front.

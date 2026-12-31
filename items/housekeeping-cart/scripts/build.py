@@ -65,6 +65,7 @@ for c, (m, x0) in enumerate(((amber, -.395), (light, -.260), (green, -.125))):
     from_bm(f"small_bottles_{c+1}", bm, root, m, smooth=50); from_bm(f"small_bottles_{c+1}_caps", bc, root, black if m is not amber else light, smooth=40)
 for i, (x, y, m, c) in enumerate(((.200, -.170, light, blue), (.310, -.175, blue, light), (.200, -.040, green, light), (.310, -.045, light, green))): bottle(f"spray_{i+1}", x, y, TZ, .040, .220, root, m, c, spray=True, label=grey)
 pile("cleaning_cloths", .150, .150, .016, 8, .245, .145, TZ, root, mat("fabric_cloth", "#8fb0c4", .95, normal="linen_n.jpg", nstr=.4), 9, 2)
+both_sides("bag")
 finish(a, {
     "02_closeup_top": dict(direction=(-.3, -1, .65), box=((-.42, -.24, 1.06), (.40, .22, 1.32)), lens=65),
     "03_closeup_shelves": dict(direction=(-.35, -1, .15), box=((-.42, -.25, .48), (.40, 0, 1.03)), lens=65),

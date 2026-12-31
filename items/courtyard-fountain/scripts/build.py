@@ -41,4 +41,5 @@ for i in range(16):
     b = math.pi / 8 * (i + .5); c, s = math.cos(b), math.sin(b); jet(f"rim_water_{i+1}", [(c * q, s * q, z) for q, z in ((.405, .922), (.432, .918), (.458, .850), (.476, .70), (.488, .55), (.494, .394))], .0075 * (1 + .18 * math.sin(i * 2.4)), .0045 * (1 + .18 * math.cos(i * 1.7)))
 for i in range(16):
     b = math.pi / 8 * (i + .5); lathe(f"ripple_{i+1}", [(.020, 0), (.028, .004), (.036, 0)], root, fall, 20, loc=(.494 * math.cos(b), .494 * math.sin(b), .3955), smooth=60)
+outward("stem")
 finish(a, {"02_bowl": dict(direction=(-.5, -1, .4), box=((-.5, -.5, .6), (.5, .5, 1.15)), lens=60), "03_star_tiles": dict(direction=(-.3, -1, .25), box=((-.45, -1, 0), (.45, -.8, .5)), lens=70)}, hero=(-.6, -1, .75))

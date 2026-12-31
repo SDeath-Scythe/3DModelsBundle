@@ -9,6 +9,7 @@ and U1 holds the staff core: the staff stairs, a service room and the service li
         U1 front | U2 front |      C front     | U3 front | U4 front
 """
 from assemble import *
+from courtyard import WAY_X, WAY_W, WALL_IN
 
 CW, T = .90, .12                                               # half the width of the corridor, thickness of a wall
 UNITS = {"U1": (-12.54, -7.74), "U2": (-7.62, -2.82), "C": (-2.70, 2.70), "U3": (2.82, 7.62), "U4": (7.74, 12.54)}
@@ -57,10 +58,11 @@ def lobby(R, number, up=RISE, down=None, y0=CW, side=None):
         if down is not None: R.on("right", "exit-sign", 2.95, 2.24)          # on the ground floor the way out is the front door
         R.patch("floor-lobby", (2.4, 2.4), FIRE_X - .47, FIRE_X + .47, LOBBY + UNDER, LOBBY + T - UNDER, "floor_fire_door")
         R.on("back", "fire-extinguisher", 2.42, .60)
+        if down is None: R.on("back", "sign-courtyard", 2.24, 1.55)          # the courtyard is reached through the stairs' room
         for x in (-1.35, 1.35): R.put("ceiling-light", x, 2.10, R.h + .072, 0, "ceiling")
         free = "right" if side == "left" else "left"           # the wall without a door carries the list of floors
         R.on(free, "lift-directory", 2.10, 1.55); R.put("planter", (x0 + .42) if free == "left" else (x1 - .42), CW + .55)
-        if side is None: R.on("right", "canvas-art", 2.10, 1.45); R.put("tub-armchair", 2.26, 2.10, 0, -90)
+        if side is None: R.art("right", "art-arches", 2.10, 1.65); R.put("tub-armchair", 2.26, 2.10, 0, -90)
         else:
             R.door(side, "bathroom-door", HALL_DOOR); e = 1 if side == "right" else -1
             R.patch("floor-lobby", (2.4, 2.4), *sorted((e * (x1 + UNDER), e * (x1 + T - UNDER))), HALL_DOOR - .39, HALL_DOOR + .39, "floor_hall_door")
@@ -84,7 +86,8 @@ def flights(R, up, down, skirt=True):
             if hit and at.z < 2.02: break
             x -= .02
         w = R.put("wall-plain", x, (ym + y1) / 2 + .03, 0, 90, "wall_back", name="wall_under_" + R.cell); w.scale = ((y1 - ym - .06) / 1.2, .5, (at.z + .02) / 2.70)
-        if skirt: R.piece("back", "skirting", x, x1)
+        if skirt:
+            for lo, hi in ((x, WAY_X - .45 * WAY_W), (WAY_X + .45 * WAY_W, x1)): R.piece("back", "skirting", lo, hi)
         R.patch("floor-lobby", (2.4, 2.4), front + .06, x1 + UNDER, y0, y1 + UNDER, "floor_" + R.cell)
         R.patch("floor-lobby", (2.4, 2.4), x0 - UNDER, front + .06, y0, y1 + UNDER, "floor_under_" + R.cell)
         arrive = x
@@ -98,10 +101,22 @@ def flights(R, up, down, skirt=True):
     return front, arrive
 
 
+def way_out(R, up):
+    """The back wall of the stairs on the ground floor, with the way to the courtyard: a door section, and behind it one as deep as the way through to the courtyard's wall."""
+    lo, hi = WAY_X - WAY_W / 2, WAY_X + WAY_W / 2
+    R.fit("back", [*plain(lo - R.x0), (None, 0, WAY_W), *plain(R.x1 - hi)], height=up)
+    w = R.on("back", "wall-door", WAY_X, name="wall_way_out"); w.scale = (WAY_W / 1.2, 1, 1)
+    w = R.on("back", "wall-door", WAY_X, name="wall_way_deep"); w.location.y += .004; w.scale = (WAY_W / 1.2 * .999, (WALL_IN - .124 - Y_OUT) / .12, .9996)      # one lining for the whole way, a hair inside the opening, lit as the way and not as the landing
+    w = R.on("back", "wall-plain", WAY_X, 2.70, name="wall_over_way_out"); w.scale = (WAY_W / 1.2, 1, (up - 2.70) / 2.70)
+    R.patch("floor-lobby", (2.4, 2.4), WAY_X - WAY_W / 2 + .02, WAY_X + WAY_W / 2 - .02, Y_OUT + UNDER, WALL_IN - .115, "floor_way_out")
+
+
 def stairs_room(R, number, up=RISE, down=None):
     x0, x1 = UNITS["C"]; top = up - .20
     with R.at("stairs", 0, 0, 0, x0, x1, STAIR_Y, Y_OUT):
-        R.fit("left", plain(2.50), half=True, height=up, ends=(True, True)); R.fit("back", plain(x1 - x0), height=up)
+        R.fit("left", plain(2.50), half=True, height=up, ends=(True, True))
+        if down is None: way_out(R, up)
+        else: R.fit("back", plain(x1 - x0), height=up)
         R.on("right", "floor-number-plate", 7.55, 1.62); R.number("right", number, 7.55, 1.67, .0184, .15)
         flights(R, up, down)
     # the way in from the fire door

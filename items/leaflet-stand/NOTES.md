@@ -16,3 +16,5 @@ A clear stand with four stacks of leaflets about trips.
 **Checks:** `check_item.py` passes (17 parts, 1,596 triangles, 0.16 MB) and the viewer test passes. Reviews are in `reviews/`.
 
 **Changed after review:** A stack now slides out along its own lean, clear of the front pane.
+
+**Changed later:** some faces pointed inwards or were one-sided, so a web page left them out, though the pictures showed them. Every face can now be seen from its front.

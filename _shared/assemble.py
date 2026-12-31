@@ -4,7 +4,7 @@ Every item keeps its own node and its own part names. Things that hang on a wall
 (`wall_back`, `wall_left`, `wall_right`, `wall_front`, `ceiling`), so a viewer can hide the side you look through.
 Copies of an item share one mesh, and items that use the same material share it too.
 """
-import os
+import json, os
 from contextlib import contextmanager
 import hotelkit as hk
 from hotelkit import *
@@ -14,6 +14,11 @@ ROT = {"back": 0, "left": 90, "right": -90, "front": 180}       # the way an ite
 OUT = {"wall_back": (0, 1, 0), "wall_front": (0, -1, 0), "wall_left": (-1, 0, 0), "wall_right": (1, 0, 0), "ceiling": (0, 0, 1)}
 
 UNDER = .012                                                     # how far walls, floors and ceilings run on behind each other in the corners
+
+
+def item_size(key):
+    """Width and height of an item, from its own file."""
+    d = json.load(open(os.path.join(REPO, "items", key, key + ".json"))); return d["w"], d["h"]
 
 
 def tint(m, look, color):
@@ -38,6 +43,7 @@ class Room:
         self.x0, self.x1, self.y0, self.y1 = x0, x1, y0, y1
         self.col = bpy.data.collections[key]
         self.lib, self.n, self.groups, self.same, self.trimmed, self.cell, self.cells = {}, {}, {}, {}, {}, None, {}
+        self.ceilings = []                                      # every ceiling, for the smoke detectors
         self.look, self.dyed = None, {}                          # a set of room colors, see looks.py
         for g in groups:
             self.groups[g] = empty(g, self.root)
@@ -88,6 +94,12 @@ class Room:
         self.lib[key] = top[0]
         return top[0]
 
+    def art(self, side, keys, s, mid=1.60, gap=.14):
+        """A picture, or a row of them, hung with its middle at a height, as people hang pictures. s = the middle of the row."""
+        keys = [keys] if isinstance(keys, str) else keys; size = [item_size(k) for k in keys]
+        x = s - (sum(w for w, h in size) + gap * (len(keys) - 1)) / 2; flip = side in ("front", "right")
+        for k, (w, h) in zip(keys[::-1] if flip else keys, size[::-1] if flip else size): self.on(side, k, x + w / 2, mid - h / 2); x += w + gap
+
     def dye(self, key, mesh):
         """The same mesh with the fabrics of the current look. Each one is made once, so copies in one look still share it."""
         name, colors = self.look
@@ -103,8 +115,8 @@ class Room:
             self.dyed[(mesh.name, name)] = d
         return self.dyed[(mesh.name, name)]
 
-    def put(self, key, x, y, z=0, turn=0, group="furniture", name=None, pose=None):
-        """Place an item. turn is in degrees, seen from above. pose = {part: (rx, ry, rz) degrees} opens a door and so on."""
+    def put(self, key, x, y, z=0, turn=0, group="furniture", name=None, pose=None, leave=()):
+        """Place an item. turn is in degrees, seen from above. pose = {part: (rx, ry, rz) degrees} opens a door and so on. leave = parts to leave out."""
         self.n[key] = self.n.get(key, 0) + 1
         nm = name or f"{key}_{self.n[key]}"
 
@@ -119,7 +131,8 @@ class Room:
             c.matrix_basis = o.matrix_local.copy() if o.parent else Matrix()
             p = (pose or {}).get(o.name.split(".")[0])
             if p: c.rotation_euler = [a + math.radians(b) for a, b in zip(c.rotation_euler, p)]
-            for q in sorted(o.children, key=lambda q: q.name): copy(q, c)
+            for q in sorted(o.children, key=lambda q: q.name):
+                if q.name.split(".")[0] not in leave: copy(q, c)
             return c
         t = copy(self._load(key), top)
         t["item"] = key
@@ -190,6 +203,7 @@ class Room:
         open = open or {}
         nx, ny = max(1, round((self.x1 - self.x0) / step[0])), max(1, round((self.y1 - self.y0) / step[1]))
         w, d = (self.x1 - self.x0) / nx, (self.y1 - self.y0) / ny
+        if group == "ceiling": self.ceilings.append(dict(cell=self.cell, key=key, box=(self.x0, self.x1, self.y0, self.y1), z=z, w=w, d=d))
         for i in range(nx):
             for j in range(ny):
                 if (i, j) in skip: continue

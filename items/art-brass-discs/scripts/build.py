@@ -35,4 +35,5 @@ for i, (x, z, *_) in enumerate(D):                     # from every disc to the 
     zr = .24 if abs(z - .24) < abs(z - .47) else .47
     if abs(z - zr) > .012: tube(f"arm_{i + 1}", [(x, -.0050, z), (x, -.0050, zr)], .0030, root, steel, 8)
 for i, (x, z) in enumerate(((-.38, .47), (.36, .47), (-.18, .24), (.52, .24))): rod(f"wall_plate_{i + 1}", .014, .0030, (x, -.0016, z), root, steel, 20, axis="y")
+both_sides("disc_1", "disc_2", "disc_3", "disc_4", "disc_5", "disc_6", "disc_7", "disc_8", "disc_9", "disc_10", "disc_11")
 finish(a, {"02_closeup_hammered": dict(direction=(.4, -1, .25), box=((-.1, -.1, .1), (.28, 0, .42)), lens=70), "03_side": dict(direction=(1, -.35, .15), box=((-.6, -.09, 0), (.7, 0, .65)), lens=60)}, hero=(-.45, -1, .15), lift=1.2)

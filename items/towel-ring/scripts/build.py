@@ -41,6 +41,7 @@ def fold(name, r, lf, lb, th, w, seed):
     return loft(name, rings, root, towel, uv=.06, smooth=70, parent=rg)
 fold("towel", .0140, .26, .22, .0120, w, 1)
 
+both_sides("towel")
 finish(a, {
     "02_closeup_ring": dict(direction=(-.6, -1, .3), box=((-.10, -.08, -.20), (.10, 0, .03)), lens=75),
     "03_side": dict(direction=(1, -.35, .1), box=((-.05, -.09, -.46), (.05, 0, .03)), lens=70),

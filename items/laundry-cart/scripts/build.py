@@ -68,6 +68,7 @@ rim = [G[i, 0] for i in range(nx)] + [G[nx, j] for j in range(ny)] + [G[i, ny] f
 low = [bm.verts.new((v.co.x * .97, v.co.y * .97, .500)) for v in rim]
 for i in range(len(rim)): k = (i + 1) % len(rim); bm.faces.new([rim[k], rim[i], low[i], low[k]])
 bm.faces.new(low); from_bm("sheets", bm, root, sheet, smooth=80, uv=.4)
+both_sides("bag")
 finish(a, {
     "02_closeup_sheets": dict(direction=(-.3, -1, .9), box=((-.36, -.24, .72), (.20, .20, .92)), lens=65),
     "03_closeup_wheel": dict(direction=(-.7, -1, .30), box=((-.44, -.30, 0), (-.24, -.16, .24)), lens=70),

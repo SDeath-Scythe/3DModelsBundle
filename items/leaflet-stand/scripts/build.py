@@ -26,4 +26,5 @@ for j, (y, z) in enumerate(((-.022, .012), (.040, .082))):
 for sx, n in ((-1, "left"), (1, "right")):
     prism(f"side_{n}", [(-.036, 0), (.106, 0), (.106, .012), (.112, .230), (.100, .230), (.052, .082), (.022, .082), (-.020, .070), (-.036, .012)], sx * (W / 2 + .0002), sx * (W / 2 + .0036), root, clear, plane="yz", bevel=.0005)
 box("foot", (W, .142, .003), (0, .035, .0016), root, edge, bevel=.0006)
+outward("cover_1", "cover_2", "cover_3", "cover_4")
 finish(a, {"02_the_covers": dict(direction=(-.25, -1, .35), box=((-.12, -.03, .02), (.12, .05, .26)), lens=65)}, hero=(-.45, -1, .35))

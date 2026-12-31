@@ -15,3 +15,5 @@ The square corner of an arcade, with star tiles at the foot and plaster above.
 **Checks:** `check_item.py` passes (16 parts, 1,744 triangles, 0.97 MB) and the viewer test passes. Reviews are in `reviews/`.
 
 **Changed after review:** The star tiles now stop after three whole rows, the outer corners have a blue glazed strip, and the post reaches the top of the frieze.
+
+**Changed later:** some faces pointed inwards or were one-sided, so a web page left them out, though the pictures showed them. Every face can now be seen from its front.

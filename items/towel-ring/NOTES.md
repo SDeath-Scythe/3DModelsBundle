@@ -14,3 +14,5 @@ A chrome towel ring with a folded towel.
 **Guessed:** the towel.
 
 **Checks:** `check_item.py` passes (3 parts, 8,236 triangles, 0.32 MB) and the viewer test passes. Reviews are in `reviews/`.
+
+**Changed later:** some faces pointed inwards or were one-sided, so a web page left them out, though the pictures showed them. Every face can now be seen from its front.

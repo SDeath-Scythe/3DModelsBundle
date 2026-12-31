@@ -125,6 +125,8 @@ class Floor:
         self.box(P.OUT[0], front - .56 if front < -8 else front - .3, P.OUT[2], P.OUT[3], INK)
         if front > -8:                                                                   # the porch in front
             self.box(P.OUT[0], P.OUT[1], P.OUT[2], front - .3, '#E8E2D8')
+        if f is P.GROUND:
+            self.box(*P.COURT_OUT, INK)
         for name, x0, y0, x1, y1, who in f['rooms']:
             self.box(x0, y0, x1, y1, FILL[who])
         for x0, y0, x1, y1 in f['open']:                                                 # no wall here
@@ -144,7 +146,7 @@ class Floor:
     def doors(self):
         for x, y, way, w, who in self.f['doors']:
             c = ACC if who == 'staff' else INK
-            deep = .34 if abs(x) > 12.6 or y == self.f['front'] else .07
+            deep = .34 if abs(x) > 12.6 or y > 8.4 or y == self.f['front'] else .07
             if y == self.f['front']:
                 self.box(x - w / 2, y - .32, x + w / 2, y + .02, PAPER); continue
             if way == 'h':
@@ -212,12 +214,13 @@ def ground(f):
     f.item(7.84, 1.6, 8.3, 6.6)
     f.item(9.2, 7.7, 11.2, 8.24)
     f.lift(*P.FOOD_LIFT, ACC)
-    f.core('Service\nhall')
+    f.core('Service\nhall'); courtyard(f)
     f.doors()
     f.dots([(0, -8.3), (0, -3.3)], INK); f.dots([(-.4, -2.9), (-3.6, -1.6)], INK); f.dots([(0, -1.6), (0, 2.6)], INK)
     f.dots([(.4, -2.7), (3.2, -2.7)], INK); f.dots([(0, 1.82), (3.6, 1.82)], INK)
     f.dots([(-13.25, 2.48), (-9.4, 2.48)], ACC); f.dots([(-8.83, 2.45), (-8.83, 6.1)], ACC); f.dots([(-8.83, 4.7), (-6.9, 4.7)], ACC)
     f.dots([(13.25, 7.61), (11.6, 7.61), (11.4, 5.9), (11.4, 1.4), (11.34, -.9)], ACC); f.dots([(11.4, 6.4), (8.2, 7.0)], ACC)
+    f.dots([(0, 2.6), (1.9, 2.9), (1.9, 12.6)], INK)
     f.arrow(0, -7.75, 0, 1, INK, .42)
     f.arrow(-12.6, 2.48, 1, 0, ACC, .36); f.arrow(12.6, 7.61, -1, 0, ACC, .36)
     f.label(-9.55, -1.6, 'Lounge and bar', '34 m²'); f.label(-5.2, -1.85, 'Reception', '')
@@ -227,6 +230,32 @@ def ground(f):
     f.label(10.1, 3.9, 'Kitchen', '35 m²', ACC, 32)
     f.label(-1.35, 2.35, 'Lift lobby', '', INK, 28)
     tag(f, 2.6, -8.3, 'Main entrance', INK)
+    f.label(.1, 17.35, 'Moroccan courtyard', '159 m²', INK, 36, '#E3ECE6')
+
+
+def courtyard(f):
+    """An open court with a fountain, and a covered gallery round it behind arches."""
+    x0, y0, x1, y1 = P.COURTYARD
+    g = 1.8
+    a, b, c, d = x0 + g, y0 + g, x1 - g, y1 - g
+    f.box(x0, y0, x1, y1, WAY)
+    f.box(a, b, c, d, '#E3ECE6')                                                           # open to the sky
+    for i in range(11):                                                                    # its tiles
+        t = i * (c - a) / 10
+        f.line([(a + t, b), (a + t, d)], '#D3E0D8', 1.2); f.line([(a, b + t), (c, b + t)], '#D3E0D8', 1.2)
+    for i in range(6):                                                                     # the columns of the arches
+        t = i * (c - a) / 5
+        for x, y in ((a + t, b), (a + t, d), (a, b + t), (c, b + t)):
+            f.item(x - .13, y - .13, x + .13, y + .13, .13, '#A79C90', '#8E857B')
+    m, n = (x0 + x1) / 2, (y0 + y1) / 2
+    f.item(m - 1, n - 1, m + 1, n + 1, 1, '#FFFFFF', '#9FB3A9'); f.item(m - .7, n - .7, m + .7, n + .7, .7, '#CFE0E6', '#9FB3A9'); f.item(m - .2, n - .2, m + .2, n + .2, .2, '#FFFFFF', '#9FB3A9')
+    for x in (m - 3.55, m + 3.55):
+        for y in (n - 3.55, n + 3.55):
+            f.item(x - .28, y - .28, x + .28, y + .28, .28, '#BFD2C4', '#9FB3A9')
+    for s in (-1, 1):                                                                      # seats under the gallery
+        f.item(m + s * 5.84 - .22, n - .22, m + s * 5.84 + .22, n + .22, .22)
+        for y in (n - .75, n + .75):
+            f.item(m + s * 5.80 - .33, y - .33, m + s * 5.80 + .33, y + .33, .14, '#F3EFE8')
 
 
 def middle(f):
@@ -309,8 +338,9 @@ def bedrooms(f):
 
 def sheet(out):
     ph = (P.OUT[3] - P.OUT[1]) * PX
-    head, gap, foot = 470, 320, 560
-    tops = [head + 150 + i * (ph + gap) for i in range(3)]
+    head, gap, foot = 470, 320, 616
+    more = (P.COURT_OUT[3] - P.OUT[3]) * PX                                                 # the courtyard behind the ground floor
+    tops = [head + 150 + (more if i == 0 else more + i * (ph + gap)) for i in range(3)]
     H = int(tops[-1] + ph + foot)
     s = Sheet(H)
     left = (W - (P.OUT[2] - P.OUT[0]) * PX) / 2
@@ -326,8 +356,9 @@ def sheet(out):
             s.d.ellipse([(x + i * 24) * S, 371 * S, (x + i * 24 + 12) * S, 383 * S], fill=c)
         s.text(x + 110, 378, name, 34, INK, 500, 'lm'); x += 150 + s.width(name, 34)
     for (key, f), top, fn in zip(P.FLOORS.items(), tops, (ground, middle, bedrooms)):
-        w = pill(s, left, top - 112, f['title'], 42, INK, '#FFFFFF', 34)
-        s.text(left + w + 28, top - 72, f['about'], 38, SOFT, 500, 'lm')
+        up = top - (more if key == 'ground' else 0)
+        w = pill(s, left, up - 112, f['title'], 42, INK, '#FFFFFF', 34)
+        s.text(left + w + 28, up - 72, f['about'], 38, SOFT, 500, 'lm')
         fl = Floor(s, f, left, top); fn(fl)
         if key == 'ground':
             s.text(left - 14, fl.p(0, 3.2)[1] / S, 'Staff', 27, ACC, 600, 'rm')
@@ -336,13 +367,14 @@ def sheet(out):
             s.text(r, fl.p(0, 8.05)[1] / S, 'Delivery', 27, ACC, 600, 'lm'); s.text(r, fl.p(0, 7.75)[1] / S, 'door', 27, ACC, 600, 'lm')
     y = tops[-1] + ph + 90
     s.text(left, y, 'What moves, and why', 52, INK, 600)
-    notes = ['Kitchen: new, right behind the restaurant, with its own delivery door',
+    notes = ['Moroccan courtyard: new, behind the lifts, through the back wall of the stairs',
+             'Kitchen: new, right behind the restaurant, with its own delivery door',
              'Laundry: off the guest floor, next to the service lift',
              'Staff stairs and service lift: new, so carts never meet guests',
              'Event hall and meeting room: together, with a pantery above the kitchen',
              'Gym: in the far corner, away from the meeting room',
              'Toilets: on both public floors, a few steps from the lifts']
-    notes[3] = notes[3].replace('pantery', 'pantry')
+    notes[4] = notes[4].replace('pantery', 'pantry')
     for i, n in enumerate(notes):
         a, b = n.split(': ', 1)
         yy = y + 96 + i * 56

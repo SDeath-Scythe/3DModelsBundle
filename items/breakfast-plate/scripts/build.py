@@ -38,4 +38,6 @@ for k in range(2):
         for j in range(len(C)): bm.faces.new((P_[j], P_[(j + 1) % len(C)], Q_[(j + 1) % len(C)], Q_[j]))
     bm.faces.new(A[0][::-1]); bm.faces.new(A[-1])
 bmesh.ops.recalc_face_normals(bm, faces=bm.faces); from_bm("flat_bread", bm, root, M[9], smooth=50, uv=.14)
+outward("food")
+both_sides("food")
 finish(a, {"02_food": dict(direction=(-.3, -1, 1.1), box=((-.10, -.08, .0), (.10, .09, .04)), lens=70)}, hero=(-.35, -1, .8))

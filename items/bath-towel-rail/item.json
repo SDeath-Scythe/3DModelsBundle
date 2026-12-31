@@ -1,0 +1,26 @@
+{
+  "key": "bath-towel-rail",
+  "title": "Towel rail with bath towels",
+  "title_a": "Towel rail",
+  "title_b": "with two bath towels",
+  "accent": "#4f7f8c",
+  "text": "A chrome rail for the bathroom wall, with two folded bath towels hanging on it.",
+  "hero": [
+    -0.55,
+    0.2,
+    1
+  ],
+  "swatches": [
+    {
+      "label": "Towel",
+      "material": "fabric_towel",
+      "colors": [
+        "#f1efe9",
+        "#5d7a86",
+        "#5d7030",
+        "#8a5a4a"
+      ]
+    }
+  ],
+  "moves": []
+}

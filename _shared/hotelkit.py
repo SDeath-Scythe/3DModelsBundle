@@ -3,7 +3,7 @@
 Metres, Z up, item stands on z=0, centred in plan, front faces Blender -Y
 (which becomes +Z in three.js). Every item is one root empty with named parts.
 """
-import bpy, bmesh, math, os, sys, json, argparse
+import bpy, bmesh, math, os, sys, json, argparse, random
 from mathutils import Vector, Matrix, noise
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -578,6 +578,38 @@ def camera(name, lo, hi, direction, lens=60, fill=0.86, target=None, dist=None, 
 
 STD = {"01_hero_three_quarter": (-.62, -1, .50), "04_front": (0, -1, .10), "05_side": (1, 0, .10),
        "06_top_down": (0, -.02, 1), "07_back": (.55, 1, .42)}
+
+
+def both_sides(*names):
+    """These meshes are thin sheets that you see from both sides, such as a folded cloth or the rim of a pan."""
+    for n in names:
+        for m in bpy.data.objects[n].data.materials: m.use_backface_culling = False
+
+
+def outward(*names):
+    """Turn the pieces of these meshes that face the wrong way: a face is only seen from its front in a web page. The front of a piece is the side that sees more of the open air."""
+    from mathutils.bvhtree import BVHTree
+    bpy.context.view_layer.update(); V, F = [], []
+    for o in bpy.data.objects:
+        if o.type != "MESH" or o.hide_render: continue
+        b = len(V); V += [o.matrix_world @ v.co for v in o.data.vertices]; F += [[b + i for i in p.vertices] for p in o.data.polygons]
+    tree = BVHTree.FromPolygons(V, F); rnd = random.Random(1); dirs = [Vector((rnd.gauss(0, 1), rnd.gauss(0, 1), rnd.gauss(0, 1))).normalized() for _ in range(48)]
+    for name in names:
+        o = bpy.data.objects[name]; M = o.matrix_world; N = M.to_3x3().inverted().transposed(); bm = bmesh.new(); bm.from_mesh(o.data); bm.faces.ensure_lookup_table(); left = set(bm.faces); turned = 0
+        while left:
+            f = left.pop(); part, todo = [f], [f]
+            while todo:
+                for l in todo.pop().loops:
+                    for m in l.edge.link_loops:                    # a neighbour that is wound the same way runs along the edge the other way round
+                        if m.face in left and m.vert != l.vert: left.discard(m.face); part.append(m.face); todo.append(m.face)
+            score = 0
+            for f in rnd.sample(part, min(24, len(part))):
+                n = (N @ f.normal).normalized(); c = M @ f.calc_center_median()
+                for d in dirs:
+                    s = 1 if d.dot(n) > 0 else -1
+                    if tree.ray_cast(c + n * s * 2e-4, d)[0] is None: score += s * f.calc_area()
+            if score < 0: bmesh.ops.reverse_faces(bm, faces=part); turned += len(part)
+        bm.to_mesh(o.data); bm.free(); print(f"outward: {name}: {turned} of {len(o.data.polygons)} faces turned")
 
 
 def finish(a, details, exposure=-0.35, hero=None, views=None, lift=0):

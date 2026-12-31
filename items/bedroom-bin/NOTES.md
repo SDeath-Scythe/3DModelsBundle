@@ -15,3 +15,5 @@ A small leather bin for a hotel bedroom.
 **Checks:** `check_item.py` passes (6 parts, 10,068 triangles, 0.62 MB) and the viewer test passes. Reviews are in `reviews/`.
 
 **Changed after review:** The bag now reaches the ring at the rim.
+
+**Changed later:** some faces pointed inwards or were one-sided, so a web page left them out, though the pictures showed them. Every face can now be seen from its front.

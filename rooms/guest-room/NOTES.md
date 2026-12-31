@@ -9,9 +9,9 @@ A bedroom and its bathroom in one model, put together only from the pieces in `i
 - **Doors:** `bathroom-door_1/door_leaf` stands open at 80 degrees, `room-door_1/door_leaf` is closed. Both open on a tap in the viewer.
 - **Shared wall:** the bedroom side and the bathroom side are separate sections that together make one 12 cm wall.
 
-**Small things in it:** the minibar and the kettle tray are at the desk. The wardrobe's open shelves hold towels, the safe and the toiletries. Slippers are beside the bed. The bathroom has a hairdryer, and a robe on a wall hook. `minibar_1/door` opens on a tap.
+**Small things in it:** the minibar and the kettle tray are at the desk. The wardrobe's open shelves hold towels, the safe and the toiletries. Slippers are beside the bed. The bathroom has a hairdryer, a robe on a wall hook, a roll holder, a brush, a bath mat and a pedal bin. A bin and a chair stand at the desk, switches are beside the doors, and a smoke detector and sprinklers are on the ceiling. `minibar_1/door` opens on a tap.
 
-**Guessed:** where the small things go, the floor plan, the size of both rooms, where the bathroom door is, and the place of the toilet. The desk has no chair.
+**Guessed:** where the small things go, the floor plan, the size of both rooms, where the bathroom door is, and the place of the toilet.
 
 **Left as it is:** seen from outside, the 12 cm corners between the walls are open. They can't be seen from inside.
 
