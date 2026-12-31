@@ -1,0 +1,26 @@
+{
+ "key": "card-reader",
+ "title": "Card payment machine",
+ "title_a": "A card machine",
+ "title_b": "on its stand",
+ "accent": "#2c6f80",
+ "text": "A small lit screen, rubber keys and a slot for the card. It carries no bank's or card's name.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Lift it off the stand",
+   "back": "Put it back",
+   "node": "machine",
+   "slide": [
+    0,
+    0.1,
+    0
+   ]
+  }
+ ]
+}

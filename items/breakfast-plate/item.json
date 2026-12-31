@@ -1,0 +1,15 @@
+{
+ "key": "breakfast-plate",
+ "title": "Cooked breakfast",
+ "title_a": "Eggs and bread",
+ "title_b": "on a white plate",
+ "accent": "#c9772e",
+ "text": "Two fried eggs, grilled tomatoes, cucumber, white cheese, olives, beans and flat bread.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}

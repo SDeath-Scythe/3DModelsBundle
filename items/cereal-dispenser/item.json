@@ -1,0 +1,26 @@
+{
+ "key": "cereal-dispenser",
+ "title": "Cereal dispenser",
+ "title_a": "Three cereals",
+ "title_b": "in clear jars",
+ "accent": "#6a4c3a",
+ "text": "Three clear jars on a brass stand. A knob under each one lets the cereal out.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Turn a knob",
+   "back": "Turn it back",
+   "node": "knob_2",
+   "turn": [
+    0,
+    0,
+    90
+   ]
+  }
+ ]
+}

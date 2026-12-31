@@ -1,0 +1,15 @@
+{
+ "key": "bread-basket",
+ "title": "Bread basket",
+ "title_a": "Fresh bread",
+ "title_b": "in a woven basket",
+ "accent": "#b5714a",
+ "text": "Round rolls, croissants and three flat breads on a linen cloth.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}

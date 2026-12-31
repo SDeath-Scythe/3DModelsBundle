@@ -1,0 +1,34 @@
+{
+ "key": "art-woven",
+ "title": "Woven wall hanging",
+ "title_a": "Woven wool",
+ "title_b": "with long tassels",
+ "accent": "#b4694a",
+ "text": "Cream wool on an oak stick, with a diamond, two braids and tassels cut to a point. Every stitch is modeled.",
+ "hero": [
+  -0.45,
+  0.12,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Diamond",
+   "material": "fabric_wool_warm",
+   "colors": [
+    "#b4694a",
+    "#2f5a6b",
+    "#5a6b3a"
+   ]
+  },
+  {
+   "label": "Second color",
+   "material": "fabric_wool_sand",
+   "colors": [
+    "#c9a677",
+    "#8fa3a6",
+    "#d8c9a8"
+   ]
+  }
+ ],
+ "moves": []
+}

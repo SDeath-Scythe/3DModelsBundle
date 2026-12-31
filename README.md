@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **259 separate pieces**. The pieces are put together into **17 rooms, a hotel building and the town around it**, and you can use them again for other places.
+A hotel in 3D, made of **307 separate pieces**. The pieces are put together into **17 rooms, a hotel building and the town around it**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To walk through the whole hotel:** see [the walkthrough](walkthrough).
@@ -11,11 +11,13 @@ A hotel in 3D, made of **259 separate pieces**. The pieces are put together into
 
 - [Rooms and building](#rooms-and-building) (19)
 - [Beds and bedroom furniture](#beds-and-bedroom-furniture) (10)
-- [Bedroom fittings and decoration](#bedroom-fittings-and-decoration) (9)
-- [Small room items](#small-room-items) (7)
-- [Bathroom](#bathroom) (11)
-- [Reception, lounge and corridor](#reception-lounge-and-corridor) (9)
+- [Bedroom fittings and decoration](#bedroom-fittings-and-decoration) (11)
+- [Small room items](#small-room-items) (9)
+- [Bathroom](#bathroom) (15)
+- [Reception, lounge and corridor](#reception-lounge-and-corridor) (16)
 - [Restaurant, bar and kitchen](#restaurant-bar-and-kitchen) (16)
+- [Food on the tables and the buffet](#food-on-the-tables-and-the-buffet) (9)
+- [Restaurant kitchen](#restaurant-kitchen) (12)
 - [Meeting room](#meeting-room) (3)
 - [Gym](#gym) (6)
 - [Billiard room](#billiard-room) (5)
@@ -24,8 +26,8 @@ A hotel in 3D, made of **259 separate pieces**. The pieces are put together into
 - [Laundry and housekeeping](#laundry-and-housekeeping) (7)
 - [Moroccan courtyard](#moroccan-courtyard) (15)
 - [Inside doors and windows](#inside-doors-and-windows) (8)
-- [Lifts, stairs and safety](#lifts-stairs-and-safety) (11)
-- [Pictures and wall art](#pictures-and-wall-art) (2)
+- [Lifts, stairs and safety](#lifts-stairs-and-safety) (13)
+- [Pictures and wall art](#pictures-and-wall-art) (12)
 - [Signs and numbers](#signs-and-numbers) (11)
 - [Public toilets](#public-toilets) (4)
 - [Car park](#car-park) (5)
@@ -89,6 +91,8 @@ A hotel in 3D, made of **259 separate pieces**. The pieces are put together into
 | <a href="items/telephone"><img src="items/telephone/renders/01_hero_three_quarter.jpg" width="170" alt="Telephone"></a> | **[Telephone](items/telephone)**<br>A white hotel desk telephone with a coiled cord.<br>0.21 m wide, 0.25 m deep, 0.11 m high.<br>[Viewer](items/telephone/telephone.html) or [GLB file](items/telephone/telephone.glb) |
 | <a href="items/tv"><img src="items/tv/renders/01_hero_three_quarter.jpg" width="170" alt="TV"></a> | **[TV](items/tv)**<br>A slim flat television on a wall bracket.<br>0.97 m wide, 0.06 m deep, 0.57 m high.<br>[Viewer](items/tv/tv.html) or [GLB file](items/tv/tv.glb) |
 | <a href="items/split-ac"><img src="items/split-ac/renders/01_hero_three_quarter.jpg" width="170" alt="Split AC"></a> | **[Split AC](items/split-ac)**<br>A white split air conditioner with dark louvres.<br>0.90 m wide, 0.22 m deep, 0.30 m high.<br>[Viewer](items/split-ac/split-ac.html) or [GLB file](items/split-ac/split-ac.glb) |
+| <a href="items/light-switch"><img src="items/light-switch/renders/01_hero_three_quarter.jpg" width="170" alt="Light switch"></a> | **[Light switch](items/light-switch)**<br>A double light switch with a brass plate.<br>0.09 m wide, 0.01 m deep, 0.09 m high.<br>[Viewer](items/light-switch/light-switch.html) or [GLB file](items/light-switch/light-switch.glb) |
+| <a href="items/key-card-switch"><img src="items/key-card-switch/renders/01_hero_three_quarter.jpg" width="170" alt="Key card switch"></a> | **[Key card switch](items/key-card-switch)**<br>The switch by the door that holds the key card.<br>0.09 m wide, 0.02 m deep, 0.10 m high.<br>[Viewer](items/key-card-switch/key-card-switch.html) or [GLB file](items/key-card-switch/key-card-switch.glb) |
 
 ## Small room items
 
@@ -101,6 +105,8 @@ A hotel in 3D, made of **259 separate pieces**. The pieces are put together into
 | <a href="items/luggage-rack"><img src="items/luggage-rack/renders/01_hero_three_quarter.jpg" width="170" alt="Luggage rack"></a> | **[Luggage rack](items/luggage-rack)**<br>A folding wood stand with four dark straps, for a suitcase.<br>0.62 m wide, 0.43 m deep, 0.48 m high.<br>[Viewer](items/luggage-rack/luggage-rack.html) or [GLB file](items/luggage-rack/luggage-rack.glb) |
 | <a href="items/slippers"><img src="items/slippers/renders/01_hero_three_quarter.jpg" width="170" alt="Slippers"></a> | **[Slippers](items/slippers)**<br>A pair of white terry hotel slippers with closed toes and soft soles.<br>0.22 m wide, 0.29 m deep, 0.06 m high.<br>[Viewer](items/slippers/slippers.html) or [GLB file](items/slippers/slippers.glb) |
 | <a href="items/toiletries"><img src="items/toiletries/renders/01_hero_three_quarter.jpg" width="170" alt="Toiletries"></a> | **[Toiletries](items/toiletries)**<br>Shampoo, conditioner and body lotion, a wrapped soap, a shower cap, a sewing kit and a jar of cotton pads on a walnut tray.<br>0.30 m wide, 0.14 m deep, 0.10 m high.<br>[Viewer](items/toiletries/toiletries.html) or [GLB file](items/toiletries/toiletries.glb) |
+| <a href="items/bedroom-bin"><img src="items/bedroom-bin/renders/01_hero_three_quarter.jpg" width="170" alt="Bedroom bin"></a> | **[Bedroom bin](items/bedroom-bin)**<br>A small leather bin for a hotel bedroom.<br>0.24 m wide, 0.24 m deep, 0.28 m high.<br>[Viewer](items/bedroom-bin/bedroom-bin.html) or [GLB file](items/bedroom-bin/bedroom-bin.glb) |
+| <a href="items/door-hanger"><img src="items/door-hanger/renders/01_hero_three_quarter.jpg" width="170" alt="Door hanger"></a> | **[Door hanger](items/door-hanger)**<br>A card for the door handle that says do not disturb.<br>0.08 m wide, 0.00 m deep, 0.21 m high.<br>[Viewer](items/door-hanger/door-hanger.html) or [GLB file](items/door-hanger/door-hanger.glb) |
 
 ## Bathroom
 
@@ -117,6 +123,10 @@ A hotel in 3D, made of **259 separate pieces**. The pieces are put together into
 | <a href="items/hairdryer"><img src="items/hairdryer/renders/01_hero_three_quarter.jpg" width="170" alt="Hairdryer"></a> | **[Hairdryer](items/hairdryer)**<br>A white hairdryer in its wall holder, with a coiled cord and a black nozzle.<br>0.19 m wide, 0.13 m deep, 0.40 m high.<br>[Viewer](items/hairdryer/hairdryer.html) or [GLB file](items/hairdryer/hairdryer.glb) |
 | <a href="items/wall-hook"><img src="items/wall-hook/renders/01_hero_three_quarter.jpg" width="170" alt="Wall hook"></a> | **[Wall hook](items/wall-hook)**<br>A chrome double hook on a round plate, for a robe or a towel.<br>0.05 m wide, 0.10 m deep, 0.08 m high.<br>[Viewer](items/wall-hook/wall-hook.html) or [GLB file](items/wall-hook/wall-hook.glb) |
 | <a href="items/bathrobe"><img src="items/bathrobe/renders/01_hero_three_quarter.jpg" width="170" alt="Bathrobe"></a> | **[Bathrobe](items/bathrobe)**<br>A white terry robe on a wooden hanger, with a shawl collar, two pockets, turned up cuffs and a tied belt.<br>0.72 m wide, 0.16 m deep, 1.28 m high.<br>[Viewer](items/bathrobe/bathrobe.html) or [GLB file](items/bathrobe/bathrobe.glb) |
+| <a href="items/toilet-roll-holder"><img src="items/toilet-roll-holder/renders/01_hero_three_quarter.jpg" width="170" alt="Toilet roll holder"></a> | **[Toilet roll holder](items/toilet-roll-holder)**<br>A chrome holder with a lid and a roll of paper.<br>0.17 m wide, 0.13 m deep, 0.19 m high.<br>[Viewer](items/toilet-roll-holder/toilet-roll-holder.html) or [GLB file](items/toilet-roll-holder/toilet-roll-holder.glb) |
+| <a href="items/toilet-brush"><img src="items/toilet-brush/renders/01_hero_three_quarter.jpg" width="170" alt="Toilet brush"></a> | **[Toilet brush](items/toilet-brush)**<br>A toilet brush in a tall steel holder.<br>0.10 m wide, 0.10 m deep, 0.47 m high.<br>[Viewer](items/toilet-brush/toilet-brush.html) or [GLB file](items/toilet-brush/toilet-brush.glb) |
+| <a href="items/bath-mat"><img src="items/bath-mat/renders/01_hero_three_quarter.jpg" width="170" alt="Bath mat"></a> | **[Bath mat](items/bath-mat)**<br>A white terry bath mat with a woven border.<br>0.75 m wide, 0.48 m deep, 0.01 m high.<br>[Viewer](items/bath-mat/bath-mat.html) or [GLB file](items/bath-mat/bath-mat.glb) |
+| <a href="items/pedal-bin"><img src="items/pedal-bin/renders/01_hero_three_quarter.jpg" width="170" alt="Pedal bin"></a> | **[Pedal bin](items/pedal-bin)**<br>A small steel pedal bin for a hotel bathroom.<br>0.17 m wide, 0.23 m deep, 0.27 m high.<br>[Viewer](items/pedal-bin/pedal-bin.html) or [GLB file](items/pedal-bin/pedal-bin.glb) |
 
 ## Reception, lounge and corridor
 
@@ -131,6 +141,13 @@ A hotel in 3D, made of **259 separate pieces**. The pieces are put together into
 | <a href="items/planter"><img src="items/planter/renders/01_hero_three_quarter.jpg" width="170" alt="Planter"></a> | **[Planter](items/planter)**<br>A ribbed white pot with a gold band and a plant with striped leaves.<br>0.70 m wide, 0.68 m deep, 0.92 m high.<br>[Viewer](items/planter/planter.html) or [GLB file](items/planter/planter.glb) |
 | <a href="items/wall-clock"><img src="items/wall-clock/renders/01_hero_three_quarter.jpg" width="170" alt="Wall clock"></a> | **[Wall clock](items/wall-clock)**<br>A round wall clock with a steel rim.<br>0.30 m wide, 0.04 m deep, 0.30 m high.<br>[Viewer](items/wall-clock/wall-clock.html) or [GLB file](items/wall-clock/wall-clock.glb) |
 | <a href="items/floor-bin"><img src="items/floor-bin/renders/01_hero_three_quarter.jpg" width="170" alt="Floor bin"></a> | **[Floor bin](items/floor-bin)**<br>A slim steel corridor bin with an open top.<br>0.26 m wide, 0.26 m deep, 0.60 m high.<br>[Viewer](items/floor-bin/floor-bin.html) or [GLB file](items/floor-bin/floor-bin.glb) |
+| <a href="items/check-in-terminal"><img src="items/check-in-terminal/renders/01_hero_three_quarter.jpg" width="170" alt="Check in terminal"></a> | **[Check in terminal](items/check-in-terminal)**<br>The computer at a hotel's front desk: a touch screen on a slanted metal foot.<br>0.50 m wide, 0.23 m deep, 0.43 m high.<br>[Viewer](items/check-in-terminal/check-in-terminal.html) or [GLB file](items/check-in-terminal/check-in-terminal.glb) |
+| <a href="items/key-card-tray"><img src="items/key-card-tray/renders/01_hero_three_quarter.jpg" width="170" alt="Key card tray"></a> | **[Key card tray](items/key-card-tray)**<br>A walnut tray with two stacks of key cards in paper sleeves, and one loose card.<br>0.23 m wide, 0.20 m deep, 0.03 m high.<br>[Viewer](items/key-card-tray/key-card-tray.html) or [GLB file](items/key-card-tray/key-card-tray.glb) |
+| <a href="items/card-encoder"><img src="items/card-encoder/renders/01_hero_three_quarter.jpg" width="170" alt="Card encoder"></a> | **[Card encoder](items/card-encoder)**<br>The small machine that writes a room's key card, with a card in its slot.<br>0.12 m wide, 0.25 m deep, 0.04 m high.<br>[Viewer](items/card-encoder/card-encoder.html) or [GLB file](items/card-encoder/card-encoder.glb) |
+| <a href="items/desk-bell"><img src="items/desk-bell/renders/01_hero_three_quarter.jpg" width="170" alt="Desk bell"></a> | **[Desk bell](items/desk-bell)**<br>A brass counter bell on a dark wooden foot.<br>0.09 m wide, 0.09 m deep, 0.06 m high.<br>[Viewer](items/desk-bell/desk-bell.html) or [GLB file](items/desk-bell/desk-bell.glb) |
+| <a href="items/card-reader"><img src="items/card-reader/renders/01_hero_three_quarter.jpg" width="170" alt="Card reader"></a> | **[Card reader](items/card-reader)**<br>A card payment machine on a slanted stand, with no brand on it.<br>0.09 m wide, 0.17 m deep, 0.13 m high.<br>[Viewer](items/card-reader/card-reader.html) or [GLB file](items/card-reader/card-reader.glb) |
+| <a href="items/leaflet-stand"><img src="items/leaflet-stand/renders/01_hero_three_quarter.jpg" width="170" alt="Leaflet stand"></a> | **[Leaflet stand](items/leaflet-stand)**<br>A clear stand with four stacks of leaflets about trips.<br>0.24 m wide, 0.15 m deep, 0.28 m high.<br>[Viewer](items/leaflet-stand/leaflet-stand.html) or [GLB file](items/leaflet-stand/leaflet-stand.glb) |
+| <a href="items/reception-sign"><img src="items/reception-sign/renders/01_hero_three_quarter.jpg" width="170" alt="Reception sign"></a> | **[Reception sign](items/reception-sign)**<br>The word RECEPTION in lit brass letters for the wall behind the desk.<br>1.45 m wide, 0.06 m deep, 0.24 m high.<br>[Viewer](items/reception-sign/reception-sign.html) or [GLB file](items/reception-sign/reception-sign.glb) |
 
 ## Restaurant, bar and kitchen
 
@@ -152,6 +169,37 @@ A hotel in 3D, made of **259 separate pieces**. The pieces are put together into
 | <a href="items/tea-trolley"><img src="items/tea-trolley/renders/01_hero_three_quarter.jpg" width="170" alt="Tea trolley"></a> | **[Tea trolley](items/tea-trolley)**<br>A three tier trolley on castors.<br>0.81 m wide, 0.46 m deep, 0.93 m high.<br>[Viewer](items/tea-trolley/tea-trolley.html) or [GLB file](items/tea-trolley/tea-trolley.glb) |
 | <a href="items/kitchen-units"><img src="items/kitchen-units/renders/01_hero_three_quarter.jpg" width="170" alt="Kitchen units"></a> | **[Kitchen units](items/kitchen-units)**<br>A 2.4 m kitchen run in black gloss with silver lines: sink, hob, drawers, wall cupboards and a hood.<br>2.40 m wide, 0.63 m deep, 2.69 m high.<br>[Viewer](items/kitchen-units/kitchen-units.html) or [GLB file](items/kitchen-units/kitchen-units.glb) |
 | <a href="items/food-lift"><img src="items/food-lift/renders/01_hero_three_quarter.jpg" width="170" alt="Food lift"></a> | **[Food lift](items/food-lift)**<br>A small lift for plates, in a casing 90 x 90 cm that stands in a corner from floor to ceiling. Use one on every floor it serves, one above the other.<br>0.90 m wide, 1.03 m deep, 2.70 m high.<br>[Viewer](items/food-lift/food-lift.html) or [GLB file](items/food-lift/food-lift.glb) |
+
+## Food on the tables and the buffet
+
+| Picture | Model |
+|---|---|
+| <a href="items/breakfast-plate"><img src="items/breakfast-plate/renders/01_hero_three_quarter.jpg" width="170" alt="Breakfast plate"></a> | **[Breakfast plate](items/breakfast-plate)**<br>A white plate with a cooked breakfast on it.<br>0.28 m wide, 0.28 m deep, 0.05 m high.<br>[Viewer](items/breakfast-plate/breakfast-plate.html) or [GLB file](items/breakfast-plate/breakfast-plate.glb) |
+| <a href="items/pastry-stand"><img src="items/pastry-stand/renders/01_hero_three_quarter.jpg" width="170" alt="Pastry stand"></a> | **[Pastry stand](items/pastry-stand)**<br>Three plates of croissants, muffins and small cakes on a brass post.<br>0.30 m wide, 0.30 m deep, 0.40 m high.<br>[Viewer](items/pastry-stand/pastry-stand.html) or [GLB file](items/pastry-stand/pastry-stand.glb) |
+| <a href="items/bread-basket"><img src="items/bread-basket/renders/01_hero_three_quarter.jpg" width="170" alt="Bread basket"></a> | **[Bread basket](items/bread-basket)**<br>A woven basket with a cloth, rolls, croissants and flat bread.<br>0.44 m wide, 0.30 m deep, 0.21 m high.<br>[Viewer](items/bread-basket/bread-basket.html) or [GLB file](items/bread-basket/bread-basket.glb) |
+| <a href="items/fruit-bowl"><img src="items/fruit-bowl/renders/01_hero_three_quarter.jpg" width="170" alt="Fruit bowl"></a> | **[Fruit bowl](items/fruit-bowl)**<br>A white footed bowl heaped with fruit.<br>0.35 m wide, 0.33 m deep, 0.22 m high.<br>[Viewer](items/fruit-bowl/fruit-bowl.html) or [GLB file](items/fruit-bowl/fruit-bowl.glb) |
+| <a href="items/cheese-board"><img src="items/cheese-board/renders/01_hero_three_quarter.jpg" width="170" alt="Cheese board"></a> | **[Cheese board](items/cheese-board)**<br>A round oak board with cheese, dates, walnuts and crackers.<br>0.45 m wide, 0.37 m deep, 0.07 m high.<br>[Viewer](items/cheese-board/cheese-board.html) or [GLB file](items/cheese-board/cheese-board.glb) |
+| <a href="items/salad-bowls"><img src="items/salad-bowls/renders/01_hero_three_quarter.jpg" width="170" alt="Salad bowls"></a> | **[Salad bowls](items/salad-bowls)**<br>Three white bowls of salad, hummus and vegetables on a walnut board.<br>0.64 m wide, 0.22 m deep, 0.14 m high.<br>[Viewer](items/salad-bowls/salad-bowls.html) or [GLB file](items/salad-bowls/salad-bowls.glb) |
+| <a href="items/hot-dishes"><img src="items/hot-dishes/renders/01_hero_three_quarter.jpg" width="170" alt="Hot dishes"></a> | **[Hot dishes](items/hot-dishes)**<br>Three steel pans of hot food that fit the chafing dishes on the buffet.<br>1.69 m wide, 0.33 m deep, 0.06 m high.<br>[Viewer](items/hot-dishes/hot-dishes.html) or [GLB file](items/hot-dishes/hot-dishes.glb) |
+| <a href="items/cereal-dispenser"><img src="items/cereal-dispenser/renders/01_hero_three_quarter.jpg" width="170" alt="Cereal dispenser"></a> | **[Cereal dispenser](items/cereal-dispenser)**<br>Three clear jars of cereal on a brass stand.<br>0.56 m wide, 0.24 m deep, 0.50 m high.<br>[Viewer](items/cereal-dispenser/cereal-dispenser.html) or [GLB file](items/cereal-dispenser/cereal-dispenser.glb) |
+| <a href="items/cold-buffet-table"><img src="items/cold-buffet-table/renders/01_hero_three_quarter.jpg" width="170" alt="Cold buffet table"></a> | **[Cold buffet table](items/cold-buffet-table)**<br>A long table for cold food, with a draped cloth, a marble top and a glass guard.<br>2.41 m wide, 0.76 m deep, 1.37 m high.<br>[Viewer](items/cold-buffet-table/cold-buffet-table.html) or [GLB file](items/cold-buffet-table/cold-buffet-table.glb) |
+
+## Restaurant kitchen
+
+| Picture | Model |
+|---|---|
+| <a href="items/gas-range"><img src="items/gas-range/renders/01_hero_three_quarter.jpg" width="170" alt="Gas range"></a> | **[Gas range](items/gas-range)**<br>A hotel kitchen range with six burners over two ovens.<br>1.20 m wide, 0.86 m deep, 1.13 m high.<br>[Viewer](items/gas-range/gas-range.html) or [GLB file](items/gas-range/gas-range.glb) |
+| <a href="items/extractor-hood"><img src="items/extractor-hood/renders/01_hero_three_quarter.jpg" width="170" alt="Extractor hood"></a> | **[Extractor hood](items/extractor-hood)**<br>The steel hood over the range, with filters and two lamps.<br>1.60 m wide, 0.96 m deep, 0.42 m high.<br>[Viewer](items/extractor-hood/extractor-hood.html) or [GLB file](items/extractor-hood/extractor-hood.glb) |
+| <a href="items/steel-table"><img src="items/steel-table/renders/01_hero_three_quarter.jpg" width="170" alt="Steel table"></a> | **[Steel table](items/steel-table)**<br>A steel work table for a hotel kitchen.<br>1.40 m wide, 0.70 m deep, 1.00 m high.<br>[Viewer](items/steel-table/steel-table.html) or [GLB file](items/steel-table/steel-table.glb) |
+| <a href="items/pot-sink"><img src="items/pot-sink/renders/01_hero_three_quarter.jpg" width="170" alt="Pot sink"></a> | **[Pot sink](items/pot-sink)**<br>A large double sink for a hotel kitchen, with a spring spray tap.<br>1.40 m wide, 0.70 m deep, 1.52 m high.<br>[Viewer](items/pot-sink/pot-sink.html) or [GLB file](items/pot-sink/pot-sink.glb) |
+| <a href="items/steel-fridge"><img src="items/steel-fridge/renders/01_hero_three_quarter.jpg" width="170" alt="Steel fridge"></a> | **[Steel fridge](items/steel-fridge)**<br>A tall steel fridge with two doors for a hotel kitchen.<br>1.32 m wide, 0.85 m deep, 2.02 m high.<br>[Viewer](items/steel-fridge/steel-fridge.html) or [GLB file](items/steel-fridge/steel-fridge.glb) |
+| <a href="items/pass-dishwasher"><img src="items/pass-dishwasher/renders/01_hero_three_quarter.jpg" width="170" alt="Pass dishwasher"></a> | **[Pass dishwasher](items/pass-dishwasher)**<br>A hotel dishwasher with a hood that lifts over a rack of plates.<br>0.78 m wide, 0.82 m deep, 1.62 m high.<br>[Viewer](items/pass-dishwasher/pass-dishwasher.html) or [GLB file](items/pass-dishwasher/pass-dishwasher.glb) |
+| <a href="items/serving-pass"><img src="items/serving-pass/renders/01_hero_three_quarter.jpg" width="170" alt="Serving pass"></a> | **[Serving pass](items/serving-pass)**<br>The counter where the cooks hand over the plates, with two heat lamps.<br>1.80 m wide, 0.60 m deep, 1.46 m high.<br>[Viewer](items/serving-pass/serving-pass.html) or [GLB file](items/serving-pass/serving-pass.glb) |
+| <a href="items/wire-shelf"><img src="items/wire-shelf/renders/01_hero_three_quarter.jpg" width="170" alt="Wire shelf"></a> | **[Wire shelf](items/wire-shelf)**<br>Chrome wire shelves for a kitchen store, filled.<br>1.21 m wide, 0.47 m deep, 1.80 m high.<br>[Viewer](items/wire-shelf/wire-shelf.html) or [GLB file](items/wire-shelf/wire-shelf.glb) |
+| <a href="items/stock-pot"><img src="items/stock-pot/renders/01_hero_three_quarter.jpg" width="170" alt="Stock pot"></a> | **[Stock pot](items/stock-pot)**<br>A tall steel cooking pot with a lid and soup in it.<br>0.41 m wide, 0.33 m deep, 0.32 m high.<br>[Viewer](items/stock-pot/stock-pot.html) or [GLB file](items/stock-pot/stock-pot.glb) |
+| <a href="items/frying-pan"><img src="items/frying-pan/renders/01_hero_three_quarter.jpg" width="170" alt="Frying pan"></a> | **[Frying pan](items/frying-pan)**<br>A black frying pan with sliced vegetables in it.<br>0.52 m wide, 0.29 m deep, 0.10 m high.<br>[Viewer](items/frying-pan/frying-pan.html) or [GLB file](items/frying-pan/frying-pan.glb) |
+| <a href="items/utensil-rail"><img src="items/utensil-rail/renders/01_hero_three_quarter.jpg" width="170" alt="Utensil rail"></a> | **[Utensil rail](items/utensil-rail)**<br>A steel wall rail with six kitchen tools on hooks.<br>0.90 m wide, 0.15 m deep, 0.42 m high.<br>[Viewer](items/utensil-rail/utensil-rail.html) or [GLB file](items/utensil-rail/utensil-rail.glb) |
+| <a href="items/chopping-board"><img src="items/chopping-board/renders/01_hero_three_quarter.jpg" width="170" alt="Chopping board"></a> | **[Chopping board](items/chopping-board)**<br>A wooden chopping board with a knife, a tomato, herbs and lemons.<br>0.60 m wide, 0.30 m deep, 0.08 m high.<br>[Viewer](items/chopping-board/chopping-board.html) or [GLB file](items/chopping-board/chopping-board.glb) |
 
 ## Meeting room
 
@@ -271,6 +319,8 @@ A hotel in 3D, made of **259 separate pieces**. The pieces are put together into
 | <a href="items/fire-extinguisher"><img src="items/fire-extinguisher/renders/01_hero_three_quarter.jpg" width="170" alt="Fire extinguisher"></a> | **[Fire extinguisher](items/fire-extinguisher)**<br>A red fire extinguisher with a hose, a gauge and a safety pin, on a wall bracket.<br>0.19 m wide, 0.23 m deep, 0.59 m high.<br>[Viewer](items/fire-extinguisher/fire-extinguisher.html) or [GLB file](items/fire-extinguisher/fire-extinguisher.glb) |
 | <a href="items/exit-sign"><img src="items/exit-sign/renders/01_hero_three_quarter.jpg" width="170" alt="Exit sign"></a> | **[Exit sign](items/exit-sign)**<br>A lit green exit sign with a running figure, a door and an arrow.<br>0.38 m wide, 0.04 m deep, 0.20 m high.<br>[Viewer](items/exit-sign/exit-sign.html) or [GLB file](items/exit-sign/exit-sign.glb) |
 | <a href="items/exit-sign-door"><img src="items/exit-sign-door/renders/01_hero_three_quarter.jpg" width="170" alt="Exit sign door"></a> | **[Exit sign door](items/exit-sign-door)**<br>A lit green exit sign for right above a door, with the arrow pointing down.<br>0.38 m wide, 0.04 m deep, 0.20 m high.<br>[Viewer](items/exit-sign-door/exit-sign-door.html) or [GLB file](items/exit-sign-door/exit-sign-door.glb) |
+| <a href="items/smoke-detector"><img src="items/smoke-detector/renders/01_hero_three_quarter.jpg" width="170" alt="Smoke detector"></a> | **[Smoke detector](items/smoke-detector)**<br>A round white smoke detector.<br>0.11 m wide, 0.11 m deep, 0.04 m high.<br>[Viewer](items/smoke-detector/smoke-detector.html) or [GLB file](items/smoke-detector/smoke-detector.glb) |
+| <a href="items/ceiling-sprinkler"><img src="items/ceiling-sprinkler/renders/01_hero_three_quarter.jpg" width="170" alt="Ceiling sprinkler"></a> | **[Ceiling sprinkler](items/ceiling-sprinkler)**<br>A fire sprinkler head with a red glass bulb.<br>0.08 m wide, 0.08 m deep, 0.05 m high.<br>[Viewer](items/ceiling-sprinkler/ceiling-sprinkler.html) or [GLB file](items/ceiling-sprinkler/ceiling-sprinkler.glb) |
 
 ## Pictures and wall art
 
@@ -278,6 +328,16 @@ A hotel in 3D, made of **259 separate pieces**. The pieces are put together into
 |---|---|
 | <a href="items/canvas-art"><img src="items/canvas-art/renders/01_hero_three_quarter.jpg" width="170" alt="Canvas art"></a> | **[Canvas art](items/canvas-art)**<br>A blue and gold agate canvas. The picture is generated by us.<br>1.20 m wide, 0.04 m deep, 0.80 m high.<br>[Viewer](items/canvas-art/canvas-art.html) or [GLB file](items/canvas-art/canvas-art.glb) |
 | <a href="items/wall-art-panel"><img src="items/wall-art-panel/renders/01_hero_three_quarter.jpg" width="170" alt="Wall art panel"></a> | **[Wall art panel](items/wall-art-panel)**<br>A framed floral panel. The picture is our own pattern, built from flat shapes.<br>0.60 m wide, 0.03 m deep, 0.90 m high.<br>[Viewer](items/wall-art-panel/wall-art-panel.html) or [GLB file](items/wall-art-panel/wall-art-panel.glb) |
+| <a href="items/art-dunes"><img src="items/art-dunes/renders/01_hero_three_quarter.jpg" width="170" alt="Art dunes"></a> | **[Art dunes](items/art-dunes)**<br>A canvas of desert dunes at sunset in a slim oak frame, with a dark gap all round.<br>1.24 m wide, 0.04 m deep, 0.84 m high.<br>[Viewer](items/art-dunes/art-dunes.html) or [GLB file](items/art-dunes/art-dunes.glb) |
+| <a href="items/art-arches"><img src="items/art-arches/renders/01_hero_three_quarter.jpg" width="170" alt="Art arches"></a> | **[Art arches](items/art-arches)**<br>A tall print of nested arches and a sun, with a wide white mount in a thin black frame.<br>0.74 m wide, 0.03 m deep, 1.04 m high.<br>[Viewer](items/art-arches/art-arches.html) or [GLB file](items/art-arches/art-arches.glb) |
+| <a href="items/art-fan-palm"><img src="items/art-fan-palm/renders/01_hero_three_quarter.jpg" width="170" alt="Art fan palm"></a> | **[Art fan palm](items/art-fan-palm)**<br>A drawing of a fan palm leaf in a slim brass frame, the first of three that hang in a row.<br>0.46 m wide, 0.02 m deep, 0.58 m high.<br>[Viewer](items/art-fan-palm/art-fan-palm.html) or [GLB file](items/art-fan-palm/art-fan-palm.glb) |
+| <a href="items/art-date-palm"><img src="items/art-date-palm/renders/01_hero_three_quarter.jpg" width="170" alt="Art date palm"></a> | **[Art date palm](items/art-date-palm)**<br>A drawing of a date palm leaf in a slim brass frame, the second of three that hang in a row.<br>0.46 m wide, 0.02 m deep, 0.58 m high.<br>[Viewer](items/art-date-palm/art-date-palm.html) or [GLB file](items/art-date-palm/art-date-palm.glb) |
+| <a href="items/art-banana-leaf"><img src="items/art-banana-leaf/renders/01_hero_three_quarter.jpg" width="170" alt="Art banana leaf"></a> | **[Art banana leaf](items/art-banana-leaf)**<br>A drawing of a banana leaf in a slim brass frame, the last of three that hang in a row.<br>0.46 m wide, 0.02 m deep, 0.58 m high.<br>[Viewer](items/art-banana-leaf/art-banana-leaf.html) or [GLB file](items/art-banana-leaf/art-banana-leaf.glb) |
+| <a href="items/art-sea"><img src="items/art-sea/renders/01_hero_three_quarter.jpg" width="170" alt="Art sea"></a> | **[Art sea](items/art-sea)**<br>A square painting of a calm sea in a deep white frame with a thin gold edge.<br>0.94 m wide, 0.05 m deep, 0.94 m high.<br>[Viewer](items/art-sea/art-sea.html) or [GLB file](items/art-sea/art-sea.glb) |
+| <a href="items/art-old-town"><img src="items/art-old-town/renders/01_hero_three_quarter.jpg" width="170" alt="Art old town"></a> | **[Art old town](items/art-old-town)**<br>A wide ink drawing of an old town on a hill, in a walnut frame with a gold strip and a mount.<br>1.40 m wide, 0.03 m deep, 0.82 m high.<br>[Viewer](items/art-old-town/art-old-town.html) or [GLB file](items/art-old-town/art-old-town.glb) |
+| <a href="items/art-star-panel"><img src="items/art-star-panel/renders/01_hero_three_quarter.jpg" width="170" alt="Art star panel"></a> | **[Art star panel](items/art-star-panel)**<br>A carved walnut panel of eight pointed stars and crosses in front of a cream board.<br>0.79 m wide, 0.03 m deep, 0.79 m high.<br>[Viewer](items/art-star-panel/art-star-panel.html) or [GLB file](items/art-star-panel/art-star-panel.glb) |
+| <a href="items/art-brass-discs"><img src="items/art-brass-discs/renders/01_hero_three_quarter.jpg" width="170" alt="Art brass discs"></a> | **[Art brass discs](items/art-brass-discs)**<br>A wall sculpture of eleven hammered discs in brass, bronze and cream, one in front of the other.<br>1.31 m wide, 0.09 m deep, 0.60 m high.<br>[Viewer](items/art-brass-discs/art-brass-discs.html) or [GLB file](items/art-brass-discs/art-brass-discs.glb) |
+| <a href="items/art-woven"><img src="items/art-woven/renders/01_hero_three_quarter.jpg" width="170" alt="Art woven"></a> | **[Art woven](items/art-woven)**<br>A woven wool wall hanging on an oak stick, with a diamond, braids and long tassels.<br>0.80 m wide, 0.04 m deep, 1.04 m high.<br>[Viewer](items/art-woven/art-woven.html) or [GLB file](items/art-woven/art-woven.glb) |
 
 ## Signs and numbers
 
@@ -447,12 +507,12 @@ A hotel in 3D, made of **259 separate pieces**. The pieces are put together into
 
 ## Not done yet
 
-The three floors follow the [blueprint](walkthrough/blueprint/README.md). Still to come, in this order:
+The three floors follow the [blueprint](walkthrough/blueprint/README.md). The pieces for the next five steps are made and are in the lists above. They still have to go into the rooms, in this order:
 
-1. New wall art and more than one color set for the bedrooms.
-2. The reception desk: a computer, key cards, a bell and a lit sign.
-3. Food in the restaurant, and the kitchen behind it. The kitchen is an empty tiled room until then.
+1. The new wall art and three color sets for the bedrooms.
+2. The reception desk: check-in screens, key cards, a bell and a lit sign.
+3. The food in the restaurant, and the kitchen behind it. The kitchen is an empty tiled room until then.
 4. Evening light inside, and TVs that turn on.
-5. Small real things: toilet paper, bath mats, bins, light switches and smoke detectors.
+5. The small real things: toilet paper, bath mats, bins, light switches and smoke detectors.
 
 The Moroccan courtyard is not joined to the hotel walkthrough.

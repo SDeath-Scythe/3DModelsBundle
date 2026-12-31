@@ -1,0 +1,26 @@
+{
+ "key": "serving-pass",
+ "title": "Serving counter",
+ "title_a": "The kitchen's counter",
+ "title_b": "where plates go out",
+ "accent": "#c9772e",
+ "text": "A warm cupboard below, a shelf with two copper heat lamps above, and a rail of order slips.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Slide a door",
+   "back": "Slide it back",
+   "node": "door_a",
+   "slide": [
+    0.8,
+    0,
+    0
+   ]
+  }
+ ]
+}

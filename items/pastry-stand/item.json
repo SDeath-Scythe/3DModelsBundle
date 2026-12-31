@@ -1,0 +1,15 @@
+{
+ "key": "pastry-stand",
+ "title": "Pastry stand",
+ "title_a": "Three plates",
+ "title_b": "of pastries",
+ "accent": "#b8935a",
+ "text": "Croissants below, muffins in the middle and small cakes on top, on a brass post.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}

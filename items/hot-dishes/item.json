@@ -1,0 +1,26 @@
+{
+ "key": "hot-dishes",
+ "title": "Hot buffet food",
+ "title_a": "Three hot pans",
+ "title_b": "for the buffet",
+ "accent": "#c9772e",
+ "text": "Rice with almonds, scrambled eggs with tomatoes, and grilled vegetables. The pans fit the chafing dishes.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Lift a pan",
+   "back": "Put it back",
+   "node": "pan_2",
+   "slide": [
+    0,
+    0.15,
+    0
+   ]
+  }
+ ]
+}

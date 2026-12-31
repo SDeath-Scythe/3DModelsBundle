@@ -1,0 +1,36 @@
+{
+ "key": "key-card-tray",
+ "title": "Tray of key cards",
+ "title_a": "Key cards",
+ "title_b": "ready to hand out",
+ "accent": "#6a4c3a",
+ "text": "A walnut tray with a stack of room cards and a stack of paper sleeves. One card lies in front.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Band",
+   "material": "card_band",
+   "colors": [
+    "#1f5a5a",
+    "#a8583c",
+    "#2b3a42"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Lift the loose card",
+   "back": "Put it back",
+   "node": "card_out",
+   "slide": [
+    0,
+    0.06,
+    0
+   ]
+  }
+ ]
+}

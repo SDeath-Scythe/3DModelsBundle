@@ -1,0 +1,25 @@
+{
+ "key": "desk-bell",
+ "title": "Brass desk bell",
+ "title_a": "A desk bell",
+ "title_b": "in polished brass",
+ "accent": "#b8935a",
+ "text": "A round brass bell on a dark wooden foot, with a button on top.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Bell",
+   "material": "brass_polished",
+   "colors": [
+    "#c9a35c",
+    "#cfcfce",
+    "#8a5a3a"
+   ]
+  }
+ ],
+ "moves": []
+}

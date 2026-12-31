@@ -1,0 +1,15 @@
+{
+ "key": "smoke-detector",
+ "title": "Smoke detector",
+ "title_a": "A smoke detector",
+ "title_b": "for the ceiling",
+ "accent": "#a83a34",
+ "text": "A small white disc with a ring of slots, a red light and a test button.",
+ "hero": [
+  -0.45,
+  -0.6,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}

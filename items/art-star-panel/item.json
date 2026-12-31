@@ -1,0 +1,34 @@
+{
+ "key": "art-star-panel",
+ "title": "Carved star panel",
+ "title_a": "Carved stars",
+ "title_b": "in dark walnut",
+ "accent": "#6a4c3a",
+ "text": "Nine eight pointed stars and the crosses between them, cut in walnut in front of a cream board.",
+ "hero": [
+  -0.45,
+  0.12,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_dark",
+   "colors": [
+    "#6a4c3a",
+    "#c79a66",
+    "#2c2826"
+   ]
+  },
+  {
+   "label": "Board",
+   "material": "paint_cream",
+   "colors": [
+    "#eadfca",
+    "#2f4a52",
+    "#8a4b34"
+   ]
+  }
+ ],
+ "moves": []
+}

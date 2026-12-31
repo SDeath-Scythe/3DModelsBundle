@@ -1,0 +1,15 @@
+{
+ "key": "cheese-board",
+ "title": "Cheese board",
+ "title_a": "Cheese and dates",
+ "title_b": "on an oak board",
+ "accent": "#c79a3c",
+ "text": "A wheel of cheese with a wedge cut out, cheese cubes, dates, walnuts and crackers.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}

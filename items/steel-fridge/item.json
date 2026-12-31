@@ -1,0 +1,36 @@
+{
+ "key": "steel-fridge",
+ "title": "Kitchen fridge",
+ "title_a": "A tall fridge",
+ "title_b": "with two steel doors",
+ "accent": "#2c6f80",
+ "text": "Two steel doors with shelves of food boxes behind them, and a small display on top.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Open the left door",
+   "back": "Close it",
+   "node": "door_left",
+   "turn": [
+    0,
+    -100,
+    0
+   ]
+  },
+  {
+   "label": "Open the right door",
+   "back": "Close it",
+   "node": "door_right",
+   "turn": [
+    0,
+    100,
+    0
+   ]
+  }
+ ]
+}

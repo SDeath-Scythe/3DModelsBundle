@@ -1,0 +1,15 @@
+{
+ "key": "pot-sink",
+ "title": "Kitchen pot sink",
+ "title_a": "A double sink",
+ "title_b": "with a spring tap",
+ "accent": "#2c6f80",
+ "text": "Two deep bowls and a tall spray tap on a spring.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}

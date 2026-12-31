@@ -1,0 +1,15 @@
+{
+ "key": "salad-bowls",
+ "title": "Salad bowls",
+ "title_a": "Three salads",
+ "title_b": "on a walnut board",
+ "accent": "#5c7657",
+ "text": "Green salad, hummus with oil, and cut vegetables in white bowls.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}

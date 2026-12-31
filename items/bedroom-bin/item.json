@@ -1,0 +1,25 @@
+{
+ "key": "bedroom-bin",
+ "title": "Bedroom bin",
+ "title_a": "A leather bin",
+ "title_b": "for the bedroom",
+ "accent": "#6a4c3a",
+ "text": "Brown leather with a stitched edge, and a steel ring that holds the bag.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Leather",
+   "material": "leather_brown",
+   "colors": [
+    "#7a4a30",
+    "#2c2826",
+    "#5c7657"
+   ]
+  }
+ ],
+ "moves": []
+}

@@ -1,0 +1,25 @@
+{
+ "key": "door-hanger",
+ "title": "Do not disturb card",
+ "title_a": "Do not disturb",
+ "title_b": "for the door handle",
+ "accent": "#1f5a5a",
+ "text": "A teal card with a moon and the words in cream. A slit lets it slip over the handle.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Card",
+   "material": "card_teal",
+   "colors": [
+    "#1f5a5a",
+    "#a8583c",
+    "#2b3a42"
+   ]
+  }
+ ],
+ "moves": []
+}

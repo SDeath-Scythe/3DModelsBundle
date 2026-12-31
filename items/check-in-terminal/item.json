@@ -1,0 +1,26 @@
+{
+ "key": "check-in-terminal",
+ "title": "Front desk computer",
+ "title_a": "A desk computer",
+ "title_b": "for checking in",
+ "accent": "#2c6f80",
+ "text": "An all in one touch screen on a slanted foot. The screen shows a hotel's rooms, free and taken.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Turn the screen",
+   "back": "Turn it back",
+   "node": "screen_head",
+   "turn": [
+    0,
+    20,
+    0
+   ]
+  }
+ ]
+}

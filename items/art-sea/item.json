@@ -1,0 +1,25 @@
+{
+ "key": "art-sea",
+ "title": "Calm sea painting",
+ "title_a": "A calm sea",
+ "title_b": "in a deep white frame",
+ "accent": "#2c6f80",
+ "text": "Our own square painting of a quiet sea. The white frame steps in to a thin gold edge.",
+ "hero": [
+  -0.45,
+  0.12,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Frame",
+   "material": "wood_white",
+   "colors": [
+    "#ece7dc",
+    "#cba677",
+    "#2b3a42"
+   ]
+  }
+ ],
+ "moves": []
+}

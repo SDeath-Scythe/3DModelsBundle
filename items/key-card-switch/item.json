@@ -1,0 +1,36 @@
+{
+ "key": "key-card-switch",
+ "title": "Key card switch",
+ "title_a": "The card switch",
+ "title_b": "by the bedroom door",
+ "accent": "#b8935a",
+ "text": "The room's lights work while a key card stands in the slot. A small green light shows it.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Plate",
+   "material": "metal_brass_brushed",
+   "colors": [
+    "#c4a36a",
+    "#cfcfce",
+    "#2c2826"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Take the card",
+   "back": "Put it back",
+   "node": "card",
+   "slide": [
+    0,
+    0.07,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "key": "chopping-board",
+ "title": "Chopping board",
+ "title_a": "A chopping board",
+ "title_b": "with a chef's knife",
+ "accent": "#a83a34",
+ "text": "A wooden board with a knife, a cut tomato, herbs and a bowl of lemons.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Lift the knife",
+   "back": "Put it back",
+   "node": "knife",
+   "slide": [
+    0,
+    0.1,
+    0
+   ]
+  }
+ ]
+}

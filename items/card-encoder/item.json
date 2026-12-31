@@ -1,0 +1,26 @@
+{
+ "key": "card-encoder",
+ "title": "Key card writer",
+ "title_a": "A card writer",
+ "title_b": "for room keys",
+ "accent": "#2c6f80",
+ "text": "A small dark machine with a slot, a card halfway in and a green light.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Take the card out",
+   "back": "Put it back",
+   "node": "card",
+   "slide": [
+    0,
+    0,
+    0.06
+   ]
+  }
+ ]
+}

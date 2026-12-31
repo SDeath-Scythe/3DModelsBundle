@@ -1,0 +1,15 @@
+{
+ "key": "ceiling-sprinkler",
+ "title": "Fire sprinkler",
+ "title_a": "A fire sprinkler",
+ "title_b": "for the ceiling",
+ "accent": "#a83a34",
+ "text": "A white ring and a small frame that holds a red glass bulb.",
+ "hero": [
+  -0.45,
+  -0.6,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}

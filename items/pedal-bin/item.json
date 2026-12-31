@@ -1,0 +1,26 @@
+{
+ "key": "pedal-bin",
+ "title": "Bathroom pedal bin",
+ "title_a": "A pedal bin",
+ "title_b": "for the bathroom",
+ "accent": "#2c6f80",
+ "text": "A small steel bin with a pedal in front. The lid opens.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Open the lid",
+   "back": "Close it",
+   "node": "lid",
+   "turn": [
+    -75,
+    0,
+    0
+   ]
+  }
+ ]
+}

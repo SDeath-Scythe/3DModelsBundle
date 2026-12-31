@@ -1,0 +1,15 @@
+{
+ "key": "utensil-rail",
+ "title": "Kitchen tool rail",
+ "title_a": "Kitchen tools",
+ "title_b": "on a steel rail",
+ "accent": "#2c6f80",
+ "text": "Two ladles, a skimmer, a spatula, a whisk and tongs on hooks.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}

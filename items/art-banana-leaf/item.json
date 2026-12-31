@@ -1,0 +1,25 @@
+{
+ "key": "art-banana-leaf",
+ "title": "Banana leaf drawing",
+ "title_a": "Banana leaf",
+ "title_b": "in a brass frame",
+ "accent": "#5c7657",
+ "text": "Our own drawing of a banana leaf. It hangs in a row with the fan palm and the date palm.",
+ "hero": [
+  -0.45,
+  0.12,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Frame",
+   "material": "metal_brass",
+   "colors": [
+    "#b8935a",
+    "#26231f",
+    "#cfcfce"
+   ]
+  }
+ ],
+ "moves": []
+}

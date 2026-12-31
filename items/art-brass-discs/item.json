@@ -1,0 +1,25 @@
+{
+ "key": "art-brass-discs",
+ "title": "Hammered discs",
+ "title_a": "Hammered discs",
+ "title_b": "in brass and bronze",
+ "accent": "#b8935a",
+ "text": "Eleven round discs in brass, bronze and cream. They stand off the wall at different depths, so they throw soft shadows.",
+ "hero": [
+  -0.45,
+  0.12,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Cream discs",
+   "material": "paint_cream",
+   "colors": [
+    "#e6dcc8",
+    "#2f4a52",
+    "#a8583c"
+   ]
+  }
+ ],
+ "moves": []
+}

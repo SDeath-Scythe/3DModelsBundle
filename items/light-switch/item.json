@@ -1,0 +1,25 @@
+{
+ "key": "light-switch",
+ "title": "Double light switch",
+ "title_a": "A light switch",
+ "title_b": "in brushed brass",
+ "accent": "#b8935a",
+ "text": "Two white rockers in a brushed brass plate. One is on and one is off.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Plate",
+   "material": "metal_brass_brushed",
+   "colors": [
+    "#c4a36a",
+    "#cfcfce",
+    "#2c2826"
+   ]
+  }
+ ],
+ "moves": []
+}

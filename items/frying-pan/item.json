@@ -1,0 +1,15 @@
+{
+ "key": "frying-pan",
+ "title": "Frying pan of vegetables",
+ "title_a": "A hot pan",
+ "title_b": "of vegetables",
+ "accent": "#c9772e",
+ "text": "Sliced peppers, courgettes and mushrooms in a black pan.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}

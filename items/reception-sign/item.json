@@ -1,0 +1,25 @@
+{
+ "key": "reception-sign",
+ "title": "Lit reception sign",
+ "title_a": "RECEPTION",
+ "title_b": "in lit brass letters",
+ "accent": "#b8935a",
+ "text": "Brass letters that stand off the wall, with lit faces and a soft strip of light behind them.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Letters",
+   "material": "letters_lit",
+   "colors": [
+    "#ffe9c4",
+    "#ffffff",
+    "#ffd08a"
+   ]
+  }
+ ],
+ "moves": []
+}

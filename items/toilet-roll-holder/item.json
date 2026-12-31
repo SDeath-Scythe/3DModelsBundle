@@ -1,0 +1,26 @@
+{
+ "key": "toilet-roll-holder",
+ "title": "Toilet roll holder",
+ "title_a": "A paper holder",
+ "title_b": "in bright chrome",
+ "accent": "#2c6f80",
+ "text": "A roll under a chrome lid. The first sheet is folded to a point, as hotels do.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Lift the lid",
+   "back": "Close it",
+   "node": "lid",
+   "turn": [
+    -60,
+    0,
+    0
+   ]
+  }
+ ]
+}

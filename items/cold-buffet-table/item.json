@@ -1,0 +1,25 @@
+{
+ "key": "cold-buffet-table",
+ "title": "Cold buffet table",
+ "title_a": "A cold buffet",
+ "title_b": "with a red cloth",
+ "accent": "#a83a34",
+ "text": "A marble top, a wooden step at the back and a glass guard on brass posts, over a draped red cloth.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Cloth",
+   "material": "cloth_red",
+   "colors": [
+    "#8f2f2c",
+    "#2f4a52",
+    "#e6dcc8"
+   ]
+  }
+ ],
+ "moves": []
+}

@@ -1,0 +1,25 @@
+{
+ "key": "art-dunes",
+ "title": "Desert dunes painting",
+ "title_a": "Desert dunes",
+ "title_b": "at sunset",
+ "accent": "#b0603f",
+ "text": "Our own picture of dunes at sunset on canvas. A slim oak frame stands round it with a dark gap between.",
+ "hero": [
+  -0.45,
+  0.12,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Frame",
+   "material": "wood_oak",
+   "colors": [
+    "#cba677",
+    "#6a4c3a",
+    "#2a2624"
+   ]
+  }
+ ],
+ "moves": []
+}

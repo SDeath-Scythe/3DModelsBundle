@@ -1,0 +1,25 @@
+{
+ "key": "art-old-town",
+ "title": "Old town drawing",
+ "title_a": "An old town",
+ "title_b": "on its hill",
+ "accent": "#b5714a",
+ "text": "Our own ink drawing of an old town with domes and towers, in a walnut frame with a gold strip.",
+ "hero": [
+  -0.45,
+  0.12,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Frame",
+   "material": "wood_dark",
+   "colors": [
+    "#6a4c3a",
+    "#211e1c",
+    "#cba677"
+   ]
+  }
+ ],
+ "moves": []
+}

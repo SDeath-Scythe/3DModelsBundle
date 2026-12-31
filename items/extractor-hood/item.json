@@ -1,0 +1,26 @@
+{
+ "key": "extractor-hood",
+ "title": "Kitchen hood",
+ "title_a": "A steel hood",
+ "title_b": "over the range",
+ "accent": "#2c6f80",
+ "text": "A steel hood with three grease filters and two lamps underneath.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Take out a filter",
+   "back": "Put it back",
+   "node": "filter_2",
+   "slide": [
+    0,
+    -0.45,
+    0
+   ]
+  }
+ ]
+}

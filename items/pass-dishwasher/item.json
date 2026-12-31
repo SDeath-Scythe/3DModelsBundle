@@ -1,0 +1,26 @@
+{
+ "key": "pass-dishwasher",
+ "title": "Hood dishwasher",
+ "title_a": "A dishwasher",
+ "title_b": "with a lifting hood",
+ "accent": "#2c6f80",
+ "text": "The rack of plates slides through from one side to the other. The hood lifts to let it in.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Lift the hood",
+   "back": "Close the hood",
+   "node": "hood",
+   "slide": [
+    0,
+    0.42,
+    0
+   ]
+  }
+ ]
+}

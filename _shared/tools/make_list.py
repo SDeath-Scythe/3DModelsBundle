@@ -15,15 +15,17 @@ KEEP = "## Not done yet"
 GROUPS = [
     ("Beds and bedroom furniture", "double-bed single-bed headboard-double headboard-twin bedside-table wardrobe desk "
      "round-table tub-armchair coat-stand"),
-    ("Bedroom fittings and decoration", "curtains rug wall-hanging-red wall-hanging-brown oval-mirror reading-lamp telephone tv split-ac"),
-    ("Small room items", "minibar room-safe kettle-tray towel-stack luggage-rack slippers toiletries"),
+    ("Bedroom fittings and decoration", "curtains rug wall-hanging-red wall-hanging-brown oval-mirror reading-lamp telephone tv split-ac light-switch key-card-switch"),
+    ("Small room items", "minibar room-safe kettle-tray towel-stack luggage-rack slippers toiletries bedroom-bin door-hanger"),
     ("Bathroom", "basin toilet mirror-shelf shower-screen shower-panel shower-tray shower-set towel-ring hairdryer wall-hook "
-     "bathrobe"),
+     "bathrobe toilet-roll-holder toilet-brush bath-mat pedal-bin"),
     ("Reception, lounge and corridor", "reception-desk lounge-chair side-table sofa coffee-table luggage-cart planter "
-     "wall-clock floor-bin"),
+     "wall-clock floor-bin check-in-terminal key-card-tray card-encoder desk-bell card-reader leaflet-stand reception-sign"),
     ("Restaurant, bar and kitchen", "dining-table dining-chair buffet-counter plate-setting cup-and-saucer "
      "water-goblet cruet-set bud-vase drinks-station coffee-machine juice-dispenser bar-counter bar-stool tea-trolley "
      "kitchen-units food-lift"),
+    ("Food on the tables and the buffet", "breakfast-plate pastry-stand bread-basket fruit-bowl cheese-board salad-bowls hot-dishes cereal-dispenser cold-buffet-table"),
+    ("Restaurant kitchen", "gas-range extractor-hood steel-table pot-sink steel-fridge pass-dishwasher serving-pass wire-shelf stock-pot frying-pan utensil-rail chopping-board"),
     ("Meeting room", "meeting-table office-chair flip-chart"),
     ("Gym", "treadmill exercise-bike cross-trainer weight-bench dumbbell-rack exercise-ball"),
     ("Billiard room", "pool-table cue-rack billiard-lamp leather-sofa leather-armchair"),
@@ -33,7 +35,7 @@ GROUPS = [
     ("Laundry and housekeeping", "staff-lockers washing-machine tumble-dryer ironing-board laundry-shelf laundry-cart housekeeping-cart"),
     ("Moroccan courtyard", "horseshoe-arch arch-column corner-pier plaster-frieze zellige-dado zellige-floor terracotta-floor courtyard-wall courtyard-wall-door studded-door lattice-screen beam-ceiling tiled-eave tiled-eave-corner courtyard-fountain"),
     ("Inside doors and windows", "room-door bathroom-door swing-door hall-door window window-blind roller-blind entrance-glass"),
-    ("Lifts, stairs and safety", "lift-doors lift-cabin lift-buttons lift-directory fire-door staircase stairs-upper stairs-ground fire-extinguisher exit-sign exit-sign-door"),
+    ("Lifts, stairs and safety", "lift-doors lift-cabin lift-buttons lift-directory fire-door staircase stairs-upper stairs-ground fire-extinguisher exit-sign exit-sign-door smoke-detector ceiling-sprinkler"),
     ("Pictures and wall art", "canvas-art wall-art-panel art-dunes art-arches art-fan-palm art-date-palm art-banana-leaf art-sea art-old-town art-star-panel art-brass-discs art-woven"),
     ("Signs and numbers", "room-number-plate floor-number-plate sign-digits sign-men sign-women sign-staff sign-gym sign-billiards sign-meeting sign-events sign-library"),
     ("Public toilets", "toilet-cubicle urinal urinal-screen hand-dryer"),
@@ -54,7 +56,7 @@ GROUPS = [
     ("Roof", "flat-roof roof-parapet roof-box roof-floodlight"),
 ]
 NAMES = {"ceiling-grid-led": "Ceiling grid with LED panels", "cassette-ac": "Cassette AC", "tv": "TV", "split-ac": "Split AC", "headboard-double": "Double headboard", "headboard-twin": "Twin headboard"}
-ROOMS = "hotel-building street ground-floor middle-floor bedroom-floor lift-lobby guest-room twin-room apartment corridor reception restaurant meeting-room gym billiard-room event-hall library laundry-room courtyard".split()
+ROOMS = "hotel-building street ground-floor middle-floor bedroom-floor lift-lobby guest-room guest-room-blue guest-room-terracotta twin-room apartment corridor reception restaurant meeting-room gym billiard-room event-hall library laundry-room courtyard".split()
 
 
 def row(folder):

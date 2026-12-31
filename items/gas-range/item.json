@@ -1,0 +1,36 @@
+{
+ "key": "gas-range",
+ "title": "Hotel kitchen range",
+ "title_a": "Six burners",
+ "title_b": "over two ovens",
+ "accent": "#c9772e",
+ "text": "Six gas burners with iron grates over two ovens. Both oven doors open.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Open the left oven",
+   "back": "Close it",
+   "node": "oven_left_door",
+   "turn": [
+    80,
+    0,
+    0
+   ]
+  },
+  {
+   "label": "Open the right oven",
+   "back": "Close it",
+   "node": "oven_right_door",
+   "turn": [
+    80,
+    0,
+    0
+   ]
+  }
+ ]
+}

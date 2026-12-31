@@ -1,0 +1,26 @@
+{
+ "key": "stock-pot",
+ "title": "Stock pot",
+ "title_a": "A tall pot",
+ "title_b": "with its lid",
+ "accent": "#2c6f80",
+ "text": "A tall steel cooking pot with two handles. There is soup in it.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Lift the lid",
+   "back": "Put it back",
+   "node": "lid",
+   "slide": [
+    0,
+    0.2,
+    0
+   ]
+  }
+ ]
+}

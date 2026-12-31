@@ -1,0 +1,34 @@
+{
+ "key": "art-arches",
+ "title": "Arches print",
+ "title_a": "Tall arches",
+ "title_b": "in warm and blue",
+ "accent": "#a8583c",
+ "text": "Our own print of nested arches and a sun, behind glass with a wide white mount and a thin black frame.",
+ "hero": [
+  -0.45,
+  0.12,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Frame",
+   "material": "wood_black",
+   "colors": [
+    "#211e1c",
+    "#cba677",
+    "#e9e4da"
+   ]
+  },
+  {
+   "label": "Mount",
+   "material": "paper_mount",
+   "colors": [
+    "#f2eee4",
+    "#26313a",
+    "#dcc8a6"
+   ]
+  }
+ ],
+ "moves": []
+}

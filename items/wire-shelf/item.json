@@ -1,0 +1,15 @@
+{
+ "key": "wire-shelf",
+ "title": "Kitchen store shelf",
+ "title_a": "Wire shelves",
+ "title_b": "full of food",
+ "accent": "#5c7657",
+ "text": "Four chrome wire shelves with sacks, food boxes, tins, stacked bowls and pans.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}

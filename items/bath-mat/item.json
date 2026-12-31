@@ -1,0 +1,25 @@
+{
+ "key": "bath-mat",
+ "title": "Bath mat",
+ "title_a": "A soft bath mat",
+ "title_b": "with a woven border",
+ "accent": "#b08a5e",
+ "text": "White terry cotton with a sand colored border, for the floor in front of the shower.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Border",
+   "material": "fabric_band",
+   "colors": [
+    "#cbb28d",
+    "#5c7657",
+    "#2c6f80"
+   ]
+  }
+ ],
+ "moves": []
+}

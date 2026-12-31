@@ -1,0 +1,26 @@
+{
+ "key": "leaflet-stand",
+ "title": "Leaflet stand",
+ "title_a": "Four trips",
+ "title_b": "in a clear stand",
+ "accent": "#5c7657",
+ "text": "A clear stand with four stacks of leaflets. The covers are our own pictures.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Take out a stack",
+   "back": "Put it back",
+   "node": "leaflets_1",
+   "slide": [
+    0,
+    0.116,
+    -0.029
+   ]
+  }
+ ]
+}

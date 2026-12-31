@@ -1,0 +1,26 @@
+{
+ "key": "toilet-brush",
+ "title": "Toilet brush",
+ "title_a": "A toilet brush",
+ "title_b": "in a steel holder",
+ "accent": "#2c6f80",
+ "text": "A tall steel holder on a black foot. The brush lifts out.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Lift the brush",
+   "back": "Put it back",
+   "node": "brush",
+   "slide": [
+    0,
+    0.36,
+    0
+   ]
+  }
+ ]
+}

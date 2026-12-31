@@ -1,0 +1,15 @@
+{
+ "key": "steel-table",
+ "title": "Steel work table",
+ "title_a": "A steel table",
+ "title_b": "for the kitchen",
+ "accent": "#2c6f80",
+ "text": "A work table with a raised back edge, a shelf below and round legs.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}

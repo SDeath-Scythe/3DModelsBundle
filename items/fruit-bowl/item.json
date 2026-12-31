@@ -1,0 +1,15 @@
+{
+ "key": "fruit-bowl",
+ "title": "Fruit bowl",
+ "title_a": "A bowl of fruit",
+ "title_b": "on a white foot",
+ "accent": "#5c7657",
+ "text": "Oranges, apples, bananas and grapes heaped in a white bowl.",
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}
