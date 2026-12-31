@@ -13,8 +13,8 @@ prism("gold_line", shape(.004), -T / 2 - .003, T / 2 + .003, root, br, bevel=.00
 prism("field", shape(-.008), -T / 2 - .005, T / 2 + .005, root, nv, bevel=.001, smooth=30)
 box("foot", (2 * fw + .16, .190, .034), (0, 0, .017), root, wd, bevel=.006, uv=.8, grain="x"); box("foot_step", (2 * fw + .09, .110, .020), (0, 0, .0435), root, wd, bevel=.004, uv=.8, grain="x")
 F = -T / 2 - .0045
-words("word_ramadan", "رمضان", root, gold_light(), width=.47, depth=.016, loc=(.0, F, .625), bevel=.002)
-words("word_kareem", "كريم", root, gold_light(), width=.37, depth=.016, loc=(-.01, F, .330), bevel=.002)
+words("word_ramadan", "رمضان", root, gold_light(), width=.47, depth=.016, loc=(.0, F, .625), bevel=.0009)
+words("word_kareem", "كريم", root, gold_light(), width=.38, depth=.016, loc=(-.01, F, .330), bevel=.0009)
 prism("crescent", crescent_pts(.060, 25, 40), F - .010, F, root, gold_light(), bevel=.0015, loc=(0, 0, .885), smooth=30); prism("star", star_pts(.018), F - .008, F, root, lit, bevel=.0008, loc=(.027, 0, .886), smooth=20)
 bm = bmesh.new()
 for i in range(29):                                             # lights round the arch, in the wood

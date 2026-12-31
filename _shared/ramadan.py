@@ -1,5 +1,7 @@
 """Parts the Ramadan decorations share: crescents, stars, small lanterns, light bulbs, wires and Arabic words."""
 from moorish import *
+from mathutils.geometry import delaunay_2d_cdt
+from shapely.geometry import Point, Polygon
 
 _words = {}
 def gold(): return mat("brass", "#b98a3e", .28, metal=1)
@@ -54,16 +56,25 @@ def words(name, text, root, m, width=None, height=None, depth=.012, loc=(0, 0, 0
     """An Arabic word as raised letters that look to -Y; its back is at loc and its middle is on loc. Shapes come from tools/make_arabic.py."""
     if not _words: _words.update(json.load(open(os.path.join(HERE, "arabic.json"))))
     w = _words[text]; k = width / w["w"] if width else height / w["h"]
-    cu = bpy.data.curves.new(name, "CURVE"); cu.dimensions = "2D"; cu.fill_mode = "BOTH"; cu.extrude = depth / 2 - bevel; cu.bevel_depth = bevel; cu.bevel_resolution = 1; cu.offset = -bevel
-    for sh in w["shapes"]:
-        for ring in sh:
-            sp = cu.splines.new("POLY"); sp.points.add(len(ring) - 1); sp.use_cyclic_u = True
-            for p, (x, y) in zip(sp.points, ring): p.co = (x * k, y * k, 0, 1)
-    tmp = bpy.data.objects.new("tmp", cu); bpy.context.scene.collection.objects.link(tmp)
-    me = bpy.data.meshes.new_from_object(tmp.evaluated_get(bpy.context.evaluated_depsgraph_get())); bm = bmesh.new(); bm.from_mesh(me); bpy.data.objects.remove(tmp); bpy.data.meshes.remove(me)
-    bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-5); bmesh.ops.dissolve_degenerate(bm, edges=bm.edges, dist=1e-5)
-    bmesh.ops.rotate(bm, verts=bm.verts, matrix=Matrix.Rotation(math.radians(90), 3, "X")); bmesh.ops.translate(bm, verts=bm.verts, vec=(0, -depth / 2, 0))
-    for f in bm.faces: f.material_index = 0
+    bm = bmesh.new()
+    for sh in w["shapes"]:                                                   # the front and its sloping edge are cut into triangles in 2D, so thin strokes and sharp tips can't fold
+        P = Polygon(sh[0], sh[1:]); q = P.buffer(-bevel / k, join_style=2, mitre_limit=2).simplify(.0004); I = [g for g in getattr(q, "geoms", [q]) if not g.is_empty]
+        def cut(polys):
+            pts, eds, low = [], [], []
+            for lv, g in polys:
+                for r in (g.exterior, *g.interiors):
+                    c = list(r.coords)[:-1]; o = len(pts); pts += [Vector(p_) for p_ in c]; low += [lv] * len(c); eds += [(o + i, o + (i + 1) % len(c)) for i in range(len(c))]
+            vs, _, fs, ov, _, _ = delaunay_2d_cdt(pts, eds, [], 0, 1e-7)
+            return vs, [f for f in fs if P.contains(Point(sum((vs[i] for i in f), Vector((0, 0))) / 3))], [any(low[i] for i in o_) for o_ in ov]
+        vs, fs, low = cut([(True, P)] + [(False, g) for g in I]); front = [bm.verts.new((v.x * k, -depth + (bevel if l else 0), v.y * k)) for v, l in zip(vs, low)]
+        for f in fs: bm.faces.new([front[i] for i in f])
+        vb, fb, _ = cut([(True, P)]); back = [bm.verts.new((v.x * k, 0, v.y * k)) for v in vb]
+        for f in fb: bm.faces.new([back[i] for i in reversed(f)])
+        near = lambda L, p_: min(range(len(L)), key=lambda i: (L[i] - p_).length_squared); lows = [i for i, l in enumerate(low) if l]
+        for r in (P.exterior, *P.interiors):
+            c = [Vector(p_) for p_ in list(r.coords)[:-1]]; F = [front[lows[near([vs[i] for i in lows], p_)]] for p_ in c]; K = [back[near(vb, p_)] for p_ in c]
+            for i in range(len(c)): j = (i + 1) % len(c); bm.faces.new((F[i], F[j], K[j], K[i]))
+    bmesh.ops.delete(bm, geom=[v for v in bm.verts if not v.link_faces], context="VERTS"); bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
     return from_bm(name, bm, root, m, loc=loc, smooth=30, uv=.3, parent=parent)
 def sag(x0, x1, drop, n=40):
     """points of a wire that hangs between (x0, 0) and (x1, 0)"""

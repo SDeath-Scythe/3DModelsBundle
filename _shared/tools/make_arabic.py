@@ -3,10 +3,10 @@
     pip install uharfbuzz fonttools brotli shapely
     python3 _shared/tools/make_arabic.py FONT          (.otf, .ttf or .woff2)
 
-Then build ramadan-sign and ramadan-calendar again. Never put a font file in the repo: read its licence first.
+Then build ramadan-sign and ramadan-calendar again. Never put a font file in the repo: this repo is public.
 
-The outlines in the repo come from Aref Ruqaa Bold (SIL Open Font License, npm package @fontsource/aref-ruqaa, file
-aref-ruqaa-arabic-700-normal.woff2). Every word is saved as a list of shapes, [outline, hole, hole ...], one unit = the size of the font.
+The owner always uses the Thmanyah font. The outlines in the repo come from thmanyahserifdisplay-Black.otf. Its licence allows
+design work, but not sharing or hosting the font file. Get it from https://font.thmanyah.com. Every word is saved as a list of shapes, [outline, hole, hole ...], one unit = the size of the font.
 """
 import io, json, pathlib, sys
 import uharfbuzz as hb

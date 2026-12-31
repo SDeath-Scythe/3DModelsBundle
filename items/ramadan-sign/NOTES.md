@@ -10,8 +10,8 @@ A standing sign with the words Ramadan Kareem in raised gold letters, under a ce
 
 **Guessed:** the whole piece. No photo was used.
 
-**Lettering:** the words come from `_shared/arabic.json`, made by `_shared/tools/make_arabic.py`. They are in Aref Ruqaa Bold (SIL Open Font License) for now. To change the font, run that script with another font file and build this item again.
+**Lettering:** the words come from `_shared/arabic.json`, made by `_shared/tools/make_arabic.py`. They are in the Thmanyah font (Serif Display Black, © thmanyah Publishing and Distribution). Its licence allows design work, but not sharing the font file, so the file is not in the repo. Get it from https://font.thmanyah.com.
 
 **Left as it is:** The words are on the front only. The lit parts glow by themselves, but the model holds no lamp. A room has to add its own light.
 
-**Checks:** `check_item.py` passes (11 parts, 12,588 triangles, 0.54 MB) and the viewer test passes. Only the builder has reviewed it so far, see `reviews/`.
+**Checks:** `check_item.py` passes (11 parts, 9,614 triangles, 0.49 MB) and the viewer test passes. Only the builder has reviewed it so far, see `reviews/`.

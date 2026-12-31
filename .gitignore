@@ -2,3 +2,7 @@ node_modules/
 __pycache__/
 *.blend1
 _shared/light/
+# the licence does not allow sharing this font
+*[Tt]hmanyah*.otf
+*[Tt]hmanyah*.woff2
+*[Tt]hmanyah*.zip
