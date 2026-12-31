@@ -7,8 +7,8 @@ One page with the whole hotel in it. You see it from outside, open any floor fro
 <img src="pictures/02_floor.jpg" width="700" alt="A bedroom floor with the top off">
 
 - **Floors:** the ground floor (reception, restaurant, toilets), floor 1 (meeting room, event hall, gym, billiard room, library, laundry) and floors 2 to 8 (six bedrooms and an apartment on each). Floors 2 to 8 are the same model with their own room numbers.
-- **To look around:** drag. **To walk:** use the round pad on a phone, or W A S D on a computer. You can also tap a place on the floor. **Rooms** lists every room on the floor.
-- **Files:** everything the page needs is in `page/`. It loads one floor at a time.
+- **To look around:** drag, and the view turns to the side you drag. The button with two arrows turns that round, for who prefers to pull the picture. **To walk:** use the round pad on a phone, or W A S D on a computer. You can also tap a place on the floor. **Rooms** lists every room on the floor.
+- **Files:** everything the page needs is in `page/`. The ground floor loads first, and the others follow in the background while you look around.
 
 ## Open it on your computer
 
@@ -30,6 +30,8 @@ Then open `http://localhost:8000`. To put it on a website, upload the `page` fol
 | 4. Try the page without a browser | `node walkthrough/tools/test_page.mjs /tmp/try_ 1280x800 "HOTEL.enter(0, 0, -14.5, 0); await wait(1); await shot('front')"` |
 
 - The light is worked out once in Blender and kept as pictures, so a phone doesn't have to do it.
+- Packing makes small things lighter: a shape may move by 2 to 6 mm, more for things that stand in many rooms.
+- On a slow computer or phone the picture gets a little softer by itself, so that it keeps moving.
 - A room is drawn only when you can see into it through an open door.
 - Step 3 needs `three` 0.170 and `three-mesh-bvh` 0.9 in a folder of their own: give that folder as the last word of the command.
 - To show another hotel, build its floors in `rooms/` from the same plan (`_shared/hotel.py`) and run the four steps again.

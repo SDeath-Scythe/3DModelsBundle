@@ -32,15 +32,15 @@ uniform sampler2D uBump; uniform float uDeep;
 #endif
 #define PI 3.14159265
 vec3 lit(int i, vec2 at) {              // one of the six pictures of light
-  vec4 r = uRect[i]; vec2 p = r.xy + clamp(at * r.zw, vec2(.5), r.zw - .5); vec3 v = texture(uLight, vec2(p.x, uMap.y - p.y) / uMap).rgb; return v * v * 4.;
+  vec4 r = uRect[i]; vec2 p = r.xy + clamp(at * r.zw, vec2(.5), r.zw - .5); vec3 v = textureLod(uLight, vec2(p.x, uMap.y - p.y) / uMap, 0.).rgb; return v * v * 4.;
 }
 vec3 seen(vec3 d, float level) {        // the room as a mirror sees it, from sharp (0) to very blurred (4)
   vec2 at = vec2(atan(d.x, -d.z) / (2. * PI) + .5, acos(clamp(d.y, -1., 1.)) / PI); float l = clamp(level, 0., 4.), a = floor(l), b = min(a + 1., 4.);
   vec3 o = vec3(0.);
   for (int k = 0; k < 2; k++) {
-    float n = k == 0 ? a : b, w = k == 0 ? 1. - (l - a) : l - a; vec2 s = n < .5 ? vec2(512., 256.) : n < 1.5 ? vec2(256., 128.) : n < 2.5 ? vec2(128., 64.) : vec2(64., 32.);
+    float n = k == 0 ? a : b, w = k == 0 ? 1. - (l - a) : l - a; if (w < .03) continue; vec2 s = n < .5 ? vec2(512., 256.) : n < 1.5 ? vec2(256., 128.) : n < 2.5 ? vec2(128., 64.) : vec2(64., 32.);
     vec2 c = n < .5 ? vec2(0.) : vec2(n < 1.5 ? 0. : n < 2.5 ? 260. : 392., n > 3.5 ? 292. : 258.);
-    vec3 v = texture(uRound, (uTile.xy + c + vec2(2., 1.) + at * s) / uRoundSize).rgb; o += v * v * 8. * w;
+    vec3 v = textureLod(uRound, (uTile.xy + c + vec2(2., 1.) + at * s) / uRoundSize, 0.).rgb; o += v * v * 8. * w;
   }
   return o;
 }
@@ -59,7 +59,10 @@ void main() {
 #endif
   // the six pictures, in the plan's own directions: x across, y into the building, z up
   vec3 p = vec3(vP.x, -vP.z, vP.y), m = vec3(n.x, -n.z, n.y), f = clamp((p - uLo) / uSize, 0., 1.), w = m * m;
-  vec3 light = w.z * (m.z > 0. ? lit(0, f.xy) : lit(1, vec2(f.x, 1. - f.y))) + w.x * (m.x > 0. ? lit(2, f.yz) : lit(3, vec2(1. - f.y, f.z))) + w.y * (m.y > 0. ? lit(4, vec2(1. - f.x, f.z)) : lit(5, f.xz));
+  vec3 light = vec3(0.);                // a flat wall reads one picture, not three
+  if (w.z > .004) light += w.z * (m.z > 0. ? lit(0, f.xy) : lit(1, vec2(f.x, 1. - f.y)));
+  if (w.x > .004) light += w.x * (m.x > 0. ? lit(2, f.yz) : lit(3, vec2(1. - f.y, f.z)));
+  if (w.y > .004) light += w.y * (m.y > 0. ? lit(4, vec2(1. - f.x, f.z)) : lit(5, f.xz));
   float shade = mix(vC.a, 1., uFixed); light *= shade;
   // what it mirrors: the ray is followed to the wall of the room
   vec3 r = reflect(-eye, n), rp = vec3(r.x, -r.z, r.y), far = (mix(uLo, uLo + uSize, step(0., rp)) - p) / (rp + 1e-5 * sign(rp + 1e-9)); float t = clamp(min(min(far.x, far.y), far.z), 0., 30.);

@@ -5,6 +5,9 @@
 <title>Hotel walkthrough</title>
 <meta name="claude:search" content="An interactive 3D walk through a whole hotel, for phones and computers. Look at the building from outside, take the top off to see any floor, then walk in, open the doors and ride the lift. It has a reception, a restaurant, meeting and event rooms, a gym, a billiard room, bedrooms and an apartment.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="modulepreload" href="lib/three.module.min.js"><link rel="modulepreload" href="lib/meshopt_decoder.js"><link rel="modulepreload" href="light.js"><link rel="modulepreload" href="hotel.js">
+<link rel="preload" as="fetch" href="data/building.json" crossorigin><link rel="preload" as="fetch" href="data/ground.json" crossorigin>
+<script type="module" src="main.js"></script>
 <style>
 @font-face { font-family: Poppins; font-weight: 400; font-display: swap; src: url(fonts/poppins-latin-400-normal.woff2) format('woff2'); }
 @font-face { font-family: Poppins; font-weight: 500; font-display: swap; src: url(fonts/poppins-latin-500-normal.woff2) format('woff2'); }
@@ -29,7 +32,8 @@ h1 { font-size: clamp(27px, 4.4vw, 50px); line-height: 1.1; font-weight: 600; ma
 .say { background: var(--card); border-radius: 18px; padding: 12px 18px; box-shadow: var(--shade); text-align: center; max-width: 440px; } .say b { font-weight: 600; } .say p { margin: 2px 0 0; color: var(--soft); font-size: 14px; }
 .top { position: fixed; top: var(--t); left: var(--l); right: var(--r); display: flex; gap: 8px; align-items: center; justify-content: space-between; pointer-events: none; } .top > * { pointer-events: auto; }
 .where { background: rgb(255 253 250 / .94); border-radius: 999px; padding: 0 18px; min-height: 44px; display: flex; align-items: center; gap: 10px; box-shadow: var(--shade); font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .where i { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex: none; }
-.set { display: flex; gap: 8px; } .set button { box-shadow: var(--shade); }
+.set { display: flex; gap: 8px; } #flip { padding: 0 13px; } .set button { box-shadow: var(--shade); }
+@media (max-width: 480px) { .set { position: relative; } #flip { position: absolute; top: 52px; right: 0; } }
 .stick { position: fixed; left: calc(var(--l) + 6px); bottom: calc(var(--b) + 6px); width: 124px; height: 124px; border-radius: 50%; background: rgb(255 253 250 / .5); border: 1px solid rgb(255 255 255 / .8); box-shadow: var(--shade); touch-action: none; }
 .stick i { position: absolute; left: 50%; top: 50%; width: 54px; height: 54px; margin: -27px; border-radius: 50%; background: var(--card); box-shadow: 0 4px 14px rgb(40 30 20 / .3); }
 @media (hover: hover) and (pointer: fine) { .stick { display: none; } }
@@ -53,7 +57,7 @@ h1 { font-size: clamp(27px, 4.4vw, 50px); line-height: 1.1; font-weight: 600; ma
   <div class="foot"><div class="say" id="say" hidden></div><button class="main" id="go" disabled>Walk in <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><div class="floors" id="floors" role="group" aria-label="Show a floor"></div></div>
 </div>
 <div id="walk" hidden>
-  <div class="top"><div class="where" role="status"><i></i><span id="where"></span></div><div class="set"><button id="rooms">Rooms</button><button id="leave" aria-label="Back to the whole hotel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div>
+  <div class="top"><div class="where" role="status"><i></i><span id="where"></span></div><div class="set"><button id="flip" title="Turn the drag direction round" aria-label="Turn the drag direction round"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4"/></svg></button><button id="rooms">Rooms</button><button id="leave" aria-label="Back to the whole hotel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div>
   <div class="stick" id="stick" aria-hidden="true"><i></i></div>
   <div class="act" id="act"></div>
   <div class="hint" id="hint" hidden></div>
@@ -66,6 +70,6 @@ h1 { font-size: clamp(27px, 4.4vw, 50px); line-height: 1.1; font-weight: 600; ma
 addEventListener('error', e => { const b = document.getElementById('err'); if (!b.hidden || !e.message) return; document.getElementById('err-say').textContent = 'The hotel could not open here. ' + e.message; b.hidden = false; });
 document.getElementById('again').onclick = () => location.reload();
 </script>
-<script type="module" src="main.js"></script>
+
 </body>
 </html>

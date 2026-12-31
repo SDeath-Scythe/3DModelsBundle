@@ -15,6 +15,7 @@ async function get(url, onBytes) {                                          // a
   const bits = [], rd = r.body.getReader(); let n = 0; for (;;) { const { done, value } = await rd.read(); if (done) break; bits.push(value); n += value.length; onBytes(value.length); }
   const o = new Uint8Array(n); let at = 0; for (const b of bits) { o.set(b, at); at += b.length; } return o.buffer;
 }
+let since = 0; const breathe = async () => { const n = performance.now(); if (n - since > 40) since = n; else if (n - since > 7) { await new Promise(r => setTimeout(r, 0)); since = performance.now(); } };      // never keep the page busy for more than a few thousandths of a second
 const bytes = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 
 export class Hotel {
@@ -23,7 +24,7 @@ export class Hotel {
   texture(file, colour, plain) {                                            // a picture that fills in when it arrives
     if (this.pics.has(file)) return this.pics.get(file);
     const t = new THREE.Texture(); t.flipY = false; t.wrapS = t.wrapT = plain ? THREE.ClampToEdgeWrapping : THREE.RepeatWrapping; if (colour) t.colorSpace = THREE.SRGBColorSpace;
-    t.generateMipmaps = !plain; t.minFilter = plain ? THREE.LinearFilter : THREE.LinearMipmapLinearFilter; t.anisotropy = plain ? 1 : 4; this.pics.set(file, t);
+    t.generateMipmaps = !plain; t.minFilter = plain ? THREE.LinearFilter : THREE.LinearMipmapLinearFilter; t.anisotropy = plain ? 1 : this.sharp || 4; this.pics.set(file, t);
     const p = get(this.base + file, this.onBytes).then(b => createImageBitmap(new Blob([b], { type: 'image/webp' }), { colorSpaceConversion: 'none', premultiplyAlpha: 'none' })).then(i => { t.image = i; t.needsUpdate = true; this.changed(); });
     this.wait.push(p); return t;
   }
@@ -71,14 +72,15 @@ export class Hotel {
     const bags = new Map(), at = new THREE.Matrix4(), out = new Set(), glass = [];
     const add = (p, id = p.id) => { const s = shapes.get(id), z = Math.max(0, p.z), c = p.top ? 'top' : p.s < SMALL ? 'small' : 'base'; if (OUT.has(s.key)) out.add(z);
       for (const q of this.parts(s)) { const k = [z, q.look, +!!s.fixed, c].join(); (bags.get(k) || bags.set(k, { z, look: q.look, fixed: s.fixed, c, list: [] }).get(k)).list.push([q, p.m]); } };
-    F.shapeMesh = (id, z, m) => { const o = new THREE.Group(), s = shapes.get(id); for (const q of this.parts(s)) { const geo = join([[q, null]]), mat = roomMaterial(info.looks[q.look], z, F, s.fixed); mat.uniforms.uAt.value = m; const e = new THREE.Mesh(geo, mat); e.frustumCulled = false; o.add(e); } return o; };
+    F.shapeMesh = (id, z, m) => { const o = new THREE.Group(), s = shapes.get(id); for (const q of this.parts(s)) { const geo = join([[q, null]]), mat = roomMaterial(info.looks[q.look], z, F, s.fixed); mat.uniforms.uAt.value = m; const e = new THREE.Mesh(geo, mat); e.frustumCulled = false; e.renderOrder = 1; o.add(e); } return o; };
     F.doors = info.doors.map((d, i) => ({ ...d, i, open: 0, want: 0, leaves: [], mats: [] }));
+    for (const s of shapes.values()) { this.parts(s); await breathe(); }
     for (const p of places) {
       if (p.door !== undefined) { const d = F.doors[p.door], rest = matrix(new THREE.Matrix4(), p.m), m = rest.clone(), z = Math.max(0, d.zones[0]), o = F.shapeMesh(p.id, z, m); d.leaves.push({ rest, m, side: p.leaf, o }); o.children.forEach(c => d.mats.push(c.material)); group.add(o); d.z = z; }
       else if (p.d) F.digits.push({ ...p, o: null }); else add(p);
     }
     for (let z = 0; z < info.zones.length; z++) { const g = new THREE.Group(); g.userData = { z, base: [], small: [], top: [] }; F.zones.push(g); group.add(g); }
-    for (const b of bags.values()) { const m = new THREE.Mesh(join(b.list), roomMaterial(info.looks[b.look], b.z, F, b.fixed)); if (info.looks[b.look].blend) { m.renderOrder = 2; } F.zones[b.z].add(m); F.zones[b.z].userData[b.c].push(m); }
+    for (const b of bags.values()) { await breathe(); const m = new THREE.Mesh(join(b.list), roomMaterial(info.looks[b.look], b.z, F, b.fixed)); if (info.looks[b.look].blend) { m.renderOrder = 9; } m.userData.fixed = b.fixed; F.zones[b.z].add(m); F.zones[b.z].userData[b.c].push(m); }
     for (const s of shapes.values()) if (!Object.values(info.digits || {}).includes(s.id)) s.open = null;
     F.out = out; F.digit = null; F.setLevel = n => {                         // the same floor plan serves floors 2 to 8, with its own numbers
       if (F.digit === n || !F.digits.length || kind !== 'bedroom') return; F.digit = n;

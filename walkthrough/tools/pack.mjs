@@ -64,8 +64,9 @@ for (const it of info.items) {
 // ---- one mesh for each look of each item: fewer triangles, soft shade in the corners, small numbers
 const b64 = a => Buffer.from(a.buffer, a.byteOffset, a.byteLength).toString('base64'), clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const dirs = [...Array(28)].map((_, i) => { const u = (i + .5) / 28, a = i * 2.39996323, r = Math.sqrt(u); return [Math.cos(a) * r, Math.sin(a) * r, Math.sqrt(1 - u)]; });
-const LESS = { 'wall-tiled': [500, .006], 'cup-and-saucer': [900, .003], 'water-goblet': [900, .003], 'plate-setting': [900, .003], 'dining-chair': [1100, .006], 'bud-vase': [900, .003], 'cruet-set': [1000, .003], 'ceiling-light': [500, .004] };      // things there are many of: the most triangles for one, and how far a corner may move
+const LESS = { 'plate-setting': 1, 'dining-chair': 1, 'bud-vase': 1, 'cruet-set': 1, 'ceiling-light': 1, 'ceiling-tray': 1, planter: 1, curtains: 1, bathrobe: 1, 'lounge-chair': 1 };      // things that may lose a little more
 const TOPS = new Set(['pavers', 'flat-roof']);                            // of these only the top can be seen
+const often = new Map(); for (const p of places) often.set(p.id, (often.get(p.id) || 0) + 1);
 const lines = []; let before = 0, after = 0, bytes = 0; const heavy = [];
 for (const S of shapes.values()) {
   const groups = new Map(); let tris = 0;
@@ -90,11 +91,11 @@ for (const S of shapes.values()) {
     for (let i = 0; i < g.at; i++) { const k = [g.pos[3 * i], g.pos[3 * i + 1], g.pos[3 * i + 2]].map(x => Math.round(x * 2e4)).join() + '|' + [g.nor[3 * i], g.nor[3 * i + 1], g.nor[3 * i + 2]].map(x => Math.round(x * 60)).join() + '|' + Math.round(g.uv[2 * i] * 2e3) + ',' + Math.round(g.uv[2 * i + 1] * 2e3) + '|' + g.rgb.slice(4 * i, 4 * i + 3) + g.ext.slice(4 * i, 4 * i + 4); let j = seen.get(k); if (j === undefined) { j = keep.length; seen.set(k, j); keep.push(i); } remap[i] = j; }
     let idx = Uint32Array.from(g.idx, i => remap[i]); const n = keep.length, take = (a, w) => { const o = new Float32Array(n * w); keep.forEach((i, j) => { for (let k = 0; k < w; k++) o[j * w + k] = a[i * w + k]; }); return o; };
     const o = { look, pos: take(g.pos, 3), nor: take(g.nor, 3), uv: take(g.uv, 2), rgb: take(g.rgb, 4), ext: take(g.ext, 4), idx };
-    if (idx.length > 900) {                                           // small round things lose corners that nobody sees
+    if (idx.length > 240) {                                           // small round things lose corners that nobody sees
       const box = new THREE.Box3().setFromArray(o.pos), size = box.getSize(new THREE.Vector3()).length(), at = new Float32Array(n * 6);
       for (let i = 0; i < n; i++) { for (let k = 0; k < 3; k++) at[6 * i + k] = o.nor[3 * i + k]; at[6 * i + 3] = o.rgb[4 * i] / 255; at[6 * i + 4] = o.uv[2 * i]; at[6 * i + 5] = o.uv[2 * i + 1]; }
-      const few = LESS[S.key], goal = few ? Math.max(60, Math.floor(few[0] * g.idx.length / 3 / tris)) * 3 : Math.max(300, Math.floor(idx.length / 3 * (tris > 12000 ? .22 : tris > 4000 ? .38 : .6))) * 3, err = clamp((few ? few[1] : inside ? .004 : .008) / size, .0004, few ? .06 : .02), w = few ? .5 : 1;
-      idx = MeshoptSimplifier.simplifyWithAttributes(idx, o.pos, 3, at, 6, [.25 * w, .25 * w, .25 * w, .5, .3, .3], null, goal, err, [])[0]; o.idx = idx;
+      const many = LESS[S.key] || (often.get(S.id) || 1) > 12, far = inside ? clamp(.0015 + .003 * size, .002, .006) * (many ? 1.5 : 1) : .012, nw = many ? .08 : .12;      // how far a corner may move: 2 mm on a cup, 6 mm on a wall
+      idx = MeshoptSimplifier.simplifyWithAttributes(idx, o.pos, 3, at, 6, [nw, nw, nw, .5, .3, .3], null, 36, Math.min(.04, far / size), ['Permissive', 'Prune'])[0]; o.idx = idx;
     }
     made.push(o);
   }
