@@ -1,4 +1,4 @@
-"""Gets one floor of the hotel ready for the walkthrough page: the scene, a list of its rooms, where you can walk, what you can see from where, and its baked light.
+"""Gets one floor of the hotel ready for the walkthrough page: the scene, a list of its rooms, where you can walk, what you can see from where, and its baked light by day and in the evening.
 Run from the repo root: python3 walkthrough/tools/export_floor.py ground|middle|bedroom OUT_FOLDER [--quick]
 Then node walkthrough/tools/pack.mjs makes the files that the page loads."""
 import sys, os, json, math, random, base64
@@ -28,25 +28,27 @@ ns = {"__name__": "floor", "__file__": os.path.join(REPO, "rooms", which + "-flo
 exec(compile(src, "build.py", "exec"), ns)
 R = ns["R"]
 from layouts import *
-import layouts
-if which == "ground": ns["ground"](R); ns["glass_front"](R)
+import layouts, courtyard
+if which == "ground": ns["ground"](R); ns["behind_the_hotel"](R); ns["glass_front"](R)
 elif which == "middle": (ns.get("middle_floor") or layouts.middle_floor)(R)
 else: bedroom_floor(R)
 see_through(R)
 up = GROUND_RISE if which == "ground" else RISE
 for z in ZONES:
     if z["cell"] == "stairs_way": z["h"] = up - .20
-ZONES[:] = [z for z in ZONES if z["cell"] not in ("stairs", "staff_stairs")]
+ZONES[:] = [z for z in ZONES if z["cell"] not in ("stairs", "staff_stairs", "courtyard")]
 if which != "ground": ZONES.append(dict(cell="corridor", x0=UNITS["U1"][0], x1=UNITS["U4"][1], y0=-CW, y1=CW, h=2.70))
 ZONES.append(dict(cell="stairs", x0=UNITS["C"][0], x1=UNITS["C"][1], y0=STAIR_Y, y1=Y_OUT, h=up - .20))
 ZONES.append(dict(cell="staff_stairs", x0=STAFF["stairs"][0], x1=STAFF["stairs"][1], y0=Y_IN, y1=Y_OUT, h=up - .20))
 for i, (x, y) in enumerate([(x, LOBBY) for x in LIFTS] + [(STAFF_X["room"], STAFF["lift_y"])]): ZONES.append(dict(cell=f"lift_{i+1}", x0=x - .80, x1=x + .80, y0=y + T + .06, y1=y + T + 1.46, h=2.25))
+if which == "ground":                                      # the way through the back wall, and the courtyard: the open court and its four galleries
+    ZONES.append(dict(cell="courtyard_way", x0=courtyard.WAY_X - .555, x1=courtyard.WAY_X + .555, y0=Y_OUT, y1=courtyard.WALL_IN - .12, h=2.085)); ZONES.extend(courtyard.zones())
 R.put("sign-digits", 0, -40, -60, 0, "furniture", name="spare_digits")
 bpy.context.view_layer.update()
 
-DOORS = {"room-door": ("door_leaf",), "bathroom-door": ("door_leaf",), "fire-door": ("door_leaf",), "swing-door": ("door_leaf",), "hall-door": ("door_leaf_left", "door_leaf_right"), "lift-doors": ("leaf_left", "leaf_right"), "sliding-entrance": ("door_left", "door_right")}
+DOORS = {"room-door": ("door_leaf",), "bathroom-door": ("door_leaf",), "fire-door": ("door_leaf",), "swing-door": ("door_leaf",), "hall-door": ("door_leaf_left", "door_leaf_right"), "lift-doors": ("leaf_left", "leaf_right"), "sliding-entrance": ("door_left", "door_right"), "studded-door": ("leaf_left", "leaf_right")}
 FIXED = ("wall-plain", "wall-door", "wall-door-narrow", "wall-door-double", "wall-end", "wall-marble", "wall-tiled", "wall-tiled-door", "wall-tiled-door-wide", "wall-window", "wall-wood", "floor-corridor", "floor-lobby", "floor-room", "floor-wood",
-         "ceiling-corridor", "ceiling-grid", "ceiling-grid-led", "ceiling-room", "ceiling-tray")
+         "ceiling-corridor", "ceiling-grid", "ceiling-grid-led", "ceiling-room", "ceiling-tray", "courtyard-wall", "courtyard-wall-door", "zellige-floor", "terracotta-floor", "beam-ceiling")
 roots = [o for o in R.root.children_recursive if o.get("item")]
 FRONT = Vector((0, -1, 0))
 
@@ -68,6 +70,8 @@ for o in roots:
     if group.startswith("wall_"): p = Vector((mid.x, mid.y, mid.z)) + facing * .25
     if cell == "front": zi = -1
     elif o["item"] == "lift-cabin": zi = next(i for i, z in enumerate(ZONES) if z["cell"] == "lift_" + o.name[-1])
+    elif cell == "courtyard" and o["item"] in courtyard.ARCADE: zi = next(i for i, z in enumerate(ZONES) if z.get("open"))      # the arches belong to the open court
+    elif o.name.startswith("wall_way_deep"): zi = next(i for i, z in enumerate(ZONES) if z["cell"] == "courtyard_way")
     else: zi = zone_of(p, cell)
     it = dict(node=o.name, key=o["item"], group=group, zone=zi, fixed=int(o["item"] in FIXED), size=round(max(b - a for a, b in zip(lo, hi)), 3))
     if o["item"] in DOORS:
@@ -126,7 +130,7 @@ full = np.zeros((ny, nx), bool); inside = np.zeros((ny, nx), bool)
 for z in ZONES:
     inside[int((z["y0"] - gy0) / STEP):int(math.ceil((z["y1"] - gy0) / STEP)), int((z["x0"] - gx0) / STEP):int(math.ceil((z["x1"] - gx0) / STEP))] = True
 for d in doors:                                           # the bit of floor in every doorway
-    i, j = int((d["x"] - gx0) / STEP), int((d["y"] - gy0) / STEP); k = 18 if d["key"] == "hall-door" else 14; inside[max(0, j - k):j + k, max(0, i - k):i + k] = True
+    i, j = int((d["x"] - gx0) / STEP), int((d["y"] - gy0) / STEP); k = 18 if d["key"] in ("hall-door", "studded-door") else 14; inside[max(0, j - k):j + k, max(0, i - k):i + k] = True
 if which == "ground": inside[int((-4.0 - gy0) / STEP):int((-1.4 - gy0) / STEP), int((2.6 - gx0) / STEP):int((2.9 - gx0) / STEP)] = True
 down, ax, ay = Vector((0, 0, -1)), Vector((1, 0, 0)), Vector((0, 1, 0))
 for j in range(ny):
@@ -190,6 +194,7 @@ o = bpy.data.objects.new("sun", sun); st.objects.link(o); o.rotation_euler = (Ve
 for i, z in enumerate(ZONES):
     W, D = z["x1"] - z["x0"], z["y1"] - z["y0"]; m = min(W, D) * .30
     n = max(1, round(max(W, D) / 4)); long_x = W > D; lift = z["cell"].startswith("lift_")
+    if z.get("open"): continue                               # the sky lights it
     for k in range(n):
         f = (k + .5) / n; x = z["x0"] + W * (f if long_x else .5); y = z["y0"] + D * (.5 if long_x else f)
         L = (W if long_x else D) / n
@@ -202,12 +207,14 @@ m = bpy.data.materials.new("land"); m.use_nodes = True; m.node_tree.nodes["Princ
 
 PX = 12 if quick else 26                                   # dots of light for a metre
 rects, faces = [], []
+GALLERY = [f(z[k] for z in ZONES if z["cell"] == "courtyard") for k, f in (("x0", min), ("x1", max), ("y0", min), ("y1", max))] if any(z["cell"] == "courtyard" for z in ZONES) else [1e9]
 for i, z in enumerate(ZONES):
     e, x0, x1, y0, y1, h = .006, z["x0"], z["x1"], z["y0"], z["y1"], z["h"]; W, D = x1 - x0, y1 - y0; g = .022 if not z["cell"].startswith("lift_") else .03
+    a0_ = .06 if z["cell"] == "courtyard" and not z.get("open") else e; near = lambda v: a0_ if min(abs(v - t) for t in GALLERY) < .01 else e      # clear of the plaster frame round the courtyard door
     # floor, ceiling, then the walls that face +x, -x, +y, -y. Each is (corner, along u, along v), u x v points into the room
     for k, (c, u, v) in enumerate((((x0, y0, g), (W, 0, 0), (0, D, 0)), ((x0, y1, h - e), (W, 0, 0), (0, -D, 0)),
-                                   ((x0 + e, y0, 0), (0, D, 0), (0, 0, h)), ((x1 - e, y1, 0), (0, -D, 0), (0, 0, h)),
-                                   ((x1, y0 + e, 0), (-W, 0, 0), (0, 0, h)), ((x0, y1 - e, 0), (W, 0, 0), (0, 0, h)))):
+                                   ((x0 + near(x0), y0, 0), (0, D, 0), (0, 0, h)), ((x1 - near(x1), y1, 0), (0, -D, 0), (0, 0, h)),
+                                   ((x1, y0 + near(y0), 0), (-W, 0, 0), (0, 0, h)), ((x0, y1 - near(y1), 0), (W, 0, 0), (0, 0, h)))):
         s = PX * (1 if k == 0 else .62); rects.append([i, k, max(4, round(Vector(u).length * s)), max(4, round(Vector(v).length * s))]); faces.append((Vector(c), Vector(u), Vector(v)))
 AW, PAD = 1024 if not quick else 512, 2
 order = sorted(range(len(rects)), key=lambda i: -rects[i][3]); x = y = row = 0; at = {}
@@ -217,25 +224,33 @@ for i in order:
     at[i] = (x + PAD, y + PAD); x += w_; row = max(row, h_)
 AH = 4 * math.ceil((y + row) / 4); print("light map", AW, AH)
 me = bpy.data.meshes.new("sheets"); vs, uv = [], []
+low = {}                                                   # the wall that closes the space under a flight stands inside the box: that part of the picture is taken at the wall
+for o in roots:
+    if o.name.startswith("wall_under_"):
+        q = [c.matrix_world @ Vector(b) for c in (o, *o.children_recursive) if c.type == "MESH" for b in c.bound_box]
+        lo, hi = [min(p[j] for p in q) for j in range(3)], [max(p[j] for p in q) for j in range(3)]; side = hi[0] - lo[0] < hi[1] - lo[1]      # it faces +x, or -y
+        low[next(i for i, z in enumerate(ZONES) if z["cell"] == o.name[11:])] = (2, 1, lo[1], hi[1], hi[2], Vector((hi[0] + .006, 0, 0))) if side else (5, 0, lo[0], hi[0], hi[2], Vector((0, lo[1] - .006, 0)))
 for i, (c, u, v) in enumerate(faces):
-    _, _, w_, h_ = rects[i]; X, Y = at[i]
-    for a, b in ((0, 0), (1, 0), (1, 1), (0, 1)):
-        q = lambda t, n: (t * (n + 2 * PAD) - PAD) / n      # run on over the edge, so the edge has no seam
-        vs.append(c + u * min(1, max(0, a)) + v * min(1, max(0, b))); uv.append(((X + a * w_) / AW, (Y + b * h_) / AH))
-me.from_pydata([tuple(p) for p in vs], [], [tuple(range(4 * i, 4 * i + 4)) for i in range(len(faces))]); ul = me.uv_layers.new(name="uv")
+    z, k, w_, h_ = rects[i]; X, Y = at[i]; parts = [(0, 1, 0, 1, 0)]
+    if z in low and low[z][0] == k:
+        _, j, p0, p1, top, put = low[z]; a, b, t = max(0, (p0 - c[j]) / u[j]), min(1, (p1 - c[j]) / u[j]), top / v.z; parts = [(0, a, 0, 1, 0), (b, 1, 0, 1, 0), (a, b, t, 1, 0), (a, b, 0, t, put[1 - j] - c[1 - j])]
+    for a0, a1, b0, b1, d in parts:
+        if a1 - a0 < 1e-4: continue
+        for a, b in ((a0, b0), (a1, b0), (a1, b1), (a0, b1)): q = c + u * a + v * b; q += d * (Vector((1, 0, 0)) if k == 2 else Vector((0, 1, 0))); vs.append(q); uv.append(((X + a * w_) / AW, (Y + b * h_) / AH))
+me.from_pydata([tuple(p) for p in vs], [], [tuple(range(4 * i, 4 * i + 4)) for i in range(len(vs) // 4)]); ul = me.uv_layers.new(name="uv")
 for l in me.loops: ul.data[l.index].uv = uv[l.vertex_index]
 white = bpy.data.materials.new("sheet"); white.use_nodes = True; nt = white.node_tree; bs = nt.nodes["Principled BSDF"]; bs.inputs["Base Color"].default_value = (1, 1, 1, 1); bs.inputs["Roughness"].default_value = 1; bs.inputs["Specular IOR Level"].default_value = 0
 img = bpy.data.images.new("light", AW, AH, float_buffer=True, is_data=True); tn = nt.nodes.new("ShaderNodeTexImage"); tn.image = img; nt.nodes.active = tn
 me.materials.append(white); sheets = bpy.data.objects.new("sheets", me); st.objects.link(sheets)
 for k in ("diffuse", "glossy", "transmission", "volume_scatter", "shadow", "camera"): setattr(sheets, "visible_" + k, False)
-sc.render.engine = "CYCLES"; cy = sc.cycles; cy.device = "CPU"; cy.samples = 24 if quick else 96; cy.max_bounces = 6; cy.diffuse_bounces = 4; cy.transparent_max_bounces = 24; cy.sample_clamp_indirect = 4; cy.use_denoising = False; cy.use_adaptive_sampling = True; cy.adaptive_threshold = .03
+sc.render.engine = "CYCLES"; cy = sc.cycles; cy.device = "CPU"; cy.samples = 24 if quick else 56; cy.max_bounces = 6; cy.diffuse_bounces = 4; cy.transparent_max_bounces = 24; cy.sample_clamp_indirect = 4; cy.use_denoising = False; cy.use_adaptive_sampling = True; cy.adaptive_threshold = .03
 sc.render.bake.margin = 4; sc.render.use_persistent_data = True
 flat = [o for o in roots if o["item"] in ("skirting", "cornice", "rug")]      # these would only leave dark lines on the walls
 for o in roots:
     if o.parent.name.startswith("wall_") and o["item"] not in FIXED and o not in flat:
         q = [o.matrix_world.inverted() @ (c.matrix_world @ Vector(b)) for c in (o, *o.children_recursive) if c.type == "MESH" for b in c.bound_box]
         if min(p.y for p in q) > -.09: flat.append(o)          # thin things on a wall: pictures, panels, signs, switches
-KEEP = ("window", "ceiling-light", "curtains", "glass-curtain-wall", "shopfront-glass", "sliding-entrance", *DOORS)
+KEEP = ("window", "ceiling-light", "curtains", "glass-curtain-wall", "shopfront-glass", "sliding-entrance", *DOORS, *courtyard.ARCADE)
 flat = [o for o in flat if o["item"] not in KEEP]
 loose = [o for o in roots if o["item"] not in FIXED and o["item"] not in KEEP and o not in flat]
 print("left out of the light:", sorted({o["item"] for o in flat}))
@@ -283,37 +298,95 @@ def clean(a):
 
 def bake(name, it):
     bpy.ops.object.select_all(action="DESELECT"); sheets.select_set(True); bpy.context.view_layer.objects.active = sheets
-    bpy.ops.object.bake(type="DIFFUSE", pass_filter={"DIRECT", "INDIRECT"}, margin=4)
-    a = np.array(img.pixels[:], np.float32).reshape(AH, AW, 4)[..., :3]; print(name, "mean", a.mean(), "99%", np.percentile(a, 99), "max", a.max())
+    for go in range(3):                                      # the first bake after a render can come back black
+        bpy.context.view_layer.update(); bpy.ops.object.bake(type="DIFFUSE", pass_filter={"DIRECT", "INDIRECT"}, margin=4)
+        a = np.array(img.pixels[:], np.float32).reshape(AH, AW, 4)[..., :3]
+        if a.max() > 0: break
+    assert a.max() > 0, name + " is black"
+    print(name, "mean", a.mean(), "99%", np.percentile(a, 99), "max", a.max())
     a = clean(a); print('cleaned', a.mean()); a = smooth(a, it); b = np.sqrt(np.clip(a / 4.0, 0, 1))   # 0 to 4, as a square root
     Image.fromarray((b * 255 + .5).astype(np.uint8)[::-1]).save(os.path.join(out, name + ".png"))
 
 
-bake("light", 1)
 hid = [q for o in loose for q in (o, *o.children_recursive)]
-for q in hid: q.hide_render = True
-bake("light_empty", 1)
-for q in hid: q.hide_render = False
-for o in flat:
-    for q in (o, *o.children_recursive): q.hide_render = False
-sheets.hide_render = True
+
+
+def both(tag):
+    """The light with the furniture, then without."""
+    sheets.hide_render = False
+    for o in flat:
+        for q in (o, *o.children_recursive): q.hide_render = True
+    bake(tag + "light", 1)
+    for q in hid: q.hide_render = True
+    bake(tag + "light_empty", 1)
+    for q in hid: q.hide_render = False
+    for o in flat:
+        for q in (o, *o.children_recursive): q.hide_render = False
+    sheets.hide_render = True
+
+
+def wet(z): return any(o["item"] in ("toilet", "basin-vanity", "shower-tray", "washbasin") and z["x0"] - .1 < o.matrix_world.translation.x < z["x1"] + .1 and z["y0"] - .1 < o.matrix_world.translation.y < z["y1"] + .1 for o in roots)
+
+
+def lamps_in(z): return any(o["item"] == "reading-lamp" and z["x0"] - .1 < o.matrix_world.translation.x < z["x1"] + .1 and z["y0"] - .1 < o.matrix_world.translation.y < z["y1"] + .1 for o in roots)
+
+
+WARM, PLAIN = (1, .74, .48), (1, .90, .78)
+
+
+def dusk():
+    """Evening: no sun, a dark blue sky, the ceiling lamps turned down and warmer, and the small lamps on."""
+    sun.energy = 0; b = w.node_tree.nodes["Background"]; b.inputs[0].default_value = (.10, .16, .36, 1); b.inputs[1].default_value = .10
+    for i, z in enumerate(ZONES):
+        c = z["cell"]
+        if c.startswith("room_"): k, col = (.62, WARM) if wet(z) else (.30, WARM) if (z["x1"] - z["x0"]) * (z["y1"] - z["y0"]) < 9 else (.20, WARM) if lamps_in(z) else (.48, WARM)      # a bedroom has its reading lamps, a living room hasn't
+        elif c in ("kitchen", "laundry_room", "front_office", "staff_room", "service_hall", "event_pantry", "linen_room", "staff_stairs", "gym"): k, col = .85, PLAIN
+        elif c == "courtyard": k, col = .22, WARM
+        elif c.startswith("lift_"): k, col = .9, PLAIN
+        elif c.startswith("toilet"): k, col = .75, PLAIN
+        elif c in ("restaurant", "billiard_room", "library", "lounge"): k, col = .42, WARM
+        else: k, col = .55, WARM
+        z["dim"] = round(k ** .5, 2)                        # how bright the lamps in the ceiling still look
+        for li in bpy.data.lights:
+            if li.name.startswith(f"lamp_{i}_"): li.energy *= k; li.color = col
+    def spot(p, e, r=.05, col=(1, .66, .36)):
+        li = bpy.data.lights.new("small", "POINT"); li.energy, li.shadow_soft_size, li.color = e, r, col; q = bpy.data.objects.new("small", li); st.objects.link(q); q.location = p; q.visible_camera = False
+    n = 0
+    for o in roots:
+        m = o.matrix_world
+        if o["item"] == "reading-lamp": spot(m @ Vector((0, -.17, .02)), 6.5); n += 1
+        elif o["item"] == "reception-sign":
+            for x in (-.7, 0, .7): spot(m @ Vector((x, -.13, 0)), 3.0)
+        elif o["item"] == "wall-lantern": spot(m @ Vector((0, -.22, .10)), 7.0, .06)
+        elif o["item"] == "courtyard-fountain":
+            for q in range(4): spot(m @ Vector((1.15 * math.cos(q * math.pi / 2 + .8), 1.15 * math.sin(q * math.pi / 2 + .8), .55)), 3.5, .06)
+        elif o["item"] == "tv": spot(m @ Vector((0, -.45, .28)), 1.6, .2, (.55, .68, 1))
+    print("evening:", n, "reading lamps", flush=True)
+
+
+both("")
 
 # ---- what shiny things reflect: a picture all around from the middle of every zone
 cam = bpy.data.cameras.new("round"); cam.type = "PANO"; cam.panorama_type = "EQUIRECTANGULAR"; cam.clip_start = .05
 co_ = bpy.data.objects.new("round", cam); st.objects.link(co_); sc.camera = co_; co_.rotation_euler = (math.pi / 2, 0, 0)
 sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = (256, 128, 100) if quick else (512, 256, 100)
-cy.samples = 16 if quick else 48; cy.use_denoising = True; cy.denoiser = "OPENIMAGEDENOISE"; cy.max_bounces = 4
+cy.samples = 16 if quick else 24; cy.use_denoising = True; cy.denoiser = "OPENIMAGEDENOISE"; cy.max_bounces = 4
 sc.render.image_settings.file_format = "OPEN_EXR"; sc.render.image_settings.color_depth = "16"
-for i, z in enumerate(ZONES):
+def rounds(tag):
+  for i, z in enumerate(ZONES):
     if not cells[i]: cells[i] = [((z["x0"] + z["x1"]) / 2, (z["y0"] + z["y1"]) / 2)]
     mx, my = (z["x0"] + z["x1"]) / 2, (z["y0"] + z["y1"]) / 2; x, y = min(cells[i], key=lambda c: math.hypot(c[0] - mx, c[1] - my))
     co_.location = (x, y, 1.45); z["eye"] = [round(x, 3), round(y, 3), 1.45]
     sc.render.filepath = f"/tmp/round_{which}.exr"; bpy.ops.render.render(write_still=True)
     im = bpy.data.images.load(f"/tmp/round_{which}.exr", check_existing=False); im.colorspace_settings.name = "Non-Color"; W_, H_ = im.size
     a = np.array(im.pixels[:], np.float32).reshape(H_, W_, im.channels)[..., :3]; bpy.data.images.remove(im)
-    Image.fromarray((np.sqrt(np.clip(a / 8, 0, 1)) * 255 + .5).astype(np.uint8)[::-1]).save(os.path.join(out, f"round_{i:02d}.png"))
+    Image.fromarray((np.sqrt(np.clip(a / 8, 0, 1)) * 255 + .5).astype(np.uint8)[::-1]).save(os.path.join(out, f"{tag}round_{i:02d}.png"))
+
+
+rounds("")
+dusk(); both("eve_"); rounds("eve_")
 j = json.load(open(os.path.join(out, "floor.json")))
-for z, q in zip(j["zones"], ZONES): z["eye"] = q["eye"]
+for z, q in zip(j["zones"], ZONES): z["eye"], z["dim"] = q["eye"], q["dim"]
 j["light"] = dict(w=AW, h=AH, rects=[[r[0], r[1], at[i][0], at[i][1], r[2], r[3]] for i, r in enumerate(rects)])
 json.dump(j, open(os.path.join(out, "floor.json"), "w"))
 print("FLOOR_DONE", which)

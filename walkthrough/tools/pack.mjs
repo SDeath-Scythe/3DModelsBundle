@@ -115,9 +115,13 @@ for (const S of shapes.values()) {
     const used = new Uint8Array(o.pos.length / 3); for (const i of o.idx) used[i] = 1;
     const ix = new Uint32Array(o.idx), [map, n] = MeshoptEncoder.reorderMesh(ix, true, false);      // ix now holds the triangles in the new order
     const ao = new Uint8Array(used.length).fill(255), step = used.length > 9000 ? 2 : 1;
+    // the shade is measured a little inside the faces that meet in a corner: the corner itself can stand in a trim strip, and a big face with four corners would go black
+    const mid = new Float32Array(used.length * 4), M = new THREE.Vector3(), V = new THREE.Vector3();
+    for (let t = 0; t < o.idx.length; t += 3) { const c = [0, 1, 2].map(k => o.idx[t + k]); M.set(0, 0, 0); for (const i of c) M.add(V.fromArray(o.pos, 3 * i)); M.divideScalar(3); for (const i of c) { mid[4 * i] += M.x; mid[4 * i + 1] += M.y; mid[4 * i + 2] += M.z; mid[4 * i + 3]++; } }
     if (bvh) for (let i = 0; i < used.length; i++) if (used[i]) {
+      M.fromArray(mid, 4 * i).divideScalar(mid[4 * i + 3]).sub(V.fromArray(o.pos, 3 * i)); const away = M.length(), from = V.addScaledVector(M, away > 1e-6 ? Math.min(.25, .04 / away) : 0);
       nn.fromArray(o.nor, 3 * i); tt.set(Math.abs(nn.x) > .8 ? 0 : 1, Math.abs(nn.x) > .8 ? 1 : 0, 0).cross(nn).normalize(); bb.crossVectors(nn, tt); let open = 0, all = 0;
-      for (let k = 0; k < dirs.length; k += step) { const d = dirs[k]; ray.direction.set(0, 0, 0).addScaledVector(tt, d[0]).addScaledVector(bb, d[1]).addScaledVector(nn, d[2]); ray.origin.fromArray(o.pos, 3 * i).addScaledVector(nn, .003); const h = bvh.raycastFirst(ray, THREE.DoubleSide, 0, FAR); open += h ? (h.distance / FAR) ** .8 : 1; all++; }
+      for (let k = 0; k < dirs.length; k += step) { const d = dirs[k]; ray.direction.set(0, 0, 0).addScaledVector(tt, d[0]).addScaledVector(bb, d[1]).addScaledVector(nn, d[2]); ray.origin.copy(from).addScaledVector(nn, .003); const h = bvh.raycastFirst(ray, THREE.DoubleSide, 0, FAR); open += h ? (h.distance / FAR) ** .8 : 1; all++; }
       ao[i] = Math.round(255 * clamp(.12 + .88 * open / all, 0, 1));
     }
     const lo = [1e9, 1e9, 1e9], hi = [-1e9, -1e9, -1e9]; for (let i = 0; i < used.length; i++) if (used[i]) for (let k = 0; k < 3; k++) { lo[k] = Math.min(lo[k], o.pos[3 * i + k]); hi[k] = Math.max(hi[k], o.pos[3 * i + k]); }
@@ -145,13 +149,14 @@ const by = new Map(lines.map(l => { const r = JSON.parse(l); return [r.id, r.par
 const zt = {}; for (const p of places) zt[p.z] = (zt[p.z] || 0) + by.get(p.id); console.log('triangles in a zone', Object.fromEntries(Object.entries(zt).map(([z, n]) => [zones[z]?.cell || 'outside', Math.round(n / 1e3) + 'k'])));
 console.log(heavy.slice(0, 14).map(h => `${h[2]} ${h[1]}→${Math.round(h[0])}`).join(', '));
 
-// ---- light
-if (inside) {
-  for (const [a, b] of [['light', 'full'], ['light_empty', 'bare']]) await sharp(path.join(src, a + '.png')).webp({ quality: 92, smartSubsample: true }).toFile(path.join(out, `${name}-${b}.webp`));
+// ---- light, by day and in the evening
+if (inside) for (const [tag, eve] of [['', ''], ['eve_', 'eve-']]) {
+  if (!fs.existsSync(path.join(src, tag + 'light.png'))) continue;
+  for (const [a, b] of [['light', 'full'], ['light_empty', 'bare']]) await sharp(path.join(src, tag + a + '.png')).webp({ quality: 92, smartSubsample: true }).toFile(path.join(out, `${name}-${eve}${b}.webp`));
   // reflections: for each zone a sharp picture all around it and four that are more and more blurred, one under the other
   const W = 512, H = 256, sizes = [[512, 256], [256, 128], [128, 64], [64, 32], [64, 32]], blur = [0, .012, .05, .15, .32], cols = Math.ceil(Math.sqrt(zones.length * (H * 2 + 40) / (W + 4))), TW = W + 4, TH = 256 + 128 + 10, rows = Math.ceil(zones.length / cols), tiles = [];
   for (let i = 0; i < zones.length; i++) {
-    const f = path.join(src, `round_${String(i).padStart(2, '0')}.png`), { data } = await sharp(f).resize(W, H).removeAlpha().raw().toBuffer({ resolveWithObject: true });
+    const f = path.join(src, `${tag}round_${String(i).padStart(2, '0')}.png`), { data } = await sharp(f).resize(W, H).removeAlpha().raw().toBuffer({ resolveWithObject: true });
     let cur = Float32Array.from(data, v => (v / 255) ** 2 * 8); const X = (i % cols) * TW, Y = Math.floor(i / cols) * TH; let ox = 0;
     const small = await (async () => { const o = new Float32Array(64 * 32 * 3); for (let y = 0; y < 32; y++) for (let x = 0; x < 64; x++) for (let c = 0; c < 3; c++) { let s = 0; for (let b = 0; b < 8; b++) for (let a = 0; a < 8; a++) s += cur[((y * 8 + b) * W + x * 8 + a) * 3 + c]; o[(y * 64 + x) * 3 + c] = s / 64; } return o; })();
     for (let l = 0; l < 5; l++) {
@@ -172,7 +177,8 @@ if (inside) {
       const px0 = l === 0 ? 0 : ox; if (l && l < 3) ox += w + 4; tiles.push({ input: px, raw: { width: w + 4, height: h + 2, channels: 3 }, left: X + px0, top: Y + (l === 0 ? 0 : H + 2) + (l === 4 ? 34 : 0) });
     }
   }
-  const RW = cols * TW, RH = rows * TH; await sharp({ create: { width: RW, height: RH, channels: 3, background: '#000' } }).composite(tiles).webp({ quality: 86, smartSubsample: true }).toFile(path.join(out, `${name}-round.webp`));
+  const RW = cols * TW, RH = rows * TH; await sharp({ create: { width: RW, height: RH, channels: 3, background: '#000' } }).composite(tiles).webp({ quality: 86, smartSubsample: true }).toFile(path.join(out, `${name}-${eve}round.webp`));
   console.log('reflections', RW, RH, cols, 'in a row');
+  if (eve) continue;
   const j = fs.readFileSync(path.join(out, name + '.json'), 'utf8').replace('"t":"floor",', `"t":"floor","round":${JSON.stringify({ w: RW, h: RH, cols, tw: TW, th: TH })},`); fs.writeFileSync(path.join(out, name + '.json'), j);
 }

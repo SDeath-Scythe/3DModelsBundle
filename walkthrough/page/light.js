@@ -23,7 +23,7 @@ void main() {
 const fragment = /* glsl */`
 in vec3 vP, vW, vN; in vec4 vC, vE;
 uniform vec3 uLo, uSize, uEye;          // the room as a box, and where its reflection was taken
-uniform vec4 uRect[6]; uniform vec2 uMap; uniform sampler2D uLight, uRound; uniform vec4 uTile; uniform vec2 uRoundSize; uniform float uFixed, uDusk;
+uniform vec4 uRect[6]; uniform vec2 uMap; uniform sampler2D uLight, uRound, uLightE, uRoundE; uniform vec4 uTile; uniform vec2 uRoundSize; uniform float uFixed, uDusk, uEve, uDim;
 #ifdef TEX
 in vec2 vU;
 #endif
@@ -35,15 +35,17 @@ uniform sampler2D uBump; uniform float uDeep;
 #endif
 #define PI 3.14159265
 vec3 lit(int i, vec2 at) {              // one of the six pictures of light
-  vec4 r = uRect[i]; vec2 p = r.xy + clamp(at * r.zw, vec2(.5), r.zw - .5); vec3 v = textureLod(uLight, vec2(p.x, uMap.y - p.y) / uMap, 0.).rgb; return v * v * 4.;
+  vec4 r = uRect[i]; vec2 p = r.xy + clamp(at * r.zw, vec2(.5), r.zw - .5); p = vec2(p.x, uMap.y - p.y) / uMap; float e = uDusk * uEve; vec3 v = vec3(0.);
+  if (e < 1.) { vec3 a = textureLod(uLight, p, 0.).rgb; v = a * a * (1. - e); } if (e > 0.) { vec3 a = textureLod(uLightE, p, 0.).rgb; v += a * a * e; } return v * 4.;
 }
 vec3 seen(vec3 d, float level) {        // the room as a mirror sees it, from sharp (0) to very blurred (4)
   vec2 at = vec2(atan(d.x, -d.z) / (2. * PI) + .5, acos(clamp(d.y, -1., 1.)) / PI); float l = clamp(level, 0., 4.), a = floor(l), b = min(a + 1., 4.);
-  vec3 o = vec3(0.);
+  vec3 o = vec3(0.); float e = uDusk * uEve;
   for (int k = 0; k < 2; k++) {
     float n = k == 0 ? a : b, w = k == 0 ? 1. - (l - a) : l - a; if (w < .03) continue; vec2 s = n < .5 ? vec2(512., 256.) : n < 1.5 ? vec2(256., 128.) : n < 2.5 ? vec2(128., 64.) : vec2(64., 32.);
     vec2 c = n < .5 ? vec2(0.) : vec2(n < 1.5 ? 0. : n < 2.5 ? 260. : 392., n > 3.5 ? 292. : 258.);
-    vec3 v = textureLod(uRound, (uTile.xy + c + vec2(2., 1.) + at * s) / uRoundSize, 0.).rgb; o += v * v * 8. * w;
+    c = (uTile.xy + c + vec2(2., 1.) + at * s) / uRoundSize;
+    if (e < 1.) { vec3 v = textureLod(uRound, c, 0.).rgb; o += v * v * 8. * w * (1. - e); } if (e > 0.) { vec3 v = textureLod(uRoundE, c, 0.).rgb; o += v * v * 8. * w * e; }
   }
   return o;
 }
@@ -66,7 +68,8 @@ void main() {
   if (w.z > .004) light += w.z * (m.z > 0. ? lit(0, f.xy) : lit(1, vec2(f.x, 1. - f.y)));
   if (w.x > .004) light += w.x * (m.x > 0. ? lit(2, f.yz) : lit(3, vec2(1. - f.y, f.z)));
   if (w.y > .004) light += w.y * (m.y > 0. ? lit(4, vec2(1. - f.x, f.z)) : lit(5, f.xz));
-  vec3 lamp = mix(vec3(1.), vec3(.93, .80, .62), uDusk);      // in the evening only the lamps are left
+  vec3 lamp = mix(vec3(1.), vec3(.93, .80, .62), uDusk * (1. - uEve));      // until the pictures of the evening light have arrived
+  if (glow > 0. && p.z > uSize.z - .35) glow *= mix(1., uDim, uDusk);
   float shade = mix(vC.a, 1., uFixed); light *= shade * lamp;
   // what it mirrors: the ray is followed to the wall of the room
   vec3 r = reflect(-eye, n), rp = vec3(r.x, -r.z, r.y), far = (mix(uLo, uLo + uSize, step(0., rp)) - p) / (rp + 1e-5 * sign(rp + 1e-9)); float t = clamp(min(min(far.x, far.y), far.z), 0., 30.);
@@ -90,14 +93,14 @@ void main() {
 /** One material for each look in each room. `L` is the look, `z` the room, `F` the floor's shared pictures. */
 export function roomMaterial(L, z, F, fixed) {
   const d = {}; if (L.map || L.nor) d.TEX = 1; if (L.map) d.BASE = 1; if (L.nor) d.BUMP = 1; if (L.two) d.TWO = 1; if (L.blend) d.GLASS = 1;
-  const m = new THREE.ShaderMaterial({ vertexShader: vertex, fragmentShader: fragment, defines: d, glslVersion: null, side: L.two ? THREE.DoubleSide : THREE.FrontSide, transparent: !!L.blend, depthWrite: !L.blend,
-    uniforms: { uAt: { value: new THREE.Matrix4() }, uLight: { value: fixed ? F.full : F.bare }, uRound: { value: F.round }, uMap: { value: new THREE.Vector2(F.info.light.w, F.info.light.h) }, uRoundSize: { value: new THREE.Vector2(F.info.round.w, F.info.round.h) },
+  const m = new THREE.ShaderMaterial({ vertexShader: vertex, fragmentShader: fragment, defines: d, glslVersion: null, side: L.two ? THREE.DoubleSide : THREE.FrontSide, transparent: !!L.blend, depthWrite: !L.blend, polygonOffset: !!L.map, polygonOffsetFactor: 0, polygonOffsetUnits: -3,
+    uniforms: { uAt: { value: new THREE.Matrix4() }, uLight: { value: fixed ? F.full : F.bare }, uRound: { value: F.round }, uLightE: fixed ? F.eve.full : F.eve.bare, uRoundE: F.eve.round, uEve: F.eve.on, uDim: { value: 1 }, uMap: { value: new THREE.Vector2(F.info.light.w, F.info.light.h) }, uRoundSize: { value: new THREE.Vector2(F.info.round.w, F.info.round.h) },
       uFixed: { value: fixed ? 1 : 0 }, uDusk: DUSK, uLo: { value: new THREE.Vector3() }, uSize: { value: new THREE.Vector3() }, uEye: { value: new THREE.Vector3() }, uTile: { value: new THREE.Vector4() }, uRect: { value: [0, 1, 2, 3, 4, 5].map(() => new THREE.Vector4()) },
       uBase: { value: L.map ? F.pic(L.map) : null }, uBump: { value: L.nor ? F.pic(L.nor) : null }, uDeep: { value: L.ns } } });
   setZone(m, z, F.info); return m;
 }
 export function setZone(m, z, info) {
-  const Z = info.zones[z], u = m.uniforms, R = info.round; u.uLo.value.set(Z.x0, Z.y0, 0); u.uSize.value.set(Z.x1 - Z.x0, Z.y1 - Z.y0, Z.h); u.uEye.value.set(...Z.eye); u.uTile.value.set((z % R.cols) * R.tw, Math.floor(z / R.cols) * R.th, 0, 0);
+  const Z = info.zones[z], u = m.uniforms, R = info.round; u.uLo.value.set(Z.x0, Z.y0, 0); u.uSize.value.set(Z.x1 - Z.x0, Z.y1 - Z.y0, Z.h); u.uEye.value.set(...Z.eye); u.uDim.value = Z.dim ?? 1; u.uTile.value.set((z % R.cols) * R.tw, Math.floor(z / R.cols) * R.th, 0, 0);
   for (const [zone, face, x, y, w, h] of info.light.rects) if (zone === z) u.uRect.value[face].set(x, y, w, h);
 }
 
