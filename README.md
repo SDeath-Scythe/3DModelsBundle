@@ -426,4 +426,4 @@ A hotel in 3D, made of **244 separate pieces**. The pieces are put together into
 
 ## Not done yet
 
-An evening mode with lit windows for the hotel walkthrough is being built now. The Moroccan courtyard is not joined to the hotel walkthrough.
+The Moroccan courtyard is not joined to the hotel walkthrough.

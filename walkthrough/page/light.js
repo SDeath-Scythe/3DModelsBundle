@@ -2,6 +2,9 @@
 // everything that stands in a room takes its light from those six pictures, by the way each surface faces.
 import * as THREE from './lib/three.module.min.js';
 
+/** 0 is daylight, 1 is evening. Every surface reads these, so the whole hotel changes at once. */
+export const DUSK = { value: 0 }, POOL = { value: new THREE.DataTexture(new Uint8Array([0, 0, 0, 255]), 1, 1) }, POOL_AT = { value: new THREE.Vector4(-84, -62, 168, 124) };      // POOL is a map of the ground with the lamp light on it: where it begins, and how wide and deep it is
+
 const vertex = /* glsl */`
 in vec4 col; in vec4 ext;
 uniform mat4 uAt;                       // a door leaf has its own place; everything else is already where it belongs
@@ -20,7 +23,7 @@ void main() {
 const fragment = /* glsl */`
 in vec3 vP, vW, vN; in vec4 vC, vE;
 uniform vec3 uLo, uSize, uEye;          // the room as a box, and where its reflection was taken
-uniform vec4 uRect[6]; uniform vec2 uMap; uniform sampler2D uLight, uRound; uniform vec4 uTile; uniform vec2 uRoundSize; uniform float uFixed;
+uniform vec4 uRect[6]; uniform vec2 uMap; uniform sampler2D uLight, uRound; uniform vec4 uTile; uniform vec2 uRoundSize; uniform float uFixed, uDusk;
 #ifdef TEX
 in vec2 vU;
 #endif
@@ -63,12 +66,13 @@ void main() {
   if (w.z > .004) light += w.z * (m.z > 0. ? lit(0, f.xy) : lit(1, vec2(f.x, 1. - f.y)));
   if (w.x > .004) light += w.x * (m.x > 0. ? lit(2, f.yz) : lit(3, vec2(1. - f.y, f.z)));
   if (w.y > .004) light += w.y * (m.y > 0. ? lit(4, vec2(1. - f.x, f.z)) : lit(5, f.xz));
-  float shade = mix(vC.a, 1., uFixed); light *= shade;
+  vec3 lamp = mix(vec3(1.), vec3(.93, .80, .62), uDusk);      // in the evening only the lamps are left
+  float shade = mix(vC.a, 1., uFixed); light *= shade * lamp;
   // what it mirrors: the ray is followed to the wall of the room
   vec3 r = reflect(-eye, n), rp = vec3(r.x, -r.z, r.y), far = (mix(uLo, uLo + uSize, step(0., rp)) - p) / (rp + 1e-5 * sign(rp + 1e-9)); float t = clamp(min(min(far.x, far.y), far.z), 0., 30.);
   vec3 hit = p + rp * t - uEye, d = normalize(mix(vec3(hit.x, hit.z, -hit.y), r, smoothstep(.5, 1., rough) * .6));
   float nv = clamp(dot(n, eye), 0., 1.), level = rough < .1 ? rough * 5. : rough < .3 ? .5 + (rough - .1) * 5. : 1.5 + (rough - .3) * 4.2;
-  vec3 mirror = seen(d, level) * mix(1., shade, .85);
+  vec3 mirror = seen(d, level) * mix(1., shade, .85) * lamp;
   vec4 q = rough * vec4(-1., -.0275, -.572, .022) + vec4(1., .0425, 1.04, -.04); float a4 = min(q.x * q.x, exp2(-9.28 * nv)) * q.x + q.y; vec2 ab = vec2(-1.04, 1.04) * a4 + q.zw;
   vec3 f0 = mix(vec3(.04), base, metal), shine = f0 * ab.x + ab.y;
   vec3 c = base * (1. - metal) * light + mirror * shine + (glow > 0. ? vC.rgb * glow : vec3(0.));
@@ -88,7 +92,7 @@ export function roomMaterial(L, z, F, fixed) {
   const d = {}; if (L.map || L.nor) d.TEX = 1; if (L.map) d.BASE = 1; if (L.nor) d.BUMP = 1; if (L.two) d.TWO = 1; if (L.blend) d.GLASS = 1;
   const m = new THREE.ShaderMaterial({ vertexShader: vertex, fragmentShader: fragment, defines: d, glslVersion: null, side: L.two ? THREE.DoubleSide : THREE.FrontSide, transparent: !!L.blend, depthWrite: !L.blend,
     uniforms: { uAt: { value: new THREE.Matrix4() }, uLight: { value: fixed ? F.full : F.bare }, uRound: { value: F.round }, uMap: { value: new THREE.Vector2(F.info.light.w, F.info.light.h) }, uRoundSize: { value: new THREE.Vector2(F.info.round.w, F.info.round.h) },
-      uFixed: { value: fixed ? 1 : 0 }, uLo: { value: new THREE.Vector3() }, uSize: { value: new THREE.Vector3() }, uEye: { value: new THREE.Vector3() }, uTile: { value: new THREE.Vector4() }, uRect: { value: [0, 1, 2, 3, 4, 5].map(() => new THREE.Vector4()) },
+      uFixed: { value: fixed ? 1 : 0 }, uDusk: DUSK, uLo: { value: new THREE.Vector3() }, uSize: { value: new THREE.Vector3() }, uEye: { value: new THREE.Vector3() }, uTile: { value: new THREE.Vector4() }, uRect: { value: [0, 1, 2, 3, 4, 5].map(() => new THREE.Vector4()) },
       uBase: { value: L.map ? F.pic(L.map) : null }, uBump: { value: L.nor ? F.pic(L.nor) : null }, uDeep: { value: L.ns } } });
   setZone(m, z, F.info); return m;
 }
@@ -104,18 +108,72 @@ vec3 openSky(vec3 n, vec3 v, vec3 c, float rough, float metal, vec3 at) {
   vec3 r = reflect(-v, n), w = (vec4(r, 0.) * viewMatrix).xyz; vec2 pane = floor(vec2((at.x + at.z) / .95, at.y / 1.6)); float k = fract(sin(dot(pane, vec2(12.99, 78.23))) * 43758.5);
   w = normalize(w + metal * (1. - step(.10, rough)) * vec3(.05, .10, .05) * (k - .5)); float h = w.y, cloud = smoothstep(.15, .9, .5 + .32 * sin(w.x * 7. + h * 9. + 1.3) + .28 * sin(w.x * 15. - h * 23. + w.z * 6.));
   vec3 s = mix(vec3(.90, .82, .70), vec3(.26, .46, .74), smoothstep(-.02, .6, h)); s = mix(s, vec3(.98), cloud * .55 * smoothstep(.02, .25, h)); s = mix(vec3(.42, .35, .27), s, smoothstep(-.06, .03, h));
+  vec3 e = mix(vec3(.42, .22, .14), vec3(.035, .06, .15), smoothstep(-.02, .45, h)); e = mix(e, vec3(.30, .16, .15), cloud * .35 * smoothstep(.02, .25, h)); s = mix(s, mix(vec3(.05, .045, .05), e, smoothstep(-.06, .03, h)), uDusk);
   float f = pow(1. - max(dot(n, v), 0.), 5.); return s * mix(vec3(.022), mix(c, vec3(1.), .25), metal) * gloss * (1. + 1.6 * f) + s * f * .32 * gloss;
 }`;
 
+// Evening. Behind every window somebody is in or out, lamps make pools of light on the ground, and small lights shine up the walls of the hotel.
+const EVENING = `
+varying vec2 vWin; uniform float uDusk; uniform sampler2D uPool; uniform vec4 uPoolAt;
+vec3 evening(vec3 n, vec3 c, vec3 own, float rough, float metal, vec3 at) {
+  vec3 w = (vec4(n, 0.) * viewMatrix).xyz, o = vec3(0.); bool glass = metal > .5 && rough < .1;
+  if (vWin.x > 0.) {
+    if (!glass) o += own * vec3(1., .72, .42) * .85;       // the goods in a shop, and the letters of the name
+    else { float f = fract((at.y - 5.) / 3.2), a = at.x + at.z; o += mix(vec3(1., .44, .11), vec3(1., .66, .30), vWin.y) * vWin.x * (.35 + .65 * f) * (.90 + .10 * sin(a * 34.)) * .95; }
+  } else if (vWin.x < 0.) {                                          // a glass front without separate windows: every few metres is an office of its own
+    vec2 q = vec2((abs(w.x) > .5 ? at.z : at.x) / 3., at.y / 3.75), i = floor(q); float k = fract(sin(dot(i, vec2(41.3, 17.7)) + floor(vWin.y * 90. + .5)) * 43758.5); o += mix(vec3(1., .62, .30), vec3(.90, .84, .72), fract(k * 13.)) * step(.62, k) * (.20 + .35 * fract(q.y)) * step(.06, abs(fract(q.x) - .5) * -1. + .5);
+  }
+  if (!glass) {
+    vec2 q = (at.xz - uPoolAt.xy) / uPoolAt.zw; vec3 p = texture2D(uPool, q).rgb; o += c * p * p * 3.2 * (1. - smoothstep(1.5, 8., at.y)) * (.55 + .45 * max(w.y, 0.));
+#ifdef UPLIT
+    if (at.y > 4.95 && at.y < 30.6) {
+      float h = at.y - 4.9, side = step(.7, abs(w.x)), k = 0.;
+      if (abs(at.x) > 12.9 && side > .5) { float d = (fract(at.z / 2.54) - .5) * 2.54; if (abs(at.z) < 7.7) k = exp(-pow(d / (.30 + .055 * h), 2.)); }
+      else if (at.z > 7.6) { float x = abs(at.x); for (int i = 0; i < 3; i++) { float d = x - (i == 0 ? 2.4 : i == 1 ? 7.8 : 12.75); k += exp(-pow(d / (.36 + .075 * h), 2.)); } }
+      o += c * vec3(1., .66, .34) * k * (1.35 / (1. + .16 * h)) * (1. - smoothstep(16., 25., h)) * (w.y < -.5 ? 1.5 : 1.);
+    }
+#endif
+  }
+  return o * uDusk;
+}`;
+
 /** Things under the open sky: three.js's own sun and shadow, with the surface read from each corner. */
-export function openAirMaterial(L, pic) {
+export function openAirMaterial(L, pic, hotel) {
   const m = new THREE.MeshStandardMaterial({ vertexColors: true, map: L.map ? pic(L.map) : null, normalMap: L.nor ? pic(L.nor) : null, transparent: !!L.blend, depthWrite: !L.blend, side: L.two ? THREE.DoubleSide : THREE.FrontSide }); if (L.nor) m.normalScale.setScalar(L.ns);
+  if (hotel) m.defines.UPLIT = 1;
   m.onBeforeCompile = s => {
-    s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec4 ext; varying vec4 vExt; varying vec3 vAt;').replace('#include <color_vertex>', 'vColor = color * color; vExt = ext;')
-      .replace('#include <project_vertex>', '#include <project_vertex>\nvec4 at = vec4(transformed, 1.);\n#ifdef USE_INSTANCING\nat = instanceMatrix * at;\n#endif\nvAt = (modelMatrix * at).xyz;');
-    s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec4 vExt; varying vec3 vAt;' + SKY).replace('#include <roughnessmap_fragment>', 'float roughnessFactor = max(vExt.x, .05);').replace('#include <metalnessmap_fragment>', 'float metalnessFactor = vExt.y; diffuseColor.a = vExt.w;')
-      .replace('#include <emissivemap_fragment>', 'if (vExt.z > 0.) { totalEmissiveRadiance += vColor * vExt.z * vExt.z * 16.; diffuseColor.rgb = vec3(0.); }')
-      .replace('#include <opaque_fragment>', 'outgoingLight += openSky(normal, normalize(vViewPosition), vColor, vExt.x, vExt.y, vAt);\n#include <opaque_fragment>');
+    Object.assign(s.uniforms, { uDusk: DUSK, uPool: POOL, uPoolAt: POOL_AT });
+    s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec4 ext; attribute float win; varying vec4 vExt; varying vec3 vAt; varying vec2 vWin;').replace('#include <color_vertex>', 'vColor = color * color; vExt = ext;')
+      .replace('#include <project_vertex>', '#include <project_vertex>\nvec4 at = vec4(transformed, 1.);\n#ifdef USE_INSTANCING\nat = instanceMatrix * at;\n#endif\nvAt = (modelMatrix * at).xyz; vWin = vec2(0.);\n#ifdef USE_INSTANCING\nif (win < -.5) vWin = vec2(-1., fract(instanceMatrix[3].x * .37)); if (win > .5) { float k = fract(sin(dot(vec4(floor(instanceMatrix[3].xyz * 4. + .5), win), vec4(12.989, 78.233, 37.719, 4.137))) * 43758.5453); vWin = vec2(win > 254.5 ? 1. : win > 253.5 ? .30 + .30 * k : step(.42, k) * (.45 + .55 * fract(k * 17.)), fract(k * 31.)); }\n#endif');
+    s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec4 vExt; varying vec3 vAt;' + EVENING + SKY).replace('#include <roughnessmap_fragment>', 'float roughnessFactor = max(vExt.x, .05);').replace('#include <metalnessmap_fragment>', 'float metalnessFactor = vExt.y; diffuseColor.a = vExt.w;')
+      .replace('#include <emissivemap_fragment>', 'if (vExt.z > 0.) { totalEmissiveRadiance += vColor * vExt.z * vExt.z * 16. * (1. + .6 * uDusk); diffuseColor.rgb = vec3(0.); }')
+      .replace('#include <opaque_fragment>', 'outgoingLight += openSky(normal, normalize(vViewPosition), vColor, vExt.x, vExt.y, vAt); if (uDusk > 0. && vExt.y > .5 && vExt.x < .1) outgoingLight *= 1. - .62 * uDusk; if (uDusk > 0.) outgoingLight += evening(normal, diffuseColor.rgb, vColor, vExt.x, vExt.y, vAt);\n#include <opaque_fragment>');
   };
   return m;
+}
+
+/** Which corners glow in the evening: 1 to 253 is a window with its own number, 254 the tall glass in the middle, 255 always lit, and below 0 a whole front of glass. */
+export function windowsOf(key, q) {
+  const tall = key === 'glass-curtain-wall', shop = key === 'shop-row', name = key === 'facade-sign-band'; if (!(tall || shop || name || /^facade-|^office-block$|^flats-block$|^arched-house$|^flat-house|^house-terrace$|^corner-flats$|^mosque$/.test(key))) return null;
+  const { n, pos, ext, x } = q, o = new Float32Array(n), glass = i => ext[4 * i + 1] > 128 && ext[4 * i] < 26; let any = false; if (key === 'office-block') { for (let i = 0; i < n; i++) if (glass(i)) { o[i] = -1; any = true; } return any ? o : null; }
+  if (name) { for (let i = 0; i < n; i++) if (ext[4 * i + 1] > 200) { o[i] = 255; any = true; } return any ? o : null; }
+  if (shop) for (let i = 0; i < n; i++) if (pos[3 * i + 1] < 3 && pos[3 * i + 2] < -.16 && pos[3 * i + 2] > -2 && !glass(i) && Math.abs(pos[3 * i]) < 7.1) { o[i] = 255; any = true; }
+  if (tall) { for (let i = 0; i < n; i++) if (glass(i)) { o[i] = 254; any = true; } return any ? o : null; }
+  // panes that touch or nearly touch belong to one window
+  const up = Int32Array.from({ length: n }, (_, i) => i), top = i => { while (up[i] !== i) i = up[i] = up[up[i]]; return i; }, at = new Map();
+  for (let i = 0; i < n; i++) if (glass(i)) { const k = [0, 1, 2].map(a => Math.round(pos[3 * i + a] * 200)).join(); if (at.has(k)) up[top(i)] = top(at.get(k)); else at.set(k, i); }
+  for (let t = 0; t < x.length; t += 3) if (glass(x[t])) { up[top(x[t + 1])] = top(x[t]); up[top(x[t + 2])] = top(x[t]); }
+  const box = new Map(); for (let i = 0; i < n; i++) if (glass(i)) { const r = top(i), b = box.get(r) || box.set(r, [1e9, 1e9, 1e9, -1e9, -1e9, -1e9]).get(r); for (let a = 0; a < 3; a++) { b[a] = Math.min(b[a], pos[3 * i + a]); b[a + 3] = Math.max(b[a + 3], pos[3 * i + a]); } }
+  const all = [...box].map(([r, b]) => ({ r, b, g: 0 })); let g = 0; for (const a of all) { if (a.g) continue; a.g = ++g; const todo = [a]; while (todo.length) { const c = todo.pop(); for (const d of all) if (!d.g && [0, 1, 2].every(k => c.b[k] - .2 < d.b[k + 3] && d.b[k] - .2 < c.b[k + 3])) { d.g = g; todo.push(d); } } }
+  const of = new Map(all.map(a => [a.r, (a.g - 1) % 253 + 1])); for (let i = 0; i < n; i++) if (glass(i)) { o[i] = of.get(top(i)); any = true; } return any ? o : null;
+}
+
+/** The map of the lamp light on the ground. `lamps` are [x, z, reach, strength, colour], and `along` are lit fronts: [x from, x to, z, way it shines, reach, strength]. */
+export function lampLight(lamps, along) {
+  const nx = 336, nz = 248, { x: x0, y: z0, z: w, w: d } = POOL_AT.value, sum = new Float32Array(nx * nz * 3), o = new Uint8Array(nx * nz * 4), cell = (v, from, size, n) => Math.min(n - 1, Math.max(0, Math.floor((v - from) / size * n)));
+  const near = (xa, xb, za, zb, put) => { for (let b = cell(za, z0, d, nz); b <= cell(zb, z0, d, nz); b++) for (let a = cell(xa, x0, w, nx); a <= cell(xb, x0, w, nx); a++) put((b * nx + a) * 3, x0 + (a + .5) / nx * w, z0 + (b + .5) / nz * d); };
+  for (const [X, Z, r, s, k] of lamps) near(X - 4 * r, X + 4 * r, Z - 4 * r, Z + 4 * r, (i, x, z) => { const q = ((x - X) ** 2 + (z - Z) ** 2) / (r * r); if (q < 16) { const v = s * (1 / (1 + q) ** 2 - .00346); for (let j = 0; j < 3; j++) sum[i + j] += v * k[j]; } });
+  for (const [a0, a1, Z, way, r, s] of along) near(a0 - 3 * r, a1 + 3 * r, Z - 6 * r, Z + 6 * r, (i, x, z) => { const out = (z - Z) * way, side = Math.max(a0 - x, 0, x - a1); if (out < -2.4) return; const v = s * Math.exp(-Math.max(0, out) / r) * Math.exp(-side * side / (r * r)); sum[i] += v; sum[i + 1] += v * .74; sum[i + 2] += v * .44; });
+  for (let i = 0; i < nx * nz; i++) { for (let j = 0; j < 3; j++) o[4 * i + j] = Math.round(255 * Math.min(1, Math.sqrt(sum[3 * i + j] / 3.2))); o[4 * i + 3] = 255; }
+  const t = new THREE.DataTexture(o, nx, nz); t.minFilter = t.magFilter = THREE.LinearFilter; t.needsUpdate = true; POOL.value = t;
 }

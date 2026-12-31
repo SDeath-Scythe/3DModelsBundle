@@ -2,7 +2,7 @@
 // Plan directions in the files: x across the front, y into the building, z up. three.js has y up, so plan (x, y) is three.js (x, -z).
 import * as THREE from './lib/three.module.min.js';
 import { MeshoptDecoder } from './lib/meshopt_decoder.js';
-import { roomMaterial, setZone, openAirMaterial } from './light.js';
+import { roomMaterial, setZone, openAirMaterial, windowsOf } from './light.js';
 
 export const RISE = 3.2, FIRST = 5, PLATFORM = .8, LEVELS = [0, 1, 2, 3, 4, 5, 6, 7, 8];
 export const heightOf = n => n ? FIRST + RISE * (n - 1) : PLATFORM;          // how high the floor of each level lies
@@ -50,12 +50,12 @@ export class Hotel {
 
   /** The building or the street. Every different piece is drawn once for all its places, sorted by floor, so that the top can be taken off. */
   async pieces(name) {
-    const { info, shapes, places } = await this.read(name), g = new THREE.Group(), looks = info.looks.map(L => openAirMaterial(L, this.pic)), all = [], by = new Map(), low = (info.blocks || []).map(() => 0); g.userData.info = info;
+    const { info, shapes, places } = await this.read(name), g = new THREE.Group(), looks = info.looks.map(L => openAirMaterial(L, this.pic, name === 'building')), all = [], by = new Map(), low = (info.blocks || []).map(() => 0); g.userData.info = info; g.userData.at = key => places.filter(p => shapes.get(p.id).key === key).map(p => p.m);
     for (const p of places) (by.get(p.id) || by.set(p.id, []).get(p.id)).push(p);
     for (const [id, ps] of by) {
       ps.sort((a, b) => a.l - b.l); const at = new THREE.Matrix4();
       for (const q of this.parts(shapes.get(id))) {
-        const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(q.pos, 3)); geo.setAttribute('normal', new THREE.BufferAttribute(q.nor, 4, true)); geo.setAttribute('color', new THREE.BufferAttribute(rgb(q.col, q.n), 3, true)); geo.setAttribute('ext', new THREE.BufferAttribute(q.ext, 4, true)); if (q.uv) geo.setAttribute('uv', new THREE.BufferAttribute(q.uv, 2)); geo.setIndex(new THREE.BufferAttribute(q.x, 1));
+        const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(q.pos, 3)); geo.setAttribute('normal', new THREE.BufferAttribute(q.nor, 4, true)); geo.setAttribute('color', new THREE.BufferAttribute(rgb(q.col, q.n), 3, true)); geo.setAttribute('ext', new THREE.BufferAttribute(q.ext, 4, true)); if (q.uv) geo.setAttribute('uv', new THREE.BufferAttribute(q.uv, 2)); geo.setIndex(new THREE.BufferAttribute(q.x, 1)); const lit = windowsOf(shapes.get(id).key, q); if (lit) geo.setAttribute('win', new THREE.BufferAttribute(lit, 1));
         const m = new THREE.InstancedMesh(geo, looks[q.look], ps.length); ps.forEach((p, i) => m.setMatrixAt(i, matrix(at, p.m))); m.castShadow = !info.looks[q.look].blend; m.receiveShadow = true; m.computeBoundingSphere(); geo.computeBoundingSphere(); g.add(m); all.push({ m, ps, low: ps.map(p => p.b === undefined ? 0 : low[p.b]), full: m.instanceMatrix.array.slice(), n: 0, cut: false, balls: ps.map((p, i) => { m.getMatrixAt(i, at); return geo.boundingSphere.clone().applyMatrix4(at); }) });
       }
       shapes.get(id).open = null;

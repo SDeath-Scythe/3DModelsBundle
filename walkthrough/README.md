@@ -6,10 +6,13 @@ One page with the whole hotel in it. You see it from outside, open any floor fro
 
 <img src="pictures/03_street.jpg" width="700" alt="Arriving from the street">
 
+<img src="pictures/04_evening.jpg" width="700" alt="The hotel in the evening, with lit windows">
+
 <img src="pictures/02_floor.jpg" width="700" alt="A bedroom floor with the top off">
 
 - **Floors:** the ground floor (reception, restaurant, toilets), floor 1 (meeting room, event hall, gym, billiard room, library, laundry) and floors 2 to 8 (six bedrooms and an apartment on each). Floors 2 to 8 are the same model with their own room numbers.
 - **Outside:** the road with its crossing, the shops across it, the car park, and the streets of houses on every side with hills behind, all from `rooms/street`. In the view from outside, a house that stands in the way sinks into the ground.
+- **Evening:** the button with the moon turns the day into evening. Windows, shops and street lamps light up, and the button turns it back to daylight.
 - **To look around:** drag, and the view turns to the side you drag. The button with two arrows turns that round, for who prefers to pull the picture. **To walk:** use the round pad on a phone, or W A S D on a computer. You can also tap a place on the floor. **Rooms** lists every room on the floor.
 - **Files:** everything the page needs is in `page/`. The ground floor loads first, and the others follow in the background while you look around.
 

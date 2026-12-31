@@ -1,6 +1,7 @@
 // The page itself: the hotel seen from outside, and the walk through it.
 import * as THREE from './lib/three.module.min.js';
 import { Hotel, Ground, heightOf, kindOf, turnDoor, LEVELS, PLATFORM } from './hotel.js';
+import { DUSK, lampLight } from './light.js';
 
 const $ = id => document.getElementById(id), clamp = (v, a, b) => Math.min(b, Math.max(a, v)), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, touch = matchMedia('(hover: none), (pointer: coarse)').matches;
 const plain = (() => { try { const g = window.GL_OPTS?.context || document.createElement('canvas').getContext('webgl2'), x = g.getExtension('WEBGL_debug_renderer_info'), n = String(g.getParameter(x ? x.UNMASKED_RENDERER_WEBGL : g.RENDERER)); if (!window.GL_OPTS) g.getExtension('WEBGL_lose_context')?.loseContext(); return /swiftshader|llvmpipe|software|basic render/i.test(n); } catch { return false; } })();      // the browser draws without a graphics card
@@ -18,8 +19,14 @@ function nameOf(F, i, level) {
 }
 
 // ---- sky, land and sun
-const PAPER = new THREE.Color('#f1eeea'), sky = new THREE.Mesh(new THREE.SphereGeometry(500, 24, 16), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, toneMapped: false, vertexShader: 'varying vec3 d; void main() { d = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
-  fragmentShader: 'varying vec3 d; void main() { float h = normalize(d).y; vec3 c = mix(vec3(.906, .875, .824), vec3(.47, .65, .84), smoothstep(.0, .5, h)); gl_FragColor = vec4(c, 1.); }' }));
+const PAPER = new THREE.Color('#f1eeea'), sky = new THREE.Mesh(new THREE.SphereGeometry(500, 24, 16), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, toneMapped: false, uniforms: { uDusk: DUSK }, vertexShader: 'varying vec3 d; void main() { d = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
+  fragmentShader: `varying vec3 d; uniform float uDusk;
+vec3 night(vec3 v) {                      // the sun has just gone down behind the hotel
+  float h = v.y, a = .5 + .5 * dot(normalize(v.xz + 1e-5), vec2(-.42, -.91)); vec3 low = mix(vec3(.36, .33, .47), vec3(.93, .56, .36), a * a), c = mix(low, vec3(.40, .33, .50), smoothstep(-.01, .16, h)); c = mix(c, vec3(.15, .20, .40), smoothstep(.06, .42, h)); c = mix(c, vec3(.06, .09, .22), smoothstep(.35, .95, h));
+  vec3 g = v * 95., i = floor(g), f = fract(g) - .5; float k = fract(sin(dot(i, vec3(12.99, 78.23, 37.72))) * 43758.5); c += vec3(.9, .92, 1.) * step(.988, k) * smoothstep(.34, .05, length(f)) * smoothstep(.14, .5, h) * (k - .985) * 60.;
+  return mix(vec3(.341, .271, .353), c, smoothstep(-.02, .06, h));      // below the horizon it's the colour of the haze
+}
+void main() { vec3 v = normalize(d); float h = v.y; vec3 c = mix(vec3(.906, .875, .824), vec3(.47, .65, .84), smoothstep(.0, .5, h)); gl_FragColor = vec4(uDusk > 0. ? mix(c, night(v), uDusk) : c, 1.); }` }));
 sky.renderOrder = 8; sky.visible = false; scene.add(sky);
 function grain() {                                                         // soft patches and small specks, so that open ground doesn't look like paper
   const N = 256, d = new Uint8Array(N * N * 4), at = (n, k) => { const r = Math.sin(n * 127.1 + k * 311.7) * 43758.5453; return r - Math.floor(r); }, soft = (x, y, n) => { const u = x / N * n, v = y / N * n, a = Math.floor(u), b = Math.floor(v), f = u - a, g = v - b, s = f * f * (3 - 2 * f), t = g * g * (3 - 2 * g), q = (i, j) => at(i % n + 57 * (j % n), n); return (q(a, b) * (1 - s) + q(a + 1, b) * s) * (1 - t) + (q(a, b + 1) * (1 - s) + q(a + 1, b + 1) * s) * t; };
@@ -27,15 +34,24 @@ function grain() {                                                         // so
   const t = new THREE.DataTexture(d, N, N); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(24, 24); t.colorSpace = THREE.SRGBColorSpace; t.magFilter = THREE.LinearFilter; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.anisotropy = 4; t.needsUpdate = true; return t;
 }
 const sand = new THREE.Mesh(new THREE.CircleGeometry(420, 64).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#cbb89c', roughness: 1, map: grain() })); sand.position.y = -.06; sand.renderOrder = 6; sand.receiveShadow = true; sand.visible = false; scene.add(sand);
-scene.background = PAPER;
+
 const slab = new THREE.Mesh(new THREE.BoxGeometry(25.3, .3, 17.2), new THREE.MeshStandardMaterial({ color: '#d8d1c7', roughness: 1 })); slab.receiveShadow = true; scene.add(slab);      // the plain slab that a floor lies on
-const sun = new THREE.DirectionalLight('#fff0db', 3.1); sun.castShadow = true; sun.shadow.mapSize.setScalar(touch || plain ? 2048 : 4096); sun.shadow.bias = -.0004; sun.shadow.normalBias = .05; scene.add(sun, sun.target, new THREE.HemisphereLight('#dfe9f5', '#b8a082', 1.5));
+const sun = new THREE.DirectionalLight('#fff0db', 3.1); sun.castShadow = true; sun.shadow.mapSize.setScalar(touch || plain ? 2048 : 4096); sun.shadow.bias = -.0004; sun.shadow.normalBias = .05; const dome = new THREE.HemisphereLight('#dfe9f5', '#b8a082', 1.5); scene.add(sun, sun.target, dome);
 const light = wide => { const d = wide ? 3.6 : 1; sun.target.position.set(0, 8, wide ? 6 : 0); sun.position.set(-26 * d, 8 + 38 * d, 38 * d + (wide ? 6 : 0)); Object.assign(sun.shadow.camera, wide ? { left: -132, right: 132, top: 104, bottom: -104, near: 20, far: 380 } : { left: -58, right: 58, top: 44, bottom: -40, near: 1, far: 170 }); sun.shadow.camera.updateProjectionMatrix(); sun.shadow.normalBias = wide ? .12 : .05; };      // the shadows reach across the whole neighbourhood from above, and are finer when you walk
 scene.fog = new THREE.Fog('#ece2d2', 1e5, 2e5); const haze = d => { scene.fog.near = d + 45; scene.fog.far = d + (d ? 260 : 375); };        // far things fade into the light at the horizon; d is how far away you stand from the hotel
 const far = n => { if (hotel.road) { hotel.road.visible = n > 0; hotel.road.userData.upTo(n); } };
 
+// ---- day and evening
+const ink = c => new THREE.Color(c), BLEND = [[scene.background = PAPER.clone(), PAPER, ink('#2b3047')], [scene.fog.color, ink('#ece2d2'), ink('#57455a')], [sun.color, ink('#fff0db'), ink('#93a7dd')], [dome.color, ink('#dfe9f5'), ink('#7487c4')], [dome.groundColor, ink('#b8a082'), ink('#54424a')]];
+const tint = v => { DUSK.value = v; for (const [c, a, b] of BLEND) c.lerpColors(a, b, v); sun.intensity = 3.1 + (.42 - 3.1) * v; dome.intensity = 1.5 + (.62 - 1.5) * v; };
+function evening(on) { S.eve = on; document.body.classList.toggle('eve', on); for (const b of document.querySelectorAll('.eve-switch')) { const t = on ? 'Daylight' : 'Evening'; b.setAttribute('aria-label', t); b.title = t; const w = b.querySelector('span'); if (w) w.textContent = t; } if (calm) tint(on ? 1 : 0); redraw(3); }
+function lamps() {                                                        // where light falls in the evening, read from the places of the pieces themselves
+  const of = key => [hotel.outside, hotel.road].flatMap(g => g ? g.userData.at(key) : []), warm = [1, .74, .44], pale = [.95, .85, .72], spot = (key, r, s, c) => of(key).map(m => [m[9], m[11], r, s, c]);
+  lampLight([...spot('street-lamp', 4.6, .85, warm), ...spot('bus-shelter', 2.2, .7, pale), ...spot('hotel-totem', 1.8, .5, warm), [0, 9.6, 3.6, .5, warm]], [[-13, 13, 8.9, 1, 2.6, .85], ...of('shop-row').map(m => [m[9] - 7, m[9] + 7, m[11], m[8], 2.2, .75])]);
+}
+
 // ---- state
-const S = { mode: 'over', pick: null, level: 0, F: null, ground: null, x: 0, y: -16, yaw: 0, pitch: 0, path: [], zone: -1, ride: null, keys: new Set(), stick: [0, 0], near: null, busy: true, dirty: 3 };
+const S = { mode: 'over', pick: null, level: 0, F: null, ground: null, x: 0, y: -16, yaw: 0, pitch: 0, path: [], zone: -1, ride: null, keys: new Set(), stick: [0, 0], near: null, busy: true, dirty: 3, eve: false };
 const O = { yaw: .55, pitch: .36, far: 1, at: new THREE.Vector3(0, 13, 0), to: null, idle: 0 };
 const redraw = (n = 2) => { S.dirty = Math.max(S.dirty, n); }; hotel.changed = redraw;
 let W = 1, H = 1, ratio = plain ? .6 : 1, slow = 16, rest = 0;
@@ -142,6 +158,7 @@ let hinted; function hint(t) { const h = $('hint'); h.hidden = !t; h.textContent
 let got = 0, need = 1; hotel.onBytes = n => { got += n; $('bar').style.width = `${Math.min(98, 100 * got / need)}%`; };
 function loading(t, all = 2e6) { got = 0; need = all; $('load-say').textContent = t; $('bar').style.width = '0'; $('load').hidden = false; } function loaded() { $('load').hidden = true; }
 function fail(e) { loaded(); $('err-say').textContent = 'Something did not load. Check your connection and try again.'; $('err').hidden = false; console.error(e); }
+for (const b of document.querySelectorAll('.eve-switch')) b.onclick = () => evening(!S.eve);
 $('shut').onclick = close; $('leave').onclick = leave;
 $('rooms').onclick = () => sheet(say[S.level], b => { b.className = 'rooms'; S.F.info.zones.forEach((z, i) => { if (/^lift_|_way$|^stairs$/.test(z.cell) || (own(S.F, i)[0] !== i)) return; const e = document.createElement('button'); e.textContent = nameOf(S.F, i, S.level).split(',')[0]; if (own(S.F, i).includes(S.zone)) e.setAttribute('aria-pressed', 'true'); e.onclick = () => { stand(i); close(); }; b.append(e); }); }, 'Pick a room to stand in it.');
 function stand(i) { const z = S.F.info.zones[i], p = spot(S.F, i); S.path = []; [S.x, S.y] = p; S.yaw = Math.atan2((z.x0 + z.x1) / 2 - p[0], (z.y0 + z.y1) / 2 - p[1]); S.pitch = -.06; S.shown = ''; redraw(4); }
@@ -187,6 +204,7 @@ async function warm(o) {                                                  // han
 let full = 0;
 function draw(now) {
   requestAnimationFrame(draw); const dt = Math.min(.15, (now - last) / 1000 || .016), gapMs = now - last; last = now; pace(gapMs);
+  if (DUSK.value !== +S.eve) { tint(clamp(DUSK.value + (S.eve ? dt : -dt) / 1.2, 0, 1)); redraw(); }
   if (S.mode === 'over') {
     if (O.to) { const k = calm ? 1 : 1 - Math.exp(-dt * 4.5), a = Math.atan2(Math.sin(O.to.yaw - O.yaw), Math.cos(O.to.yaw - O.yaw)); O.at.y += (O.to.y - O.at.y) * k; O.pitch += (O.to.pitch - O.pitch) * k; O.yaw += a * k; O.far += (O.to.far - O.far) * k; if (Math.abs(O.to.y - O.at.y) + Math.abs(O.to.pitch - O.pitch) + Math.abs(a) < .004) O.to = null; redraw(); }
     if (shade && now - shade > 160 && !O.to) { shade = 0; renderer.shadowMap.needsUpdate = true; redraw(); }      // new shadows once the houses have settled
@@ -202,7 +220,7 @@ function draw(now) {
 }
 (async () => {
   size(); loading('Building the hotel', 3.4e6); placeOver(); requestAnimationFrame(draw);
-  const later = hotel.floor('ground'), b = await hotel.building(); b.children.forEach(m => { m.renderOrder = 5; }); scene.add(b); await show(null); const g = await later; put(g, 0); await Promise.all(hotel.wait); ready.add('ground'); if (hotel.grid.street) { const r = await hotel.street(); r.children.forEach(m => { m.renderOrder = 5; }); scene.add(r); await Promise.all(hotel.wait); } await show(null); loaded(); $('go').disabled = false; S.busy = false; await warm(g.group);
-  window.HOTEL = { S, ready, quality: r => { ratio = r; rest = -1e9; size(); }, O, hotel, holds, scene, cam, renderer, enter, show, stand, spot, go, ride, climb, tap, Ground, THREE, kindOf, zoneAt, draw };
+  const later = hotel.floor('ground'), b = await hotel.building(); b.children.forEach(m => { m.renderOrder = 5; }); scene.add(b); await show(null); const g = await later; put(g, 0); await Promise.all(hotel.wait); ready.add('ground'); if (hotel.grid.street) { const r = await hotel.street(); r.children.forEach(m => { m.renderOrder = 5; }); scene.add(r); await Promise.all(hotel.wait); } lamps(); await show(null); loaded(); $('go').disabled = false; S.busy = false; await warm(g.group);
+  window.HOTEL = { S, ready, quality: r => { ratio = r; rest = -1e9; size(); }, O, hotel, holds, scene, cam, renderer, enter, show, stand, spot, go, ride, climb, tap, Ground, THREE, kindOf, zoneAt, draw, evening };
   for (const k of window.NO_AHEAD ? [] : ['middle', 'bedroom']) { await sleep(300); const F = await hotel.floor(k); await Promise.all(hotel.wait); await warm(F.group); ready.add(k); }      // the other floors come in while you look around, so that the lift doesn't have to wait
 })().catch(fail);
