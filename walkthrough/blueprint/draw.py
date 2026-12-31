@@ -138,7 +138,7 @@ class Floor:
                 self.box(m - .9, -8.78, m + .9, -8.44, '#CFE0E6')
             else:
                 self.box(u[0], -8.78, u[1], -8.44, '#CFE0E6')
-            if u not in (P.U1, P.C) and (front < -8 or u in (P.U2, P.U4)) and not (self.f is P.MIDDLE and u == P.U2):
+            if u not in (P.U1, P.C) and front < -8 and not (self.f is P.MIDDLE and u == P.U2):
                 self.box(m - .9, 8.44, m + .9, 8.78, '#CFE0E6')
 
     def doors(self):
@@ -200,9 +200,10 @@ def ground(f):
     for x, y in ((-9.6, -4.9), (-5.9, -4.9)):
         f.item(x - 1.0, y - 1.15, x + 1.0, y - .55, .12, '#F3EFE8'); f.item(x - .5, y - .3, x + .5, y + .15, .06)
         f.item(x - 1.0, y + .4, x - .35, y + 1.0, .12, '#F3EFE8'); f.item(x + .35, y + .4, x + 1.0, y + 1.0, .12, '#F3EFE8')
-    for x in (4.3, 6.6, 8.9, 11.2):
-        for y in (-5.35, -3.0):
-            f.round(x, y, .42, 4)
+    for x in (4.35, 6.70, 9.05, 11.40):
+        for y in (-4.94, -2.42):
+            if (x, y) != (11.40, -2.42):                                                   # the drinks stand there
+                f.round(x, y, .42, 4)
     f.item(4.0, .15, 9.8, .75, .05, '#DCD2C4')                                             # the buffet
     f.wc(2.82, 5.16, 2.74, 7.52); f.wc(5.28, 7.62, 2.74, 7.52)
     f.item(-7.5, 7.5, -2.95, 8.2); f.item(-4.6, 5.0, -3.3, 6.6)                           # laundry machines, folding table
@@ -215,10 +216,10 @@ def ground(f):
     f.doors()
     f.dots([(0, -8.3), (0, -3.3)], INK); f.dots([(-.4, -2.9), (-3.6, -1.6)], INK); f.dots([(0, -1.6), (0, 2.6)], INK)
     f.dots([(.4, -2.7), (3.2, -2.7)], INK); f.dots([(0, 1.82), (3.6, 1.82)], INK)
-    f.dots([(-13.9, 2.45), (-9.4, 2.45)], ACC); f.dots([(-8.83, 2.45), (-8.83, 6.1)], ACC); f.dots([(-8.83, 4.7), (-6.9, 4.7)], ACC)
-    f.dots([(13.9, 7.3), (11.6, 7.3), (11.4, 5.9), (11.4, 1.4), (11.34, -.9)], ACC); f.dots([(11.4, 6.4), (8.2, 7.0)], ACC)
+    f.dots([(-13.25, 2.48), (-9.4, 2.48)], ACC); f.dots([(-8.83, 2.45), (-8.83, 6.1)], ACC); f.dots([(-8.83, 4.7), (-6.9, 4.7)], ACC)
+    f.dots([(13.25, 7.61), (11.6, 7.61), (11.4, 5.9), (11.4, 1.4), (11.34, -.9)], ACC); f.dots([(11.4, 6.4), (8.2, 7.0)], ACC)
     f.arrow(0, -7.75, 0, 1, INK, .42)
-    f.arrow(-12.6, 2.45, 1, 0, ACC, .36); f.arrow(12.6, 7.3, -1, 0, ACC, .36)
+    f.arrow(-12.6, 2.48, 1, 0, ACC, .36); f.arrow(12.6, 7.61, -1, 0, ACC, .36)
     f.label(-9.55, -1.6, 'Lounge and bar', '34 m²'); f.label(-5.2, -1.85, 'Reception', '')
     f.label(7.75, -1.2, 'Restaurant', '71 m²'); f.label(-5.22, 1.6, 'Front office', '', ACC, 28)
     f.label(-5.6, 6.0, 'Laundry', '', ACC, 30)
@@ -232,16 +233,15 @@ def middle(f):
     f.shell()
     for x in (-11.9, -10.6, -9.3):
         f.item(x - .35, -8.1, x + .35, -6.2, .08)
-    f.item(-12.4, -5.4, -11.9, -2.2); f.item(-9.3, -4.4, -8.0, -3.0, .1, '#F3EFE8')
+    f.item(-8.35, -7.6, -7.85, -4.9); f.item(-9.3, -4.4, -8.0, -3.0, .1, '#F3EFE8')
     f.item(-6.5, -6.6, -3.9, -5.2, .08, '#D6E3DD', '#9FB3A9')                              # the pool table
     f.item(-7.5, -3.4, -7.0, -1.8, .05, '#DCD2C4'); f.item(-3.6, -3.4, -2.95, -1.7, .12, '#F3EFE8')
     f.item(-2.62, -7.6, -2.25, -1.8, .02, '#DCD2C4'); f.item(2.25, -7.6, 2.62, -1.8, .02, '#DCD2C4')
     f.item(-.6, -6.6, .6, -4.9, .06)
     for x, y in ((-1.4, -3.6), (.7, -3.6)):
         f.item(x, y, x + .75, y + .75, .16, '#F3EFE8')
-    for x in (4.6, 7.0, 9.4):
-        for y in (-7.0, -4.4):
-            f.round(x, y, .62, 8)
+    for x, y in ((6.23, -3.83), (7.73, -6.63), (4.63, -6.63)):
+        f.round(x, y, .72, 6)
     f.item(11.3, -7.3, 12.4, -3.2, .04, '#DCD2C4')                                         # the stage
     f.item(4.4, 3.0, 6.0, 7.0, .3, '#DCD2C4')
     for y in (3.5, 4.4, 5.3, 6.2):
@@ -251,8 +251,8 @@ def middle(f):
     f.lift(*P.FOOD_LIFT, ACC)
     f.core('Staff\nroom')
     f.doors()
-    f.dots([(0, 2.6), (0, .2)], INK); f.dots([(-8.6, 0), (10.6, 0)], INK)
-    for x, y in ((-8.6, -1.6), (-5.22, -1.6), (4.6, -1.6), (10.6, -1.6), (5.22, 1.6)):
+    f.dots([(0, 2.6), (0, .2)], INK); f.dots([(-11.34, 0), (8.4, 0)], INK)
+    for x, y in ((-11.34, -1.6), (-5.22, -1.6), (4.6, -1.6), (8.4, -1.6), (7.02, 1.6)):
         f.dots([(x, 0), (x, y)], INK)
     f.dots([(0, 1.82), (-3.6, 1.82)], INK)
     f.dots([(8.2, 7.0), (10.2, 6.6), (10.2, .3)], ACC)
@@ -281,26 +281,29 @@ def bedroom(f, x0, front, bath_left):
 
 def bedrooms(f):
     f.shell()
-    bedroom(f, -12.54, True, True); bedroom(f, -7.62, True, False)
-    bedroom(f, -7.62, False, True); bedroom(f, 2.82, False, False); bedroom(f, 7.74, False, False)
-    f.box(5.0, -3.4, 7.55, -1.02, '#EDF1F1', '#8E857B', 3); f.item(5.2, -3.25, 6.9, -2.55, .2, '#FFFFFF')
-    f.line([(7.68, -8.34), (7.68, -1.02)], '#8E857B', 6); f.box(7.6, -4.9, 7.76, -4.0, ROOM)
-    f.item(3.0, -7.9, 3.8, -5.4, .14, '#F3EFE8'); f.item(4.4, -7.2, 5.3, -6.1, .06)
-    f.item(8.0, -1.75, 12.3, -1.12, .04, '#DCD2C4'); f.round(10.2, -3.0, .5, 4)
-    f.bed(10.3, -7.7, 12.44, -5.7, 'r')
+    bedroom(f, -12.54, True, True); bedroom(f, -7.62, True, True)
+    bedroom(f, -7.62, False, False); bedroom(f, 2.82, False, False); bedroom(f, 7.74, False, False)
+    # the apartment: a living room with a kitchen, then the bedroom with its bathroom by the corridor
+    f.item(2.87, -3.4, 3.45, -1.1, .04, '#DCD2C4'); f.item(4.75, -3.19, 5.55, -2.39, .05)
+    for x, y in ((5.15, -2.2), (5.15, -3.38), (4.56, -2.79), (5.74, -2.79)):
+        f.item(x - .2, y - .2, x + .2, y + .2, .08, '#F3EFE8')
+    f.item(5.85, -7.1, 6.7, -5.15, .14, '#F3EFE8'); f.item(4.8, -6.7, 5.4, -5.55, .06)
+    f.line([(7.68, -8.34), (7.68, -1.02)], '#8E857B', 6); f.box(7.6, -8.17, 7.76, -7.27, ROOM)
+    f.box(7.74, -3.42, 10.14, -1.02, '#EDF1F1', '#8E857B', 3); f.item(7.84, -1.8, 9.5, -1.1, .2, '#FFFFFF'); f.item(7.9, -2.9, 8.32, -2.3, .18, '#FFFFFF')
+    f.bed(7.8, -6.35, 9.9, -4.25, 'l'); f.item(10.6, -1.68, 12.3, -1.08, .04, '#DCD2C4'); f.item(12.0, -6.0, 12.45, -4.6, .04, '#DCD2C4')
     f.item(-1.9, -7.3, .1, -6.55, .12, '#F3EFE8'); f.item(-1.4, -6.2, -.4, -5.7, .06)
     f.item(1.2, -6.6, 1.95, -5.85, .16, '#F3EFE8'); f.item(1.2, -5.2, 1.95, -4.45, .16, '#F3EFE8')
     for y in (4.6, 5.4):
         f.item(-9.85, y, -9.4, y + .7)
     f.core('Linen\nroom')
     f.doors()
-    f.dots([(0, 2.6), (0, .2)], INK); f.dots([(-8.4, 0), (8.4, 0)], INK)
-    for x, y in ((-8.4, -1.5), (-6.9, -1.5), (3.5, -1.5), (-3.5, 1.5), (3.5, 1.5), (8.4, 1.5)):
+    f.dots([(0, 2.6), (0, .2)], INK); f.dots([(-8.94, 0), (8.94, 0)], INK)
+    for x, y in ((-8.94, -1.5), (-4.02, -1.5), (6.42, -1.5), (-6.42, 1.5), (4.02, 1.5), (8.94, 1.5)):
         f.dots([(x, 0), (x, y)], INK)
     f.dots([(-8.83, 6.1), (-8.83, .3)], ACC)
     for x, y, n in ((-9.0, -6.95, '01'), (-6.35, -6.95, '02'), (-3.8, 6.9, '06'), (4.0, 6.9, '05'), (8.9, 6.9, '04')):
         f.label(x, y, 'Room ' + n, '35 m²', INK, 32)
-    f.label(9.2, -4.75, 'Apartment\n03', '71 m²', INK, 32)
+    f.label(5.0, -4.35, 'Apartment\n03', '71 m²', INK, 32)
     f.label(0, -3.4, 'Lounge', ''); f.label(-1.35, 2.35, 'Lift lobby', '', INK, 28)
 
 

@@ -1,0 +1,15 @@
+{
+ "key": "exit-sign-door",
+ "title": "Exit sign for over a door",
+ "title_a": "Exit sign",
+ "title_b": "with an arrow down",
+ "accent": "#0f9a55",
+ "text": "A lit green sign for right above a door that leads out. Its arrow points down at the door.",
+ "hero": [
+  -0.5,
+  0.15,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}

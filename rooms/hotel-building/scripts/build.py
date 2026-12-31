@@ -89,6 +89,10 @@ for s, group in ((-1, "side_left"), (1, "side_right")):
         y = D0 + 2.4 * q * (i + .5)
         foot(s * SX, y, 90 * s, group, q); sec("granite-beam", s * SX, y, 4.2, 90 * s, group, 2.4, q)
         if i in (1, 4): sec("shopfront-glass", s * SX, y, P, 90 * s, group, 2.4, q)
+        elif i == (3 if s < 0 else 5):                # the doors for the people who work here: the staff's on the left, deliveries on the right
+            sec("service-entrance", s * SX, y, P, 90 * s, group, 1.2, q, name="staff_entrance" if s < 0 else "supply_door")
+            for e in (-1, 1): sec("granite-wall", s * SX, y + e * .9 * q, P, 90 * s, group, 1.2, q / 2)
+            sec("service-steps", s * (SX + .06), y, 0, 90 * s, group, 2.66, flip=s > 0)
         else:
             for e in (-1, 1): sec("granite-wall", s * SX, y + e * .6 * q, P, 90 * s, group, 1.2, q)
     sec("granite-beam", s * SX, (D0 - Y + .04) / 2, 4.2, 90 * s, group, 2.4, (D0 + Y - .04) / 2.4)            # over the open end of the covered walk
@@ -163,4 +167,5 @@ finish_room(a, R, {
     "08_back_corner": dict(eye=(35, 57, 13), look=(0, 0, 16.2), lens=32),
     "09_other_side": dict(eye=(34, -58, 5), look=(-.4, -2, 16.6), lens=32),
     "10_car_park": dict(eye=(-3.5, -28.2, 3.4), look=(4.6, -12.2, 1.9), lens=24),
+    "11_side_door": dict(eye=(-23.5, -4.5, 2.6), look=(-13.2, 3.2, 1.9), lens=28),
 }, lamps=[dict(loc=(0, LB + 2.0, P + 2.60), size=(3, 3), power=320)], exposure=-.42, sky=.85, outside=True, max_mb=40)

@@ -2,9 +2,9 @@
  "key": "ground-floor",
  "title": "Hotel ground floor",
  "title_a": "Ground floor",
- "title_b": "from the door to the lifts",
+ "title_b": "guests in front, staff behind",
  "accent": "#a05f32",
- "text": "The entrance, the reception with a lounge and a bar, the restaurant, the public toilets, and the way to the lifts. Pick a place, then tap the floor to walk.",
+ "text": "Guests come in to the reception, the lounge and the restaurant, with the lifts and toilets straight ahead. Behind them are the front office, the laundry, the kitchen and the staff's own stairs and lift. Pick a place, then tap the floor to walk.",
  "hero": [
   -0.6,
   0.95,
@@ -53,8 +53,8 @@
    ]
   },
   {
-   "label": "Open the men's toilet",
-   "back": "Close the men's toilet",
+   "label": "Open the way to the toilets",
+   "back": "Close the way to the toilets",
    "node": "bathroom-door_1/door_leaf",
    "turn": [
     0,
@@ -63,8 +63,8 @@
    ]
   },
   {
-   "label": "Open the women's toilet",
-   "back": "Close the women's toilet",
+   "label": "Open the front office",
+   "back": "Close the front office",
    "node": "bathroom-door_2/door_leaf",
    "turn": [
     0,
@@ -73,9 +73,69 @@
    ]
   },
   {
-   "label": "Open the fire door",
-   "back": "Close the fire door",
-   "node": "fire_door/door_leaf",
+   "label": "Open the staff hall",
+   "back": "Close the staff hall",
+   "node": "fire-door_5/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open the laundry",
+   "back": "Close the laundry",
+   "node": "swing-door_1/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open the kitchen",
+   "back": "Close the kitchen",
+   "node": "swing-door_2/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open the service lift",
+   "back": "Close the service lift",
+   "node": "lift_doors_3/leaf_left",
+   "slide": [
+    -0.46,
+    0,
+    0
+   ],
+   "also": [
+    {
+     "node": "lift_doors_3/leaf_right",
+     "slide": [
+      0.46,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Open the staff entrance",
+   "back": "Close the staff entrance",
+   "node": "staff_entrance/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open the delivery door",
+   "back": "Close the delivery door",
+   "node": "supply_door/door_leaf",
    "turn": [
     0,
     80,
@@ -165,16 +225,68 @@
    ]
   },
   {
-   "label": "Men's toilet",
+   "label": "Toilets",
    "eye": [
-    -11.3,
+    5.6,
+    1.6,
+    -1.4
+   ],
+   "look": [
+    3.2,
+    1.2,
+    -2.0
+   ]
+  },
+  {
+   "label": "Front office",
+   "eye": [
+    -7.2,
     1.6,
     -1.5
    ],
    "look": [
-    -11.2,
-    1.1,
-    -5.5
+    -3.2,
+    1.0,
+    -3.2
+   ]
+  },
+  {
+   "label": "Staff hall",
+   "eye": [
+    -8.6,
+    1.6,
+    -1.5
+   ],
+   "look": [
+    -9.0,
+    1.2,
+    -6.4
+   ]
+  },
+  {
+   "label": "Laundry",
+   "eye": [
+    -7.2,
+    1.6,
+    -4.1
+   ],
+   "look": [
+    -4.2,
+    1.0,
+    -8.0
+   ]
+  },
+  {
+   "label": "Kitchen",
+   "eye": [
+    11.9,
+    1.6,
+    -1.5
+   ],
+   "look": [
+    8.4,
+    1.2,
+    -8.0
    ]
   },
   {

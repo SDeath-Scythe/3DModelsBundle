@@ -1,0 +1,47 @@
+{
+ "key": "swing-door",
+ "title": "Swing door",
+ "title_a": "Swing door",
+ "title_b": "for the kitchen",
+ "accent": "#5f7f86",
+ "text": "A kitchen door with a round window, steel kick plates and a push plate. It has no handle and swings both ways.",
+ "hero": [
+  -0.55,
+  0.16,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Leaf",
+   "material": "laminate_blue_grey",
+   "colors": [
+    "#9fb0b4",
+    "#d9d6cc",
+    "#8fa394",
+    "#b9785c"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Push the door",
+   "back": "Close the door",
+   "node": "door_leaf",
+   "turn": [
+    0,
+    75,
+    0
+   ]
+  },
+  {
+   "label": "Push it the other way",
+   "back": "Close it again",
+   "node": "door_leaf",
+   "turn": [
+    0,
+    -75,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "key": "staff-lockers",
+ "title": "Staff lockers",
+ "title_a": "Staff lockers",
+ "title_b": "four side by side",
+ "accent": "#5f7a66",
+ "text": "Four steel lockers with air slots, number plates and latches. Every door opens, with a shelf and a rail behind it.",
+ "hero": [
+  -0.62,
+  0.3,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Doors",
+   "material": "steel_sage",
+   "colors": [
+    "#8fa394",
+    "#7f97ab",
+    "#c08a6a",
+    "#c9c4b8"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open locker 1",
+   "back": "Close locker 1",
+   "node": "door_1",
+   "turn": [
+    0,
+    -100,
+    0
+   ]
+  },
+  {
+   "label": "Open locker 2",
+   "back": "Close locker 2",
+   "node": "door_2",
+   "turn": [
+    0,
+    -100,
+    0
+   ]
+  },
+  {
+   "label": "Open locker 3",
+   "back": "Close locker 3",
+   "node": "door_3",
+   "turn": [
+    0,
+    -100,
+    0
+   ]
+  },
+  {
+   "label": "Open locker 4",
+   "back": "Close locker 4",
+   "node": "door_4",
+   "turn": [
+    0,
+    -100,
+    0
+   ]
+  }
+ ]
+}

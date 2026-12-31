@@ -1,0 +1,33 @@
+{
+ "key": "sign-billiards",
+ "title": "Billiard room sign",
+ "title_a": "Billiard room sign",
+ "title_b": "with an eight ball and a cue",
+ "accent": "#b08a3c",
+ "text": "A dark door sign with an eight ball and a cue in brass, for the door of the billiard room.",
+ "hero": [
+  -0.5,
+  0.2,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Picture and word",
+   "material": "brass_brushed",
+   "colors": [
+    "#c8a45c",
+    "#d9dcde",
+    "#efece4"
+   ]
+  },
+  {
+   "label": "Plate",
+   "material": "plate_dark",
+   "colors": [
+    "#22262b",
+    "#5a4636",
+    "#2f4a3f"
+   ]
+  }
+ ]
+}

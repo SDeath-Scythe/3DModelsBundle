@@ -7,14 +7,15 @@ A nine floor hotel from the outside, put together only from the pieces in `items
 - **Origin:** on the ground, in the middle of the building. The front looks towards the viewer.
 - **With its car park:** 33.60 m wide and 32.72 m deep.
 - **Groups:** `car_park`, `ground`, `entrance`, `front`, `side_left`, `side_right`, `back`, `roof`.
-- **Moving parts:** both entrance doors and the shuttle's side door slide open on a tap in the viewer.
+- **Moving parts:** both entrance doors and the shuttle's side door slide open on a tap in the viewer, and the two service doors swing in.
+- **Service doors:** `staff_entrance` on the left side and `supply_door` on the right side, each with its steps. They stand where the ground floor has its staff hall and its kitchen.
 - **To change the size:** the sections repeat. More floors is one number in `scripts/build.py`. More width needs more sections in each row.
 
 **Guessed:** the back, the sides, the roof, the depth of the building, the lamps and the entrance doors. The reference shows the front well and the rest only partly.
 
 The car park in front is a guess too: a shuttle van, two street lamps, a barrier, a parking sign and wheel stops on pavers.
 
-**Left as it is:** only a small lobby behind the glass doors is modeled, and the rest of the inside is empty. There is no staff door or fire door. The sign panel says HOTEL, and any hotel's name can go there.
+**Left as it is:** only a small lobby behind the glass doors is modeled, and the rest of the inside is empty. The sign panel says HOTEL, and any hotel's name can go there.
 
 **The outer walls:** cream stone blocks on the plain walls, brown split stone round the narrow windows and the terracotta boards, and white stone on the piers and the middle. Every floor has a white band with a moulding, and the walls end in a white cornice. The outer corners have long and short white stones, the square windows stand in deep bronze frames, bronze fins rise beside the tall glass, and patterned bronze screens fill the narrow bays. All of it is made of separate pieces that can be left out or swapped.
 

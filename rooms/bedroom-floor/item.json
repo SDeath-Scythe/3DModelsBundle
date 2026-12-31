@@ -2,9 +2,9 @@
  "key": "bedroom-floor",
  "title": "Hotel bedroom floor",
  "title_a": "Bedroom floor",
- "title_b": "six rooms and an apartment",
+ "title_b": "five rooms and an apartment",
  "accent": "#5d7f3c",
- "text": "Four double and twin layouts repeat along one corridor, each with its own bathroom, and an apartment fills the corner. Every door has its number. Pick a room, or walk the corridor and tap a door.",
+ "text": "Double and twin rooms along one corridor, each with its own bathroom, and an apartment at the end. The staff's stairs, lift and linen room stand together at the other end. Every door has its number. Pick a room, or walk the corridor and tap a door.",
  "hero": [
   -0.6,
   0.95,
@@ -93,16 +93,6 @@
    ]
   },
   {
-   "label": "Open door 207",
-   "back": "Close door 207",
-   "node": "room-door_7/door_leaf",
-   "turn": [
-    0,
-    80,
-    0
-   ]
-  },
-  {
    "label": "Open the bathroom",
    "back": "Close the bathroom",
    "node": "bathroom-door_1/door_leaf",
@@ -115,7 +105,7 @@
   {
    "label": "Open the apartment's bedroom",
    "back": "Close the apartment's bedroom",
-   "node": "bathroom-door_7/door_leaf",
+   "node": "bathroom-door_6/door_leaf",
    "turn": [
     0,
     80,
@@ -123,13 +113,33 @@
    ]
   },
   {
-   "label": "Open the fire door",
-   "back": "Close the fire door",
-   "node": "fire_door/door_leaf",
+   "label": "Open the linen room",
+   "back": "Close the linen room",
+   "node": "fire-door_4/door_leaf",
    "turn": [
     0,
     80,
     0
+   ]
+  },
+  {
+   "label": "Open the service lift",
+   "back": "Close the service lift",
+   "node": "lift_doors_3/leaf_left",
+   "slide": [
+    -0.46,
+    0,
+    0
+   ],
+   "also": [
+    {
+     "node": "lift_doors_3/leaf_right",
+     "slide": [
+      0.46,
+      0,
+      0
+     ]
+    }
    ]
   }
  ],
@@ -251,6 +261,19 @@
     11.9,
     0.9,
     7.4
+   ]
+  },
+  {
+   "label": "Linen room",
+   "eye": [
+    -8.7,
+    1.6,
+    -1.5
+   ],
+   "look": [
+    -9.0,
+    1.1,
+    -6.4
    ]
   }
  ],

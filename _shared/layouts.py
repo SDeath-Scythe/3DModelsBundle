@@ -57,10 +57,9 @@ def lining(R, x, y, turn, w=.12, h=2.70, z=0, group="furniture"):
     return o
 
 
-# ---- the rooms of the middle floor. Each function builds walls, floor, ceiling and furniture of one room in the room's own coordinates;
+# ---- the rooms of the ground floor and the middle floor. Each function builds walls, floor, ceiling and furniture of one room in the room's own coordinates;
 # its box is set by `with R.at(...)`. The side to the corridor shares its wall with the corridor (each gets half).
 WP, WW = "wall-plain", "wall-window"
-DOOR = ("wall-door", 1.2, 1.2)
 
 
 def window(R, side, s):
@@ -84,11 +83,11 @@ def meeting(R):
     x0, x1, y0, y1 = R.x0, R.x1, R.y0, R.y1
     R.fit("back", with_windows(4.8, [2.4]), skirting=True, cornice=False); window(R, "back", 0)
     R.fit("front", with_door(4.8, 4.2), half=True, skirting=True, cornice=True)
-    R.fit("left", plain(7.32), half=True, skirting=True, cornice=True); R.fit("right", plain(7.32), skirting=True, cornice=True)
+    R.fit("left", plain(7.32), half=True, skirting=True, cornice=True); R.fit("right", plain(7.32), half=True, skirting=True, cornice=True)
     R.cover("floor-room", (2.4, 2.4), "floor"); R.cover("ceiling-room", (2.4, 2.4), "ceiling", R.h)
     R.on("front", "tv", -.35, 1.10); R.on("left", "split-ac", 0, 2.18)
     R.on("right", "canvas-art", .2, 1.45)
-    R.put("planter", -1.95, 3.0); R.put("flip-chart", -1.85, -2.75, 0, 208)
+    R.put("planter", -1.95, 3.0); R.put("flip-chart", -1.92, -3.12, 0, 212)
 
     def cut_skirt(o, *ends):                               # take the cloth off an end that meets another table
         for c in o.children:
@@ -96,7 +95,7 @@ def meeting(R):
             c.data = c.data.copy(); bm = bmesh.new(); bm.from_mesh(c.data)
             for e in ends: bmesh.ops.bisect_plane(bm, geom=[*bm.verts, *bm.edges, *bm.faces], plane_co=(e * .8995, 0, 0), plane_no=(e, 0, 0), clear_outer=True)
             bm.to_mesh(c.data); bm.free()
-    U0, Y = -.12, .20
+    U0, Y = 0, .20
     for sx, t in ((1, -90), (-1, 90)):
         cut_skirt(R.put("meeting-table", U0 + .78 * sx, Y + .55, 0, t), sx)
         cut_skirt(R.put("meeting-table", U0 + .78 * sx, Y - 1.25, 0, t), -sx)
@@ -115,7 +114,7 @@ def gym(R):
     R.leave_out("socket", keep=(1, 4))
     R.fit("left", with_door(4.8, 1.2), half=True, skirting=True, cornice=True)
     R.fit("right", with_windows(4.8, [2.4]), skirting=True); window(R, "right", 0)
-    R.fit("front", plain(7.32), half=True, skirting=True, cornice=True)
+    R.fit("front", plain(7.32), skirting=True, cornice=True)
     R.cover("floor-wood", (2.4, 2.4), "floor"); R.cover("ceiling-room", (2.4, 2.4), "ceiling", R.h)
     R.on("front", "split-ac", 1.2, 2.18); R.on("front", "wall-clock", 2.7, 1.75); R.on("front", "canvas-art", -1.2, 1.45)
     for x in (2.60, 1.40): R.put("treadmill", x, 1.12)
@@ -137,61 +136,154 @@ def bookcase(R, i, *at):
 
 
 def library(R):
-    """7.32 x 4.80. The window is in the left wall, the door in the right one. Bookcases on the back and the front."""
-    B = 1.283
-    R.fit("back", plain(7.32), half=True, cornice=True); R.fit("front", plain(7.32), skirting=(0, 1, 2), cornice=True)
-    R.fit("left", with_windows(4.8, [2.4]), skirting=True); window(R, "left", 0)
-    R.fit("right", with_door(4.8, 1.2), half=True, skirting=True, cornice=True)
-    R.cover("floor-wood", (2.4, 2.4), "floor"); R.cover("ceiling-room", (2.4, 2.4), "ceiling", R.h)
-    for i in range(5): bookcase(R, i, "back", (i - 2) * B)
-    for i in range(4): R.on("back", "bookcase-filler", (i - 1.5) * B)
-    F = .75
-    for i in (0, 1): bookcase(R, 5 + i, "front", F + (i - .5) * B)
-    R.on("front", "bookcase-filler", F)
-    for lo, hi in ((R.x0, -2 * B - .600), (2 * B + .600, R.x1)): R.piece("back", "skirting", lo, hi)
-    R.put("library-ladder", -1.55, R.y1 - .422)
-    SX, SY = .60, .10
-    R.put("rug", SX, SY); R.put("coffee-table", SX, SY, .013, 90)
-    R.put("leather-armchair", SX - 1.10, SY, 0, 84); R.put("leather-armchair", SX + 1.10, SY, 0, -84)
-    R.put("book-stack", SX + .08, SY - .30, .4335, 12); R.put("open-book", SX - .10, SY + .15, .4335, 82)
-    for y in (-.55, .2502): R.put("dining-table", -2.68, y)
-    for y in (-.55, .25): R.put("dining-chair", -2.08, y, 0, -90)
-    R.put("open-book", -2.56, .30, .7503, 90); R.put("book-stack", -2.84, -.20, .7503, 40)
-    R.put("globe", -3.0, 1.05, 0, 25); R.put("newspaper-rack", -1.15, -2.10, 0, 180); R.put("planter", -3.15, -1.9)
-    R.on("front", "canvas-art", -2.10, 1.45); R.on("right", "wall-clock", .60, 1.80); R.put("tub-armchair", 3.18, .75, 0, -90)
-    for x in (-2.44, 0, 2.44): R.put("ceiling-light", x, 0, R.h + .072, 0, "ceiling")
+    """The reading lounge in front of the lifts on the middle floor: bookcases on both sides, armchairs in the middle and the tall glass in front. Open to the corridor."""
+    x0, x1 = R.x0, R.x1; n = Y_OUT - CW; B, mid = 1.283, -5.15
+    for k, s in enumerate(("left", "right")):
+        R.fit(s, plain(n), half=True, cornice=True, ends=(True, False))
+        for i in range(3): bookcase(R, i + 3 * k, s, mid + (i - 1) * B)
+        for i in range(2): R.on(s, "bookcase-filler", mid + (i - .5) * B)
+        for lo, hi in ((-Y_OUT, mid - 1.5 * B + .04), (mid + 1.5 * B - .04, -CW)): R.piece(s, "skirting", lo, hi)
+    R.fit("front", [(WP, 1.2, 1.1), (None, 0, 3.2), (WP, 1.2, 1.1)], skirting=True)
+    o = R.put("glass-curtain-wall", 0, -Y_OUT - .06, 0, 0, "wall_front"); o.scale.z = R.h / 3.205
+    way = dict(open=dict(back=.0005 - UNDER))
+    R.cover("floor-lobby", (2.4, 2.4), "floor", **way); R.cover("ceiling-room", (2.4, 2.4), "ceiling", R.h, **way)
+    R.put("rug", 0, -4.60, 0, 90); R.put("coffee-table", 0, -4.60, .013, 90)
+    for x, y, t in ((-1.05, -4.05, 78), (-1.05, -5.15, 100), (1.05, -4.05, -78), (1.05, -5.15, -100)): R.put("leather-armchair", x, y, 0, t)
+    R.put("book-stack", .06, -4.92, .4335, 12); R.put("open-book", -.06, -4.42, .4335, 82)
+    lounge_group(R, 0, -7.35, 180); R.put("planter", x0 + .42, -7.85); R.put("planter", x1 - .42, -7.85)
+    R.put("globe", x1 - .34, -2.45, 0, 25); R.put("newspaper-rack", x0 + .26, -2.10, 0, 90); R.put("library-ladder", x0 + .422, mid + .35, 0, 90)
+    R.on("left", "wall-clock", -1.75, 1.85); R.on("left", "sign-library", -1.16, 1.62); R.on("right", "canvas-art", -2.10, 1.45)
+    for y in (-2.4, -4.8, -7.0): R.put("ceiling-light", 0, y, R.h + .072, 0, "ceiling")
+
+
+def shelf(R, x, y, turn, other=False):
+    """A shelf with linen. other = the same things in other places, so that two shelves side by side don't look alike."""
+    s = R.put("laundry-shelf", x, y, 0, turn)
+    for c in s.children_recursive if other else ():
+        n = c.name.split("/")[-1]
+        if c.parent != s: continue
+        if n.startswith("sheets_"): c.location.z += .440
+        elif n.startswith(("towels_", "jug_")): c.location.z -= .440
+        elif n.startswith("basket_1"): c.location.x += .570
+        elif n.startswith("basket_2"): c.location.x -= .570
 
 
 def laundry(R):
-    """4.80 x 7.32. The door is in the front wall, the machines stand on the tiled back wall. There is no window."""
-    y0, y1 = R.y0, R.y1
-    R.fit("back", span("wall-tiled", 4.8)); R.fit("front", with_door(4.8, 4.2), half=True, skirting=True)
-    R.fit("left", plain(7.32), half=True, skirting=True); R.fit("right", plain(7.32), half=True, skirting=True)
+    """4.80 x 4.62, behind the front office. The machines stand on the tiled back wall, one door leads to the service lift and one to the office."""
+    x0, x1, y0, y1 = R.x0, R.x1, R.y0, R.y1; m = (x0 + x1) / 2
+    R.fit("back", span("wall-tiled", 4.8)); R.fit("front", doors_in(x0, x1, [(OFFICE_WAY, SMALL)]), half=True, skirting=True)
+    R.fit("left", doors_in(y0, y1, [(LAUNDRY_DOOR, DOOR)]), half=True, skirting=True); R.fit("right", plain(y1 - y0), half=True, skirting=True)
     R.cover("floor-room", (2.4, 2.4), "floor"); R.cover("ceiling-grid-led", (2.4, 2.4), "ceiling", R.h)
-    for i in range(3): R.put("washing-machine", -1.40 + .62 * i, y1 - .345); R.put("tumble-dryer", .46 + .62 * i, y1 - .345)
-    for k, y in enumerate((y1 - 1.45, y1 - 2.70, y1 - 3.95)):
-        s = R.put("laundry-shelf", -2.13, y, 0, 90)
-        for c in s.children_recursive if k % 2 else ():              # every second shelf holds the same things in other places
-            n = c.name.split("/")[-1]
-            if c.parent != s: continue
-            if n.startswith("sheets_"): c.location.z += .440
-            elif n.startswith(("towels_", "jug_")): c.location.z -= .440
-            elif n.startswith("basket_1"): c.location.x += .570
-            elif n.startswith("basket_2"): c.location.x -= .570
-    for i in range(3): R.put("dining-table", 1.98, 1.80 - .8002 * i)          # the folding table
-    for i, y in enumerate((2.0, 1.45, .55)): R.put("towel-stack", 1.98, y, .7503, -90)
-    R.put("ironing-board", -.10, -.70, 0, 4); R.put("laundry-cart", .05, 1.45, 0, 8); R.put("laundry-cart", 2.02, -.85, 0, 90)
-    R.put("housekeeping-cart", -2.09, -1.95, 0, 90); R.put("housekeeping-cart", -.70, y0 + .30, 0, 0)
-    R.on("right", "wall-clock", -1.8, 1.80); R.on("front", "fire-extinguisher", .85, .60)
+    for i in range(3): R.put("washing-machine", m - 1.40 + .62 * i, y1 - .345); R.put("tumble-dryer", m + .46 + .62 * i, y1 - .345)
+    shelf(R, x0 + .27, y1 - 1.45, 90)
+    for i in range(3): R.put("dining-table", x1 - .42, y1 - 1.25 - .8002 * i)                 # the folding table
+    for i, y in enumerate((1.05, 1.60, 2.45)): R.put("towel-stack", x1 - .42, y1 - y, .7503, -90)
+    R.put("ironing-board", m - .10, y1 - 2.35, 0, 4); R.put("laundry-cart", m + .05, y1 - 1.35, 0, 8); R.put("laundry-cart", x1 - .46, y0 + 1.08)
+    R.put("housekeeping-cart", m - .15, y0 + .30)
+    R.on("right", "wall-clock", y1 - 2.05, 1.80); R.on("front", "fire-extinguisher", m + .85, .60)
+
+
+def front_office(R):
+    """4.80 x 2.58, behind the reception desk. A narrow door leads to the desk and one to the laundry."""
+    x0, x1, y0, y1 = R.x0, R.x1, R.y0, R.y1
+    R.fit("front", doors_in(x0, x1, [(OFFICE_DOOR, SMALL)]), half=True, skirting=True, cornice=True); R.fit("back", doors_in(x0, x1, [(OFFICE_WAY, SMALL)]), half=True, skirting=True, cornice=True)
+    for s in ("left", "right"): R.fit(s, plain(y1 - y0), half=True, skirting=True, cornice=True)
+    R.cover("floor-room", (2.4, 2.4), "floor"); R.cover("ceiling-grid-led", (2.4, 2.4), "ceiling", R.h)
+    R.door("back", "bathroom-door", OFFICE_WAY); R.patch("floor-room", (2.4, 2.4), OFFICE_WAY - .39, OFFICE_WAY + .39, y1 + UNDER, y1 + T - UNDER, "floor_office_way")
+    for i, x in enumerate((x0 + .95, x0 + 2.45)):
+        R.put("desk", x, y1 - .27); R.put("office-chair", x - .05, y1 - .85, 0, 180, pose={"swivel": (0, 0, (12, -16)[i])})
+        R.put("telephone", x + .38, y1 - .26, .7505, 0); R.put("notepad", x - .05, y1 - .36, .7505, (6, -8)[i])
+    R.on("back", "canvas-art", x0 + 1.70, 1.62); R.on("left", "wall-clock", y0 + 1.6, 1.85); R.on("right", "split-ac", (y0 + y1) / 2, 2.18)
+    bookcase(R, 2, "front", x0 + 2.55); bookcase(R, 5, "front", x0 + 3.90)
+
+
+def service_hall(R):
+    """Where deliveries and dirty linen come through: between the staff door, the service lift and the laundry."""
+    x0, x1 = R.x0, R.x1
+    R.put("laundry-cart", x1 - .36, 2.55, 0, 90); R.put("laundry-cart", x1 - .36, 3.45, 0, 90); R.on("left", "fire-extinguisher", 3.35, .60)
+    R.on("left", "wall-clock", 4.3, 1.85); R.put("luggage-cart", x0 + .42, 5.2, 0, 90)
+
+
+def staff_room(R):
+    """Lockers and a table, for the staff's breaks."""
+    x0, x1 = R.x0, R.x1
+    for y in (2.35, 3.555): R.on("right", "staff-lockers", y)
+    R.put("dining-table", x0 + .43, 4.35)
+    for y, t in ((3.83, 180), (4.87, 0)): R.put("dining-chair", x0 + .43, y, 0, t)
+    R.put("cup-and-saucer", x0 + .35, 4.22, .7503, 30); R.put("cup-and-saucer", x0 + .50, 4.52, .7503, 200)
+    R.on("left", "wall-clock", 4.35, 1.75); R.put("water-cooler", x1 - .22, 4.75, 0, -90); R.put("floor-bin", x1 - .20, 5.20); R.on("left", "fire-extinguisher", 3.35, .60)
+
+
+def linen_room(R):
+    """Clean linen and the housekeeping carts, beside the service lift."""
+    x0, x1 = R.x0, R.x1
+    for i, y in enumerate((2.30, 3.60, 4.90)): shelf(R, x1 - .27, y, -90, i == 1)
+    R.put("housekeeping-cart", x0 + .30, 4.15, 0, 90); R.put("housekeeping-cart", x0 + .30, 5.60, 0, 90)
+    R.on("left", "fire-extinguisher", 3.25, .60); R.on("left", "wall-clock", 4.8, 1.85)
+
+
+TOILETS = (2.62, 7.52)                                             # back wall of the hall in front of the toilets, back wall of the toilets
+
+
+def toilets_block(R, unit, lobby_side):
+    """The public toilets: a short hall off the lobby, and behind it a room for men and one for women. lobby_side = the side where the lobby is."""
+    x0, x1 = UNITS[unit]; hy, yb = TOILETS; m = (x0 + x1) / 2; far = "left" if lobby_side == "right" else "right"
+    rooms = ((x0, m - .06, True), (m + .06, x1, False))
+    with R.at("toilets_hall", 0, 0, 0, x0, x1, Y_IN, hy):
+        R.fit("back", doors_in(x0, x1, [((a + b) / 2, SMALL) for a, b, _ in rooms]), half=True, skirting=True, cornice=True)
+        R.fit("front", plain(x1 - x0), half=True, skirting=True, cornice=True); R.fit(far, plain(hy - Y_IN), half=True, skirting=True, cornice=True)
+        R.fit(lobby_side, doors_in(Y_IN, hy, [(HALL_DOOR, SMALL)]), half=True, skirting=True, cornice=True)
+        R.cover("floor-lobby", (2.4, 2.4), "floor"); R.cover("ceiling-room", (2.4, 2.4), "ceiling", R.h)
+        for a, b, men in rooms:
+            x = (a + b) / 2; R.door("back", "bathroom-door", x); R.on("back", "sign-men" if men else "sign-women", x + .62, 1.62)
+            R.patch("floor-lobby", (2.4, 2.4), x - .39, x + .39, hy + UNDER, hy + T - UNDER, "floor_men" if men else "floor_women")
+        R.on("front", "canvas-art", m, 1.45); e = 1 if far == "right" else -1; fx = x1 if e > 0 else x0
+        R.put("planter", fx - .40 * e, Y_IN + .40)
+        for x in (m - 1.2, m + 1.2): R.put("ceiling-light", x, (Y_IN + hy) / 2, R.h + .072, 0, "ceiling")
+    for a, b, men in rooms:
+        with R.at("toilet_men" if men else "toilet_women", 0, 0, 0, a, b, hy + T, yb):
+            R.fit("front", [(TL, 1.2, .57), (TD, 1.2, 1.2), (TL, 1.2, .57)], half=True)
+            for s in ("left", "right"): R.fit(s, span(TL, yb - hy - T), half=True)
+            R.fit("back", span(TL, b - a))
+            R.cover("floor-lobby", (2.4, 2.4), "floor"); R.cover("ceiling-room", (2.4, 2.4), "ceiling", R.h)
+            toilets(R, men)
+
+
+KITCHEN_DOOR, SUPPLY_DOOR = 11.34, 7.61                            # x of the door to the restaurant, y of the door for deliveries
+OFFICE_DOOR, OFFICE_WAY = -7.00, -3.50                             # x of the door behind the desk, and of the one from the office to the laundry
+
+
+def kitchen(R):
+    """4.80 x 7.32, behind the restaurant. The food lift in the back corner goes up to the pantry of the event hall."""
+    x0, x1, y0, y1 = R.x0, R.x1, R.y0, R.y1
+    R.fit("front", doors_in(x0, x1, [(KITCHEN_DOOR, ("wall-tiled-door-wide", 1.2, 1.2))], TL), half=True); R.fit("left", span(TL, y1 - y0), half=True)
+    R.fit("back", span(TL, x1 - x0)); R.fit("right", doors_in(y0, y1, [(SUPPLY_DOOR, DOOR)], TL))
+    R.cover("floor-room", (2.4, 2.4), "floor"); R.cover("ceiling-grid-led", (2.4, 2.4), "ceiling", R.h)
+    R.put("food-lift", x0 + .45, y1 - .45, name="food_lift"); R.door("right", "fire-door", SUPPLY_DOOR, inside=True, name="supply_door"); R.on("right", "exit-sign-door", SUPPLY_DOOR, 2.24)
+
+
+def pantry(R):
+    """4.80 x 7.32, across the corridor from the event hall. Food comes up in the food lift and goes out through the swing door."""
+    x0, x1, y0, y1 = R.x0, R.x1, R.y0, R.y1; m = (x0 + x1) / 2
+    R.fit("back", with_windows(4.8, [2.4]), skirting=True); window(R, "back", m)
+    R.fit("front", doors_in(x0, x1, [(PANTRY_DOOR, DOOR)]), half=True, skirting=True); R.fit("left", plain(y1 - y0), half=True, skirting=True); R.fit("right", plain(y1 - y0), skirting=True)
+    R.cover("floor-lobby", (2.4, 2.4), "floor"); R.cover("ceiling-grid-led", (2.4, 2.4), "ceiling", R.h)
+    R.put("food-lift", x0 + .45, y1 - .45, name="food_lift")
+    R.on("right", "kitchen-units", 5.6); R.put("drinks-station", x1 - .305, 3.35, 0, -90); R.put("coffee-machine", x1 - .32, 3.70, .9003, -90); R.put("juice-dispenser", x1 - .30, 3.05, .9003, -90)
+    for i in range(3): R.put("dining-table", m - .8002 + .8002 * i, 4.90)                    # the table where the plates are filled
+    for i in range(6): R.put("plate-setting", m - .95 + .38 * i, 4.90 + (-.16 if i % 2 else .16), .7503, 0)
+    R.put("tea-trolley", x0 + .30, 5.75, 0, 90); R.put("tea-trolley", x0 + .30, 4.80, 0, 90); R.on("left", "wall-clock", 3.6, 1.85)
+    for i in range(3): R.put("banquet-chair", x0 + .36 + .62 * i, y0 + .40, 0, 180)
+    R.put("paper-cups", x1 - .30, 2.40 + 1.0, .9003); R.put("floor-bin", x1 - .22, 2.35); R.on("front", "fire-extinguisher", x1 - .45, .60)
 
 
 def event_hall(R):
-    """7.32 x 9.72. The windows are in the right wall, the doors in the left one, the stage at the back."""
+    """7.32 x 9.72. The windows are in the right wall, two double doors in the left one, the stage at the back."""
     x0, x1, y0, y1 = R.x0, R.x1, R.y0, R.y1
     R.fit("back", plain(7.32), skirting=True); R.fit("front", plain(7.32), half=True, skirting=True)
     R.fit("right", with_windows(9.72, [2.4, 7.32]), skirting=True)
     for y in (-2.46, 2.46): window(R, "right", y)
-    R.fit("left", with_door(9.72, 1.2), half=True, skirting=True)
+    R.fit("left", doors_in(y0, y1, [(d - (R.cells[R.cell]["x"]), DOUBLE) for d in EVENT_DOORS]), half=True, skirting=True)
     R.cover("floor-lobby", (2.4, 2.4), "floor"); R.cover("ceiling-grid-led", (2.4, 2.4), "ceiling", R.h)
     for y in (-2.6, .8): R.put("cassette-ac", 0, y, R.h, group="ceiling")
     SY, SH = y1 - 1.245, .400
@@ -199,7 +291,7 @@ def event_hall(R):
     R.put("head-table", -1.35, SY - .45, SH)
     for x in (-1.85, -.85): R.put("banquet-chair", x, SY + .02, SH); R.put("water-bottle", x + .28, SY - .42, SH + .7495)
     R.put("lectern", 1.75, SY - .55, SH); R.put("flip-chart", -3.02, 3.30, 0, 28); R.put("planter", x1 - .40, y1 - .40)
-    for tx, ty in ((-1.90, .55), (1.90, .55), (1.90, -2.75)):
+    for tx, ty in ((-.85, -1.45), (1.95, .05), (1.95, -3.05)):
         R.put("banquet-table", tx, ty)
         for k in range(6):
             t = math.radians(90 + 50 + k * 52); c, s = math.cos(t), math.sin(t)
@@ -210,49 +302,58 @@ def event_hall(R):
     R.put("dining-table", -.90, y0 + .42); R.put("paper-cups", -.98, y0 + .45, .7503)
     for i in range(4): R.put("water-bottle", -.72 + .09 * (i % 2), y0 + .30 + .09 * (i // 2), .7503, 70 * i)
     R.put("water-cooler", -1.75, y0 + .22, 0, 180); R.put("planter", x0 + .40, y0 + .40)
-    R.on("front", "wall-clock", 1.9, 1.90); R.on("front", "canvas-art", -.90, 1.45); R.on("left", "canvas-art", -1.4, 1.45)
-    for y in (-1.75, -1.10): R.put("covered-chair", x0 + .38, y, 0, 90)
+    R.on("front", "wall-clock", 1.9, 1.90); R.on("front", "canvas-art", -.90, 1.45); R.on("left", "canvas-art", -1.2, 1.45)
+    for y in (-1.55, -.90): R.put("covered-chair", x0 + .38, y, 0, 90)
 
 
 def billiards(R):
-    """9.72 x 7.32. The door is in the front wall, the windows in the back one."""
+    """4.80 x 7.32. The door is in the front wall, the window in the back one, one table in the middle."""
     x0, x1, y0, y1 = R.x0, R.x1, R.y0, R.y1
-    R.fit("back", with_windows(9.72, [2.4, 7.32]), skirting=True)
-    for x in (-2.46, 2.46): window(R, "back", x)
-    R.fit("front", with_door(9.72, 9.12), half=True, skirting=True)
-    R.fit("left", plain(7.32), half=True, skirting=True); R.fit("right", plain(7.32), skirting=True)
+    R.fit("back", with_windows(4.8, [2.4]), skirting=True); window(R, "back", 0)
+    R.fit("front", with_door(4.8, 2.4), half=True, skirting=True)
+    for s in ("left", "right"): R.fit(s, plain(7.32), half=True, skirting=True)
     R.cover("floor-lobby", (2.4, 2.4), "floor"); R.cover("ceiling-grid", (2.4, 2.4), "ceiling", R.h)
-    for x in (-3.0, 0.6): R.put("cassette-ac", x, .9, R.h, group="ceiling")
-    for x in (-2.35, 1.55): R.put("pool-table", x, -1.40); R.put("billiard-lamp", x, -1.40, R.h, group="ceiling")
-    R.on("left", "cue-rack", -1.40, .42); R.on("front", "cue-rack", -.65, .42)
-    SX = -2.46
-    R.put("rug", SX, 1.95); R.put("leather-sofa", SX, 2.95); R.put("coffee-table", SX, 1.85, .013)
-    R.put("leather-armchair", SX - 1.62, 1.85, 0, 78); R.put("leather-armchair", SX + 1.62, 1.85, 0, -78)
-    R.put("bar-counter", x1 - 1.25, 2.05, 0, -90)
-    for y in (1.30, 2.05, 2.80): R.put("bar-stool", x1 - 2.0, y, 0, 90)
-    R.put("coffee-machine", x1 - 1.27, 2.95, 1.0803, -90)
-    for i in range(4): R.put("cup-and-saucer", x1 - 1.18 - .17 * (i % 2), 2.42 - .17 * (i // 2), 1.0803, 35 * i)
-    R.on("right", "canvas-art", 2.05, 1.45); R.on("back", "canvas-art", 0, 1.45); R.on("front", "wall-clock", 2.6, 1.80); R.on("front", "canvas-art", -3.1, 1.45)
-    R.put("planter", x0 + .42, y1 - .42); R.put("planter", .9, y1 - .42); R.put("round-table", x1 - .45, -1.2)
+    R.put("cassette-ac", 0, 2.1, R.h, group="ceiling"); R.put("pool-table", 0, -.55, 0, 90); R.put("billiard-lamp", 0, -.55, R.h, 90, group="ceiling")
+    R.on("left", "cue-rack", -.55, .42); R.on("right", "canvas-art", -.55, 1.45)
+    R.put("leather-sofa", 0, 3.02); R.put("coffee-table", 0, 1.98)
+    R.put("leather-armchair", -1.72, 2.25, 0, 72); R.put("leather-armchair", 1.72, 2.25, 0, -72)
+    R.put("round-table", x0 + .42, y0 + .55); R.put("dining-chair", x0 + .42, y0 + 1.12); R.put("cup-and-saucer", x0 + .36, y0 + .60, .7203, 30)
+    R.on("front", "wall-clock", 1.45, 1.80); R.put("planter", x1 - .42, y0 + .42); R.put("planter", x0 + .40, y1 - .40); R.put("planter", x1 - .40, y1 - .40); R.on("left", "canvas-art", 1.6, 1.45)
 
 
-def corridor(R, front, back, arts=()):
+EVENT_DOORS, PANTRY_DOOR = (4.60, 8.40), 10.60                     # x of the double doors of the event hall, and of the pantry's door
+
+
+def staff_doors(R, side, way_out=False):
+    """The two doors to the staff core. They stand in the same place on every floor. A lever and a sign keep guests out;
+    way_out = the stairs are the guests' second way out of this floor, so that door has its push bar on this side and an exit sign over it."""
+    e = 1 if side == "back" else -1; edge = R.y1 if e > 0 else R.y0
+    for k, key in (("stairs", "fire-door"), ("room", "fire-door")):
+        x = STAFF_X[k]; out = way_out and k == "stairs"; R.door(side, key, x, inside=not out)
+        R.on(side, "exit-sign-door", x, 2.24) if out else R.on(side, "sign-staff", x + .74, 1.55)
+        R.patch("floor-lobby", (2.4, 2.4), x - .47, x + .47, *sorted((edge + e * UNDER, edge + e * (T - UNDER))), "floor_staff_" + k)
+
+
+def corridor(R, front, back, arts=(), names=()):
     """The corridor from end to end, open to the lift lobby at the back and to the lounge at the front.
-    front, back = [(x of the door, its number), ...]; arts = [(side, x), ...] for the pictures."""
+    front, back = [(x of the door, its number or its kind), ...], where the kind is "hall" for a double door, "swing" for a door that swings both ways;
+    arts = [(side, x), ...] for the pictures; names = [(side, x, sign, height), ...] for the signs with a room's name. The doors to the staff core are always there."""
     XL, XR = UNITS["U1"][0], UNITS["U4"][1]; c0, c1 = UNITS["C"]
     with R.at("corridor", 0, 0, 0, XL, XR, -CW, CW):
         for side, doors in (("front", front), ("back", back)):
+            cut = [(x, DOUBLE if k == "hall" else DOOR) for x, k in doors] + ([(x, DOOR) for x in STAFF_X.values()] if side == "back" else [])
             for x0, x1 in ((XL, c0), (c1, XR)):
-                R.zone(x0, x1, -CW, CW); out, a = [], x0
-                for x, _ in sorted(d for d in doors if x0 < d[0] < x1): out += span(WP, x - .6 - a) + [DOOR]; a = x + .6
-                R.fit(side, out + span(WP, x1 - a), half=True, skirting=True, cornice=True, ends=(x0 < 0, x0 > 0))
+                R.zone(x0, x1, -CW, CW)
+                R.fit(side, doors_in(x0, x1, [d for d in cut if x0 < d[0] < x1]), half=True, skirting=True, cornice=True, ends=(x0 < 0, x0 > 0))
                 s = -1 if x0 < 0 else 1                       # skirting and cornice go round the corner of the opening
                 for what, d, z in (("skirting", .014, 0), ("cornice", .12, R.h)): R.piece(side, what, *sorted((s * 2.7, s * (2.7 - d))), z)
-            R.zone(XL, XR, -CW, CW)
-            for x, num in doors:
-                R.door(side, "room-door", x); sg = 1 if side == "back" else -1
-                R.on(side, "room-number-plate", x - .74 * sg, 1.55); R.number(side, num, x - .74 * sg, 1.55, .0145)
-                R.patch("floor-lobby", (2.4, 2.4), x - .47, x + .47, *sorted((sg * (CW + UNDER), sg * (CW + T - UNDER))), f"floor_door_{num}")
+            R.zone(XL, XR, -CW, CW); sg = 1 if side == "back" else -1
+            for x, k in doors:
+                R.door(side, {"hall": "hall-door", "swing": "swing-door"}.get(k, "room-door"), x); w = .82 if k == "hall" else .47
+                if k == "swing": R.on(side, "sign-staff", x - .74, 1.55)
+                elif k != "hall": R.on(side, "room-number-plate", x - .74 * sg, 1.55); R.number(side, k, x - .74 * sg, 1.55, .0145)
+                R.patch("floor-lobby", (2.4, 2.4), x - w, x + w, *sorted((sg * (CW + UNDER), sg * (CW + T - UNDER))), f"floor_door_{side}_{x:.0f}")
+            if side == "back": staff_doors(R, side, way_out=True)
         for side in ("left", "right"): R.fit(side, [("wall-end", 1.8, 1.8)])
         n = 10; w = (XR - XL) / n
         for i in range(n):
@@ -260,6 +361,7 @@ def corridor(R, front, back, arts=()):
             o = R.put("ceiling-corridor", x, 0, R.h, 90, "ceiling"); o.scale.y = w / 2.4 + .0005; o.scale.x = 1 + 2 * UNDER / 1.8
             R.put("ceiling-light", x, 0, R.h + .072, 0, "ceiling")
         for side, x in arts: R.on(side, "wall-art-panel", x, 1.05)
+        for side, x, key, z in names: R.on(side, "sign-" + key, x, z)
         for x in (-2.98, 2.98): R.put("floor-bin", x, -.72)
 
 
@@ -283,12 +385,16 @@ def lounge(R):
 
 def middle_floor(R, number="1", up=RISE, down=GROUND_RISE):
     u = {k: sum(v) / 2 for k, v in UNITS.items()}; yc, half = (Y_IN + Y_OUT) / 2, (Y_OUT - Y_IN) / 2; big = (u["U3"] + u["U4"]) / 2
-    lobby(R, number, up, down); lounge(R)
-    corridor(R, [(-11.94, number + "01"), (-6.42, number + "02"), (4.02, number + "03")], [(-11.34, number + "06"), (-3.42, number + "05"), (11.94, number + "04")],
-             [("front", -9.2), ("front", -4.4), ("front", 6.6), ("front", 9.6), ("back", -8.6), ("back", -5.6), ("back", 4.6), ("back", 8.0)])
-    for cell, f, x, y, t, w, d in (("meeting_room", meeting, u["U1"], -yc, 180, 2.4, half), ("gym", gym, u["U2"], -yc, -90, half, 2.4), ("event_hall", event_hall, big, -yc, -90, half, 4.86),
-                                   ("library", library, u["U1"], yc, -90, half, 2.4), ("laundry_room", laundry, u["U2"], yc, 0, 2.4, half), ("billiard_room", billiards, big, yc, 0, 4.86, half)):
+    lobby(R, number, up, down, side="left"); staff_core(R, number, "staff_room", staff_room, up, down)
+    corridor(R, [(-11.34, number + "01"), (u["U2"], number + "02"), *((x, "hall") for x in EVENT_DOORS)], [(7.02, number + "03"), (PANTRY_DOOR, "swing")],
+             [("front", -9.0), ("front", -3.5), ("front", 6.5), ("front", 11.2), ("back", -5.2), ("back", 4.6)],
+             [("front", -11.34 + .74, "gym", 1.755), ("front", u["U2"] + .74, "billiards", 1.755), ("back", 7.02 - .74, "meeting", 1.755), ("front", EVENT_DOORS[0] + 1.10, "events", 1.62), ("front", EVENT_DOORS[1] - 1.10, "events", 1.62)])
+    with R.at("library", 0, 0, 0, *UNITS["C"], -Y_OUT, -CW): library(R)
+    toilets_block(R, "U2", "right")
+    for cell, f, x, y, t, w, d in (("gym", gym, u["U1"], -yc, -90, half, 2.4), ("billiard_room", billiards, u["U2"], -yc, 180, 2.4, half),
+                                   ("event_hall", event_hall, big, -yc, -90, half, 4.86), ("meeting_room", meeting, u["U3"], yc, 0, 2.4, half)):
         with R.at(cell, x, y, t, -w, w, -d, d): f(R)
+    with R.at("event_pantry", 0, 0, 0, *UNITS["U4"], Y_IN, Y_OUT): pantry(R)
 
 
 # ---- the bedroom floors. A unit is 7.32 m deep and 4.80 m wide: x runs from the window (left) to the corridor (right).
@@ -420,14 +526,14 @@ def apartment(R):
 
 def bedroom_floor(R, number="2", up=RISE, down=RISE):
     u = {k: sum(v) / 2 for k, v in UNITS.items()}; yc, half = (Y_IN + Y_OUT) / 2, (Y_OUT - Y_IN) / 2
-    lobby(R, number, up, down); lounge(R)
+    lobby(R, number, up, down); lounge(R); staff_core(R, number, "linen_room", linen_room, up, down)
     n = lambda i: f"{number}{i:02d}"
     corridor(R, [(u["U1"] + 1.2, n(1)), (u["U2"] + 1.2, n(2)), (u["U3"] + 1.2, n(3))],
-             [(u["U4"] - 1.2, n(4)), (u["U3"] - 1.2, n(5)), (u["U2"] - 1.2, n(6)), (u["U1"] - 1.2, n(7))],
-             [("front", -11.2), ("front", -6.4), ("front", 4.3), ("front", 10.4), ("back", -8.9), ("back", -4.6), ("back", 6.4), ("back", 11.0)])
-    for i, unit, side, twin in ((1, "U1", -1, False), (2, "U2", -1, True), (4, "U4", 1, True), (5, "U3", 1, False), (6, "U2", 1, False), (7, "U1", 1, True)):
+             [(u["U4"] - 1.2, n(4)), (u["U3"] - 1.2, n(5)), (u["U2"] - 1.2, n(6))],
+             [("front", -11.2), ("front", -6.4), ("front", 4.3), ("front", 10.4), ("back", -4.6), ("back", 6.4), ("back", 11.0)])
+    for i, unit, side, twin in ((1, "U1", -1, False), (2, "U2", -1, True), (4, "U4", 1, True), (5, "U3", 1, False), (6, "U2", 1, False)):
         t = 90 if side < 0 else -90                                # the window looks out, the door goes to the corridor
-        back_is_left = side < 0                                    # the wall with the beds is on the low side of x in front, on the high side at the back
-        out_back = unit == ("U1" if back_is_left else "U4"); out_front = unit == ("U4" if back_is_left else "U1")
+        out_back, out_front = unit == "U4" and side > 0, unit == "U4" and side < 0            # the end walls of the building are not shared
+        if side < 0 and unit == "U1": out_back = True
         with R.at(f"room_{i:02d}", u[unit], side * yc, t, -half, half, -2.4, 2.4): bedroom(R, twin, not out_front, not out_back)
     with R.at("room_03", (u["U3"] + u["U4"]) / 2, -yc, 90, -half, half, -4.86, 4.86): apartment(R)

@@ -36,14 +36,16 @@ see_through(R)
 up = GROUND_RISE if which == "ground" else RISE
 for z in ZONES:
     if z["cell"] == "stairs_way": z["h"] = up - .20
+ZONES[:] = [z for z in ZONES if z["cell"] not in ("stairs", "staff_stairs")]
 if which != "ground": ZONES.append(dict(cell="corridor", x0=UNITS["U1"][0], x1=UNITS["U4"][1], y0=-CW, y1=CW, h=2.70))
 ZONES.append(dict(cell="stairs", x0=UNITS["C"][0], x1=UNITS["C"][1], y0=STAIR_Y, y1=Y_OUT, h=up - .20))
-for i, x in enumerate(LIFTS): ZONES.append(dict(cell=f"lift_{i+1}", x0=x - .80, x1=x + .80, y0=LOBBY + T + .06, y1=LOBBY + T + 1.46, h=2.25))
+ZONES.append(dict(cell="staff_stairs", x0=STAFF["stairs"][0], x1=STAFF["stairs"][1], y0=Y_IN, y1=Y_OUT, h=up - .20))
+for i, (x, y) in enumerate([(x, LOBBY) for x in LIFTS] + [(STAFF_X["room"], STAFF["lift_y"])]): ZONES.append(dict(cell=f"lift_{i+1}", x0=x - .80, x1=x + .80, y0=y + T + .06, y1=y + T + 1.46, h=2.25))
 R.put("sign-digits", 0, -40, -60, 0, "furniture", name="spare_digits")
 bpy.context.view_layer.update()
 
-DOORS = {"room-door": ("door_leaf",), "bathroom-door": ("door_leaf",), "fire-door": ("door_leaf",), "lift-doors": ("leaf_left", "leaf_right"), "sliding-entrance": ("door_left", "door_right")}
-FIXED = ("wall-plain", "wall-door", "wall-door-narrow", "wall-end", "wall-marble", "wall-tiled", "wall-tiled-door", "wall-window", "wall-wood", "floor-corridor", "floor-lobby", "floor-room", "floor-wood",
+DOORS = {"room-door": ("door_leaf",), "bathroom-door": ("door_leaf",), "fire-door": ("door_leaf",), "swing-door": ("door_leaf",), "hall-door": ("door_leaf_left", "door_leaf_right"), "lift-doors": ("leaf_left", "leaf_right"), "sliding-entrance": ("door_left", "door_right")}
+FIXED = ("wall-plain", "wall-door", "wall-door-narrow", "wall-door-double", "wall-end", "wall-marble", "wall-tiled", "wall-tiled-door", "wall-tiled-door-wide", "wall-window", "wall-wood", "floor-corridor", "floor-lobby", "floor-room", "floor-wood",
          "ceiling-corridor", "ceiling-grid", "ceiling-grid-led", "ceiling-room", "ceiling-tray")
 roots = [o for o in R.root.children_recursive if o.get("item")]
 FRONT = Vector((0, -1, 0))
@@ -66,7 +68,7 @@ for o in roots:
     if group.startswith("wall_"): p = Vector((mid.x, mid.y, mid.z)) + facing * .25
     if cell == "front": zi = -1
     elif o["item"] == "lift-cabin": zi = next(i for i, z in enumerate(ZONES) if z["cell"] == "lift_" + o.name[-1])
-    else: zi = zone_of(p, "stairs" if cell == "stairs" else cell)
+    else: zi = zone_of(p, cell)
     it = dict(node=o.name, key=o["item"], group=group, zone=zi, fixed=int(o["item"] in FIXED), size=round(max(b - a for a, b in zip(lo, hi)), 3))
     if o["item"] in DOORS:
         c = Vector((m.translation.x, m.translation.y, 0))
@@ -124,7 +126,7 @@ full = np.zeros((ny, nx), bool); inside = np.zeros((ny, nx), bool)
 for z in ZONES:
     inside[int((z["y0"] - gy0) / STEP):int(math.ceil((z["y1"] - gy0) / STEP)), int((z["x0"] - gx0) / STEP):int(math.ceil((z["x1"] - gx0) / STEP))] = True
 for d in doors:                                           # the bit of floor in every doorway
-    i, j = int((d["x"] - gx0) / STEP), int((d["y"] - gy0) / STEP); inside[max(0, j - 14):j + 14, max(0, i - 14):i + 14] = True
+    i, j = int((d["x"] - gx0) / STEP), int((d["y"] - gy0) / STEP); k = 18 if d["key"] == "hall-door" else 14; inside[max(0, j - k):j + k, max(0, i - k):i + k] = True
 if which == "ground": inside[int((-4.0 - gy0) / STEP):int((-1.4 - gy0) / STEP), int((2.6 - gx0) / STEP):int((2.9 - gx0) / STEP)] = True
 down, ax, ay = Vector((0, 0, -1)), Vector((1, 0, 0)), Vector((0, 1, 0))
 for j in range(ny):

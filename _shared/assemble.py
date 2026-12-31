@@ -16,6 +16,21 @@ OUT = {"wall_back": (0, 1, 0), "wall_front": (0, -1, 0), "wall_left": (-1, 0, 0)
 UNDER = .012                                                     # how far walls, floors and ceilings run on behind each other in the corners
 
 
+def tint(m, look, color):
+    """A copy of a material in another color. A texture stays and is multiplied by the color, which a GLB can hold."""
+    t = m.copy(); t.name = f"{m.name.split('.')[0]}_{look}"; nt = t.node_tree; b = nt.nodes["Principled BSDF"].inputs["Base Color"]; c = srgb(color)
+    if not b.is_linked: b.default_value = c
+    else:
+        n = b.links[0].from_node
+        if n.type == "MIX":
+            for i in n.inputs:
+                if i.type == "RGBA" and not i.is_linked and i.enabled: i.default_value = c
+        else:
+            src = b.links[0].from_socket; x = nt.nodes.new("ShaderNodeMix"); x.data_type, x.blend_type = "RGBA", "MULTIPLY"; x.inputs[0].default_value = 1
+            nt.links.new(src, x.inputs[6]); x.inputs[7].default_value = c; nt.links.new(x.outputs[2], b)
+    t.diffuse_color = c; return t
+
+
 class Room:
     def __init__(self, key, x0, x1, y0, y1, h=2.70, groups=("floor", "furniture", *OUT), light=False):
         self.light = light                                       # use the light copies of the items (see tools/light_items.mjs), for whole floors
@@ -23,6 +38,7 @@ class Room:
         self.x0, self.x1, self.y0, self.y1 = x0, x1, y0, y1
         self.col = bpy.data.collections[key]
         self.lib, self.n, self.groups, self.same, self.trimmed, self.cell, self.cells = {}, {}, {}, {}, {}, None, {}
+        self.look, self.dyed = None, {}                          # a set of room colors, see looks.py
         for g in groups:
             self.groups[g] = empty(g, self.root)
 
@@ -72,6 +88,21 @@ class Room:
         self.lib[key] = top[0]
         return top[0]
 
+    def dye(self, key, mesh):
+        """The same mesh with the fabrics of the current look. Each one is made once, so copies in one look still share it."""
+        name, colors = self.look
+        def want(m): b = m.name.split(".")[0]; return colors.get(f"{key}/{b}") or colors.get(b)
+        if mesh is None or not any(m and want(m) for m in mesh.materials): return mesh
+        if (mesh.name, name) not in self.dyed:
+            d = mesh.copy(); d.name = f"{mesh.name}__{name}"
+            for i, m in enumerate(mesh.materials):
+                if not (m and want(m)): continue
+                k = (m.name, want(m))
+                if k not in self.dyed: self.dyed[k] = tint(m, name, want(m))
+                d.materials[i] = self.dyed[k]
+            self.dyed[(mesh.name, name)] = d
+        return self.dyed[(mesh.name, name)]
+
     def put(self, key, x, y, z=0, turn=0, group="furniture", name=None, pose=None):
         """Place an item. turn is in degrees, seen from above. pose = {part: (rx, ry, rz) degrees} opens a door and so on."""
         self.n[key] = self.n.get(key, 0) + 1
@@ -81,6 +112,7 @@ class Room:
 
         def copy(o, parent):
             c = bpy.data.objects.new(f"{nm}/{o.name.split('.')[0]}" if parent != top else nm, o.data)
+            if self.look: c.data = self.dye(key, o.data)
             self.col.objects.link(c)
             c.parent = parent
             c.rotation_mode = "XYZ"
@@ -138,7 +170,7 @@ class Room:
                 on = where is True or i in (where or ())
                 if not on: continue
                 if what == "skirting" and key and "door" in key:                    # only the bits beside the door frame
-                    d = {"wall-door": .529}.get(key, .454)
+                    d = {"wall-door": .529, "wall-door-double": .900}.get(key, .454)
                     for lo, hi in ((a, a + w / 2 - d), (a + w / 2 + d, a + w)):
                         if hi - lo > .004: self.piece(side, what, lo, hi, zz)
                 elif key: self.piece(side, what, a, a + w, zz)

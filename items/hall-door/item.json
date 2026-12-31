@@ -1,0 +1,46 @@
+{
+ "key": "hall-door",
+ "title": "Hall door",
+ "title_a": "Hall door",
+ "title_b": "in walnut and brass",
+ "accent": "#7a4a2c",
+ "text": "A double door for the event hall: two walnut leaves with thin brass lines and tall brass pull bars. Both leaves swing open.",
+ "hero": [
+  -0.55,
+  0.16,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Pull bars and lines",
+   "material": "brass_brushed",
+   "colors": [
+    "#c8a45c",
+    "#c4c4c2",
+    "#2b2b2c"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open the left leaf",
+   "back": "Close the left leaf",
+   "node": "door_leaf_left",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open the right leaf",
+   "back": "Close the right leaf",
+   "node": "door_leaf_right",
+   "turn": [
+    0,
+    -80,
+    0
+   ]
+  }
+ ]
+}

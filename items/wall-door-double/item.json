@@ -1,0 +1,25 @@
+{
+ "key": "wall-door-double",
+ "title": "Wall section",
+ "title_a": "Wall section",
+ "title_b": "for a double door",
+ "accent": "#8c7f70",
+ "text": "A wall section 2.4 m wide with an opening for a double door.",
+ "hero": [
+  -0.6,
+  0.22,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Wall",
+   "material": "paint_wall",
+   "colors": [
+    "#c9c1b6",
+    "#dfe3df",
+    "#b9c3b0",
+    "#c7a58c"
+   ]
+  }
+ ]
+}

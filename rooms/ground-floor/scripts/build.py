@@ -1,4 +1,5 @@
-"""Ground floor of the hotel: the entrance, the reception with its lounge and bar, the restaurant, the public toilets, the lifts and the stairs.
+"""Ground floor of the hotel: the entrance, the reception with its lounge and bar, the restaurant with its kitchen, the public toilets,
+the front office, the laundry, the lifts, and the stairs and lift for the staff.
 Put together only from light copies of the items in this repo. Its plan is in _shared/hotel.py, so it lines up with the floors above and with the building.
 Run from the repo root: node _shared/tools/light_items.mjs, then python3 rooms/ground-floor/scripts/build.py rooms/ground-floor"""
 import sys, os
@@ -12,17 +13,17 @@ R = Room("ground-floor", XL, XR, YF, CW, light=True)
 
 
 def ground(R):
-    lobby(R, "G", up=GROUND_RISE, y0=CW + T / 2)
+    lobby(R, "G", up=GROUND_RISE, y0=CW + T / 2, side="right")
+    staff_core(R, "G", "service_hall", service_hall, up=GROUND_RISE, laundry=True)
     # ---- reception and lounge
     with R.at("reception", 0, 0, 0, XL, XP, YF, CW):
-        u1, u2 = UNITS["U1"], UNITS["U2"]
-        R.zone(XL, UNITS["C"][0], YF, CW)
-        dm = (DN, 1.2, 1.17)
-        R.fit("back", [(W, 1.2, .585), dm, (W, 1.2, .585), (W, 1.2, .12), (W, 1.2, .585), dm, (W, 1.2, .585), (O, 1.2, 1.32), (M, 2.4, 2.4), (O, 1.2, 1.32)],
-              half=True, skirting=range(7), ends=(True, False))
-        R.piece("back", "skirting", XP * -1 - .014, -XP)
-        for x, k in ((-11.37, "men"), (-8.91, "women")):
-            R.door("back", "bathroom-door", x, inside=False); R.on("back", "sign-" + k, x + .78, 1.62)
+        c0 = UNITS["C"][0]; X = (OFFICE_DOOR + .6 + c0) / 2; side = (c0 - OFFICE_DOOR - .6 - 2.4) / 2      # the desk stands between the office's door and the lifts
+        R.zone(XL, c0, YF, CW)
+        R.fit("back", doors_in(XL, OFFICE_DOOR + .6, [(STAFF_X["stairs"], DOOR), (STAFF_X["room"], DOOR), (OFFICE_DOOR, SMALL)]) + [(O, 1.2, side), (M, 2.4, 2.4), (O, 1.2, side)],
+              half=True, skirting=range(6), ends=(True, False))
+        R.piece("back", "skirting", c0 - .014, c0)
+        staff_doors(R, "back"); R.door("back", "bathroom-door", OFFICE_DOOR); R.on("back", "sign-staff", OFFICE_DOOR + .62, 1.55)
+        R.patch("floor-lobby", (2.4, 2.4), OFFICE_DOOR - .39, OFFICE_DOOR + .39, CW + UNDER, CW + T - UNDER, "floor_office_door")
         R.zone(XL, XP, YF, CW)
         R.fit("left", [*span(O, YF * -1 + CW)], ends=(False, True))
         R.fit("right", [*span(O, 2.44), (None, 0, 2.6), *span(O, 2.30)], half=True, ends=(False, False))
@@ -30,10 +31,9 @@ def ground(R):
         R.cover("floor-lobby", (2.4, 2.4), "floor"); R.cover("ceiling-tray", (3.6, 3.6), "ceiling", R.h)
         for i in range(4): R.put("air-diffuser", XL + 3.81 * (i + .5), (YF + CW) / 2, R.h, 0, "ceiling")
         # the desk, in front of the marble between two walnut panels
-        X = -5.22
         R.put("reception-desk", X, -.62)
         for i, x in enumerate((-.60, 0, .60)): R.on("back", "wall-clock", X + x, 1.95, pose={"hand_hour": (0, 90 * i, 0)})
-        R.put("planter", X - 2.12, .42)
+        R.put("planter", (STAFF_X["stairs"] + STAFF_X["room"]) / 2, .45)
         R.put("telephone", X + .62, -.44, .7603, 180); R.put("notepad", X + .28, -.42, .7603, 168)
         R.put("office-chair", X + .05, .22, 0, 180, pose={"swivel": (0, 0, 14)})
         # lounge
@@ -41,7 +41,7 @@ def ground(R):
         R.put("open-book", -7.40, -3.52, .4203, 20); R.put("bud-vase", -6.85, -3.60, .4203, 0)
         for x, t in ((-5.25, -90), (-9.05, 90)): R.put("tub-armchair", x, -3.55, 0, t)
         for x in (-4.6, -11.4): lounge_group(R, x, -5.55, 180)
-        R.put("planter", -2.75, -5.95); R.put("planter", XL + .45, .42)
+        R.put("planter", -2.75, -5.95)
         R.put("newspaper-rack", -6.60, -5.9, 0, 180)
         # bar along the left wall
         R.put("bar-counter", XL + 1.25, -2.60, 0, 90)
@@ -60,16 +60,16 @@ def ground(R):
     with R.at("restaurant", 0, 0, 0, XP + T, XR, YF, CW):
         R.fit("left", [*span(W, 2.44), (None, 0, 2.6), *span(W, 2.30)], half=True, skirting=(0, 1, 3, 4), ends=(False, True))
         n = XR - XP - T
-        R.fit("back", [*span(W, n - 1.2 - .6), (DN, 1.2, 1.2), (W, 1.2, .6)], half=True, skirting=True, ends=(False, True))
-        R.door("back", "bathroom-door", XR - 1.2)          # to the kitchen, for the staff
-        R.patch("floor-lobby", (2.4, 2.4), XR - 1.2 - .39, XR - 1.2 + .39, CW + UNDER, CW + T, "floor_staff_door")
+        R.fit("back", doors_in(XP + T, XR, [(KITCHEN_DOOR, DOOR)]), half=True, skirting=True, ends=(False, True))
+        R.door("back", "swing-door", KITCHEN_DOOR); R.on("back", "sign-staff", KITCHEN_DOOR - .74, 1.55)
+        R.patch("floor-lobby", (2.4, 2.4), KITCHEN_DOOR - .47, KITCHEN_DOOR + .47, CW + UNDER, CW + T - UNDER, "floor_kitchen_door")
         R.fit("right", span(O, CW - YF), ends=(False, True))
         R.cover("floor-lobby", (2.4, 2.4), "floor"); R.cover("ceiling-tray", (3.6, 3.6), "ceiling", R.h)
         R.patch("floor-lobby", (2.4, 2.4), XP + UNDER, XP + T - UNDER, YF + 2.44, YF + 5.04, "floor_way_in")
         for i in range(3): R.put("air-diffuser", R.x0 + n / 3 * (i + .5), (YF + CW) / 2, R.h, 0, "ceiling")
         for x in (4.55, 6.97): R.put("buffet-counter", x, -.25)
         for x in (4.55, 6.97): R.on("back", "canvas-art", x, 1.62)
-        R.put("planter", 9.15, .42); R.put("planter", XR - .45, YF + .55)
+        R.put("planter", 9.30, .42); R.put("planter", XR - .45, YF + .55)
         k = 0
         for x in (4.35, 6.70, 9.05, 11.40):
             for y in (-4.94, -2.42):
@@ -77,16 +77,10 @@ def ground(R):
                 laid_table(R, x, y, k); k += 1
         R.put("drinks-station", XR - .305, -1.75, 0, -90)
         R.put("coffee-machine", XR - .32, -1.34, .9003, -90); R.put("juice-dispenser", XR - .30, -2.00, .9003, -90)
-    # ---- public toilets
-    yb = 5.80
-    for cell, x0, x1, men in (("toilet_men", XL, -10.20, True), ("toilet_women", -10.08, UNITS["U1"][1], False)):
-        with R.at(cell, 0, 0, 0, x0, x1, Y_IN, yb):
-            R.fit("front", [(TL, 1.2, .585), (TD, 1.2, 1.17), (TL, 1.2, .585)], half=True)
-            for s in ("left", "right"): R.fit(s, span(TL, yb - Y_IN), half=True if (s == "right") == men else False)
-            R.fit("back", span(TL, x1 - x0))
-            R.cover("floor-lobby", (2.4, 2.4), "floor"); R.cover("ceiling-room", (2.4, 2.4), "ceiling", R.h)
-            R.patch("floor-lobby", (2.4, 2.4), (x0 + x1) / 2 - .39, (x0 + x1) / 2 + .39, CW + UNDER, Y_IN - UNDER, "floor_door")
-            toilets(R, men)
+    # ---- behind the back wall
+    toilets_block(R, "U3", "left")
+    for cell, f, u, y0, y1 in (("front_office", front_office, "U2", Y_IN, 3.60), ("laundry_room", laundry, "U2", 3.72, Y_OUT), ("kitchen", kitchen, "U4", Y_IN, Y_OUT)):
+        with R.at(cell, 0, 0, 0, *UNITS[u], y0, y1): f(R)
 
 
 def glass_front(R, y=-6.44):
@@ -105,17 +99,24 @@ if __name__ == "__main__":
     ground(R); glass_front(R); see_through(R)
     C = ("ceiling", "wall_front")
     finish_room(a, R, {
-        "01_overview": dict(eye=(-13, -19, 17), look=(-.3, -.6, 0), lens=33, hide=C),
-        "02_reception": dict(eye=(.9, -5.6, 1.6), look=(-5.4, .3, 1.15), lens=20),
+        "01_overview": dict(eye=(-14, -21, 20), look=(-.2, .3, 0), lens=34, hide=C),
+        "02_reception": dict(eye=(.9, -5.6, 1.6), look=(-4.9, .3, 1.15), lens=20),
         "03_lounge": dict(eye=(-2.2, -1.9, 1.6), look=(-10.5, -4.2, .8), lens=20),
-        "04_restaurant": dict(eye=(3.3, -1.3, 1.6), look=(9.6, -4.4, .8), lens=19),
+        "04_restaurant": dict(eye=(3.3, -5.9, 1.6), look=(10.2, -.6, .9), lens=19),
         "05_to_the_lifts": dict(eye=(-.6, -5.9, 1.6), look=(.1, 3.3, 1.2), lens=22),
-        "06_toilets": dict(eye=(-11.37, 1.35, 1.6), look=(-11.3, 5.6, 1.0), lens=15),
-        "07_top_down": dict(eye=(0, .9, 34), look=(0, .91, 0), lens=42, hide=("ceiling",)),
-        "08_entrance": dict(eye=(2.2, -15.5, 1.8), look=(-1.2, 0, 1.6), lens=24),
-        "09_toilets_women": dict(eye=(-8.75, 4.1, 1.6), look=(-8.3, 1.0, 1.0), lens=15),
+        "06_toilets_hall": dict(eye=(3.05, 1.3, 1.6), look=(7.4, 2.2, 1.1), lens=15),
+        "07_front_office": dict(eye=(-3.05, 1.8, 1.6), look=(-7.0, 3.2, .8), lens=16),
+        "08_laundry": dict(eye=(-7.35, 4.0, 1.6), look=(-3.9, 8.0, .8), lens=16),
+        "09_service_hall": dict(eye=(-9.6, 1.3, 1.6), look=(-8.6, 6.4, 1.1), lens=16),
+        "10_staff_stairs": dict(eye=(-10.3, 1.4, 1.6), look=(-11.8, 6.0, 1.3), lens=15),
+        "11_kitchen": dict(eye=(12.2, 1.5, 1.6), look=(8.2, 8.0, 1.1), lens=16),
+        "12_top_down": dict(eye=(0, .9, 34), look=(0, .91, 0), lens=42, hide=("ceiling",)),
+        "13_entrance": dict(eye=(2.2, -15.5, 1.8), look=(-1.2, 0, 1.6), lens=24),
     }, lamps=[dict(loc=(XL + 3.81 * (i + .5), y, 2.62), size=(2.4, 1.4), power=70) for i in range(4) for y in (-4.6, -1.2)]
         + [dict(loc=(4.44 + 3.24 * i, y, 2.62), size=(2.2, 1.4), power=62) for i in range(3) for y in (-4.6, -1.2)]
-        + [dict(loc=(x, 3.2, 2.62), size=(1.2, 3), power=45) for x in (-11.37, -8.91)] + [dict(loc=(x, 2.1, 2.60), size=(1.4, 1.2), power=26) for x in (-1.35, 1.35)]
-        + [dict(loc=(1.8, 4.6, 3.8), size=(.8, 1.2), power=40), dict(loc=(1.8, 7.09, 3.8), size=(1.0, 1.4), power=60)] + [dict(loc=(x, 4.2, 2.20), size=(.8, .8), power=9) for x in LIFTS],
+        + [dict(loc=(x, y, 2.62), size=(w, d), power=p) for x, y, w, d, p in ((5.2, 1.8, 3.6, .8, 45), (3.99, 5.1, 1.2, 3, 45), (6.45, 5.1, 1.2, 3, 45), (-5.2, 2.3, 3, 1.2, 60), (-5.2, 5.9, 3, 2.4, 80),
+                                                                               (-8.83, 3.7, 1.2, 3.6, 55), (10.1, 3.0, 3, 2, 80), (10.1, 6.3, 3, 2, 80))]
+        + [dict(loc=(x, 2.1, 2.60), size=(1.4, 1.2), power=26) for x in (-1.35, 1.35)]
+        + [dict(loc=(1.8, 4.6, 3.8), size=(.8, 1.2), power=40), dict(loc=(1.8, 7.09, 3.8), size=(1.0, 1.4), power=60), dict(loc=(-11.29, 2.6, 3.8), size=(1.6, 1.8), power=90)]
+        + [dict(loc=(x, y, 2.20), size=(.8, .8), power=9) for x, y in [(x, 4.2) for x in LIFTS] + [(-8.83, 7.3)]],
         exposure=.05, sky=1.0)

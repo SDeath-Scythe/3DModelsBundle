@@ -1,0 +1,46 @@
+{
+ "key": "food-lift",
+ "title": "Food lift",
+ "title_a": "Food lift",
+ "title_b": "from the kitchen",
+ "accent": "#c98a2b",
+ "text": "A small lift for plates between the kitchen and the event floor, with a steel hatch at counter height. Its two doors slide apart.",
+ "hero": [
+  -0.6,
+  0.22,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Casing",
+   "material": "laminate_white",
+   "colors": [
+    "#e9e7e1",
+    "#c9c1b6",
+    "#9fb0b4"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open the top door",
+   "back": "Close the top door",
+   "node": "door_top",
+   "slide": [
+    0,
+    0.36,
+    0
+   ]
+  },
+  {
+   "label": "Open the bottom door",
+   "back": "Close the bottom door",
+   "node": "door_bottom",
+   "slide": [
+    0,
+    -0.36,
+    0
+   ]
+  }
+ ]
+}

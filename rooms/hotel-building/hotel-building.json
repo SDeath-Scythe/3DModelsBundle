@@ -3,7 +3,7 @@
  "w": 33.6,
  "d": 32.72,
  "h": 33.297,
- "tris": 905724,
+ "tris": 926348,
  "items": {
   "facade-sign-band": 1,
   "glass-curtain-wall": 7,
@@ -33,6 +33,8 @@
   "granite-beam": 61,
   "granite-wall": 32,
   "shopfront-glass": 17,
+  "service-entrance": 2,
+  "service-steps": 2,
   "granite-platform": 11,
   "arcade-soffit": 11,
   "granite-column": 6,

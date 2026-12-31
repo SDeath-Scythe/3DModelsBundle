@@ -2,9 +2,9 @@
  "key": "middle-floor",
  "title": "Hotel middle floor",
  "title_a": "Middle floor",
- "title_b": "six rooms on one corridor",
+ "title_b": "for events and free time",
  "accent": "#3f6b8a",
- "text": "A meeting room, a gym, an event hall, a billiard room, a library and a laundry, with the lifts and a lounge in the middle. Pick a room, or walk the corridor and tap a door.",
+ "text": "A gym, a billiard room, a library, an event hall with its own pantry, and a meeting room, all on one corridor. The staff have their own room, stairs and lift at the end. Pick a room, or walk the corridor and tap a door.",
  "hero": [
   -0.6,
   0.95,
@@ -33,8 +33,8 @@
    ]
   },
   {
-   "label": "Open door 101",
-   "back": "Close door 101",
+   "label": "Open the gym",
+   "back": "Close the gym",
    "node": "room-door_1/door_leaf",
    "turn": [
     0,
@@ -43,8 +43,8 @@
    ]
   },
   {
-   "label": "Open door 102",
-   "back": "Close door 102",
+   "label": "Open the billiard room",
+   "back": "Close the billiard room",
    "node": "room-door_2/door_leaf",
    "turn": [
     0,
@@ -53,8 +53,28 @@
    ]
   },
   {
-   "label": "Open door 103",
-   "back": "Close door 103",
+   "label": "Open the event hall",
+   "back": "Close the event hall",
+   "node": "hall-door_1/door_leaf_left",
+   "turn": [
+    0,
+    80,
+    0
+   ],
+   "also": [
+    {
+     "node": "hall-door_1/door_leaf_right",
+     "turn": [
+      0,
+      -80,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Open the meeting room",
+   "back": "Close the meeting room",
    "node": "room-door_3/door_leaf",
    "turn": [
     0,
@@ -63,9 +83,9 @@
    ]
   },
   {
-   "label": "Open door 106",
-   "back": "Close door 106",
-   "node": "room-door_4/door_leaf",
+   "label": "Open the pantry",
+   "back": "Close the pantry",
+   "node": "swing-door_1/door_leaf",
    "turn": [
     0,
     80,
@@ -73,9 +93,9 @@
    ]
   },
   {
-   "label": "Open door 105",
-   "back": "Close door 105",
-   "node": "room-door_5/door_leaf",
+   "label": "Open the way to the toilets",
+   "back": "Close the way to the toilets",
+   "node": "bathroom-door_1/door_leaf",
    "turn": [
     0,
     80,
@@ -83,9 +103,9 @@
    ]
   },
   {
-   "label": "Open door 104",
-   "back": "Close door 104",
-   "node": "room-door_6/door_leaf",
+   "label": "Open the staff room",
+   "back": "Close the staff room",
+   "node": "fire-door_4/door_leaf",
    "turn": [
     0,
     80,
@@ -93,13 +113,33 @@
    ]
   },
   {
-   "label": "Open the fire door",
-   "back": "Close the fire door",
-   "node": "fire_door/door_leaf",
+   "label": "Open the staff stairs",
+   "back": "Close the staff stairs",
+   "node": "fire-door_3/door_leaf",
    "turn": [
     0,
     80,
     0
+   ]
+  },
+  {
+   "label": "Open the service lift",
+   "back": "Close the service lift",
+   "node": "lift_doors_3/leaf_left",
+   "slide": [
+    -0.46,
+    0,
+    0
+   ],
+   "also": [
+    {
+     "node": "lift_doors_3/leaf_right",
+     "slide": [
+      0.46,
+      0,
+      0
+     ]
+    }
    ]
   }
  ],
@@ -135,7 +175,7 @@
   {
    "label": "Corridor",
    "eye": [
-    -12.0,
+    -12,
     1.6,
     0
    ],
@@ -146,7 +186,7 @@
    ]
   },
   {
-   "label": "Lounge",
+   "label": "Library",
    "eye": [
     1.9,
     1.6,
@@ -159,29 +199,29 @@
    ]
   },
   {
-   "label": "Meeting room",
+   "label": "Gym",
    "eye": [
     -11.6,
     1.6,
-    2.0
+    1.6
    ],
    "look": [
-    -9.4,
+    -9,
     0.9,
     7
    ]
   },
   {
-   "label": "Gym",
+   "label": "Billiard room",
    "eye": [
-    -7.0,
+    -3.4,
     1.6,
-    1.9
+    1.6
    ],
    "look": [
-    -3.8,
+    -6,
     0.9,
-    7
+    6.5
    ]
   },
   {
@@ -198,42 +238,55 @@
    ]
   },
   {
-   "label": "Library",
+   "label": "Meeting room",
    "eye": [
-    -8.3,
+    6.9,
     1.6,
-    -1.75
+    -1.6
    ],
    "look": [
-    -12,
-    1.0,
-    -6.0
-   ]
-  },
-  {
-   "label": "Laundry",
-   "eye": [
-    -3.4,
-    1.6,
-    -1.7
-   ],
-   "look": [
-    -5.6,
-    1.0,
-    -8
-   ]
-  },
-  {
-   "label": "Billiard room",
-   "eye": [
-    11.6,
-    1.6,
-    -1.8
-   ],
-   "look": [
-    4.6,
+    4.4,
     0.9,
+    -7
+   ]
+  },
+  {
+   "label": "Pantry",
+   "eye": [
+    10.4,
+    1.6,
+    -1.6
+   ],
+   "look": [
+    11.6,
+    1.0,
+    -6.5
+   ]
+  },
+  {
+   "label": "Staff room",
+   "eye": [
+    -8.7,
+    1.6,
+    -1.5
+   ],
+   "look": [
+    -9.0,
+    1.1,
     -6.4
+   ]
+  },
+  {
+   "label": "Toilets",
+   "eye": [
+    -5.6,
+    1.6,
+    -1.4
+   ],
+   "look": [
+    -3.2,
+    1.2,
+    -2.0
    ]
   }
  ],

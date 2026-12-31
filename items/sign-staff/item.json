@@ -1,0 +1,33 @@
+{
+ "key": "sign-staff",
+ "title": "Staff sign",
+ "title_a": "Staff sign",
+ "title_b": "with a brass key",
+ "accent": "#b08a3c",
+ "text": "A dark door sign with a brass key and the words staff only, for the doors that guests don't use.",
+ "hero": [
+  -0.5,
+  0.2,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Key and words",
+   "material": "brass_brushed",
+   "colors": [
+    "#c8a45c",
+    "#d9dcde",
+    "#efece4"
+   ]
+  },
+  {
+   "label": "Plate",
+   "material": "plate_dark",
+   "colors": [
+    "#22262b",
+    "#5a4636",
+    "#2f4a3f"
+   ]
+  }
+ ]
+}

@@ -69,7 +69,7 @@ R.put("city-bus", -18.0, ROAD + 2.25, 0, -90, "things"); R.put("box-truck", 27.0
 # ---- the hotel's own car park, beside it and behind it
 for s in (-1, 1):
     for i in range(3): R.put("car-park-lane", s * 21.8, -5.3 + 12 * i, -.004, 90, "town_road")
-    for y in (-3.2, 4.3): R.put("parking-bays", s * 15.6, y, -.004, 90 * s, "town_road").scale = (1, .89, 1)
+    R.put("parking-bays", s * 15.6, -3.2, -.004, 90 * s, "town_road").scale = (1, .89, 1); slab(s * 15.6, 4.3, 4.8, 7.5)        # behind the parking places it stays free for the staff's door and the deliveries
     R.put("driveway-ramp", s * 21.8, 24.7, 0, 180, "town_pavement")
     for i in range(4):
         for j in range(4): R.put("pavement", s * (18.0 + 2.4 * i), A + 3.45 + 2.4 * j, .12, 0, "town_pavement")

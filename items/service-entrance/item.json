@@ -1,0 +1,37 @@
+{
+ "key": "service-entrance",
+ "title": "Service entrance",
+ "title_a": "Service entrance",
+ "title_b": "for staff and deliveries",
+ "accent": "#5b6268",
+ "text": "The side door for staff and deliveries: a steel door in dark granite, with a small canopy and a lamp under it.",
+ "hero": [
+  -0.6,
+  0.16,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Door",
+   "material": "paint_steel_grey",
+   "colors": [
+    "#7f888e",
+    "#4f6b5c",
+    "#8a4a38",
+    "#3a3d40"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open the door",
+   "back": "Close the door",
+   "node": "door_leaf",
+   "turn": [
+    0,
+    -80,
+    0
+   ]
+  }
+ ]
+}

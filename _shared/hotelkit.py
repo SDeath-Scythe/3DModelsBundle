@@ -238,6 +238,12 @@ def cyl(name, r, h, loc, root, m, n=32, bev=0.0, axis="z", **k):
     return from_bm(name, bm, root, m, loc=loc, **k)
 
 
+def rod(name, r, h, mid, root, m, n=32, bev=0.0, axis="z", **k):
+    """Cylinder with its origin in the middle of its length."""
+    c = list(mid); c["xyz".index(axis)] -= h / 2
+    return cyl(name, r, h, c, root, m, n, bev, axis, **k)
+
+
 def smooth_path(pts, n=8, closed=False):
     """Catmull-Rom through pts."""
     P = [Vector(p) for p in pts]

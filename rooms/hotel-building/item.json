@@ -100,6 +100,26 @@
     0,
     0
    ]
+  },
+  {
+   "label": "Open the staff entrance",
+   "back": "Close the staff entrance",
+   "node": "staff_entrance/door_leaf",
+   "turn": [
+    0,
+    -80,
+    0
+   ]
+  },
+  {
+   "label": "Open the delivery door",
+   "back": "Close the delivery door",
+   "node": "supply_door/door_leaf",
+   "turn": [
+    0,
+    -80,
+    0
+   ]
   }
  ],
  "inside": [
@@ -140,6 +160,19 @@
     10.0,
     1.2,
     14.1
+   ]
+  },
+  {
+   "label": "Staff entrance",
+   "eye": [
+    -19.5,
+    1.7,
+    1.0
+   ],
+   "look": [
+    -13.2,
+    1.8,
+    -2.8
    ]
   }
  ]

@@ -1,0 +1,24 @@
+{
+ "key": "service-steps",
+ "title": "Service steps",
+ "title_a": "Service steps",
+ "title_b": "with a steel railing",
+ "accent": "#5b6268",
+ "text": "Five concrete steps beside the wall up to a landing 80 cm high, with a mat and a steel railing, for a side door.",
+ "hero": [
+  0.6,
+  0.45,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Railing",
+   "material": "paint_steel_dark",
+   "colors": [
+    "#4d545a",
+    "#8a4a38",
+    "#c4c4c2"
+   ]
+  }
+ ]
+}

@@ -94,7 +94,10 @@ export class Hotel {
     for (const s of shapes.values()) { this.parts(s); await breathe(); }
     for (const p of places) {
       if (p.door !== undefined) { const d = F.doors[p.door], rest = matrix(new THREE.Matrix4(), p.m), m = rest.clone(), z = Math.max(0, d.zones[0]), o = F.shapeMesh(p.id, z, m); d.leaves.push({ rest, m, side: p.leaf, o }); o.children.forEach(c => d.mats.push(c.material)); group.add(o); d.z = z; }
-      else if (p.d) F.digits.push({ ...p, o: null }); else add(p);
+      else if (p.d) F.digits.push({ ...p, o: null }); else {
+        const key = shapes.get(p.id).key, e = matrix(at, p.m).elements, d = F.doors.find(d => d.key === key && Math.hypot(d.x - e[12], d.y + e[14]) < 1.2), far = d && d.zones.find(q => q >= 0 && q !== Math.max(0, p.z));
+        add(p); if (far >= 0) add({ ...p, z: far });                           // a door frame is seen from both rooms
+      }
     }
     for (let z = 0; z < info.zones.length; z++) { const g = new THREE.Group(); g.userData = { z, base: [], small: [], top: [] }; F.zones.push(g); group.add(g); }
     for (const b of bags.values()) { await breathe(); const m = new THREE.Mesh(join(b.list), roomMaterial(info.looks[b.look], b.z, F, b.fixed)); if (info.looks[b.look].blend) { m.renderOrder = 9; } m.userData.fixed = b.fixed; F.zones[b.z].add(m); F.zones[b.z].userData[b.c].push(m); }
@@ -129,7 +132,7 @@ const T = new THREE.Matrix4();
 export function turnDoor(d) {                                               // d.open runs from 0 to 1
   const e = d.open * d.open * (3 - 2 * d.open);
   for (const l of d.leaves) {
-    if (d.key === 'lift-doors') T.makeTranslation((l.side ? 1 : -1) * .46 * e, 0, 0); else if (d.key === 'sliding-entrance') T.makeTranslation((l.side ? 1 : -1) * .5 * e, 0, 0); else T.makeRotationY((d.turn ?? 1) * 80 * Math.PI / 180 * e);
+    if (d.key === 'lift-doors') T.makeTranslation((l.side ? 1 : -1) * .46 * e, 0, 0); else if (d.key === 'sliding-entrance') T.makeTranslation((l.side ? 1 : -1) * .5 * e, 0, 0); else T.makeRotationY((l.side ? -1 : 1) * (d.turn ?? 1) * 80 * Math.PI / 180 * e);
     l.m.multiplyMatrices(l.rest, T);
   }
 }

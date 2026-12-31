@@ -6,8 +6,8 @@ Where every room of the hotel goes, floor by floor. The floors in `rooms/` are p
 
 ## The rules it follows
 
-- **Guests and staff do not cross.** The staff stairs and the service lift stand in the same back corner on every floor, with
-  a room for linen, lockers or carts in front of them.
+- **Guests and staff cross as little as possible.** The staff stairs and the service lift stand in the same back corner on every
+  floor, with a room for linen, lockers or carts in front of them. The kitchen's staff have their own door to the outside.
 - **The kitchen touches what it serves.** It is behind the restaurant, has its own delivery door, and a small food lift goes up
   to the pantry of the event hall. It is half the size of the restaurant.
 - **The desk sees the door.** Reception faces the way in, the office is right behind it, and the lifts are straight ahead.
@@ -15,7 +15,8 @@ Where every room of the hotel goes, floor by floor. The floors in `rooms/` are p
 - **Events stay together.** The event hall and the meeting room share one side, with the pantry between them and a lounge to
   gather in before the doors open.
 - **Every public floor has toilets near the lifts.**
-- **Two ways out.** The guest stairs are in the middle and the staff stairs at one end.
+- **Two ways out.** The guest stairs are in the middle and the staff stairs at one end. Upstairs both have an exit sign over
+  the door, and anyone can push through them.
 
 ## Files
 

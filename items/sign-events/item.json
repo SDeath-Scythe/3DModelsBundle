@@ -1,0 +1,33 @@
+{
+ "key": "sign-events",
+ "title": "Event hall sign",
+ "title_a": "Event hall sign",
+ "title_b": "with a microphone",
+ "accent": "#b08a3c",
+ "text": "A dark door sign with a microphone in brass, for the door of the event hall.",
+ "hero": [
+  -0.5,
+  0.2,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Picture and word",
+   "material": "brass_brushed",
+   "colors": [
+    "#c8a45c",
+    "#d9dcde",
+    "#efece4"
+   ]
+  },
+  {
+   "label": "Plate",
+   "material": "plate_dark",
+   "colors": [
+    "#22262b",
+    "#5a4636",
+    "#2f4a3f"
+   ]
+  }
+ ]
+}

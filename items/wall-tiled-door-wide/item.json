@@ -1,0 +1,25 @@
+{
+  "key": "wall-tiled-door-wide",
+  "title": "Tiled wall with a wide door opening",
+  "title_a": "Tiled wall",
+  "title_b": "with a wide door opening",
+  "accent": "#8b8273",
+  "text": "A tiled wall section for a kitchen. It fits the swing door and the fire door with their frames.",
+  "swatches": [
+    {
+      "label": "Tiles",
+      "material": "tile_wave",
+      "colors": [
+        "#f4f4f1",
+        "#d8e2e0",
+        "#e8dccb",
+        "#b9c4c6"
+      ]
+    }
+  ],
+  "hero": [
+    -0.6,
+    0.22,
+    1
+  ]
+}

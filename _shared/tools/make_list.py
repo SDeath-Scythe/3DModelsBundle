@@ -15,32 +15,33 @@ KEEP = "## Not done yet"
 GROUPS = [
     ("Beds and bedroom furniture", "double-bed single-bed headboard-double headboard-twin bedside-table wardrobe desk "
      "round-table tub-armchair coat-stand"),
-    ("Bedroom fittings and decoration", "curtains rug canvas-art wall-hanging-red wall-hanging-brown oval-mirror reading-lamp telephone tv split-ac"),
+    ("Bedroom fittings and decoration", "curtains rug wall-hanging-red wall-hanging-brown oval-mirror reading-lamp telephone tv split-ac"),
     ("Small room items", "minibar room-safe kettle-tray towel-stack luggage-rack slippers toiletries"),
     ("Bathroom", "basin toilet mirror-shelf shower-screen shower-panel shower-tray shower-set towel-ring hairdryer wall-hook "
      "bathrobe"),
     ("Reception, lounge and corridor", "reception-desk lounge-chair side-table sofa coffee-table luggage-cart planter "
-     "wall-clock wall-art-panel floor-bin"),
+     "wall-clock floor-bin"),
     ("Restaurant, bar and kitchen", "dining-table dining-chair buffet-counter plate-setting cup-and-saucer "
      "water-goblet cruet-set bud-vase drinks-station coffee-machine juice-dispenser bar-counter bar-stool tea-trolley "
-     "kitchen-units"),
+     "kitchen-units food-lift"),
     ("Meeting room", "meeting-table office-chair flip-chart"),
     ("Gym", "treadmill exercise-bike cross-trainer weight-bench dumbbell-rack exercise-ball"),
     ("Billiard room", "pool-table cue-rack billiard-lamp leather-sofa leather-armchair"),
     ("Event hall", "stage stage-steps head-table banquet-table banquet-chair lectern projector-screen "
      "covered-chair water-bottle notepad water-cooler paper-cups"),
     ("Library", "bookcase bookcase-filler library-ladder globe newspaper-rack book-stack open-book"),
-    ("Laundry and housekeeping", "washing-machine tumble-dryer ironing-board laundry-shelf laundry-cart housekeeping-cart"),
+    ("Laundry and housekeeping", "staff-lockers washing-machine tumble-dryer ironing-board laundry-shelf laundry-cart housekeeping-cart"),
     ("Moroccan courtyard", "horseshoe-arch arch-column corner-pier plaster-frieze zellige-dado zellige-floor terracotta-floor courtyard-wall courtyard-wall-door studded-door lattice-screen beam-ceiling tiled-eave tiled-eave-corner courtyard-fountain"),
-    ("Inside doors and windows", "room-door bathroom-door window window-blind roller-blind entrance-glass"),
-    ("Lifts, stairs and safety", "lift-doors lift-cabin lift-buttons lift-directory fire-door staircase stairs-upper stairs-ground fire-extinguisher exit-sign"),
-    ("Signs and numbers", "room-number-plate floor-number-plate sign-digits sign-men sign-women"),
+    ("Inside doors and windows", "room-door bathroom-door swing-door hall-door window window-blind roller-blind entrance-glass"),
+    ("Lifts, stairs and safety", "lift-doors lift-cabin lift-buttons lift-directory fire-door staircase stairs-upper stairs-ground fire-extinguisher exit-sign exit-sign-door"),
+    ("Pictures and wall art", "canvas-art wall-art-panel art-dunes art-arches art-fan-palm art-date-palm art-banana-leaf art-sea art-old-town art-star-panel art-brass-discs art-woven"),
+    ("Signs and numbers", "room-number-plate floor-number-plate sign-digits sign-men sign-women sign-staff sign-gym sign-billiards sign-meeting sign-events sign-library"),
     ("Public toilets", "toilet-cubicle urinal urinal-screen hand-dryer"),
     ("Car park", "shuttle-van street-lamp barrier-gate parking-sign wheel-stop"),
     ("Street and town outside", "road-straight road-crossing kerb pavement driveway-ramp drain-grate street-bollard litter-bin crossing-sign "
      "taxi-sign bus-shelter hotel-totem flagpole shop-row flats-block office-block arched-house hill-range "
         "city-bus box-truck road-junction pavement-corner parking-bays car-park-lane yard-slab flat-house flat-house-b house-terrace corner-flats mosque water-tank"),
-    ("Inside walls", "wall-plain wall-door wall-door-narrow wall-window wall-tiled wall-tiled-door wall-wood wall-marble "
+    ("Inside walls", "wall-plain wall-door wall-door-double wall-door-narrow wall-window wall-tiled wall-tiled-door wall-tiled-door-wide wall-wood wall-marble "
      "wall-end mirror-wall skirting cornice"),
     ("Floors and ceilings", "floor-room floor-corridor floor-lobby floor-wood ceiling-room ceiling-corridor ceiling-tray "
      "ceiling-light ceiling-grid ceiling-grid-led cassette-ac air-diffuser"),
@@ -48,7 +49,7 @@ GROUPS = [
      "facade-window facade-slits facade-slits-round facade-strip facade-louvre facade-pilaster glass-curtain-wall "
      "facade-ledge facade-canopy facade-sign-band facade-crown facade-corner facade-band facade-band-corner facade-cornice "
      "facade-cornice-corner facade-cornice-end facade-ledge-corner facade-fin facade-lattice facade-plain-narrow facade-plain-shifted"),
-    ("Entrance and ground floor", "sliding-entrance shopfront-glass granite-column granite-beam granite-wall "
+    ("Entrance and ground floor", "sliding-entrance shopfront-glass service-entrance service-steps granite-column granite-beam granite-wall "
      "granite-platform entrance-steps arcade-soffit terrace-railing stone-ball-plinth wall-lantern pavers"),
     ("Roof", "flat-roof roof-parapet roof-box roof-floodlight"),
 ]
