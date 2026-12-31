@@ -10,7 +10,9 @@ A reception with a desk, two lounge corners, a bar and a glass entrance, put tog
 
 **Guessed:** the floor plan, the place of the bar and the entrance, and everything behind the desk.
 
-**Left as it is:** there are hair gaps round the glass doors, as in a real glass front. There is no name on the wall, so any hotel's sign can go there.
+**On the desk:** the staff's side has a check-in screen, a tray of key cards, the machine that writes them, a notepad and a telephone. The counter has a bell, a card reader and a stand with leaflets. The sign on the marble says only "Reception" and its letters glow.
+
+**Left as it is:** there are hair gaps round the glass doors, as in a real glass front. There is no hotel name, so any hotel's sign can go up.
 
 **Changed after review:** the lounge chairs moved away from the desk and their tables, the bar has more room behind it, and there is floor under the side door and outside the entrance. Painted walls have skirting. The wood wall no longer shows a line at each joint.
 

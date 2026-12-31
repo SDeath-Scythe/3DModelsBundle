@@ -511,11 +511,10 @@ A hotel in 3D, made of **309 separate pieces**. The pieces are put together into
 
 ## Not done yet
 
-The three floors follow the [blueprint](walkthrough/blueprint/README.md). The four bedrooms have their color sets and wall art. The pieces for the next four steps are made and are in the lists above. They still have to go into the rooms, in this order:
+The three floors follow the [blueprint](walkthrough/blueprint/README.md). The four bedrooms have their color sets and wall art, and the reception desk is filled. The pieces for the next three steps are made and are in the lists above. They still have to go into the rooms, in this order:
 
-1. The reception desk: check-in screens, key cards, a bell and a lit sign.
-2. The food in the restaurant, and the kitchen behind it. The kitchen is an empty tiled room until then.
-3. Evening light inside, and TVs that turn on.
-4. The small real things on the floors: they are in the four bedrooms, and still have to go into the other rooms.
+1. The food in the restaurant, and the kitchen behind it. The kitchen is an empty tiled room until then.
+2. Evening light inside, and TVs that turn on.
+3. The small real things on the floors: they are in the four bedrooms, and still have to go into the other rooms.
 
 The Moroccan courtyard is not joined to the hotel walkthrough.

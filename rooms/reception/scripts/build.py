@@ -2,7 +2,7 @@
 Run from the repo root: python3 rooms/reception/scripts/build.py rooms/reception"""
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "_shared"))
-from assemble import *
+from layouts import *
 
 a = args()
 R = Room("reception", -3.6, 3.6, -3.6, 3.6)
@@ -21,7 +21,7 @@ R.strip("right", "skirting", -3.6, -3.529); R.strip("right", "skirting", -2.471,
 R.patch("floor-lobby", (2.4, 2.4), 3.612, 3.72, -3.47, -2.53, "floor_door")             # floor under the room door
 R.patch("floor-lobby", (2.4, 2.4), -1.2, 1.2, -4.80, -3.70, "floor_outside")            # floor where the entrance doors open
 
-R.put("reception-desk", 0, 1.75)
+R.put("reception-desk", 0, 1.75); reception_things(R, 0, 1.75); R.on("back", "reception-sign", 0, 2.24)
 for i, x in enumerate((-.60, 0, .60)): R.on("back", "wall-clock", x, 1.95, pose={"hand_hour": (0, 90 * i, 0)})
 for x in (-2.0, 2.0): R.put("planter", x, 2.95)
 R.put("tea-trolley", 2.95, 3.20)
@@ -41,5 +41,6 @@ finish_room(a, R, {
     "03_lounge": dict(eye=(.9, .75, 1.55), look=(-3.0, -1.0, .75), lens=20),
     "04_desk": dict(eye=(-1.5, -.55, 1.55), look=(.35, 2.6, 1.15), lens=24),
     "05_bar": dict(eye=(-.6, 1.15, 1.55), look=(2.7, -.75, .95), lens=22),
+    "07_behind_the_desk": dict(eye=(.75, 2.95, 1.62), look=(-.35, 1.75, .86), lens=22),
     "06_top_down": dict(eye=(0, -.01, 14), look=(0, 0, 0), lens=32, hide=("ceiling",)),
 }, lamps=[dict(loc=(x, y, 2.62), size=(2.4, 2.4), power=70) for x in (-1.8, 1.8) for y in (-1.8, 1.8)], exposure=.1, sky=1.3)
