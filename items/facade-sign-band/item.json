@@ -1,10 +1,10 @@
 {
  "key": "facade-sign-band",
- "title": "Entrance wall with an empty sign",
+ "title": "Entrance wall with a sign",
  "title_a": "Sign wall",
  "title_b": "ready for a name",
  "accent": "#6e6d6d",
- "text": "The grey panel is empty, so any name can go on it.",
+ "text": "The dark panel says HOTEL, and any other name can go on it.",
  "swatches": [
   {
    "label": "Boards",
@@ -17,11 +17,20 @@
   },
   {
    "label": "Sign",
-   "material": "sign_grey",
+   "material": "sign_dark",
    "colors": [
-    "#9ea3a8",
+    "#2b231e",
+    "#23344a",
+    "#31363c"
+   ]
+  },
+  {
+   "label": "Letters",
+   "material": "letters_gold",
+   "colors": [
+    "#d9a441",
     "#efede7",
-    "#23344a"
+    "#cfcfce"
    ]
   }
  ],

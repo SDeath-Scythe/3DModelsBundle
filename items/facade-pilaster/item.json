@@ -7,12 +7,17 @@
  "text": "1.6 m wide and one floor high. Stack it as high as you like.",
  "swatches": [
   {
-   "label": "Pillar",
-   "material": "render_white",
+   "label": "Stone",
+   "material": "stone_white",
    "colors": [
-    "#efede7",
+    "#ffffff",
     "#e4d3b3",
-    "#a2a1a1"
+    "#b9bcc0"
+   ],
+   "show": [
+    "#e9e6df",
+    "#d3c19f",
+    "#aaaba9"
    ]
   }
  ],

@@ -7,19 +7,24 @@
  "text": "One floor high. The middle window tilts open.",
  "swatches": [
   {
-   "label": "Wall",
-   "material": "render_cream",
+   "label": "Stone",
+   "material": "stone_cream",
    "colors": [
-    "#e4d3b3",
-    "#efede7",
-    "#c9a98a"
+    "#ffffff",
+    "#d8dde2",
+    "#d9b59a"
+   ],
+   "show": [
+    "#dcc7a0",
+    "#bdb5a4",
+    "#bb9a76"
    ]
   },
   {
    "label": "Glass",
    "material": "glass_blue",
    "colors": [
-    "#1f63b4",
+    "#3f86bd",
     "#2f7f78",
     "#4a4f55"
    ]

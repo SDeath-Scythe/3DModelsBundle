@@ -45,20 +45,32 @@ export class Hotel {
     });
   }
 
-  /** The whole outside. Every different piece is drawn once for all its places, sorted by floor, so that the top can be taken off. */
-  async building() {
-    const { info, shapes, places } = await this.read('building'), g = new THREE.Group(), looks = info.looks.map(L => openAirMaterial(L, this.pic)), all = [], by = new Map(); this.grid = info.grid;
+  async building() { this.outside = await this.pieces('building'); this.grid = this.outside.userData.info.grid; return this.outside; }
+  async street() { return this.road = await this.pieces('street'); }
+
+  /** The building or the street. Every different piece is drawn once for all its places, sorted by floor, so that the top can be taken off. */
+  async pieces(name) {
+    const { info, shapes, places } = await this.read(name), g = new THREE.Group(), looks = info.looks.map(L => openAirMaterial(L, this.pic)), all = [], by = new Map(); g.userData.info = info;
     for (const p of places) (by.get(p.id) || by.set(p.id, []).get(p.id)).push(p);
     for (const [id, ps] of by) {
       ps.sort((a, b) => a.l - b.l); const at = new THREE.Matrix4();
       for (const q of this.parts(shapes.get(id))) {
         const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(q.pos, 3)); geo.setAttribute('normal', new THREE.BufferAttribute(q.nor, 4, true)); geo.setAttribute('color', new THREE.BufferAttribute(rgb(q.col, q.n), 3, true)); geo.setAttribute('ext', new THREE.BufferAttribute(q.ext, 4, true)); if (q.uv) geo.setAttribute('uv', new THREE.BufferAttribute(q.uv, 2)); geo.setIndex(new THREE.BufferAttribute(q.x, 1));
-        const m = new THREE.InstancedMesh(geo, looks[q.look], ps.length); ps.forEach((p, i) => m.setMatrixAt(i, matrix(at, p.m))); m.castShadow = !info.looks[q.look].blend; m.receiveShadow = true; m.computeBoundingSphere(); g.add(m); all.push([m, ps]);
+        const m = new THREE.InstancedMesh(geo, looks[q.look], ps.length); ps.forEach((p, i) => m.setMatrixAt(i, matrix(at, p.m))); m.castShadow = !info.looks[q.look].blend; m.receiveShadow = true; m.computeBoundingSphere(); geo.computeBoundingSphere(); g.add(m); all.push({ m, ps, full: m.instanceMatrix.array.slice(), n: 0, cut: false, balls: ps.map((p, i) => { m.getMatrixAt(i, at); return geo.boundingSphere.clone().applyMatrix4(at); }) });
       }
       shapes.get(id).open = null;
     }
-    g.userData.upTo = n => { for (const [m, ps] of all) { m.count = ps.filter(p => p.l < n).length; m.visible = m.count > 0; } };     // only what lies lower than level n
-    return this.outside = g;
+    const fill = a => { if (a.cut) { a.m.instanceMatrix.array.set(a.full); a.m.instanceMatrix.needsUpdate = true; a.cut = false; } a.m.count = a.n; a.m.visible = a.n > 0; };
+    g.userData.upTo = n => { for (const a of all) { a.n = a.ps.filter(p => p.l < n).length; fill(a); } };        // only what lies lower than level n
+    g.userData.whole = () => all.forEach(fill);                                                                   // everything, for the shadows
+    g.userData.inView = view => {                                                                                 // leave out the pieces that are not in the picture
+      for (const a of all) {
+        if (!a.n) continue; const see = []; for (let i = 0; i < a.n; i++) if (view.intersectsSphere(a.balls[i])) see.push(i);
+        if (see.length === a.n) { fill(a); continue; } const to = a.m.instanceMatrix.array; let same = a.cut && a.m.count === see.length && a.see.every((v, i) => v === see[i]);
+        if (!same) { see.forEach((i, k) => { for (let q = 0; q < 16; q++) to[16 * k + q] = a.full[16 * i + q]; }); a.m.instanceMatrix.needsUpdate = true; } a.cut = true; a.see = see; a.m.count = see.length; a.m.visible = see.length > 0;
+      }
+    };
+    return g;
   }
 
   /** One kind of floor: everything in a room that looks alike is one object. */

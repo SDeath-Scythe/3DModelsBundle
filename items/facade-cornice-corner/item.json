@@ -1,0 +1,33 @@
+{
+ "key": "facade-cornice-corner",
+ "title": "Corner piece for the roof cornice",
+ "title_a": "Corner piece",
+ "title_b": "for the roof cornice",
+ "text": "Turns the cornice round the outer corner of a building.",
+ "hero": [
+  0.7,
+  -0.2,
+  1
+ ],
+ "accent": "#8a6f42",
+ "swatches": [
+  {
+   "label": "Stone",
+   "material": "render_white",
+   "colors": [
+    "#efede7",
+    "#d9c6a2",
+    "#6b5646"
+   ]
+  },
+  {
+   "label": "Shadow board",
+   "material": "render_taupe",
+   "colors": [
+    "#6b5646",
+    "#a2a1a1",
+    "#d9c6a2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "key": "facade-fin",
+ "title": "Bronze fin for an outside wall",
+ "title_a": "Bronze fin",
+ "title_b": "for an outside wall",
+ "accent": "#7d5b38",
+ "text": "One floor high. Stack it between windows for an upright line.",
+ "swatches": [
+  {
+   "label": "Fin",
+   "material": "metal_bronze",
+   "colors": [
+    "#7d5b38",
+    "#31363c",
+    "#cfcfce"
+   ]
+  }
+ ],
+ "hero": [
+  -0.9,
+  0.2,
+  1
+ ]
+}

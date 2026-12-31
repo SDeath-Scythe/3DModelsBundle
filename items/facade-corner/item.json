@@ -1,0 +1,24 @@
+{
+ "key": "facade-corner",
+ "title": "Stone corner blocks for an outside wall",
+ "title_a": "Stone corner",
+ "title_b": "for an outside wall",
+ "accent": "#8a6f42",
+ "text": "One floor high. Stack it on the outer corner of a building.",
+ "swatches": [
+  {
+   "label": "Stone",
+   "material": "render_white",
+   "colors": [
+    "#efede7",
+    "#d9c6a2",
+    "#6b5646"
+   ]
+  }
+ ],
+ "hero": [
+  0.8,
+  0.25,
+  1
+ ]
+}

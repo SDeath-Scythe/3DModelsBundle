@@ -1,0 +1,24 @@
+{
+ "key": "facade-band",
+ "title": "Stone band for an outside wall",
+ "title_a": "Stone band",
+ "title_b": "for an outside wall",
+ "accent": "#8a6f42",
+ "text": "2.4 m long. Runs along a wall between two floors.",
+ "swatches": [
+  {
+   "label": "Stone",
+   "material": "render_white",
+   "colors": [
+    "#efede7",
+    "#d9c6a2",
+    "#6b5646"
+   ]
+  }
+ ],
+ "hero": [
+  -0.7,
+  0.3,
+  1
+ ]
+}

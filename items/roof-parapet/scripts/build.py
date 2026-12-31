@@ -6,7 +6,7 @@ from facade import *
 a = args()
 root = start("roof-parapet")
 W, H = 2.40, 1.00
-wall("wall", W, H, root, cream())
+wall("wall", W, H, root, stone())
 prism("cap", [(-.06, H), (T + .06, H), (T + .06, H + .06), (-.06, H + .10)], -W / 2, W / 2, root, white(), plane="yz", uv=1.2)
 
 finish(a, {

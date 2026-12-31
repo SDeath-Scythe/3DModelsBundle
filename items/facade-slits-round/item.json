@@ -7,19 +7,24 @@
  "text": "The top corner of a building. It rises 1.6 m above the roof.",
  "swatches": [
   {
-   "label": "Panel",
-   "material": "render_grey",
+   "label": "Dark stone",
+   "material": "stone_ledger",
    "colors": [
-    "#a2a1a1",
-    "#c4b7a3",
-    "#5d646c"
+    "#ffffff",
+    "#b9c6d6",
+    "#e8b48a"
+   ],
+   "show": [
+    "#7a5c48",
+    "#5c5450",
+    "#76492f"
    ]
   },
   {
    "label": "Glass",
    "material": "glass_blue",
    "colors": [
-    "#1f63b4",
+    "#3f86bd",
     "#2f7f78",
     "#4a4f55"
    ]

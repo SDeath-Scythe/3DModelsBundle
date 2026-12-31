@@ -7,28 +7,38 @@
  "text": "Two floors high, for the top of a building.",
  "swatches": [
   {
-   "label": "Wall",
-   "material": "render_cream",
+   "label": "Stone",
+   "material": "stone_cream",
    "colors": [
-    "#e4d3b3",
-    "#efede7",
-    "#c9a98a"
+    "#ffffff",
+    "#d8dde2",
+    "#d9b59a"
+   ],
+   "show": [
+    "#dcc7a0",
+    "#bdb5a4",
+    "#bb9a76"
    ]
   },
   {
-   "label": "Panel",
-   "material": "render_grey",
+   "label": "Dark stone",
+   "material": "stone_ledger",
    "colors": [
-    "#a2a1a1",
-    "#c4b7a3",
-    "#5d646c"
+    "#ffffff",
+    "#b9c6d6",
+    "#e8b48a"
+   ],
+   "show": [
+    "#7a5c48",
+    "#5c5450",
+    "#76492f"
    ]
   },
   {
    "label": "Glass",
    "material": "glass_blue",
    "colors": [
-    "#1f63b4",
+    "#3f86bd",
     "#2f7f78",
     "#4a4f55"
    ]

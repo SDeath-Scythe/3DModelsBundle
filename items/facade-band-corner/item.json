@@ -1,0 +1,24 @@
+{
+ "key": "facade-band-corner",
+ "title": "Corner piece for the white band",
+ "title_a": "Corner piece",
+ "title_b": "for the white band",
+ "accent": "#8a6f42",
+ "text": "Turns the band round the outer corner of a building.",
+ "swatches": [
+  {
+   "label": "Stone",
+   "material": "render_white",
+   "colors": [
+    "#efede7",
+    "#d9c6a2",
+    "#6b5646"
+   ]
+  }
+ ],
+ "hero": [
+  0.7,
+  0.35,
+  1
+ ]
+}

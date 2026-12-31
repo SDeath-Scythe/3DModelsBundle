@@ -97,13 +97,25 @@ export function setZone(m, z, info) {
   for (const [zone, face, x, y, w, h] of info.light.rects) if (zone === z) u.uRect.value[face].set(x, y, w, h);
 }
 
+// What smooth glass and metal show of the sky and the land. Every pane sits a hair off straight, so each one shows another piece of sky.
+const SKY = `
+vec3 openSky(vec3 n, vec3 v, vec3 c, float rough, float metal, vec3 at) {
+  float gloss = 1. - smoothstep(.12, .60, rough); if (gloss <= 0.) return vec3(0.);
+  vec3 r = reflect(-v, n), w = (vec4(r, 0.) * viewMatrix).xyz; vec2 pane = floor(vec2((at.x + at.z) / .95, at.y / 1.6)); float k = fract(sin(dot(pane, vec2(12.99, 78.23))) * 43758.5);
+  w = normalize(w + metal * (1. - step(.10, rough)) * vec3(.05, .10, .05) * (k - .5)); float h = w.y, cloud = smoothstep(.15, .9, .5 + .32 * sin(w.x * 7. + h * 9. + 1.3) + .28 * sin(w.x * 15. - h * 23. + w.z * 6.));
+  vec3 s = mix(vec3(.90, .82, .70), vec3(.26, .46, .74), smoothstep(-.02, .6, h)); s = mix(s, vec3(.98), cloud * .55 * smoothstep(.02, .25, h)); s = mix(vec3(.42, .35, .27), s, smoothstep(-.06, .03, h));
+  float f = pow(1. - max(dot(n, v), 0.), 5.); return s * mix(vec3(.022), mix(c, vec3(1.), .25), metal) * gloss * (1. + 1.6 * f) + s * f * .32 * gloss;
+}`;
+
 /** Things under the open sky: three.js's own sun and shadow, with the surface read from each corner. */
 export function openAirMaterial(L, pic) {
   const m = new THREE.MeshStandardMaterial({ vertexColors: true, map: L.map ? pic(L.map) : null, normalMap: L.nor ? pic(L.nor) : null, transparent: !!L.blend, depthWrite: !L.blend, side: L.two ? THREE.DoubleSide : THREE.FrontSide }); if (L.nor) m.normalScale.setScalar(L.ns);
   m.onBeforeCompile = s => {
-    s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec4 ext; varying vec4 vExt;').replace('#include <color_vertex>', 'vColor = color * color; vExt = ext;');
-    s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec4 vExt;').replace('#include <roughnessmap_fragment>', 'float roughnessFactor = max(vExt.x, .05);').replace('#include <metalnessmap_fragment>', 'float metalnessFactor = vExt.y; diffuseColor.a = vExt.w;')
-      .replace('#include <emissivemap_fragment>', 'if (vExt.z > 0.) { totalEmissiveRadiance += vColor * vExt.z * vExt.z * 16.; diffuseColor.rgb = vec3(0.); }');
+    s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec4 ext; varying vec4 vExt; varying vec3 vAt;').replace('#include <color_vertex>', 'vColor = color * color; vExt = ext;')
+      .replace('#include <project_vertex>', '#include <project_vertex>\nvec4 at = vec4(transformed, 1.);\n#ifdef USE_INSTANCING\nat = instanceMatrix * at;\n#endif\nvAt = (modelMatrix * at).xyz;');
+    s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec4 vExt; varying vec3 vAt;' + SKY).replace('#include <roughnessmap_fragment>', 'float roughnessFactor = max(vExt.x, .05);').replace('#include <metalnessmap_fragment>', 'float metalnessFactor = vExt.y; diffuseColor.a = vExt.w;')
+      .replace('#include <emissivemap_fragment>', 'if (vExt.z > 0.) { totalEmissiveRadiance += vColor * vExt.z * vExt.z * 16.; diffuseColor.rgb = vec3(0.); }')
+      .replace('#include <opaque_fragment>', 'outgoingLight += openSky(normal, normalize(vViewPosition), vColor, vExt.x, vExt.y, vAt);\n#include <opaque_fragment>');
   };
   return m;
 }

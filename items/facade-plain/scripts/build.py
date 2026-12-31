@@ -5,7 +5,7 @@ from facade import *
 
 a = args()
 root = start("facade-plain")
-wall("wall", 1.20, FL, root, cream())
+wall("wall", 1.20, FL, root, stone())
 
 finish(a, {
     "02_closeup_surface": dict(direction=(-.6, -1, .3), box=((-.3, 0, 1.3), (.3, .1, 1.8)), lens=70),

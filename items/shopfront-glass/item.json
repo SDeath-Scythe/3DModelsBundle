@@ -3,14 +3,14 @@
  "title": "Shop window section",
  "title_a": "Shop window",
  "title_b": "in blue glass",
- "accent": "#1f63b4",
+ "accent": "#3f86bd",
  "text": "2.4 m wide and 3.4 m high.",
  "swatches": [
   {
    "label": "Glass",
    "material": "glass_blue",
    "colors": [
-    "#1f63b4",
+    "#3f86bd",
     "#2f7f78",
     "#4a4f55"
    ]

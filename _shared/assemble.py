@@ -258,7 +258,7 @@ class Room:
 
 def shot(name, eye, look, lens=22, hide=()):
     cam = bpy.data.cameras.new(name)
-    cam.lens, cam.clip_start = lens, .02
+    cam.lens, cam.clip_start, cam.clip_end = lens, .02, 600
     o = bpy.data.objects.new(name, cam)
     bpy.data.collections["studio"].objects.link(o)
     o.location = eye

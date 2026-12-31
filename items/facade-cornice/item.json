@@ -1,0 +1,33 @@
+{
+ "key": "facade-cornice",
+ "title": "Roof cornice with brackets",
+ "title_a": "Roof cornice",
+ "title_b": "with brackets",
+ "accent": "#8a6f42",
+ "text": "2.4 m long. Runs along the top of an outside wall.",
+ "swatches": [
+  {
+   "label": "Stone",
+   "material": "render_white",
+   "colors": [
+    "#efede7",
+    "#d9c6a2",
+    "#6b5646"
+   ]
+  },
+  {
+   "label": "Shadow board",
+   "material": "render_taupe",
+   "colors": [
+    "#6b5646",
+    "#a2a1a1",
+    "#d9c6a2"
+   ]
+  }
+ ],
+ "hero": [
+  -0.7,
+  -0.2,
+  1
+ ]
+}

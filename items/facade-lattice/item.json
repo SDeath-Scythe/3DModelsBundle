@@ -1,0 +1,24 @@
+{
+ "key": "facade-lattice",
+ "title": "Bronze star screen for an outside wall",
+ "title_a": "Star screen",
+ "title_b": "for an outside wall",
+ "accent": "#7d5b38",
+ "text": "1.2 m wide and one floor high. Hang it in front of a plain wall.",
+ "swatches": [
+  {
+   "label": "Screen",
+   "material": "metal_bronze",
+   "colors": [
+    "#7d5b38",
+    "#31363c",
+    "#efede7"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.2,
+  1
+ ]
+}

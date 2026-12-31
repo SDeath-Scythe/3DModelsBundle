@@ -8,10 +8,10 @@ A low wall for a roof edge with a sloping cap. It repeats side by side.
 
 **Parts:** `cap`, `wall`.
 
-**To recolor:** wall is `render_cream`. All materials: `render_white`, `render_cream`.
+**To recolor:** stone is `stone_cream`. trim is `render_white`. All materials: `render_white`, `stone_cream`.
 
 **Guessed:** height and cap.
 
-**Checks:** `check_item.py` passes (2 parts, 24 triangles, 0.06 MB) and the viewer test passes. Reviews are in `reviews/`.
+**Checks:** `check_item.py` passes (2 parts, 24 triangles, 0.30 MB) and the viewer test passes. Reviews are in `reviews/`.
 
 **Changed after review:** The cap rests on the wall now.

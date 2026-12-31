@@ -7,12 +7,26 @@
  "text": "2.4 m long and 1 m high.",
  "swatches": [
   {
-   "label": "Wall",
-   "material": "render_cream",
+   "label": "Stone",
+   "material": "stone_cream",
    "colors": [
-    "#e4d3b3",
+    "#ffffff",
+    "#d8dde2",
+    "#d9b59a"
+   ],
+   "show": [
+    "#dcc7a0",
+    "#bdb5a4",
+    "#bb9a76"
+   ]
+  },
+  {
+   "label": "Trim",
+   "material": "render_white",
+   "colors": [
     "#efede7",
-    "#c9a98a"
+    "#e4d3b3",
+    "#a2a1a1"
    ]
   }
  ],

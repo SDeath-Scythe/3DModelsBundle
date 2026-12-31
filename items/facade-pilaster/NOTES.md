@@ -1,6 +1,6 @@
 # White pillar for an outside wall
 
-A tall white pillar in front of a wall, one floor high. Sections stack without a break.
+A tall white stone pillar in front of a wall, one floor high. Sections stack without a break.
 
 - **Size:** 1.60 m wide, 0.80 m deep, 3.20 m high.
 - **Origin:** on the floor line z = 0, middle; the outer face of the wall is on y = 0 and looks to the front. The wall goes back from it.
@@ -8,8 +8,10 @@ A tall white pillar in front of a wall, one floor high. Sections stack without a
 
 **Parts:** `pillar`.
 
-**To recolor:** pillar is `render_white`. All materials: `render_white`.
+**To recolor:** stone is `stone_white`. All materials: `stone_white`.
 
 **Guessed:** depth.
 
-**Checks:** `check_item.py` passes (1 parts, 12 triangles, 0.06 MB) and the viewer test passes. Reviews are in `reviews/`.
+**Checks:** `check_item.py` passes (1 parts, 12 triangles, 0.08 MB) and the viewer test passes. Reviews are in `reviews/`.
+
+**Changed after review:** Dec 31: the wall got real stone in place of plain colour.

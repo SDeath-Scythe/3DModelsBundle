@@ -5,7 +5,7 @@ from facade import *
 
 a = args()
 root = start("facade-pilaster")
-wall("pillar", 1.60, FL, root, white(), y0=-.55)
+wall("pillar", 1.60, FL, root, panels(), y0=-.55)
 
 finish(a, {
     "02_closeup_surface": dict(direction=(-.6, -1, .3), box=((-.8, -.55, 1.3), (-.2, -.3, 1.9)), lens=70),

@@ -1,0 +1,33 @@
+{
+ "key": "facade-ledge-corner",
+ "title": "Corner piece for the outside wall ledge",
+ "title_a": "Corner piece",
+ "title_b": "for the wall ledge",
+ "accent": "#8a6f42",
+ "text": "Turns the double ledge round the outer corner of a building.",
+ "swatches": [
+  {
+   "label": "Ledge",
+   "material": "render_white",
+   "colors": [
+    "#efede7",
+    "#e4d3b3",
+    "#a2a1a1"
+   ]
+  },
+  {
+   "label": "Underside",
+   "material": "render_taupe",
+   "colors": [
+    "#6b5646",
+    "#a2a1a1",
+    "#31363c"
+   ]
+  }
+ ],
+ "hero": [
+  0.7,
+  0.3,
+  1
+ ]
+}

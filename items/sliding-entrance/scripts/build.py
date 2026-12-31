@@ -12,7 +12,7 @@ for s, x in (("left", -1), ("right", 1)): box(f"jamb_{s}", (B, D, H), (x * (W / 
 IN = W / 2 - B
 box("head", (2 * IN - .001, D, B), (0, D / 2, H - B / 2), root, m, bevel=.002)
 box("motor_box", (2 * IN - .001, D + .06, .16), (0, D / 2, DH + .08), root, m, bevel=.004)
-box("panel", (2 * IN - .001, .06, .50), (0, .07, DH + .16 + .25), root, cream(), bevel=0)
+box("panel", (2 * IN - .001, .06, .50), (0, .07, DH + .16 + .25), root, plaster(), bevel=0)
 box("rail_upper", (2 * IN - .001, D, B), (0, D / 2, DH + .66 + B / 2), root, m, bevel=.002)
 box("glass_top", (2 * IN + .008, .012, H - DH - .66 - 2 * B + .010), (0, .08, (DH + .66 + H) / 2), root, blue(), bevel=0)
 box("threshold", (2 * IN - .001, D, .012), (0, D / 2, .006), root, m, bevel=.002)

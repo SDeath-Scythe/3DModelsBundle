@@ -41,9 +41,13 @@ for s in (-1, 1):
     sec("facade-strip", bay, -Y, f(3), 0, "front", 4.0)
     sec("facade-two-windows", bay, -Y, f(7), 0, "front", 4.0)
     for n in (2, 3, 7): sec("facade-canopy", bay, -Y, f(n) - .32, 0, "front", 4.0, .97, flip=s < 0)
-    for n in range(1, N + 1): sec("facade-plain" if 4 <= n <= 6 else "facade-louvre", slim, -Y, f(n), 0, "front", 1.2)
+    for n in range(1, N + 1):
+        sec("facade-plain" if 4 <= n <= 6 else "facade-louvre", slim, -Y, f(n), 0, "front", 1.2)
+        if 4 <= n <= 6: R.put("facade-lattice", slim, -Y, f(n), 0, "front")
+    for n in range(3, 7): sec("facade-corner", s * (X - .005), -Y, f(n), 0, "front", 1, flip=s < 0)
     for n in range(3, 8):
-        sec("facade-ledge", s * 8.7, -Y, f(n) - .24, 0, "front", 3.0); sec("facade-ledge", s * 11.715, -Y, f(n) - .24, 0, "front", 3.0, 3.03 / 3)
+        for x in (8.55, 11.25): sec("facade-ledge", s * x, -Y, f(n) - .24, 0, "front", 3.0, .9)
+        sec("facade-ledge-corner", s * (X - .01), -Y, f(n) - .24, 0, "front", 1, flip=s < 0)
 
 # ---- sides and back
 SX, SN, SF = X - .01, 7, (2 * Y - .02) / 16.8     # the sides sit a centimetre in from the ends of the front; they are SN sections long
@@ -51,11 +55,33 @@ for n in range(1, N + 1):
     for i in range(SN):
         y = (-7.2 + 2.4 * i) * SF
         sec("facade-one-window", -SX, y, f(n), -90, "side_left", 2.4, SF); sec("facade-one-window", SX, y, f(n), 90, "side_right", 2.4, SF)
-    for s in (-1, 1):                             # at the back every bedroom has its window; the lifts and stairs in the middle have none
-        for x in (5.22, 10.14): sec("facade-one-window", s * x, Y, f(n), 180, "back", 2.4)
-        for lo, hi, m in ((6.42, 8.94, 2), (11.34, X - .02, 2)):
-            for i in range(m): w = (hi - lo) / m; sec("facade-plain", s * (lo + w * (i + .5)), Y, f(n), 180, "back", 1.2, w / 1.2)
-    for i in range(7): sec("facade-louvre" if i == 3 else "facade-plain", (i - 3) * 8.04 / 7, Y, f(n), 180, "back", 1.2, 8.04 / 8.4)
+    x = X - .02                                   # the back wall from the left to the right as you look at it: [piece, how much of the wall it fills]
+    side = [("facade-plain-narrow", .7347), ("facade-plain-shifted", 1.1053)], [("facade-plain", 1.26), ("facade-plain-shifted", 1.26)], [("facade-plain", 1.14), ("facade-plain-shifted", 1.14), ("facade-plain", 1.14)]
+    win = [("facade-one-window", 2.40)]           # every bedroom has its window; the lifts and stairs in the middle have none
+    row = side[0] + win + side[1] + win + side[2] + [("facade-louvre", 1.20)] + [("facade-plain-shifted", 1.14), ("facade-plain", 1.14), ("facade-plain-shifted", 1.14)] + win + side[1] + win + [("facade-plain", 1.1053), ("facade-plain-narrow", .7347)]
+    for i, (key, w) in enumerate(row):
+        own = {"facade-one-window": 2.4, "facade-plain-narrow": .8}.get(key, 1.2); sec(key, x - w / 2, Y, f(n), 180, "back", own, w / own); x -= w
+    for s in (-1, 1): sec("facade-corner", s * (X - .005), Y, f(n), 180, "back", 1, flip=s > 0)
+# lines that run round the building: they turn the corners with their own corner pieces
+E = 8.60                                          # the straight part of a side goes from -E to E
+for z in (f(1) - .24, f(3) - .06, f(7) - .06):
+    for s, group in ((-1, "side_left"), (1, "side_right")):
+        for i in range(SN): sec("facade-band", s * SX, (i - 3) * 2 * E / SN, z, 90 * s, group, 2.4, 2 * E / SN / 2.4)
+        sec("facade-band-corner", s * SX, Y, z, 180, "back", 1, flip=s > 0)
+        if z < f(2):                              # above the ground floor it runs on along the front; higher up it ends against the ledges
+            sec("facade-band-corner", s * SX, -Y, z, 0, "front", 1, flip=s < 0)
+            for i in range(4): sec("facade-band", s * (3.2 + (SX - 3.5) / 4 * (i + .5)), -Y, z, 0, "front", 2.4, (SX - 3.5) / 9.6)
+    for i in range(11): sec("facade-band", (i - 5) * (2 * SX - .6) / 11, Y, z, 180, "back", 2.4, (2 * SX - .6) / 26.4)
+z, F0 = TOP - .12, -Y + .84                       # the cornice stops with an end piece behind the corner towers of the front
+for s, group in ((-1, "side_left"), (1, "side_right")):
+    for i in range(SN): w = (E - F0) / SN; sec("facade-cornice", s * SX, F0 + w * (i + .5), z, 90 * s, group, 2.4, w / 2.4)
+    sec("facade-cornice-corner", s * SX, Y, z, 180, "back", 1, flip=s > 0); sec("facade-cornice-end", s * SX, F0 - .30, z, 90 * s, group, 1, flip=s > 0)
+for i in range(11): sec("facade-cornice", (i - 5) * (2 * SX - .6) / 11, Y, z, 180, "back", 2.4, (2 * SX - .6) / 26.4)
+Z0, H = f(3) + .24, (f(7) - .06 - f(3) - .24) / 4  # upright things between two bands: four sections from the top of one to the foot of the other
+for n in range(4):
+    for s, group in ((-1, "side_left"), (1, "side_right")):
+        for i in range(SN - 1): R.put("facade-fin", s * SX, (-6 + 2.4 * i) * SF, Z0 + H * n, 90 * s, group).scale.z = H / FL
+        sec("facade-lattice", s * 2.31, Y, Z0 + H * n, 180, "back", 1.2, .95).scale.z = H / FL
 D0, D1 = BACK + .01, Y - .01                      # the closed part of the ground floor, front to back
 for s, group in ((-1, "side_left"), (1, "side_right")):
     q = (D1 - D0) / 14.4

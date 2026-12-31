@@ -93,13 +93,13 @@ def star_grille(name, x0, x1, z0, z1, y, rep, w, d, root, m, parent=None):
     bm = bmesh.new(); cx = (x0 + x1) / 2; cz = (z0 + z1) / 2
     for i in range(-12, 13):
         for j in range(-12, 13):
-            for a, b in rays_():
+            for k, (a, b) in enumerate(rays_()):
                 q = clip((cx + (a[0] + i - .5) * rep, cz + (a[1] + j - .5) * rep), (cx + (b[0] + i - .5) * rep, cz + (b[1] + j - .5) * rep), x0, x1, z0, z1)
                 if not q: continue
                 (ax, az), (bx, bz) = q; L = math.hypot(bx - ax, bz - az)
                 if L < w * .6: continue
                 M = Matrix.Translation(((ax + bx) / 2, y, (az + bz) / 2)) @ Matrix.Rotation(-math.atan2(bz - az, bx - ax), 4, "Y")
-                n0 = len(bm.verts); bm_box(bm, (L + w * .9, d + .0006 * (round(math.degrees(math.atan2(bz - az, bx - ax)) / 22.5) % 8), w)); bm.verts.ensure_lookup_table()
+                n0 = len(bm.verts); bm_box(bm, (L + w * .9, d + .0004 * (k % 17), w)); bm.verts.ensure_lookup_table()
                 for v in bm.verts[n0:]: v.co = M @ v.co
     return from_bm(name, bm, root, m, uv=.8, parent=parent)
 _rays = []

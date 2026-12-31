@@ -1,0 +1,29 @@
+{
+ "key": "facade-plain-narrow",
+ "title": "Narrow plain outside wall section",
+ "title_a": "Plain wall section",
+ "title_b": "0.8 m wide",
+ "accent": "#8a6f42",
+ "text": "The stones run on from the plain wall section beside it.",
+ "swatches": [
+  {
+   "label": "Stone",
+   "material": "stone_cream",
+   "colors": [
+    "#ffffff",
+    "#d8dde2",
+    "#d9b59a"
+   ],
+   "show": [
+    "#dcc7a0",
+    "#bdb5a4",
+    "#bb9a76"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.2,
+  1
+ ]
+}

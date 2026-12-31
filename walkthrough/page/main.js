@@ -24,8 +24,10 @@ sky.renderOrder = 8; sky.visible = false; scene.add(sky);
 const sand = new THREE.Mesh(new THREE.CircleGeometry(185, 48).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#b9a78f', roughness: 1 })); sand.position.y = -.06; sand.renderOrder = 6; sand.receiveShadow = true; sand.visible = false; scene.add(sand);
 const table = new THREE.Mesh(new THREE.CircleGeometry(120, 48).rotateX(-Math.PI / 2), new THREE.ShadowMaterial({ opacity: .22, color: '#3a2412' })); table.position.y = -.05; table.receiveShadow = true; scene.add(table); scene.background = PAPER;
 const slab = new THREE.Mesh(new THREE.BoxGeometry(25.3, .3, 17.2), new THREE.MeshStandardMaterial({ color: '#d8d1c7', roughness: 1 })); slab.receiveShadow = true; scene.add(slab);      // the plain slab that a floor lies on
-const sun = new THREE.DirectionalLight('#fff0db', 3.1); sun.position.set(-26, 46, 38); sun.castShadow = true; sun.shadow.mapSize.setScalar(2048); Object.assign(sun.shadow.camera, { left: -34, right: 34, top: 34, bottom: -34, near: 1, far: 140 }); sun.shadow.bias = -.0004; sun.shadow.normalBias = .05; scene.add(sun, sun.target, new THREE.HemisphereLight('#dfe9f5', '#b8a082', 1.5));
+const sun = new THREE.DirectionalLight('#fff0db', 3.1); sun.position.set(-26, 46, 38); sun.castShadow = true; sun.shadow.mapSize.setScalar(touch || plain ? 2048 : 4096); Object.assign(sun.shadow.camera, { left: -58, right: 58, top: 44, bottom: -40, near: 1, far: 170 }); sun.shadow.bias = -.0004; sun.shadow.normalBias = .05; scene.add(sun, sun.target, new THREE.HemisphereLight('#dfe9f5', '#b8a082', 1.5));
 sun.target.position.set(0, 8, 0);
+scene.fog = new THREE.Fog('#dccdb8', 1e5, 2e5); const haze = on => { scene.fog.near = on ? 45 : 1e5; scene.fog.far = on ? 420 : 2e5; };        // far things fade into the light at the horizon, but only while you walk
+const far = n => { if (hotel.road) { hotel.road.visible = n > 0; hotel.road.userData.upTo(n); } };
 
 // ---- state
 const S = { mode: 'over', pick: null, level: 0, F: null, ground: null, x: 0, y: -16, yaw: 0, pitch: 0, path: [], zone: -1, ride: null, keys: new Set(), stick: [0, 0], near: null, busy: true, dirty: 3 };
@@ -49,7 +51,7 @@ async function show(level) {                                              // nul
   S.pick = level; S.mode = 'over'; for (const b of $('floors').children) b.setAttribute('aria-pressed', String(b.dataset.n === String(level ?? 'all')));
   $('say').hidden = level === null; if (level !== null) { $('say').innerHTML = `<b></b><p></p>`; $('say').firstChild.textContent = say[level]; $('say').lastChild.textContent = ABOUT[level] + '. Tap a room to stand in it.'; }
   $('go').firstChild.textContent = level === null ? 'Walk in ' : level ? 'Walk this floor ' : 'Walk in '; frame(); O.to = { y: level === null ? 14.6 : heightOf(level) + 1, pitch: level === null ? .16 : .92, yaw: level === null ? O.yaw : .3, far: 1 };
-  if (hotel.outside) { hotel.outside.visible = true; hotel.outside.userData.upTo(level === null ? 10 : level); renderer.shadowMap.needsUpdate = true; }
+  if (hotel.outside) { hotel.outside.visible = true; hotel.outside.userData.upTo(level === null ? 10 : level); far(1); haze(false); renderer.shadowMap.needsUpdate = true; }
   const mine = level === null ? null : kindOf(level); let F = holds.get(mine); if (mine && !F) { F = await bring(mine, level); if (S.pick !== level || S.mode !== 'over') return; }
   if (F) put(F, level);
   for (const G of holds.values()) { const own = G === F, front = G.kind === 'ground' && !own; G.group.visible = own || front; G.zones.forEach(z => { z.visible = own || ['reception', 'restaurant', 'lobby'].includes(G.info.zones[z.userData.z].cell); z.userData.top.forEach(m => { m.visible = !own; }); z.userData.small.forEach(m => { m.visible = own && !touch; }); }); G.doors.forEach(d => { d.want = 0; d.open = 0; turnDoor(d); d.leaves.forEach(l => { l.o.visible = true; }); }); if (front) put(G, 0); }
@@ -61,7 +63,7 @@ function placeOver() { const c = Math.cos(O.pitch), d = O.dist * O.far; cam.posi
 function enter(level, x, y, yaw) {                                        // start walking on a floor that has loaded
   const F = holds.get(kindOf(level)) || S.F; S.mode = 'walk'; S.level = level; S.F = F; S.ground = F.ground ||= new Ground(F.info, level === 0 ? hotel.grid : null); put(F, level);
   for (const G of holds.values()) if (G !== F) G.group.visible = false; for (const z of F.zones) { for (const k of ['base', 'small', 'top']) z.userData[k].forEach(m => { m.visible = true; }); }
-  hotel.outside.userData.upTo(level ? 0 : 10); renderer.shadowMap.needsUpdate = true; S.outTo = level ? 0 : 10; sky.visible = sand.visible = true; table.visible = slab.visible = false; Object.assign(S, { x, y, yaw, pitch: 0, path: [], zone: -2, shown: '' }); cam.clearViewOffset(); cam.fov = W < H ? 72 : 60; cam.updateProjectionMatrix();
+  hotel.outside.userData.upTo(level ? 0 : 10); far(level ? 0 : 10); haze(true); renderer.shadowMap.needsUpdate = true; S.outTo = level ? 0 : 10; sky.visible = sand.visible = true; table.visible = slab.visible = false; Object.assign(S, { x, y, yaw, pitch: 0, path: [], zone: -2, shown: '' }); cam.clearViewOffset(); cam.fov = W < H ? 72 : 60; cam.updateProjectionMatrix();
   $('over').hidden = true; $('walk').hidden = false; close(); redraw(4);
 }
 function leave() { $('over').hidden = false; $('walk').hidden = true; sky.visible = sand.visible = false; table.visible = true; S.path = []; S.ride = null; $('fade').classList.remove('on'); hint(''); close(); O.at.y = heightOf(S.level); O.pitch = .6; show(S.zone < 0 ? null : S.level); }
@@ -71,7 +73,7 @@ function see() {                                                          // dra
   for (const a of from) { on.add(a); for (const [b, ways] of Object.entries(F.info.see[a] || {})) if (ways.some(w => w.every(d => F.doors[d].open > 0))) on.add(+b); }
   if (F.order !== z) { F.order = z; F.zones.forEach((g, i) => { const own = i === z ? 0 : 2; for (const m of g.children) if (m.isMesh && !m.material.transparent) m.renderOrder = own + (m.userData.fixed ? 1 : 0); }); }      // what stands in front is drawn first, so that the walls behind it cost nothing
   F.zones.forEach((g, i) => { g.visible = on.has(i); }); for (const d of F.doors) { const near = d.zones.some(q => q < 0 || on.has(q)); d.leaves.forEach(l => { l.o.visible = near; }); F.lightFrom(d, d.zones.includes(z) ? z : d.zones.find(q => q >= 0 && on.has(q)) ?? d.z); }
-  const out = z < 0 || [...on].some(i => F.out.has(i)); hotel.outside.visible = sky.visible = sand.visible = out;
+  const out = z < 0 || [...on].some(i => F.out.has(i)); hotel.outside.visible = sky.visible = sand.visible = out; if (hotel.road) hotel.road.visible = out && !S.level;
   const to = S.level ? 0 : z < 0 ? 10 : 1; if (to !== S.outTo) { S.outTo = to; hotel.outside.userData.upTo(to); }       // from inside, the upper walls can't be seen
 }
 function doors(dt) {
@@ -163,6 +165,7 @@ let last = 0, drawn = false;
 function pace(ms) {                                                       // a slower phone or computer gets a slightly softer picture, within half a second
   if (drawn && !document.hidden && ms < 400) { slow += (ms - slow) * .12; if (++rest > 14 && slow > 27 && ratio > .5) { ratio = Math.max(.5, ratio * (slow > 45 ? .72 : .86)); slow = 18; rest = 0; size(); } } drawn = false;
 }
+const view = new THREE.Frustum(), turned = new THREE.Matrix4();
 const breathe = () => new Promise(r => setTimeout(r, 0));
 async function warm(o) {                                                  // hands a floor to the graphics card bit by bit, before anybody sees it
   await renderer.compileAsync(o, cam, scene).catch(() => {}); const t = new THREE.WebGLRenderTarget(1, 1), all = []; o.traverse(m => { if (m.isMesh) all.push(m); }); let from = performance.now();
@@ -177,11 +180,12 @@ function draw(now) {
     let on = false; for (let t = dt; t > 0; t -= .04) on = step(Math.min(t, .04)) || on; if (turning !== null) { const a = Math.atan2(Math.sin(turning - S.yaw), Math.cos(turning - S.yaw)); S.yaw += a * Math.min(1, dt * 5); S.pitch *= 1 - Math.min(1, dt * 5); if (Math.abs(a) < .01) turning = null; on = true; }
     const z = zoneAt(S.F, S.x, S.y), was = S.zone; S.zone = z; if (doors(dt)) on = true; if (on || z !== was) redraw(); if (S.dirty <= 0) return; see(); here(); placeWalk();
   }
-  S.dirty--; drawn = true; renderer.render(scene, cam);
+  S.dirty--; drawn = true; const both = [hotel.outside, hotel.road].filter(g => g?.visible); cam.updateMatrixWorld(); view.setFromProjectionMatrix(turned.multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse));
+  if (renderer.shadowMap.needsUpdate) { both.forEach(g => g.userData.whole()); S.dirty = Math.max(S.dirty, 1); } else both.forEach(g => g.userData.inView(view)); renderer.render(scene, cam);
 }
 (async () => {
   size(); loading('Building the hotel', 3.4e6); placeOver(); requestAnimationFrame(draw);
-  const later = hotel.floor('ground'), b = await hotel.building(); b.children.forEach(m => { m.renderOrder = 5; }); scene.add(b); await show(null); const g = await later; put(g, 0); await Promise.all(hotel.wait); ready.add('ground'); await show(null); loaded(); $('go').disabled = false; S.busy = false; await warm(g.group);
+  const later = hotel.floor('ground'), b = await hotel.building(); b.children.forEach(m => { m.renderOrder = 5; }); scene.add(b); await show(null); const g = await later; put(g, 0); await Promise.all(hotel.wait); ready.add('ground'); if (hotel.grid.street) { const r = await hotel.street(); r.children.forEach(m => { m.renderOrder = 5; }); scene.add(r); await Promise.all(hotel.wait); } await show(null); loaded(); $('go').disabled = false; S.busy = false; await warm(g.group);
   window.HOTEL = { S, ready, quality: r => { ratio = r; rest = -1e9; size(); }, O, hotel, holds, scene, cam, renderer, enter, show, stand, spot, go, ride, climb, tap, Ground, THREE, kindOf, zoneAt, draw };
   for (const k of window.NO_AHEAD ? [] : ['middle', 'bedroom']) { await sleep(300); const F = await hotel.floor(k); await Promise.all(hotel.wait); await warm(F.group); ready.add(k); }      // the other floors come in while you look around, so that the lift doesn't have to wait
 })().catch(fail);

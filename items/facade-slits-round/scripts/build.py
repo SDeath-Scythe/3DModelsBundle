@@ -7,9 +7,9 @@ a = args()
 root = start("facade-slits-round")
 W, H, P = 4.80, 2 * FL + 1.60, .14
 SW, Z0, Z1 = .42, 1.75, 6.55
-b = wall("block", W, H, root, grey(), y0=-P)
+b = wall("block", W, H, root, ledger(), y0=-P)
 C = (-.95, 0, .95)
-cut(b, [arch(c - SW / 2, c + SW / 2, Z0, Z1) for c in C], -1, 1)
+cut(b, [arch(c - SW / 2, c + SW / 2, Z0, Z1) for c in C], -1, 1); lay(b, -W / 2)
 g, m = blue(), dark()
 for i, c in enumerate(C):
     o = prism(f"slit_{i+1}_frame", arch(c - SW / 2 - .002, c + SW / 2 + .002, Z0 - .002, Z1 + .002), .02, .09, root, m, uv=1.2)

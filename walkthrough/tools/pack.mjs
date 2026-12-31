@@ -39,15 +39,17 @@ function meshesOf(top, stop) {                                       // [mesh, m
   const go = n => { if (n !== top && stop.has(n)) return; if (n.getMesh()) o.push([n.getMesh(), inv.clone().multiply(M4(n.getWorldMatrix()))]); n.listChildren().forEach(go); }; go(top); return o;
 }
 const meshId = new Map(root.listMeshes().map((m, i) => [m, i]));
+const TURN = new THREE.Matrix4().makeScale(-1, 1, 1), mirrored = n => M4(n.getWorldMatrix()).determinant() < 0;      // a mirrored copy gets a shape of its own: many copies drawn in one go can't be turned inside out
 function shape(top, stop, it, extra = '') {
   const parts = meshesOf(top, stop); if (!parts.length) return null;
+  if (mirrored(top)) for (const p of parts) p[1] = TURN.clone().multiply(p[1]);
   const sig = hash(JSON.stringify([it.fixed, it.group === 'furniture', extra, parts.map(([m, x]) => [meshId.get(m), x.elements.map(v => +v.toFixed(3))])]));
   if (!shapes.has(sig)) shapes.set(sig, { id: sig, key: it.key, fixed: it.fixed, stand: it.group === 'furniture', parts }); return sig;
 }
 const digits = new Map();
 for (const it of info.items) {
   const top = nodes.get(it.node); if (!top) { console.log('no node', it.node); continue; }
-  const stop = new Set(), m = n => M4(n.getWorldMatrix()).elements.filter((_, i) => i % 4 < 3).map(r4), base = { z: it.zone, s: it.size };
+  const stop = new Set(), m = n => (mirrored(n) ? M4(n.getWorldMatrix()).multiply(TURN) : M4(n.getWorldMatrix())).elements.filter((_, i) => i % 4 < 3).map(r4), base = { z: it.zone, s: it.size };
   if (it.lvl !== undefined) base.l = it.lvl;
   if (it.group === 'ceiling') base.top = 1;
   if (it.door !== undefined) for (const l of info.doors[it.door].leaves) { const n = nodes.get(l); if (!n) throw 'no leaf ' + l; stop.add(n); }
@@ -64,8 +66,10 @@ for (const it of info.items) {
 // ---- one mesh for each look of each item: fewer triangles, soft shade in the corners, small numbers
 const b64 = a => Buffer.from(a.buffer, a.byteOffset, a.byteLength).toString('base64'), clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const dirs = [...Array(28)].map((_, i) => { const u = (i + .5) / 28, a = i * 2.39996323, r = Math.sqrt(u); return [Math.cos(a) * r, Math.sin(a) * r, Math.sqrt(1 - u)]; });
+const AS_IT_IS = new Set(['kerb', 'street-bollard', 'drain-grate', 'driveway-ramp', 'pavement', 'road-crossing', 'road-straight']), SMALL = new Set(['taxi-sign', 'crossing-sign', 'bus-shelter', 'hotel-totem', 'litter-bin', 'flagpole']);      // on the street you stand right beside these
 const LESS = { 'plate-setting': 1, 'dining-chair': 1, 'bud-vase': 1, 'cruet-set': 1, 'ceiling-light': 1, 'ceiling-tray': 1, planter: 1, curtains: 1, bathrobe: 1, 'lounge-chair': 1 };      // things that may lose a little more
 const TOPS = new Set(['pavers', 'flat-roof']);                            // of these only the top can be seen
+const OUTSIDE = k => /^facade-|^glass-curtain/.test(k) && !/-(corner|end)$/.test(k);                   // nobody sees the back of an outside wall
 const often = new Map(); for (const p of places) often.set(p.id, (often.get(p.id) || 0) + 1);
 const lines = []; let before = 0, after = 0, bytes = 0; const heavy = [];
 for (const S of shapes.values()) {
@@ -80,7 +84,7 @@ for (const S of shapes.values()) {
         v.fromArray(P.getElement(i, e)).applyMatrix4(X); g.pos.push(v.x, v.y, v.z); v.fromArray(Q.getElement(i, e)).applyMatrix3(N).normalize(); g.nor.push(v.x, v.y, v.z);
         if (U && mi.tex) { U.getElement(i, e); g.uv.push(e[0], e[1]); } else g.uv.push(0, 0); g.rgb.push(...col); g.ext.push(...ex);
       }
-      const n = I ? I.getCount() : P.getCount(); for (let i = 0; i < n; i += 3) { const t = [0, 1, 2].map(k => g.at + (I ? I.getScalar(i + k) : i + k)); if (flip) t.reverse(); if (TOPS.has(S.key) && !t.every(k => g.nor[3 * k + 1] > .9)) continue; g.idx.push(...t); }
+      const n = I ? I.getCount() : P.getCount(); for (let i = 0; i < n; i += 3) { const t = [0, 1, 2].map(k => g.at + (I ? I.getScalar(i + k) : i + k)); if (flip) t.reverse(); if (OUTSIDE(S.key) && t.every(k => g.nor[3 * k + 2] < -.95)) continue; if (TOPS.has(S.key) && !t.every(k => g.nor[3 * k + 1] > .9)) continue; g.idx.push(...t); }
       g.at += P.getCount(); tris += n / 3;
     }
   }
@@ -91,10 +95,10 @@ for (const S of shapes.values()) {
     for (let i = 0; i < g.at; i++) { const k = [g.pos[3 * i], g.pos[3 * i + 1], g.pos[3 * i + 2]].map(x => Math.round(x * 2e4)).join() + '|' + [g.nor[3 * i], g.nor[3 * i + 1], g.nor[3 * i + 2]].map(x => Math.round(x * 60)).join() + '|' + Math.round(g.uv[2 * i] * 2e3) + ',' + Math.round(g.uv[2 * i + 1] * 2e3) + '|' + g.rgb.slice(4 * i, 4 * i + 3) + g.ext.slice(4 * i, 4 * i + 4); let j = seen.get(k); if (j === undefined) { j = keep.length; seen.set(k, j); keep.push(i); } remap[i] = j; }
     let idx = Uint32Array.from(g.idx, i => remap[i]); const n = keep.length, take = (a, w) => { const o = new Float32Array(n * w); keep.forEach((i, j) => { for (let k = 0; k < w; k++) o[j * w + k] = a[i * w + k]; }); return o; };
     const o = { look, pos: take(g.pos, 3), nor: take(g.nor, 3), uv: take(g.uv, 2), rgb: take(g.rgb, 4), ext: take(g.ext, 4), idx };
-    if (idx.length > 240) {                                           // small round things lose corners that nobody sees
+    if (idx.length > 240 && !AS_IT_IS.has(S.key)) {                                           // small round things lose corners that nobody sees
       const box = new THREE.Box3().setFromArray(o.pos), size = box.getSize(new THREE.Vector3()).length(), at = new Float32Array(n * 6);
       for (let i = 0; i < n; i++) { for (let k = 0; k < 3; k++) at[6 * i + k] = o.nor[3 * i + k]; at[6 * i + 3] = o.rgb[4 * i] / 255; at[6 * i + 4] = o.uv[2 * i]; at[6 * i + 5] = o.uv[2 * i + 1]; }
-      const many = LESS[S.key] || (often.get(S.id) || 1) > 12, far = inside ? clamp(.0015 + .003 * size, .002, .006) * (many ? 1.5 : 1) : .012, nw = many ? .08 : .12;      // how far a corner may move: 2 mm on a cup, 6 mm on a wall
+      const many = LESS[S.key] || (often.get(S.id) || 1) > 12, far = inside ? clamp(.0015 + .003 * size, .002, .006) * (many ? 1.5 : 1) : SMALL.has(S.key) ? .003 : .012, nw = many ? .08 : .12;      // how far a corner may move: 2 mm on a cup, 6 mm on a wall
       idx = MeshoptSimplifier.simplifyWithAttributes(idx, o.pos, 3, at, 6, [nw, nw, nw, .5, .3, .3], null, 36, Math.min(.04, far / size), ['Permissive', 'Prune'])[0]; o.idx = idx;
     }
     made.push(o);

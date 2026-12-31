@@ -43,7 +43,8 @@ GROUPS = [
      "ceiling-light ceiling-grid ceiling-grid-led cassette-ac air-diffuser"),
     ("Outside walls and windows", "facade-plain facade-one-window facade-three-windows facade-two-windows "
      "facade-window facade-slits facade-slits-round facade-strip facade-louvre facade-pilaster glass-curtain-wall "
-     "facade-ledge facade-canopy facade-sign-band facade-crown"),
+     "facade-ledge facade-canopy facade-sign-band facade-crown facade-corner facade-band facade-band-corner facade-cornice "
+     "facade-cornice-corner facade-cornice-end facade-ledge-corner facade-fin facade-lattice facade-plain-narrow facade-plain-shifted"),
     ("Entrance and ground floor", "sliding-entrance shopfront-glass granite-column granite-beam granite-wall "
      "granite-platform entrance-steps arcade-soffit terrace-railing stone-ball-plinth wall-lantern pavers"),
     ("Roof", "flat-roof roof-parapet roof-box roof-floodlight"),

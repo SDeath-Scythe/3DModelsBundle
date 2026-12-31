@@ -3,32 +3,37 @@
  "title": "Outside wall section with a tall glass strip",
  "title_a": "Wall section",
  "title_b": "with a tall glass strip",
- "accent": "#1f63b4",
+ "accent": "#3f86bd",
  "text": "Four floors high, with one strip of blue glass.",
  "swatches": [
   {
-   "label": "Wall",
-   "material": "render_cream",
+   "label": "Stone",
+   "material": "stone_cream",
    "colors": [
-    "#e4d3b3",
-    "#efede7",
-    "#c9a98a"
+    "#ffffff",
+    "#d8dde2",
+    "#d9b59a"
+   ],
+   "show": [
+    "#dcc7a0",
+    "#bdb5a4",
+    "#bb9a76"
    ]
   },
   {
-   "label": "Panel",
-   "material": "render_grey",
+   "label": "Frame",
+   "material": "render_taupe",
    "colors": [
+    "#6b5646",
     "#a2a1a1",
-    "#c4b7a3",
-    "#5d646c"
+    "#31363c"
    ]
   },
   {
    "label": "Glass",
    "material": "glass_blue",
    "colors": [
-    "#1f63b4",
+    "#3f86bd",
     "#2f7f78",
     "#4a4f55"
    ]
