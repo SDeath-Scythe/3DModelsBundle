@@ -426,4 +426,15 @@ A hotel in 3D, made of **244 separate pieces**. The pieces are put together into
 
 ## Not done yet
 
+The rooms are being moved to follow the [blueprint](walkthrough/blueprint/README.md). Until that is done, the floors and the
+walkthrough show the old layout.
+
+After that, in this order:
+
+1. New wall art and more than one color set for the bedrooms.
+2. The reception desk: a computer, key cards, a bell and a lit sign.
+3. Food in the restaurant, and the kitchen behind it.
+4. Evening light inside, and TVs that turn on.
+5. Small real things: toilet paper, bath mats, bins, light switches and smoke detectors.
+
 The Moroccan courtyard is not joined to the hotel walkthrough.
