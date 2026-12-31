@@ -16,4 +16,6 @@ A breakfast room with six laid tables, a buffet and a drinks station, put togeth
 
 **Added later:** every table is laid for two, with salt and pepper and a rose in the middle. A cupboard by the wood wall holds a coffee machine and a juice dispenser. There are no knives or forks. These pieces are guessed: the photos show bare tables.
 
+**Food:** the first buffet counter holds hot dishes, with one lid open. The second is a cold table with bread, cakes, fruit, salads and cheese. Some tables have a breakfast plate. The kitchen it comes from is in `ground-floor`.
+
 **Checks:** the viewer passes outside, from every inside spot, walking and at the doors. Reviews are in `reviews/`.

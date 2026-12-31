@@ -5,6 +5,7 @@ Run from the repo root: node _shared/tools/light_items.mjs, then python3 rooms/g
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "_shared"))
 from layouts import *
+from courtyard import behind_the_hotel, COURT_X, COURT_Y
 
 a = args()
 BAR = 1.0803                                                                # top of the bar
@@ -34,8 +35,9 @@ def ground(R):
         R.put("reception-desk", X, -.62)
         for i, x in enumerate((-.60, 0, .60)): R.on("back", "wall-clock", X + x, 1.95, pose={"hand_hour": (0, 90 * i, 0)})
         R.put("planter", (STAFF_X["stairs"] + STAFF_X["room"]) / 2, .45)
-        R.put("telephone", X + .62, -.44, .7603, 180); R.put("notepad", X + .28, -.42, .7603, 168)
-        R.put("office-chair", X + .05, .22, 0, 180, pose={"swivel": (0, 0, 14)})
+        R.on("back", "reception-sign", X, 2.24)
+        reception_things(R, X, -.62)
+        R.put("office-chair", X + .05, .22, 0, 0, pose={"swivel": (0, 0, 14)})
         # lounge
         R.put("rug", -7.15, -3.55); R.put("sofa", -7.15, -2.45, 0, 0); R.put("sofa", -7.15, -4.65, 0, 180); R.put("coffee-table", -7.15, -3.55)
         R.put("open-book", -7.40, -3.52, .4203, 20); R.put("bud-vase", -6.85, -3.60, .4203, 0)
@@ -46,7 +48,7 @@ def ground(R):
         # bar along the left wall
         R.put("bar-counter", XL + 1.25, -2.60, 0, 90)
         for y in (-3.35, -2.60, -1.85): R.put("bar-stool", XL + 2.0, y, 0, -90)
-        R.on("left", "canvas-art", -2.60, 1.45)
+        R.art("left", "art-star-panel", -2.60, 1.85)
         R.put("coffee-machine", XL + 1.27, -1.72, BAR, 90)
         for i in range(4): R.put("cup-and-saucer", XL + 1.18 + .17 * (i % 2), -2.10 - .17 * (i // 2), BAR, 90 + 35 * i)
         # the middle of the hall
@@ -67,20 +69,21 @@ def ground(R):
         R.cover("floor-lobby", (2.4, 2.4), "floor"); R.cover("ceiling-tray", (3.6, 3.6), "ceiling", R.h)
         R.patch("floor-lobby", (2.4, 2.4), XP + UNDER, XP + T - UNDER, YF + 2.44, YF + 5.04, "floor_way_in")
         for i in range(3): R.put("air-diffuser", R.x0 + n / 3 * (i + .5), (YF + CW) / 2, R.h, 0, "ceiling")
-        for x in (4.55, 6.97): R.put("buffet-counter", x, -.25)
-        for x in (4.55, 6.97): R.on("back", "canvas-art", x, 1.62)
+        buffet(R, 4.55, 6.97, -.25)
+        for x, k in ((4.55, "art-dunes"), (6.97, "art-old-town")): R.art("back", k, x, 1.98)
         R.put("planter", 9.30, .42); R.put("planter", XR - .45, YF + .55)
         k = 0
         for x in (4.35, 6.70, 9.05, 11.40):
             for y in (-4.94, -2.42):
                 if (x, y) == (11.40, -2.42): continue
-                laid_table(R, x, y, k); k += 1
+                laid_table(R, x, y, k, k in (1, 2, 5)); k += 1
         R.put("drinks-station", XR - .305, -1.75, 0, -90)
         R.put("coffee-machine", XR - .32, -1.34, .9003, -90); R.put("juice-dispenser", XR - .30, -2.00, .9003, -90)
     # ---- behind the back wall
     toilets_block(R, "U3", "left")
     for cell, f, u, y0, y1 in (("front_office", front_office, "U2", Y_IN, 3.60), ("laundry_room", laundry, "U2", 3.72, Y_OUT), ("kitchen", kitchen, "U4", Y_IN, Y_OUT)):
         with R.at(cell, 0, 0, 0, *UNITS[u], y0, y1): f(R)
+    safety(R)
 
 
 def glass_front(R, y=-6.44):
@@ -96,7 +99,7 @@ def glass_front(R, y=-6.44):
 
 
 if __name__ == "__main__":
-    ground(R); glass_front(R); see_through(R)
+    ground(R); behind_the_hotel(R); glass_front(R); see_through(R)
     C = ("ceiling", "wall_front")
     finish_room(a, R, {
         "01_overview": dict(eye=(-14, -21, 20), look=(-.2, .3, 0), lens=34, hide=C),
@@ -110,7 +113,9 @@ if __name__ == "__main__":
         "09_service_hall": dict(eye=(-9.6, 1.3, 1.6), look=(-8.6, 6.4, 1.1), lens=16),
         "10_staff_stairs": dict(eye=(-10.3, 1.4, 1.6), look=(-11.8, 6.0, 1.3), lens=15),
         "11_kitchen": dict(eye=(12.2, 1.5, 1.6), look=(8.2, 8.0, 1.1), lens=16),
-        "12_top_down": dict(eye=(0, .9, 34), look=(0, .91, 0), lens=42, hide=("ceiling",)),
+        "12_top_down": dict(eye=(0, 7.6, 52), look=(0, 7.61, 0), lens=42, hide=("ceiling",)),
+        "14_way_to_the_courtyard": dict(eye=(2.35, 3.75, 1.6), look=(1.70, 9.0, 1.25), lens=20),
+        "15_courtyard": dict(eye=(COURT_X + 3.6, COURT_Y - 4.45, 1.65), look=(COURT_X - 1.6, COURT_Y + 2.5, 1.35), lens=19),
         "13_entrance": dict(eye=(2.2, -15.5, 1.8), look=(-1.2, 0, 1.6), lens=24),
     }, lamps=[dict(loc=(XL + 3.81 * (i + .5), y, 2.62), size=(2.4, 1.4), power=70) for i in range(4) for y in (-4.6, -1.2)]
         + [dict(loc=(4.44 + 3.24 * i, y, 2.62), size=(2.2, 1.4), power=62) for i in range(3) for y in (-4.6, -1.2)]
@@ -118,5 +123,6 @@ if __name__ == "__main__":
                                                                                (-8.83, 3.7, 1.2, 3.6, 55), (10.1, 3.0, 3, 2, 80), (10.1, 6.3, 3, 2, 80))]
         + [dict(loc=(x, 2.1, 2.60), size=(1.4, 1.2), power=26) for x in (-1.35, 1.35)]
         + [dict(loc=(1.8, 4.6, 3.8), size=(.8, 1.2), power=40), dict(loc=(1.8, 7.09, 3.8), size=(1.0, 1.4), power=60), dict(loc=(-11.29, 2.6, 3.8), size=(1.6, 1.8), power=90)]
-        + [dict(loc=(x, y, 2.20), size=(.8, .8), power=9) for x, y in [(x, 4.2) for x in LIFTS] + [(-8.83, 7.3)]],
-        exposure=.05, sky=1.0)
+        + [dict(loc=(x, y, 2.20), size=(.8, .8), power=9) for x, y in [(x, 4.2) for x in LIFTS] + [(-8.83, 7.3)]]
+        + [dict(loc=(COURT_X, COURT_Y, 9), size=(10, 10), power=2600)] + [dict(loc=(COURT_X + x, COURT_Y + y, 3.4), size=(a, b), power=60) for x, y, a, b in ((-5.4, 0, 1, 9), (5.4, 0, 1, 9), (0, -5.4, 9, 1), (0, 5.4, 9, 1))],
+        exposure=.05, sky=1.0, max_mb=32)
