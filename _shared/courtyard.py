@@ -72,7 +72,7 @@ def outside(R, floor, back, group="courtyard"):
         row("courtyard-wall", 1.8, 7, lo, hi, OUT_, floor, turn)
         for s in (-3.6, 0, 3.6):                             # closed screens, so the plain walls have something on them
             x, y = (s, OUT_) if turn == 180 else (-OUT_ if turn == -90 else OUT_, s); R.put("lattice-screen", COURT_X + x, COURT_Y + y, floor + 1.27, turn, group)
-        row("granite-beam", 2.4, 6, lo - .02 * (not side), hi + .02 - side * .90, OUT_ + .02, -.061, turn, (floor + .058) / .8, .27)      # a thin foot: it must not reach under the floor of the gallery
+        row("granite-beam", 2.4, 6, lo - .02 * (not side), hi + .02, OUT_ + .02, -.061, turn, (floor + .058) / .8, .27)      # a thin foot: it must not reach under the floor of the gallery
         row("roof-parapet", 2.4, 6, lo, hi - side * .19, OUT_, floor + TOP, turn, .62)
     top = floor + 4.03
     for y, w in (((4.75 + W) / 2, W - 4.75), (-(4.75 - y0) / 2, -y0 - 4.75)):

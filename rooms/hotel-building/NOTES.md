@@ -6,7 +6,8 @@ A nine floor hotel from the outside, put together only from the pieces in `items
 - **Files:** `hotel-building.glb`, `hotel-building.html` (viewer), `scripts/build.py`, `renders/`, `hotel-building.json` (every piece used and how many times).
 - **Origin:** on the ground, in the middle of the building. The front looks towards the viewer.
 - **With its car park:** 33.60 m wide and 32.72 m deep.
-- **Groups:** `car_park`, `ground`, `entrance`, `front`, `side_left`, `side_right`, `back`, `roof`.
+- **Groups:** `car_park`, `ground`, `entrance`, `front`, `side_left`, `side_right`, `back`, `roof`, `courtyard`.
+- **Courtyard:** the Moroccan courtyard stands behind the hotel, with plain outer walls, a stone foot and lattice screens. You can look into it from above.
 - **Moving parts:** both entrance doors and the shuttle's side door slide open on a tap in the viewer, and the two service doors swing in.
 - **Service doors:** `staff_entrance` on the left side and `supply_door` on the right side, each with its steps. They stand where the ground floor has its staff hall and its kitchen.
 - **To change the size:** the sections repeat. More floors is one number in `scripts/build.py`. More width needs more sections in each row.

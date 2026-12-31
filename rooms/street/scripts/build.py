@@ -76,9 +76,11 @@ for s in (-1, 1):
     slab(s * 15.6, -9.2, 4.8, 4.5); slab(s * 15.6, 8.55, 4.8, 1.0); slab(s * 16.5, 21.9, 3.0, 5.4); R.put("litter-bin", s * 16.6, 23.6, 0, 0, "things")
     y0 = -7.4 if s < 0 else -4.4
     for i in range(int((25.0 - y0) / 2.4) + 1): R.put("pavement", s * 26.8, y0 + 2.4 * i, .12, 90, "town_pavement") if y0 + 2.4 * i < 24 else 0
-for i in range(3): R.put("car-park-lane", -12 + 12 * i, 15.3, -.004, 0, "town_road")
-for i in range(4): R.put("parking-bays", -11.25 + 7.5 * i, 21.9, -.004, 0, "town_road")
-for i in range(15): R.put("pavement", -16.8 + 2.4 * i, 10.25, .12, 0, "town_pavement")
+for s in (-1, 1):                                                                       # the hotel's courtyard stands in the middle, from x = -6.5 to 6.7 and up to y = 21.9
+    R.put("car-park-lane", 12 * s, 15.3, -.004, 0, "town_road"); R.put("parking-bays", 11.25 * s, 21.9, -.004, 0, "town_road"); slab(s * 6.95, 20.55, 1.1, 2.7)
+    for i in range(5): R.put("pavement", s * (7.2 + 2.4 * i), 10.25, .12, 0, "town_pavement")
+    for x in (1.7, 4.9): R.put("planter", .1 + s * x, 22.6, 0, 0, "things")
+slab(0, 23.25, 15, 2.7)
 R.put("box-truck", 21.9 - 1.8, 9.0, 0, 0, "things")
 
 # ---- the other streets: one behind the hotel, one two blocks down, and one on each side

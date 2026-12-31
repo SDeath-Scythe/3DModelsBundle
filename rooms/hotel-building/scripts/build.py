@@ -4,6 +4,7 @@ Run from the repo root: python3 rooms/hotel-building/scripts/build.py rooms/hote
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "_shared"))
 from assemble import *
+from courtyard import behind_the_hotel, outside
 
 a = args()
 FL, N = 3.20, 8                                   # height of a floor, floors above the ground floor
@@ -11,7 +12,7 @@ X, Y = 13.2, 8.9                                  # half the width and half the 
 P, G = .80, 5.00                                  # height of the platform, top of the ground floor
 TOP = G + N * FL
 BACK = -Y + 2.40                                  # wall behind the covered walk; the ground floor starts here (see _shared/hotel.py)
-R = Room("hotel-building", -X, X, -Y, Y, groups=("ground", "entrance", "front", "side_left", "side_right", "back", "roof", "car_park"))
+R = Room("hotel-building", -X, X, -Y, Y, groups=("ground", "entrance", "front", "side_left", "side_right", "back", "roof", "car_park", "courtyard", "floor", "furniture", *OUT))
 f = lambda n: G + (n - 1) * FL                    # the foot of floor n
 
 
@@ -101,8 +102,9 @@ for i in range(11):
     x = (-12 + 2.4 * i) * .9985
     foot(x, Y, 180, "back", .9985); sec("granite-beam", x, Y, 4.2, 180, "back", 2.4, .9985)
     if i % 2: sec("shopfront-glass", x, Y, P, 180, "back", 2.4, .9985)
-    else:
+    elif i != 6:                                  # there the way to the courtyard goes through
         for e in (-.6, .6): sec("granite-wall", x + e, Y, P, 180, "back", 1.2, .9985)
+outside(R, P, Y)                                  # the courtyard behind the hotel
 
 # ---- entrance: platform, columns, the wall behind them, steps
 for i in range(11):
@@ -129,6 +131,7 @@ for x in (-1.8, -.6, .6, 1.8): R.put("wall-wood", x, LB + 4.8, P, 0, "entrance")
 for s in (-1, 1):
     for y in (.6, 1.8, 3.0, 4.2): R.put("wall-wood", s * 2.4, LB + y, P, 90 * -s, "entrance")
 R.put("reception-desk", 0, LB + 3.2, P, 0, "entrance")
+R.light = True; behind_the_hotel(R, P); R.light = False       # the inside of the courtyard
 
 # ---- roof
 RX, RY = 26.0 / 26.4, 17.4 / 19.2                 # the tiles end inside the walls
@@ -167,5 +170,6 @@ finish_room(a, R, {
     "08_back_corner": dict(eye=(35, 57, 13), look=(0, 0, 16.2), lens=32),
     "09_other_side": dict(eye=(34, -58, 5), look=(-.4, -2, 16.6), lens=32),
     "10_car_park": dict(eye=(-3.5, -28.2, 3.4), look=(4.6, -12.2, 1.9), lens=24),
+    "12_courtyard": dict(eye=(17, 41, 21), look=(.3, 14.5, 1.5), lens=34),
     "11_side_door": dict(eye=(-23.5, -4.5, 2.6), look=(-13.2, 3.2, 1.9), lens=28),
 }, lamps=[dict(loc=(0, LB + 2.0, P + 2.60), size=(3, 3), power=320)], exposure=-.42, sky=.85, outside=True, max_mb=40)
