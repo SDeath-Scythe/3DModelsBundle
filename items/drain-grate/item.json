@@ -1,0 +1,24 @@
+{
+ "key": "drain-grate",
+ "title": "Drain grate",
+ "title_a": "Drain grate",
+ "title_b": "for a road gutter",
+ "text": "Cast iron with eleven bars over a dark pit.",
+ "swatches": [
+  {
+   "label": "Iron",
+   "material": "cast_iron",
+   "colors": [
+    "#4a4745",
+    "#6b5646",
+    "#8f8d89"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.8,
+  1
+ ],
+ "accent": "#8a6f42"
+}

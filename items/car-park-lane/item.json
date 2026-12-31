@@ -1,0 +1,39 @@
+{
+ "key": "car-park-lane",
+ "title": "Car park lane",
+ "title_a": "Car park lane",
+ "title_b": "12 m long",
+ "text": "Plain asphalt with a dashed line and open sides. It repeats end to end.",
+ "swatches": [
+  {
+   "label": "Asphalt",
+   "material": "asphalt",
+   "colors": [
+    "#ffffff",
+    "#d8c8b4"
+   ],
+   "show": [
+    "#55555a",
+    "#7b7264"
+   ]
+  },
+  {
+   "label": "Line",
+   "material": "road_paint",
+   "colors": [
+    "#ffffff",
+    "#ffd86b"
+   ],
+   "show": [
+    "#e4e2dc",
+    "#e8c14d"
+   ]
+  }
+ ],
+ "hero": [
+  -0.75,
+  0.55,
+  1
+ ],
+ "accent": "#8a6f42"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "driveway-ramp",
+ "title": "Driveway over the pavement",
+ "title_a": "Driveway",
+ "title_b": "over the pavement",
+ "text": "Grooved concrete with a sloping brick side on both ends.",
+ "swatches": [
+  {
+   "label": "Concrete",
+   "material": "concrete_light",
+   "colors": [
+    "#b3aea5",
+    "#8f8d89",
+    "#d6cfc0"
+   ]
+  },
+  {
+   "label": "Bricks",
+   "material": "paving_brick",
+   "colors": [
+    "#ffffff",
+    "#c9d2da",
+    "#e8b9a0"
+   ],
+   "show": [
+    "#b2a89a",
+    "#8f979c",
+    "#a87a66"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.6,
+  1
+ ],
+ "accent": "#8a6f42"
+}

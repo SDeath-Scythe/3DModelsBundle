@@ -36,11 +36,20 @@ street, FAR, road, thin = [], 0, (np.zeros((0, 3)), np.zeros((0, 3), int)), []
 if not ALONE:
     path = os.path.join(REPO, "rooms", "street", "scripts", "build.py"); src = open(path).read(); st = {"__name__": "street", "__file__": path}
     exec(compile(src[:src.index("finish_room(")], "build.py", "exec"), st); R2 = st["R"]; bpy.context.view_layer.update()
-    street = []                                                 # 0 = near enough to be shown round the model of the hotel, 5 = only when you walk
-    for o in [q for q in R2.root.children_recursive if q.get("item")]:
-        group = o.parent.name.partition("/")[0]; street.append(dict(node=o.name, key=o["item"], group=group, zone=0, fixed=0, size=9, lvl=0 if group in ("road", "pavement", "things") and abs(o.matrix_world.translation.x) < 27.5 else 5))
-    save(R2, out + "_street"); FAR = st["FAR"]; road, thin = solid([i["node"] for i in street if i["group"] != "hills"], 0), posts(street)
-    json.dump(dict(floor="street", rise=3.2, zones=[dict(cell="outside", x0=-60, x1=60, y0=-60, y1=20, h=40)], doors=[], items=street, see=[]), open(os.path.join(out + "_street", "floor.json"), "w"))
+    street = []                                                 # 0 = right in front of the hotel, 5 = the town
+    blocks, tops = [], {}                                       # the houses, so that the page can lower one that stands in the way: middle, half size, height
+    def size(o):
+        c = [q.matrix_world @ Vector(v) for q in (o, *o.children_recursive) if q.type == "MESH" for v in q.bound_box]; lo, hi = [[f(p[k] for p in c) for k in range(3)] for f in (min, max)]
+        return [round(v, 2) for v in ((lo[0] + hi[0]) / 2, (lo[1] + hi[1]) / 2, (hi[0] - lo[0]) / 2, (hi[1] - lo[1]) / 2, hi[2])]
+    pieces2 = [q for q in R2.root.children_recursive if q.get("item")]
+    for o in pieces2:
+        if o.parent.name.partition("/")[0] in ("neighbours", "town") and o["item"] not in ("street-lamp", "water-tank"): tops[o.name] = len(blocks); blocks.append(size(o))
+    for o in pieces2:                                           # a tank goes with the house it stands on
+        if o["item"] == "water-tank": x, y = o.matrix_world.translation.xy; tops[o.name] = min(range(len(blocks)), key=lambda i: math.hypot(blocks[i][0] - x, blocks[i][1] - y))
+    for o in pieces2:
+        group = o.parent.name.partition("/")[0]; street.append(dict(node=o.name, key=o["item"], group=group, zone=0, fixed=0, size=9, lvl=0 if group in ("road", "pavement", "things") and abs(o.matrix_world.translation.x) < 27.5 else 5, **({"block": tops[o.name]} if o.name in tops else {})))
+    save(R2, out + "_street"); FAR = st["FAR"]; road, thin = solid([i["node"] for i in street if abs(bpy.data.objects[i["node"]].matrix_world.translation.x) < 45 and bpy.data.objects[i["node"]].matrix_world.translation.y > -50], 0), posts(street)
+    json.dump(dict(floor="street", rise=3.2, zones=[dict(cell="outside", x0=-60, x1=60, y0=-60, y1=20, h=40)], doors=[], items=street, see=[], blocks=blocks), open(os.path.join(out + "_street", "floor.json"), "w"))
 
 # ---- the building
 path = os.path.join(REPO, "rooms", "hotel-building", "scripts", "build.py")

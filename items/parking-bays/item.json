@@ -1,0 +1,39 @@
+{
+ "key": "parking-bays",
+ "title": "Three parking places",
+ "title_a": "Parking places",
+ "title_b": "three side by side",
+ "text": "White lines on worn asphalt. It repeats sideways to any number.",
+ "swatches": [
+  {
+   "label": "Lines",
+   "material": "road_paint",
+   "colors": [
+    "#ffffff",
+    "#ffd86b"
+   ],
+   "show": [
+    "#e4e2dc",
+    "#e8c14d"
+   ]
+  },
+  {
+   "label": "Asphalt",
+   "material": "asphalt",
+   "colors": [
+    "#ffffff",
+    "#d8c8b4"
+   ],
+   "show": [
+    "#55555a",
+    "#7b7264"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.7,
+  1
+ ],
+ "accent": "#8a6f42"
+}

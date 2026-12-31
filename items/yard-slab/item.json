@@ -1,0 +1,24 @@
+{
+ "key": "yard-slab",
+ "title": "Concrete yard slab",
+ "title_a": "Yard slab",
+ "title_b": "stretches to any size",
+ "text": "Plain ground under and between houses. It has no pattern, so it can be stretched.",
+ "swatches": [
+  {
+   "label": "Concrete",
+   "material": "concrete_yard",
+   "colors": [
+    "#b5a891",
+    "#a3a09a",
+    "#c9b79a"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.6,
+  1
+ ],
+ "accent": "#8a6f42"
+}

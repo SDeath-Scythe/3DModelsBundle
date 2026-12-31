@@ -1,0 +1,42 @@
+{
+ "key": "arched-house",
+ "title": "White house with arches",
+ "title_a": "White house",
+ "title_b": "with arched windows",
+ "text": "A stepped roof edge, sand coloured borders and a wooden door. Background only, with nothing inside.",
+ "swatches": [
+  {
+   "label": "Walls",
+   "material": "render_white",
+   "colors": [
+    "#efede7",
+    "#ead9b9",
+    "#d9b99a"
+   ]
+  },
+  {
+   "label": "Borders",
+   "material": "render_cream",
+   "colors": [
+    "#ead9b9",
+    "#c9b79a",
+    "#a8c2bd"
+   ]
+  },
+  {
+   "label": "Wood",
+   "material": "wood_door",
+   "colors": [
+    "#7a4c2e",
+    "#2f5f6b",
+    "#4a5a3a"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.2,
+  1
+ ],
+ "accent": "#8a6f42"
+}

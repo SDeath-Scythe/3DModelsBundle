@@ -1,0 +1,33 @@
+{
+ "key": "city-bus",
+ "title": "City bus",
+ "title_a": "City bus",
+ "title_b": "11 m long",
+ "text": "Two double doors, dark glass and a lit sign. Background only, with nothing inside.",
+ "swatches": [
+  {
+   "label": "Stripe",
+   "material": "paint_accent",
+   "colors": [
+    "#2f7f6b",
+    "#b5532f",
+    "#2f5f8f"
+   ]
+  },
+  {
+   "label": "Body",
+   "material": "paint_white",
+   "colors": [
+    "#f1f1ee",
+    "#e2b01c",
+    "#b3231d"
+   ]
+  }
+ ],
+ "hero": [
+  0.8,
+  0.28,
+  1
+ ],
+ "accent": "#8a6f42"
+}

@@ -1,0 +1,29 @@
+{
+ "key": "hill-range",
+ "title": "Range of rocky hills",
+ "title_a": "Rocky hills",
+ "title_b": "for the horizon",
+ "text": "A 120 m backdrop of dry hills. Several can lap over each other.",
+ "swatches": [
+  {
+   "label": "Rock",
+   "material": "rock_hill",
+   "colors": [
+    "#ffffff",
+    "#e8c9a4",
+    "#c9cfd8"
+   ],
+   "show": [
+    "#a08d76",
+    "#a8875f",
+    "#8b929b"
+   ]
+  }
+ ],
+ "hero": [
+  -0.25,
+  0.16,
+  1
+ ],
+ "accent": "#8a6f42"
+}

@@ -1,0 +1,24 @@
+{
+ "key": "kerb",
+ "title": "Kerb stones",
+ "title_a": "Kerb stones",
+ "title_b": "between road and pavement",
+ "text": "Four stones with a round edge. They repeat end to end.",
+ "swatches": [
+  {
+   "label": "Concrete",
+   "material": "concrete_light",
+   "colors": [
+    "#b3aea5",
+    "#8f8d89",
+    "#d6cfc0"
+   ]
+  }
+ ],
+ "hero": [
+  -0.7,
+  0.5,
+  1
+ ],
+ "accent": "#8a6f42"
+}

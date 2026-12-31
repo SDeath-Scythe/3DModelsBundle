@@ -1,0 +1,33 @@
+{
+ "key": "box-truck",
+ "title": "Delivery truck",
+ "title_a": "Delivery truck",
+ "title_b": "with a closed box",
+ "text": "A small truck, 6 m long. Background only, with nothing inside.",
+ "swatches": [
+  {
+   "label": "Stripe",
+   "material": "paint_accent",
+   "colors": [
+    "#b5532f",
+    "#2f7f6b",
+    "#2f5f8f"
+   ]
+  },
+  {
+   "label": "Box",
+   "material": "box_cream",
+   "colors": [
+    "#e6ddcb",
+    "#f1f1ee",
+    "#8fa3a8"
+   ]
+  }
+ ],
+ "hero": [
+  0.8,
+  0.28,
+  1
+ ],
+ "accent": "#8a6f42"
+}

@@ -6,7 +6,7 @@ const $ = id => document.getElementById(id), clamp = (v, a, b) => Math.min(b, Ma
 const plain = (() => { try { const g = window.GL_OPTS?.context || document.createElement('canvas').getContext('webgl2'), x = g.getExtension('WEBGL_debug_renderer_info'), n = String(g.getParameter(x ? x.UNMASKED_RENDERER_WEBGL : g.RENDERER)); if (!window.GL_OPTS) g.getExtension('WEBGL_lose_context')?.loseContext(); return /swiftshader|llvmpipe|software|basic render/i.test(n); } catch { return false; } })();      // the browser draws without a graphics card
 const dense = Math.min(devicePixelRatio || 1, 1.5), canvas = $('c'), renderer = new THREE.WebGLRenderer({ canvas, antialias: dense < 1.5 && !plain, powerPreference: 'high-performance', ...(window.GL_OPTS || {}) });
 renderer.toneMapping = THREE.AgXToneMapping; renderer.toneMappingExposure = 1.5; renderer.shadowMap.enabled = true; renderer.shadowMap.type = touch || plain ? THREE.PCFShadowMap : THREE.PCFSoftShadowMap; renderer.shadowMap.autoUpdate = false;
-const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(40, 1, .06, 400), hotel = new Hotel(renderer); hotel.sharp = plain ? 1 : touch ? 2 : 4;
+const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(40, 1, .06, 700), hotel = new Hotel(renderer); hotel.sharp = plain ? 1 : touch ? 2 : 4;
 const PLACES = { lobby: 'Lift lobby', stairs_way: 'Way to the stairs', toilet_men: "Men's toilets", toilet_women: "Women's toilets", lift_1: 'Left lift', lift_2: 'Middle lift' };      // other places are called what the plan calls them
 const ABOUT = ['Reception, restaurant and toilets', 'Meeting room, event hall, gym and billiard room', ...Array(7).fill('Six bedrooms and an apartment')];
 const say = { 0: 'Ground floor' }; for (let n = 1; n < 9; n++) say[n] = `Floor ${n}`;
@@ -18,24 +18,29 @@ function nameOf(F, i, level) {
 }
 
 // ---- sky, land and sun
-const PAPER = new THREE.Color('#f1eeea'), sky = new THREE.Mesh(new THREE.SphereGeometry(190, 24, 16), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, toneMapped: false, vertexShader: 'varying vec3 d; void main() { d = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
-  fragmentShader: 'varying vec3 d; void main() { float h = normalize(d).y; vec3 c = mix(vec3(.93, .87, .78), vec3(.44, .62, .82), smoothstep(-.02, .55, h)); c = mix(vec3(.80, .74, .65), c, smoothstep(-.03, .01, h)); gl_FragColor = vec4(c, 1.); }' }));
+const PAPER = new THREE.Color('#f1eeea'), sky = new THREE.Mesh(new THREE.SphereGeometry(500, 24, 16), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, toneMapped: false, vertexShader: 'varying vec3 d; void main() { d = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
+  fragmentShader: 'varying vec3 d; void main() { float h = normalize(d).y; vec3 c = mix(vec3(.906, .875, .824), vec3(.47, .65, .84), smoothstep(.0, .5, h)); gl_FragColor = vec4(c, 1.); }' }));
 sky.renderOrder = 8; sky.visible = false; scene.add(sky);
-const sand = new THREE.Mesh(new THREE.CircleGeometry(185, 48).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#b9a78f', roughness: 1 })); sand.position.y = -.06; sand.renderOrder = 6; sand.receiveShadow = true; sand.visible = false; scene.add(sand);
-const table = new THREE.Mesh(new THREE.CircleGeometry(120, 48).rotateX(-Math.PI / 2), new THREE.ShadowMaterial({ opacity: .22, color: '#3a2412' })); table.position.y = -.05; table.receiveShadow = true; scene.add(table); scene.background = PAPER;
+function grain() {                                                         // soft patches and small specks, so that open ground doesn't look like paper
+  const N = 256, d = new Uint8Array(N * N * 4), at = (n, k) => { const r = Math.sin(n * 127.1 + k * 311.7) * 43758.5453; return r - Math.floor(r); }, soft = (x, y, n) => { const u = x / N * n, v = y / N * n, a = Math.floor(u), b = Math.floor(v), f = u - a, g = v - b, s = f * f * (3 - 2 * f), t = g * g * (3 - 2 * g), q = (i, j) => at(i % n + 57 * (j % n), n); return (q(a, b) * (1 - s) + q(a + 1, b) * s) * (1 - t) + (q(a, b + 1) * (1 - s) + q(a + 1, b + 1) * s) * t; };
+  for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) { const v = .80 + .10 * soft(x, y, 5) + .06 * soft(x, y, 17) + .04 * at(x + N * y, 3), i = 4 * (y * N + x); d[i] = 255 * v; d[i + 1] = 252 * v; d[i + 2] = 247 * v; d[i + 3] = 255; }
+  const t = new THREE.DataTexture(d, N, N); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(24, 24); t.colorSpace = THREE.SRGBColorSpace; t.magFilter = THREE.LinearFilter; t.minFilter = THREE.LinearMipmapLinearFilter; t.generateMipmaps = true; t.anisotropy = 4; t.needsUpdate = true; return t;
+}
+const sand = new THREE.Mesh(new THREE.CircleGeometry(420, 64).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#cbb89c', roughness: 1, map: grain() })); sand.position.y = -.06; sand.renderOrder = 6; sand.receiveShadow = true; sand.visible = false; scene.add(sand);
+scene.background = PAPER;
 const slab = new THREE.Mesh(new THREE.BoxGeometry(25.3, .3, 17.2), new THREE.MeshStandardMaterial({ color: '#d8d1c7', roughness: 1 })); slab.receiveShadow = true; scene.add(slab);      // the plain slab that a floor lies on
-const sun = new THREE.DirectionalLight('#fff0db', 3.1); sun.position.set(-26, 46, 38); sun.castShadow = true; sun.shadow.mapSize.setScalar(touch || plain ? 2048 : 4096); Object.assign(sun.shadow.camera, { left: -58, right: 58, top: 44, bottom: -40, near: 1, far: 170 }); sun.shadow.bias = -.0004; sun.shadow.normalBias = .05; scene.add(sun, sun.target, new THREE.HemisphereLight('#dfe9f5', '#b8a082', 1.5));
-sun.target.position.set(0, 8, 0);
-scene.fog = new THREE.Fog('#dccdb8', 1e5, 2e5); const haze = on => { scene.fog.near = on ? 45 : 1e5; scene.fog.far = on ? 420 : 2e5; };        // far things fade into the light at the horizon, but only while you walk
+const sun = new THREE.DirectionalLight('#fff0db', 3.1); sun.castShadow = true; sun.shadow.mapSize.setScalar(touch || plain ? 2048 : 4096); sun.shadow.bias = -.0004; sun.shadow.normalBias = .05; scene.add(sun, sun.target, new THREE.HemisphereLight('#dfe9f5', '#b8a082', 1.5));
+const light = wide => { const d = wide ? 3.6 : 1; sun.target.position.set(0, 8, wide ? 6 : 0); sun.position.set(-26 * d, 8 + 38 * d, 38 * d + (wide ? 6 : 0)); Object.assign(sun.shadow.camera, wide ? { left: -132, right: 132, top: 104, bottom: -104, near: 20, far: 380 } : { left: -58, right: 58, top: 44, bottom: -40, near: 1, far: 170 }); sun.shadow.camera.updateProjectionMatrix(); sun.shadow.normalBias = wide ? .12 : .05; };      // the shadows reach across the whole neighbourhood from above, and are finer when you walk
+scene.fog = new THREE.Fog('#ece2d2', 1e5, 2e5); const haze = d => { scene.fog.near = d + 45; scene.fog.far = d + (d ? 260 : 375); };        // far things fade into the light at the horizon; d is how far away you stand from the hotel
 const far = n => { if (hotel.road) { hotel.road.visible = n > 0; hotel.road.userData.upTo(n); } };
 
 // ---- state
 const S = { mode: 'over', pick: null, level: 0, F: null, ground: null, x: 0, y: -16, yaw: 0, pitch: 0, path: [], zone: -1, ride: null, keys: new Set(), stick: [0, 0], near: null, busy: true, dirty: 3 };
-const O = { yaw: .55, pitch: .2, far: 1, at: new THREE.Vector3(0, 14, 0), to: null, idle: 0 };
+const O = { yaw: .55, pitch: .36, far: 1, at: new THREE.Vector3(0, 13, 0), to: null, idle: 0 };
 const redraw = (n = 2) => { S.dirty = Math.max(S.dirty, n); }; hotel.changed = redraw;
 let W = 1, H = 1, ratio = plain ? .6 : 1, slow = 16, rest = 0;
 function size() { W = innerWidth; H = innerHeight; renderer.setPixelRatio(Math.min(dense, Math.sqrt(3.7e6 / (W * H))) * ratio); renderer.setSize(W, H, false); cam.aspect = W / H; frame(); redraw(); }
-const START = [0, -20.4], EYE = 1.62, near = new THREE.Vector3();
+const START = () => hotel.grid.street ? [-6, -35, .17] : [0, -20.4, 0], EYE = 1.62, near = new THREE.Vector3();
 
 // ---- the hotel from outside
 const ready = new Set(); async function bring(kind, level) {               // a floor, with the loading card only when it isn't here yet
@@ -43,30 +48,38 @@ const ready = new Set(); async function bring(kind, level) {               // a 
 const holds = new Map();                                                  // the floors that are in the scene
 function put(F, level) { F.group.position.y = heightOf(level); F.setLevel(level); if (!holds.has(F.kind)) { scene.add(F.group); holds.set(F.kind, F); } F.group.visible = true; F.group.updateMatrixWorld(true); }
 function frame() {                                                        // stand far enough away to see all of it, with room for the words
-  if (S.mode !== 'over') return; const tall = W < H, whole = S.pick === null, half = whole ? [17, 17.5] : [14.5, 8]; cam.fov = tall ? 46 : 36; const v = Math.tan(cam.fov * Math.PI / 360), room = tall ? .60 : whole ? .78 : .62;
+  if (S.mode !== 'over') return; const tall = W < H, whole = S.pick === null, half = whole ? [18, 19] : [14.5, 8]; cam.fov = tall ? 46 : 36; const v = Math.tan(cam.fov * Math.PI / 360), room = tall ? .60 : whole ? .78 : .62;
   O.dist = Math.max(half[1] / v / room, half[0] / (v * cam.aspect) / (tall ? .97 : 1.05)) + (whole ? 9 : 4); cam.updateProjectionMatrix();
   const shift = tall ? .02 : whole ? 0 : .05; cam.setViewOffset(W, H, tall || !whole ? 0 : -W * .13, H * shift, W, H);
 }
 async function show(level) {                                              // null is the whole hotel
   S.pick = level; S.mode = 'over'; for (const b of $('floors').children) b.setAttribute('aria-pressed', String(b.dataset.n === String(level ?? 'all')));
   $('say').hidden = level === null; if (level !== null) { $('say').innerHTML = `<b></b><p></p>`; $('say').firstChild.textContent = say[level]; $('say').lastChild.textContent = ABOUT[level] + '. Tap a room to stand in it.'; }
-  $('go').firstChild.textContent = level === null ? 'Walk in ' : level ? 'Walk this floor ' : 'Walk in '; frame(); O.to = { y: level === null ? 14.6 : heightOf(level) + 1, pitch: level === null ? .16 : .92, yaw: level === null ? O.yaw : .3, far: 1 };
-  if (hotel.outside) { hotel.outside.visible = true; hotel.outside.userData.upTo(level === null ? 10 : level); far(1); haze(false); renderer.shadowMap.needsUpdate = true; }
+  $('go').firstChild.textContent = level === null ? 'Walk in ' : level ? 'Walk this floor ' : 'Walk in '; frame(); O.to = { y: level === null ? 13 : heightOf(level) + 1, pitch: level === null ? .36 : .92, yaw: level === null ? O.yaw : .3, far: 1 };
+  if (hotel.outside) { hotel.outside.visible = true; hotel.outside.userData.upTo(level === null ? 10 : level); far(10); light(true); sky.visible = sand.visible = true; renderer.shadowMap.needsUpdate = true; }
   const mine = level === null ? null : kindOf(level); let F = holds.get(mine); if (mine && !F) { F = await bring(mine, level); if (S.pick !== level || S.mode !== 'over') return; }
   if (F) put(F, level);
   for (const G of holds.values()) { const own = G === F, front = G.kind === 'ground' && !own; G.group.visible = own || front; G.zones.forEach(z => { z.visible = own || ['reception', 'restaurant', 'lobby'].includes(G.info.zones[z.userData.z].cell); z.userData.top.forEach(m => { m.visible = !own; }); z.userData.small.forEach(m => { m.visible = own && !touch; }); }); G.doors.forEach(d => { d.want = 0; d.open = 0; turnDoor(d); d.leaves.forEach(l => { l.o.visible = true; }); }); if (front) put(G, 0); }
   slab.visible = level !== null; slab.position.set(0, heightOf(level ?? 0) - .19, level === 0 ? -1 : 0); redraw(4);
 }
-function placeOver() { const c = Math.cos(O.pitch), d = O.dist * O.far; cam.position.set(O.at.x + Math.sin(O.yaw) * c * d, O.at.y + Math.sin(O.pitch) * d, O.at.z + Math.cos(O.yaw) * c * d); cam.lookAt(O.at); }
+const ease = v => { v = clamp(v, 0, 1); return v * v * (3 - 2 * v); }; let shade = 0;
+function aside(eye) {                                                     // houses between you and the hotel go down into the ground, and come back when you have turned past them
+  if (!hotel.road) return; const D = eye && Math.hypot(eye.x, eye.z), ux = eye && eye.x / D, uz = eye && eye.z / D, half = 13 * Math.abs(uz) + 9 * Math.abs(ux), deep = (uz > 0 ? 25 : 12) * Math.abs(uz) + 14 * Math.abs(ux);
+  const moved = hotel.road.userData.lower(([x, y, hx, hy, h]) => {
+    if (!eye) return 0; const z = -y, r = hx * Math.abs(uz) + hy * Math.abs(ux), q = hx * Math.abs(ux) + hy * Math.abs(uz), on = x * ux + z * uz, off = Math.abs(x * uz - z * ux), by = Math.hypot(Math.max(0, Math.abs(eye.x - x) - hx), Math.max(0, Math.abs(eye.z - z) - hy)), close = ease((14 - by) / 6) * ease((h + 5 - eye.y) / 3);
+    if (on - q < deep - 4 || on > D) return close; const line = eye.y * (on + q - deep) / (D - deep), room = half * Math.max(0, 1 - (on - deep) / (D - deep)) + r + 1; return Math.max(close, ease((h - line + 3) / 3) * ease((room - off) / 5)); });
+  if (moved) shade = performance.now();
+}
+function placeOver() { const c = Math.cos(O.pitch), d = O.dist * O.far; cam.position.set(O.at.x + Math.sin(O.yaw) * c * d, O.at.y + Math.sin(O.pitch) * d, O.at.z + Math.cos(O.yaw) * c * d); cam.lookAt(O.at); haze(d); aside(cam.position); }
 
 // ---- walking
 function enter(level, x, y, yaw) {                                        // start walking on a floor that has loaded
   const F = holds.get(kindOf(level)) || S.F; S.mode = 'walk'; S.level = level; S.F = F; S.ground = F.ground ||= new Ground(F.info, level === 0 ? hotel.grid : null); put(F, level);
   for (const G of holds.values()) if (G !== F) G.group.visible = false; for (const z of F.zones) { for (const k of ['base', 'small', 'top']) z.userData[k].forEach(m => { m.visible = true; }); }
-  hotel.outside.userData.upTo(level ? 0 : 10); far(level ? 0 : 10); haze(true); renderer.shadowMap.needsUpdate = true; S.outTo = level ? 0 : 10; sky.visible = sand.visible = true; table.visible = slab.visible = false; Object.assign(S, { x, y, yaw, pitch: 0, path: [], zone: -2, shown: '' }); cam.clearViewOffset(); cam.fov = W < H ? 72 : 60; cam.updateProjectionMatrix();
+  hotel.outside.userData.upTo(level ? 0 : 10); far(level ? 0 : 10); light(false); haze(0); aside(null); renderer.shadowMap.needsUpdate = true; S.outTo = level ? 0 : 10; sky.visible = sand.visible = true; slab.visible = false; Object.assign(S, { x, y, yaw, pitch: 0, path: [], zone: -2, shown: '' }); cam.clearViewOffset(); cam.fov = W < H ? 72 : 60; cam.updateProjectionMatrix();
   $('over').hidden = true; $('walk').hidden = false; close(); redraw(4);
 }
-function leave() { $('over').hidden = false; $('walk').hidden = true; sky.visible = sand.visible = false; table.visible = true; S.path = []; S.ride = null; $('fade').classList.remove('on'); hint(''); close(); O.at.y = heightOf(S.level); O.pitch = .6; show(S.zone < 0 ? null : S.level); }
+function leave() { $('over').hidden = false; $('walk').hidden = true; S.path = []; S.ride = null; $('fade').classList.remove('on'); hint(''); close(); O.at.y = heightOf(S.level); O.pitch = .6; show(S.zone < 0 ? null : S.level); }
 const zoneAt = (F, x, y) => { let best = -1, d = 1e9; if (S.level === 0 && y < -6.5) return -1; F.info.zones.forEach((z, i) => { const e = Math.hypot(Math.max(z.x0 - x, 0, x - z.x1), Math.max(z.y0 - y, 0, y - z.y1)) + (z.x1 - z.x0) * (z.y1 - z.y0) * 1e-6; if (e < d) { d = e; best = i; } }); return best; };
 function see() {                                                          // draw only the rooms that can be seen from here
   const F = S.F, z = S.zone, on = new Set(), from = z < 0 ? F.info.zones.map((q, i) => ['reception', 'restaurant', 'lobby'].includes(q.cell) ? i : -1).filter(i => i >= 0) : [z];
@@ -88,18 +101,18 @@ function step(dt) {
   let moved = false; const k = S.keys, f = (k.has('w') || k.has('arrowup') ? 1 : 0) - (k.has('s') || k.has('arrowdown') ? 1 : 0) - S.stick[1], s = (k.has('d') ? 1 : 0) - (k.has('a') ? 1 : 0) + S.stick[0], t = (k.has('arrowright') ? 1 : 0) - (k.has('arrowleft') ? 1 : 0);
   if (t) { S.yaw += t * 1.9 * dt; moved = true; }
   if ((f || s) && !S.ride) {
-    S.path = []; const l = Math.max(1, Math.hypot(f, s)), v = (k.has('shift') ? 5 : 3) * dt, dx = (Math.sin(S.yaw) * f + Math.cos(S.yaw) * s) / l * v, dy = (Math.cos(S.yaw) * f - Math.sin(S.yaw) * s) / l * v, G = S.ground;
+    S.path = []; const l = Math.max(1, Math.hypot(f, s)), v = (k.has('shift') ? 5 : 3) * (S.zone < 0 ? 1.4 : 1) * dt, dx = (Math.sin(S.yaw) * f + Math.cos(S.yaw) * s) / l * v, dy = (Math.cos(S.yaw) * f - Math.sin(S.yaw) * s) / l * v, G = S.ground;
     if (G.free(S.x + dx, S.y + dy)) { S.x += dx; S.y += dy; } else if (G.free(S.x + dx, S.y)) S.x += dx; else if (G.free(S.x, S.y + dy)) S.y += dy; else for (const a of [.7, -.7, 1.2, -1.2]) { const c = Math.cos(a), q = Math.sin(a), X = S.x + (dx * c - dy * q) * .7, Y = S.y + (dx * q + dy * c) * .7; if (G.free(X, Y)) { S.x = X; S.y = Y; break; } }
     moved = true;
   } else if (S.path.length && !S.ride) {
-    let left = 3.4 * dt; while (left > 0 && S.path.length) { const [x, y] = S.path[0], d = Math.hypot(x - S.x, y - S.y); if (d <= left) { S.x = x; S.y = y; S.path.shift(); left -= d; } else { S.x += (x - S.x) / d * left; S.y += (y - S.y) / d * left; left = 0; } }
+    let left = (S.zone < 0 ? 5 : 3.4) * dt; while (left > 0 && S.path.length) { const [x, y] = S.path[0], d = Math.hypot(x - S.x, y - S.y); if (d <= left) { S.x = x; S.y = y; S.path.shift(); left -= d; } else { S.x += (x - S.x) / d * left; S.y += (y - S.y) / d * left; left = 0; } }
     const p = S.path[0]; if (p && !S.held) { let a = Math.atan2(p[0] - S.x, p[1] - S.y) - S.yaw; a = Math.atan2(Math.sin(a), Math.cos(a)); if (Math.hypot(p[0] - S.x, p[1] - S.y) > .15) S.yaw += a * Math.min(1, dt * 3); S.pitch *= 1 - Math.min(1, dt * 1.5); } moved = true;
   } return moved;
 }
 function placeWalk() { const h = heightOf(S.level) + S.ground.height(S.x, S.y) + EYE; cam.position.set(S.x, h, -S.y); const c = Math.cos(S.pitch); near.set(S.x + Math.sin(S.yaw) * c, h + Math.sin(S.pitch), -S.y - Math.cos(S.yaw) * c); cam.lookAt(near); }
 function here() {                                                         // the words and buttons for where you stand
-  const cell = S.zone < 0 ? 'outside' : S.F.info.zones[S.zone].cell, id = `${S.level} ${S.zone} ${S.ride ? 1 : 0}`; if (S.shown === id) return; S.shown = id;
-  $('where').textContent = S.zone < 0 ? 'In front of the hotel' : `${say[S.level]}, ${nameOf(S.F, S.zone, S.level).replace(/^[A-Z]/, c => c.toLowerCase())}`;
+  const cell = S.zone < 0 ? 'outside' : S.F.info.zones[S.zone].cell, road = S.zone < 0 && S.y < -23.4, id = `${S.level} ${S.zone} ${S.ride ? 1 : 0} ${road ? 1 : 0}`; if (S.shown === id) return; S.shown = id;
+  $('where').textContent = road ? 'On the street' : S.zone < 0 ? 'In front of the hotel' : `${say[S.level]}, ${nameOf(S.F, S.zone, S.level).replace(/^[A-Z]/, c => c.toLowerCase())}`;
   const a = $('act'); a.replaceChildren(); const add = (t, f) => { const b = document.createElement('button'); b.className = 'main'; b.textContent = t; b.onclick = f; a.append(b); };
   if (S.ride) return; if (/^lift_/.test(cell)) add('Pick a floor', lift); if (cell === 'stairs') { if (S.level < 8) add(`Up to ${say[S.level + 1].toLowerCase()}`, () => climb(1)); if (S.level > 0) add(`Down to ${say[S.level - 1].toLowerCase()}`, () => climb(-1)); }
   if (cell === 'outside') add('Go inside', () => go(0, -4)); if (/^lift_/.test(cell) && !S.stay) lift();
@@ -135,7 +148,7 @@ function stand(i) { const z = S.F.info.zones[i], p = spot(S.F, i); S.path = []; 
 function spot(F, i) {                                                     // the free place in a room with the longest view across it, away from its doors
   const z = F.info.zones[i], G = F.ground ||= new Ground(F.info, F.kind === 'ground' ? hotel.grid : null), cx = (z.x0 + z.x1) / 2, cy = (z.y0 + z.y1) / 2; let best = null, d = -99; for (let x = z.x0 + .3; x < z.x1 - .25; x += .2) for (let y = z.y0 + .3; y < z.y1 - .25; y += .2) if (G.free(x, y) && G.free(x + .1, y) && G.free(x, y + .1)) { const l = Math.hypot(x - cx, y - cy), door = Math.min(9, ...F.doors.map(q => Math.hypot(x - q.x, y - q.y))), ux = (cx - x) / (l || 1), uy = (cy - y) / (l || 1), tight = [.4, .7, 1].filter(t => t < l && !G.free(x + ux * t, y + uy * t)).length, e = l - .6 * tight - 2 * Math.max(0, 2 - door); if (e > d) { d = e; best = [x, y]; } } return best || G.near(cx, cy, 4) || [cx, cy];
 }
-$('go').onclick = async () => { const n = S.pick; if (n === null || n === 0) { try { if (!holds.has('ground')) { loading('Opening the doors'); put(await hotel.floor('ground'), 0); loaded(); } enter(0, ...START, 0); S.pitch = .2; hint(touch ? 'Drag to look, use the round pad to walk, or tap the floor' : 'Drag to look, walk with W A S D, or click the floor'); } catch (e) { fail(e); } } else if (holds.has(kindOf(n))) { enter(n, 0, 1.6, 0); stand(S.F.info.zones.findIndex(z => z.cell === 'lobby')); S.yaw = Math.PI; hint('Tap the floor to walk, or open Rooms'); } };
+$('go').onclick = async () => { const n = S.pick; if (n === null || n === 0) { try { if (!holds.has('ground')) { loading('Opening the doors'); put(await hotel.floor('ground'), 0); loaded(); } enter(0, ...START()); S.pitch = .24; hint(touch ? 'Drag to look, use the round pad to walk, or tap the floor' : 'Drag to look, walk with W A S D, or click the floor'); } catch (e) { fail(e); } } else if (holds.has(kindOf(n))) { enter(n, 0, 1.6, 0); stand(S.F.info.zones.findIndex(z => z.cell === 'lobby')); S.yaw = Math.PI; hint('Tap the floor to walk, or open Rooms'); } };
 { const f = $('floors'); for (const n of ['all', ...LEVELS]) { const b = document.createElement('button'); b.dataset.n = n; b.textContent = n === 'all' ? 'Whole hotel' : n || 'G'; if (n !== 'all') b.setAttribute('aria-label', say[n]); b.onclick = () => show(n === 'all' ? null : n).catch(fail); f.append(b); } }
 
 // ---- fingers, mouse and keys. The view turns to the side you drag to; the button with two arrows turns that round, for who prefers to pull the picture along.
@@ -145,15 +158,15 @@ const ray = new THREE.Raycaster(), P = new THREE.Vector2(), fingers = new Map();
 canvas.addEventListener('pointerdown', e => { try { canvas.setPointerCapture(e.pointerId); } catch {} fingers.set(e.pointerId, [e.clientX, e.clientY]); if (fingers.size === 1) gone = 0; else gone = 99; gap = 0; S.held = true; O.idle = -1e9; canvas.focus({ preventScroll: true }); });
 canvas.addEventListener('pointermove', e => {
   const l = fingers.get(e.pointerId); if (!l) return; const dx = e.clientX - l[0], dy = e.clientY - l[1]; l[0] = e.clientX; l[1] = e.clientY; gone += Math.abs(dx) + Math.abs(dy);
-  if (fingers.size === 2 && S.mode === 'over') { const [a, b] = [...fingers.values()], g = Math.hypot(a[0] - b[0], a[1] - b[1]); if (gap) O.far = clamp(O.far * gap / g, .3, 1.5); gap = g; O.to = null; redraw(); return; }
-  if (S.mode === 'over') { if (O.to) { O.at.y = O.to.y; O.to = null; } O.yaw -= dx * .006; O.pitch = clamp(O.pitch + dy * .005, .03, 1.45); } else { const v = touch ? .0052 : .0038; turning = null; S.yaw += way * dx * v; S.pitch = clamp(S.pitch - way * dy * v, -1.2, 1.2); } redraw();
+  if (fingers.size === 2 && S.mode === 'over') { const [a, b] = [...fingers.values()], g = Math.hypot(a[0] - b[0], a[1] - b[1]); if (gap) O.far = clamp(O.far * gap / g, .3, 1.35); gap = g; O.to = null; redraw(); return; }
+  if (S.mode === 'over') { if (O.to) { O.at.y = O.to.y; O.to = null; } O.yaw -= dx * .006; O.pitch = clamp(O.pitch + dy * .005, .1, 1.45); } else { const v = touch ? .0052 : .0038; turning = null; S.yaw += way * dx * v; S.pitch = clamp(S.pitch - way * dy * v, -1.2, 1.2); } redraw();
 });
 const up = e => { if (!fingers.delete(e.pointerId)) return; if (!fingers.size) S.held = false; if (e.type === 'pointerup' && gone < 9) tap(e.clientX, e.clientY); gap = 0; redraw(); }; canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', up);
-canvas.addEventListener('wheel', e => { e.preventDefault(); if (S.mode === 'over') { O.far = clamp(O.far * Math.exp(e.deltaY * .001), .3, 1.5); redraw(); } }, { passive: false });
+canvas.addEventListener('wheel', e => { e.preventDefault(); if (S.mode === 'over') { O.far = clamp(O.far * Math.exp(e.deltaY * .001), .3, 1.35); redraw(); } }, { passive: false });
 function tap(px, py) {
   P.set(px / W * 2 - 1, 1 - py / H * 2); ray.setFromCamera(P, cam); const o = ray.ray.origin, d = ray.ray.direction;
   if (S.mode === 'over') { if (S.pick === null || !holds.has(kindOf(S.pick))) return; const t = (heightOf(S.pick) + .4 - o.y) / d.y; if (t < 0) return; const x = o.x + d.x * t, y = -(o.z + d.z * t), F = holds.get(kindOf(S.pick)), G = F.ground ||= new Ground(F.info, S.pick === 0 ? hotel.grid : null), i = F.info.zones.findIndex(z => x > z.x0 - .06 && x < z.x1 + .06 && y > z.y0 - .06 && y < z.y1 + .06); if (i < 0) return; const p = G.near(x, y, 2) || spot(F, i), z = F.info.zones[i]; enter(S.pick, p[0], p[1], Math.atan2((z.x0 + z.x1) / 2 - p[0], (z.y0 + z.y1) / 2 - p[1])); hint(touch ? 'Drag to look, use the round pad to walk, or tap the floor' : 'Drag to look, walk with W A S D, or click the floor'); return; }
-  if (S.ride) return; const base = heightOf(S.level); for (const h of S.level === 0 && S.y < -8 ? [0, -PLATFORM] : [0]) { const t = (base + h - o.y) / d.y; if (d.y < -.02 && t > 0 && t < 26) { const x = o.x + d.x * t, y = -(o.z + d.z * t); if ((h === 0 && S.level === 0 && y < -8.9)) continue; go(x, y); return; } }
+  if (S.ride) return; const base = heightOf(S.level); for (const h of S.level === 0 && S.y < -8 ? [0, -PLATFORM] : [0]) { const t = (base + h - o.y) / d.y; if (d.y < -.02 && t > 0 && t < (S.zone < 0 ? 45 : 26)) { const x = o.x + d.x * t, y = -(o.z + d.z * t); if ((h === 0 && S.level === 0 && y < -8.9)) continue; go(x, y); return; } }
 }
 addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey) return; const k = e.key.toLowerCase(); if (k === 'escape') { if (!$('sheet').hidden) close(); else if (S.mode === 'walk') leave(); return; } if (S.mode === 'walk' && (/^(w|a|s|d|shift)$/.test(k) || (k.startsWith('arrow') && document.activeElement?.tagName !== 'BUTTON'))) { S.keys.add(k); if (k.startsWith('arrow')) e.preventDefault(); redraw(); } });
 addEventListener('keyup', e => S.keys.delete(e.key.toLowerCase())); addEventListener('blur', () => { S.keys.clear(); S.stick = [0, 0]; }); addEventListener('resize', size);
@@ -171,17 +184,21 @@ async function warm(o) {                                                  // han
   await renderer.compileAsync(o, cam, scene).catch(() => {}); const t = new THREE.WebGLRenderTarget(1, 1), all = []; o.traverse(m => { if (m.isMesh) all.push(m); }); let from = performance.now();
   for (const m of all) { if (performance.now() - from > 5) { await breathe(); from = performance.now(); } const s = renderer.shadowMap.needsUpdate, was = [m.visible, m.frustumCulled]; renderer.shadowMap.needsUpdate = false; m.visible = true; m.frustumCulled = false; renderer.setRenderTarget(t); renderer.render(m, cam); renderer.setRenderTarget(null); [m.visible, m.frustumCulled] = was; renderer.shadowMap.needsUpdate = s; } t.dispose();
 }
+let full = 0;
 function draw(now) {
   requestAnimationFrame(draw); const dt = Math.min(.15, (now - last) / 1000 || .016), gapMs = now - last; last = now; pace(gapMs);
   if (S.mode === 'over') {
     if (O.to) { const k = calm ? 1 : 1 - Math.exp(-dt * 4.5), a = Math.atan2(Math.sin(O.to.yaw - O.yaw), Math.cos(O.to.yaw - O.yaw)); O.at.y += (O.to.y - O.at.y) * k; O.pitch += (O.to.pitch - O.pitch) * k; O.yaw += a * k; O.far += (O.to.far - O.far) * k; if (Math.abs(O.to.y - O.at.y) + Math.abs(O.to.pitch - O.pitch) + Math.abs(a) < .004) O.to = null; redraw(); }
+    if (shade && now - shade > 160 && !O.to) { shade = 0; renderer.shadowMap.needsUpdate = true; redraw(); }      // new shadows once the houses have settled
     if (S.dirty <= 0) return; placeOver();
   } else {
     let on = false; for (let t = dt; t > 0; t -= .04) on = step(Math.min(t, .04)) || on; if (turning !== null) { const a = Math.atan2(Math.sin(turning - S.yaw), Math.cos(turning - S.yaw)); S.yaw += a * Math.min(1, dt * 5); S.pitch *= 1 - Math.min(1, dt * 5); if (Math.abs(a) < .01) turning = null; on = true; }
     const z = zoneAt(S.F, S.x, S.y), was = S.zone; S.zone = z; if (doors(dt)) on = true; if (on || z !== was) redraw(); if (S.dirty <= 0) return; see(); here(); placeWalk();
   }
-  S.dirty--; drawn = true; const both = [hotel.outside, hotel.road].filter(g => g?.visible); cam.updateMatrixWorld(); view.setFromProjectionMatrix(turned.multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse));
-  if (renderer.shadowMap.needsUpdate) { both.forEach(g => g.userData.whole()); S.dirty = Math.max(S.dirty, 1); } else both.forEach(g => g.userData.inView(view)); renderer.render(scene, cam);
+  S.dirty--; drawn = true; sky.position.copy(cam.position); const both = [hotel.outside, hotel.road].filter(g => g?.visible); cam.updateMatrixWorld(); view.setFromProjectionMatrix(turned.multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse));
+  // New shadows need every piece. three.js takes over changed places only one picture after it has drawn shadows, so the next picture shows every piece too.
+  if (renderer.shadowMap.needsUpdate) { full = 2; S.dirty = Math.max(S.dirty, 2); }
+  if (full > 0) { full--; both.forEach(g => g.userData.whole()); } else both.forEach(g => g.userData.inView(view)); renderer.render(scene, cam);
 }
 (async () => {
   size(); loading('Building the hotel', 3.4e6); placeOver(); requestAnimationFrame(draw);

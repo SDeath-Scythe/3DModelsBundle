@@ -1,0 +1,24 @@
+{
+ "key": "street-bollard",
+ "title": "Street bollard",
+ "title_a": "Street bollard",
+ "title_b": "with light bands",
+ "text": "A steel post that keeps cars off the pavement.",
+ "swatches": [
+  {
+   "label": "Post",
+   "material": "metal_charcoal",
+   "colors": [
+    "#33373a",
+    "#6b5646",
+    "#efede7"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.3,
+  1
+ ],
+ "accent": "#8a6f42"
+}

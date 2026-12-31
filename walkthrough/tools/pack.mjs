@@ -50,7 +50,7 @@ const digits = new Map();
 for (const it of info.items) {
   const top = nodes.get(it.node); if (!top) { console.log('no node', it.node); continue; }
   const stop = new Set(), m = n => (mirrored(n) ? M4(n.getWorldMatrix()).multiply(TURN) : M4(n.getWorldMatrix())).elements.filter((_, i) => i % 4 < 3).map(r4), base = { z: it.zone, s: it.size };
-  if (it.lvl !== undefined) base.l = it.lvl;
+  if (it.lvl !== undefined) base.l = it.lvl; if (it.block !== undefined) base.b = it.block;
   if (it.group === 'ceiling') base.top = 1;
   if (it.door !== undefined) for (const l of info.doors[it.door].leaves) { const n = nodes.get(l); if (!n) throw 'no leaf ' + l; stop.add(n); }
   if (it.key === 'sign-digits') {                                    // numbers: each digit by itself, so another floor can show its own
@@ -66,7 +66,7 @@ for (const it of info.items) {
 // ---- one mesh for each look of each item: fewer triangles, soft shade in the corners, small numbers
 const b64 = a => Buffer.from(a.buffer, a.byteOffset, a.byteLength).toString('base64'), clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const dirs = [...Array(28)].map((_, i) => { const u = (i + .5) / 28, a = i * 2.39996323, r = Math.sqrt(u); return [Math.cos(a) * r, Math.sin(a) * r, Math.sqrt(1 - u)]; });
-const AS_IT_IS = new Set(['kerb', 'street-bollard', 'drain-grate', 'driveway-ramp', 'pavement', 'road-crossing', 'road-straight']), SMALL = new Set(['taxi-sign', 'crossing-sign', 'bus-shelter', 'hotel-totem', 'litter-bin', 'flagpole']);      // on the street you stand right beside these
+const AS_IT_IS = new Set(['kerb', 'street-bollard', 'drain-grate', 'driveway-ramp', 'pavement', 'road-crossing', 'road-straight', 'road-junction', 'parking-bays', 'pavement-corner', 'yard-slab', 'car-park-lane']), SMALL = new Set(['taxi-sign', 'crossing-sign', 'bus-shelter', 'hotel-totem', 'litter-bin', 'flagpole']);      // on the street you stand right beside these
 const LESS = { 'plate-setting': 1, 'dining-chair': 1, 'bud-vase': 1, 'cruet-set': 1, 'ceiling-light': 1, 'ceiling-tray': 1, planter: 1, curtains: 1, bathrobe: 1, 'lounge-chair': 1 };      // things that may lose a little more
 const TOPS = new Set(['pavers', 'flat-roof']);                            // of these only the top can be seen
 const OUTSIDE = k => /^facade-|^glass-curtain/.test(k) && !/-(corner|end)$/.test(k);                   // nobody sees the back of an outside wall

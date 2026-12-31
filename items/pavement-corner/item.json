@@ -1,0 +1,38 @@
+{
+ "key": "pavement-corner",
+ "title": "Rounded pavement corner",
+ "title_a": "Pavement corner",
+ "title_b": "with a round kerb",
+ "text": "For the four corners of a crossroads. The bricks match the straight pavement.",
+ "swatches": [
+  {
+   "label": "Bricks",
+   "material": "paving_brick",
+   "colors": [
+    "#ffffff",
+    "#e8c8b0",
+    "#c8ccd0"
+   ],
+   "show": [
+    "#c9b6a2",
+    "#b99a82",
+    "#a9a8a6"
+   ]
+  },
+  {
+   "label": "Kerb",
+   "material": "concrete_light",
+   "colors": [
+    "#b3aea6",
+    "#8f8a82",
+    "#d8d3c8"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.6,
+  1
+ ],
+ "accent": "#8a6f42"
+}

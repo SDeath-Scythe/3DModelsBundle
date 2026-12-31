@@ -1,0 +1,33 @@
+{
+ "key": "flats-block",
+ "title": "Block of flats",
+ "title_a": "Block of flats",
+ "title_b": "with balconies",
+ "text": "Five floors with balconies, and water tanks and dishes on the roof. Background only, with nothing inside.",
+ "swatches": [
+  {
+   "label": "Walls",
+   "material": "render_cream",
+   "colors": [
+    "#ead9b9",
+    "#efede7",
+    "#d9b99a"
+   ]
+  },
+  {
+   "label": "Lower wall",
+   "material": "render_terracotta",
+   "colors": [
+    "#a8694c",
+    "#7f8f86",
+    "#cdb48c"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.15,
+  1
+ ],
+ "accent": "#8a6f42"
+}

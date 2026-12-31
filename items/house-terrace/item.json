@@ -1,0 +1,33 @@
+{
+ "key": "house-terrace",
+ "title": "Three houses in a row",
+ "title_a": "Three houses",
+ "title_b": "joined in a row",
+ "text": "Each has its own colour, door and height. Background only, with nothing inside.",
+ "swatches": [
+  {
+   "label": "Right house",
+   "material": "render_rose",
+   "colors": [
+    "#d3a489",
+    "#a8c2bd",
+    "#e2cfae"
+   ]
+  },
+  {
+   "label": "Left house",
+   "material": "render_cream",
+   "colors": [
+    "#ead9b9",
+    "#c9b79a",
+    "#d3a489"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.25,
+  1
+ ],
+ "accent": "#8a6f42"
+}

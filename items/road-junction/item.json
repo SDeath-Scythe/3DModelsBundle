@@ -1,0 +1,39 @@
+{
+ "key": "road-junction",
+ "title": "Crossroads",
+ "title_a": "Crossroads",
+ "title_b": "with stop lines",
+ "text": "A square of road, 13 m wide. Roads join it on all four sides.",
+ "swatches": [
+  {
+   "label": "Lines",
+   "material": "road_paint",
+   "colors": [
+    "#ffffff",
+    "#ffd86b"
+   ],
+   "show": [
+    "#e4e2dc",
+    "#e8c14d"
+   ]
+  },
+  {
+   "label": "Asphalt",
+   "material": "asphalt",
+   "colors": [
+    "#ffffff",
+    "#d8c8b4"
+   ],
+   "show": [
+    "#55555a",
+    "#7b7264"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.8,
+  1
+ ],
+ "accent": "#8a6f42"
+}

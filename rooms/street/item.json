@@ -1,0 +1,103 @@
+{
+  "key": "street",
+  "title": "Street and town around the hotel",
+  "title_a": "The street",
+  "title_b": "and the town around it",
+  "accent": "#a8562f",
+  "text": "A two lane road with shops across it, a car park behind the hotel, and streets of houses with a mosque on every side, with dry hills all round. Stand on the pavement, then tap the ground to walk.",
+  "hero": [
+    -0.55,
+    0.42,
+    1
+  ],
+  "exposure": 0.9,
+  "outside": true,
+  "instance": true,
+  "floors": [
+    0,
+    0.12
+  ],
+  "swatches": [
+    {
+      "label": "Paving bricks",
+      "material": "paving_brick",
+      "colors": [
+        "#ffffff",
+        "#c9d2dc",
+        "#e6c3a2"
+      ],
+      "show": [
+        "#b7aca0",
+        "#8f9499",
+        "#a98d72"
+      ]
+    },
+    {
+      "label": "Road",
+      "material": "asphalt",
+      "colors": [
+        "#ffffff",
+        "#c9b8a6"
+      ],
+      "show": [
+        "#4b4c50",
+        "#6a5f55"
+      ]
+    }
+  ],
+  "moves": [],
+  "inside": [
+    {
+      "label": "At the crossing",
+      "eye": [
+        -6,
+        1.74,
+        34.9
+      ],
+      "look": [
+        -1.5,
+        1.9,
+        25
+      ]
+    },
+    {
+      "label": "Across from the shops",
+      "eye": [
+        1.5,
+        1.74,
+        25.2
+      ],
+      "look": [
+        -8.2,
+        2.7,
+        37
+      ]
+    },
+    {
+      "label": "Bus stop",
+      "eye": [
+        -12.2,
+        1.74,
+        23.9
+      ],
+      "look": [
+        -20,
+        1.75,
+        25.2
+      ]
+    },
+    {
+      "label": "Along the road",
+      "eye": [
+        27,
+        1.74,
+        27.2
+      ],
+      "look": [
+        -20,
+        3,
+        30.3
+      ]
+    }
+  ]
+}

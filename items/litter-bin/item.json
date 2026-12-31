@@ -1,0 +1,45 @@
+{
+ "key": "litter-bin",
+ "title": "Street litter bin",
+ "title_a": "Street litter bin",
+ "title_b": "with bronze bars",
+ "text": "A round drum under a small roof. It tips forward to be emptied.",
+ "swatches": [
+  {
+   "label": "Bars",
+   "material": "metal_bronze",
+   "colors": [
+    "#7d5b38",
+    "#31363c",
+    "#cfcfce"
+   ]
+  },
+  {
+   "label": "Frame",
+   "material": "metal_charcoal",
+   "colors": [
+    "#33373a",
+    "#6b5646",
+    "#efede7"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.3,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Tip the drum",
+   "back": "Put it back",
+   "node": "drum",
+   "turn": [
+    72,
+    0,
+    0
+   ]
+  }
+ ],
+ "accent": "#8a6f42"
+}

@@ -50,13 +50,13 @@ export class Hotel {
 
   /** The building or the street. Every different piece is drawn once for all its places, sorted by floor, so that the top can be taken off. */
   async pieces(name) {
-    const { info, shapes, places } = await this.read(name), g = new THREE.Group(), looks = info.looks.map(L => openAirMaterial(L, this.pic)), all = [], by = new Map(); g.userData.info = info;
+    const { info, shapes, places } = await this.read(name), g = new THREE.Group(), looks = info.looks.map(L => openAirMaterial(L, this.pic)), all = [], by = new Map(), low = (info.blocks || []).map(() => 0); g.userData.info = info;
     for (const p of places) (by.get(p.id) || by.set(p.id, []).get(p.id)).push(p);
     for (const [id, ps] of by) {
       ps.sort((a, b) => a.l - b.l); const at = new THREE.Matrix4();
       for (const q of this.parts(shapes.get(id))) {
         const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(q.pos, 3)); geo.setAttribute('normal', new THREE.BufferAttribute(q.nor, 4, true)); geo.setAttribute('color', new THREE.BufferAttribute(rgb(q.col, q.n), 3, true)); geo.setAttribute('ext', new THREE.BufferAttribute(q.ext, 4, true)); if (q.uv) geo.setAttribute('uv', new THREE.BufferAttribute(q.uv, 2)); geo.setIndex(new THREE.BufferAttribute(q.x, 1));
-        const m = new THREE.InstancedMesh(geo, looks[q.look], ps.length); ps.forEach((p, i) => m.setMatrixAt(i, matrix(at, p.m))); m.castShadow = !info.looks[q.look].blend; m.receiveShadow = true; m.computeBoundingSphere(); geo.computeBoundingSphere(); g.add(m); all.push({ m, ps, full: m.instanceMatrix.array.slice(), n: 0, cut: false, balls: ps.map((p, i) => { m.getMatrixAt(i, at); return geo.boundingSphere.clone().applyMatrix4(at); }) });
+        const m = new THREE.InstancedMesh(geo, looks[q.look], ps.length); ps.forEach((p, i) => m.setMatrixAt(i, matrix(at, p.m))); m.castShadow = !info.looks[q.look].blend; m.receiveShadow = true; m.computeBoundingSphere(); geo.computeBoundingSphere(); g.add(m); all.push({ m, ps, low: ps.map(p => p.b === undefined ? 0 : low[p.b]), full: m.instanceMatrix.array.slice(), n: 0, cut: false, balls: ps.map((p, i) => { m.getMatrixAt(i, at); return geo.boundingSphere.clone().applyMatrix4(at); }) });
       }
       shapes.get(id).open = null;
     }
@@ -65,10 +65,15 @@ export class Hotel {
     g.userData.whole = () => all.forEach(fill);                                                                   // everything, for the shadows
     g.userData.inView = view => {                                                                                 // leave out the pieces that are not in the picture
       for (const a of all) {
-        if (!a.n) continue; const see = []; for (let i = 0; i < a.n; i++) if (view.intersectsSphere(a.balls[i])) see.push(i);
+        if (!a.n) continue; const see = []; for (let i = 0; i < a.n; i++) if (a.low[i] < .995 && view.intersectsSphere(a.balls[i])) see.push(i);
         if (see.length === a.n) { fill(a); continue; } const to = a.m.instanceMatrix.array; let same = a.cut && a.m.count === see.length && a.see.every((v, i) => v === see[i]);
         if (!same) { see.forEach((i, k) => { for (let q = 0; q < 16; q++) to[16 * k + q] = a.full[16 * i + q]; }); a.m.instanceMatrix.needsUpdate = true; } a.cut = true; a.see = see; a.m.count = see.length; a.m.visible = see.length > 0;
       }
+    };
+    g.userData.lower = f => {                                                                                     // houses in the way go down into the ground: f says how far, 0 to 1. Tells whether any of them moved
+      let moved = false; (info.blocks || []).forEach((b, i) => { const v = f(b); if (Math.abs(v - low[i]) > (v === 0 || v === 1 ? 1e-6 : .004)) { low[i] = v; moved = true; } }); if (!moved) return false;
+      for (const a of all) { let own = false; a.ps.forEach((p, i) => { if (p.b === undefined || a.low[i] === low[p.b]) return; const d = (a.low[i] - low[p.b]) * (info.blocks[p.b][4] + .3); a.full[16 * i + 13] += d; a.balls[i].center.y += d; a.low[i] = low[p.b]; own = true; }); if (own) { a.cut = true; a.see = []; a.m.count = -1; } }
+      return true;
     };
     return g;
   }

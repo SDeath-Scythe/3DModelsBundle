@@ -1,0 +1,33 @@
+{
+ "key": "mosque",
+ "title": "Neighbourhood mosque",
+ "title_a": "Neighbourhood mosque",
+ "title_b": "dome and minaret",
+ "text": "Arched windows, a porch and a green glazed dome. Background only, with nothing inside.",
+ "swatches": [
+  {
+   "label": "Dome",
+   "material": "glaze_green",
+   "colors": [
+    "#4d8a80",
+    "#3f86bd",
+    "#b48a44"
+   ]
+  },
+  {
+   "label": "Walls",
+   "material": "render_white",
+   "colors": [
+    "#efede7",
+    "#ead9b9",
+    "#e2cfae"
+   ]
+  }
+ ],
+ "hero": [
+  -0.65,
+  0.15,
+  1
+ ],
+ "accent": "#8a6f42"
+}

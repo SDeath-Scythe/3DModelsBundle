@@ -1,0 +1,29 @@
+{
+ "key": "pavement",
+ "title": "Brick pavement",
+ "title_a": "Brick pavement",
+ "title_b": "2.4 m square",
+ "text": "Warm grey bricks with some red ones. It repeats in both directions.",
+ "swatches": [
+  {
+   "label": "Bricks",
+   "material": "paving_brick",
+   "colors": [
+    "#ffffff",
+    "#c9d2da",
+    "#e8b9a0"
+   ],
+   "show": [
+    "#b2a89a",
+    "#8f979c",
+    "#a87a66"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.7,
+  1
+ ],
+ "accent": "#8a6f42"
+}

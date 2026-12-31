@@ -37,6 +37,9 @@ GROUPS = [
     ("Signs and numbers", "room-number-plate floor-number-plate sign-digits sign-men sign-women"),
     ("Public toilets", "toilet-cubicle urinal urinal-screen hand-dryer"),
     ("Car park", "shuttle-van street-lamp barrier-gate parking-sign wheel-stop"),
+    ("Street and town outside", "road-straight road-crossing kerb pavement driveway-ramp drain-grate street-bollard litter-bin crossing-sign "
+     "taxi-sign bus-shelter hotel-totem flagpole shop-row flats-block office-block arched-house hill-range "
+        "city-bus box-truck road-junction pavement-corner parking-bays car-park-lane yard-slab flat-house flat-house-b house-terrace corner-flats mosque water-tank"),
     ("Inside walls", "wall-plain wall-door wall-door-narrow wall-window wall-tiled wall-tiled-door wall-wood wall-marble "
      "wall-end mirror-wall skirting cornice"),
     ("Floors and ceilings", "floor-room floor-corridor floor-lobby floor-wood ceiling-room ceiling-corridor ceiling-tray "
@@ -50,7 +53,7 @@ GROUPS = [
     ("Roof", "flat-roof roof-parapet roof-box roof-floodlight"),
 ]
 NAMES = {"ceiling-grid-led": "Ceiling grid with LED panels", "cassette-ac": "Cassette AC", "tv": "TV", "split-ac": "Split AC", "headboard-double": "Double headboard", "headboard-twin": "Twin headboard"}
-ROOMS = "hotel-building ground-floor middle-floor bedroom-floor lift-lobby guest-room twin-room apartment corridor reception restaurant meeting-room gym billiard-room event-hall library laundry-room courtyard".split()
+ROOMS = "hotel-building street ground-floor middle-floor bedroom-floor lift-lobby guest-room twin-room apartment corridor reception restaurant meeting-room gym billiard-room event-hall library laundry-room courtyard".split()
 
 
 def row(folder):
@@ -102,7 +105,7 @@ def main():
     rooms = "Rooms and building"
     out = ["# 3D models bundle", "",
            f"A hotel in 3D, made of **{len(listed)} separate pieces**. The pieces are put together into "
-           f"**{len(rooms_done) - 1} rooms and one building**, and you can use them again for other places.", "",
+           f"**{len(rooms_done) - 2} rooms, a hotel building and the town around it**, and you can use them again for other places.", "",
            "- **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in "
            "your browser.",
            *(["- **To walk through the whole hotel:** see [the walkthrough](walkthrough)."] if (ROOT / "walkthrough/README.md").exists() else []),

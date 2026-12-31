@@ -1,0 +1,42 @@
+{
+ "key": "hotel-totem",
+ "title": "Hotel sign by the road",
+ "title_a": "Hotel sign",
+ "title_b": "by the road",
+ "text": "Bronze and dark stone, with letters that shine at night.",
+ "swatches": [
+  {
+   "label": "Bronze",
+   "material": "metal_bronze",
+   "colors": [
+    "#7d5b38",
+    "#cfcfce",
+    "#31363c"
+   ]
+  },
+  {
+   "label": "Letters",
+   "material": "letters_lit",
+   "colors": [
+    "#f7e3b4",
+    "#ffffff",
+    "#a8d8ff"
+   ]
+  },
+  {
+   "label": "Face",
+   "material": "sign_dark",
+   "colors": [
+    "#2b231e",
+    "#23344a",
+    "#24443a"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.1,
+  1
+ ],
+ "accent": "#8a6f42"
+}

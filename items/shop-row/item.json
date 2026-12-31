@@ -1,0 +1,33 @@
+{
+ "key": "shop-row",
+ "title": "Row of four shops",
+ "title_a": "Row of shops",
+ "title_b": "with flats above",
+ "text": "A cafe, a pharmacy, a bakery and a market with striped awnings. You can look in through the shop windows.",
+ "swatches": [
+  {
+   "label": "Walls",
+   "material": "render_cream",
+   "colors": [
+    "#ead9b9",
+    "#efede7",
+    "#d9b99a"
+   ]
+  },
+  {
+   "label": "Lower wall",
+   "material": "render_sand",
+   "colors": [
+    "#cdb48c",
+    "#8f8d89",
+    "#efede7"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.22,
+  1
+ ],
+ "accent": "#8a6f42"
+}

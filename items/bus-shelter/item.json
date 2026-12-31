@@ -1,0 +1,36 @@
+{
+ "key": "bus-shelter",
+ "title": "Bus stop with a shelter",
+ "title_a": "Bus stop",
+ "title_b": "with a glass shelter",
+ "text": "A wooden seat, glass walls and a lit panel with a line map.",
+ "swatches": [
+  {
+   "label": "Steel",
+   "material": "metal_charcoal",
+   "colors": [
+    "#33373a",
+    "#efede7",
+    "#7d5b38"
+   ]
+  },
+  {
+   "label": "Seat",
+   "material": "wood_honey",
+   "colors": [
+    "#ffffff",
+    "#8a6248"
+   ],
+   "show": [
+    "#c49a62",
+    "#6b4a30"
+   ]
+  }
+ ],
+ "hero": [
+  0.6,
+  0.15,
+  1
+ ],
+ "accent": "#8a6f42"
+}

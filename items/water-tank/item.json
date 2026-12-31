@@ -1,0 +1,45 @@
+{
+ "key": "water-tank",
+ "title": "Rooftop water tank",
+ "title_a": "Rooftop water tank",
+ "title_b": "on a steel stand",
+ "text": "The kind that stands on flat roofs. The lid lifts off.",
+ "swatches": [
+  {
+   "label": "Tank",
+   "material": "plastic_white",
+   "colors": [
+    "#ece9e2",
+    "#3b4146",
+    "#7fa3bf"
+   ]
+  },
+  {
+   "label": "Stand",
+   "material": "metal_galvanised",
+   "colors": [
+    "#a9abad",
+    "#33373a",
+    "#8a5a3c"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.3,
+  1
+ ],
+ "accent": "#8a6f42",
+ "moves": [
+  {
+   "label": "Lift the lid",
+   "back": "Put it back",
+   "node": "lid",
+   "slide": [
+    0,
+    0.5,
+    0
+   ]
+  }
+ ]
+}

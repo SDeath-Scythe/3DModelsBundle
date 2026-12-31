@@ -1,0 +1,33 @@
+{
+ "key": "corner-flats",
+ "title": "Corner block of flats",
+ "title_a": "Corner flats",
+ "title_b": "with shops below",
+ "text": "Five floors of flats over shops, with a glazed corner. Background only.",
+ "swatches": [
+  {
+   "label": "Walls",
+   "material": "render_sand",
+   "colors": [
+    "#e2cfae",
+    "#efede7",
+    "#c9b79a"
+   ]
+  },
+  {
+   "label": "Base",
+   "material": "render_clay",
+   "colors": [
+    "#a8765a",
+    "#6f7a7c",
+    "#8a6f42"
+   ]
+  }
+ ],
+ "hero": [
+  -0.75,
+  0.15,
+  1
+ ],
+ "accent": "#8a6f42"
+}

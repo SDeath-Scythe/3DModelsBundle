@@ -1,0 +1,33 @@
+{
+ "key": "office-block",
+ "title": "Office block",
+ "title_a": "Office block",
+ "title_b": "glass and white bands",
+ "text": "Five floors of blue glass behind slim uprights. Background only, with nothing inside.",
+ "swatches": [
+  {
+   "label": "Panels",
+   "material": "panel_white",
+   "colors": [
+    "#e9e8e4",
+    "#c9b79a",
+    "#5d646b"
+   ]
+  },
+  {
+   "label": "Glass",
+   "material": "glass_blue",
+   "colors": [
+    "#3f86bd",
+    "#5b8f86",
+    "#7f8a96"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.15,
+  1
+ ],
+ "accent": "#8a6f42"
+}

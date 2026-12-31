@@ -1,12 +1,15 @@
 # The whole hotel
 
-One page with the whole hotel in it. You see it from outside, open any floor from above, or walk in from the car park, take a lift or the stairs, and go into every room.
+One page with the whole hotel in it. You see it from outside, open any floor from above, or walk in from the street, take a lift or the stairs, and go into every room.
 
 <img src="pictures/01_outside.jpg" width="700" alt="The hotel from outside">
+
+<img src="pictures/03_street.jpg" width="700" alt="Arriving from the street">
 
 <img src="pictures/02_floor.jpg" width="700" alt="A bedroom floor with the top off">
 
 - **Floors:** the ground floor (reception, restaurant, toilets), floor 1 (meeting room, event hall, gym, billiard room, library, laundry) and floors 2 to 8 (six bedrooms and an apartment on each). Floors 2 to 8 are the same model with their own room numbers.
+- **Outside:** the road with its crossing, the shops across it, the car park, and the streets of houses on every side with hills behind, all from `rooms/street`. In the view from outside, a house that stands in the way sinks into the ground.
 - **To look around:** drag, and the view turns to the side you drag. The button with two arrows turns that round, for who prefers to pull the picture. **To walk:** use the round pad on a phone, or W A S D on a computer. You can also tap a place on the floor. **Rooms** lists every room on the floor.
 - **Files:** everything the page needs is in `page/`. The ground floor loads first, and the others follow in the background while you look around.
 
@@ -25,8 +28,8 @@ Then open `http://localhost:8000`. To put it on a website, upload the `page` fol
 | Step | Command |
 |---|---|
 | 1. Export a floor and work out its light (about 20 minutes each) | `python3 walkthrough/tools/export_floor.py ground OUT/ground` (also `middle`, `bedroom`) |
-| 2. Export the building | `python3 walkthrough/tools/export_building.py OUT/building` |
-| 3. Pack each one for the page | `node walkthrough/tools/pack.mjs OUT/ground walkthrough/page/data ground` |
+| 2. Export the building and the street | `python3 walkthrough/tools/export_building.py OUT/building` (the street lands in `OUT/building_street`) |
+| 3. Pack each one for the page | `node walkthrough/tools/pack.mjs OUT/ground walkthrough/page/data ground` (also `building`, and `OUT/building_street` as `street`) |
 | 4. Try the page without a browser | `node walkthrough/tools/test_page.mjs /tmp/try_ 1280x800 "HOTEL.enter(0, 0, -14.5, 0); await wait(1); await shot('front')"` |
 
 - The light is worked out once in Blender and kept as pictures, so a phone doesn't have to do it.

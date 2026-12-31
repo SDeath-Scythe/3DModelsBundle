@@ -1,0 +1,33 @@
+{
+ "key": "flat-house-b",
+ "title": "Cream house, three floors",
+ "title_a": "Cream house",
+ "title_b": "three floors tall",
+ "text": "A sister of the white house, so that streets don't repeat one house. Background only.",
+ "swatches": [
+  {
+   "label": "Walls",
+   "material": "render_cream",
+   "colors": [
+    "#ead9b9",
+    "#efede7",
+    "#c9b79a"
+   ]
+  },
+  {
+   "label": "Door",
+   "material": "door_green",
+   "colors": [
+    "#3f5f58",
+    "#7a4c2e",
+    "#3f5a6e"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.3,
+  1
+ ],
+ "accent": "#8a6f42"
+}

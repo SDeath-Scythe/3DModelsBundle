@@ -1,0 +1,39 @@
+{
+ "key": "road-straight",
+ "title": "Two-lane road section",
+ "title_a": "Two-lane road",
+ "title_b": "12 m long",
+ "text": "Worn asphalt with painted lines and gutters. It repeats end to end.",
+ "swatches": [
+  {
+   "label": "Asphalt",
+   "material": "asphalt",
+   "colors": [
+    "#ffffff",
+    "#d8c8b4"
+   ],
+   "show": [
+    "#55555a",
+    "#7b7264"
+   ]
+  },
+  {
+   "label": "Lines",
+   "material": "road_paint",
+   "colors": [
+    "#ffffff",
+    "#ffd86b"
+   ],
+   "show": [
+    "#e4e2dc",
+    "#e8c14d"
+   ]
+  }
+ ],
+ "hero": [
+  -0.75,
+  0.55,
+  1
+ ],
+ "accent": "#8a6f42"
+}

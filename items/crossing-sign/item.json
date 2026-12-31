@@ -1,0 +1,24 @@
+{
+ "key": "crossing-sign",
+ "title": "Pedestrian crossing sign",
+ "title_a": "Crossing sign",
+ "title_b": "for a zebra crossing",
+ "text": "A walking figure in a white triangle on blue.",
+ "swatches": [
+  {
+   "label": "Face",
+   "material": "sign_blue",
+   "colors": [
+    "#1f5a9c",
+    "#2f7f5b",
+    "#31363c"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.1,
+  1
+ ],
+ "accent": "#8a6f42"
+}

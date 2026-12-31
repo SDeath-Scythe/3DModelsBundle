@@ -1,0 +1,24 @@
+{
+ "key": "taxi-sign",
+ "title": "Taxi stand sign",
+ "title_a": "Taxi stand",
+ "title_b": "sign on a post",
+ "text": "A yellow box that shines at night.",
+ "swatches": [
+  {
+   "label": "Box",
+   "material": "sign_yellow",
+   "colors": [
+    "#f2b91d",
+    "#efede7",
+    "#8fc4e8"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.12,
+  1
+ ],
+ "accent": "#8a6f42"
+}

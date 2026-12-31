@@ -1,0 +1,39 @@
+{
+ "key": "road-crossing",
+ "title": "Zebra crossing",
+ "title_a": "Zebra crossing",
+ "title_b": "on a two-lane road",
+ "text": "Seven worn white bars and two stop lines.",
+ "swatches": [
+  {
+   "label": "Asphalt",
+   "material": "asphalt",
+   "colors": [
+    "#ffffff",
+    "#d8c8b4"
+   ],
+   "show": [
+    "#55555a",
+    "#7b7264"
+   ]
+  },
+  {
+   "label": "Lines",
+   "material": "road_paint",
+   "colors": [
+    "#ffffff",
+    "#ffd86b"
+   ],
+   "show": [
+    "#e4e2dc",
+    "#e8c14d"
+   ]
+  }
+ ],
+ "hero": [
+  -0.75,
+  0.6,
+  1
+ ],
+ "accent": "#8a6f42"
+}
