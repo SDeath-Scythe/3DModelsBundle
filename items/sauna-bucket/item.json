@@ -1,0 +1,34 @@
+{
+ "key": "sauna-bucket",
+ "title": "Sauna bucket",
+ "title_a": "Sauna bucket",
+ "title_b": "and its ladle",
+ "accent": "#d9a05f",
+ "text": "A bucket of staves with brass hoops and a rope handle, and a ladle to pour water on the stones.",
+ "hero": [
+  -0.5,
+  0.6,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_spa",
+   "colors": [
+    "#ffffff",
+    "#d9a05f",
+    "#8a5f42"
+   ]
+  },
+  {
+   "label": "Hoops",
+   "material": "brass_polished",
+   "colors": [
+    "#c9a251",
+    "#b5714a",
+    "#c9ccce"
+   ]
+  }
+ ],
+ "moves": []
+}

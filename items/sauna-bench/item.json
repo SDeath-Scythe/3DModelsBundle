@@ -1,0 +1,25 @@
+{
+ "key": "sauna-bench",
+ "title": "Sauna bench",
+ "title_a": "Sauna bench",
+ "title_b": "two slatted steps",
+ "accent": "#d9a05f",
+ "text": "A high and a low bench in pale wood, with a back rest and two head rests.",
+ "hero": [
+  -0.65,
+  0.45,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_spa",
+   "colors": [
+    "#ffffff",
+    "#d9a05f",
+    "#8a5f42"
+   ]
+  }
+ ],
+ "moves": []
+}

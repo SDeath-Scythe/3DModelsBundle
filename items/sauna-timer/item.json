@@ -1,0 +1,36 @@
+{
+ "key": "sauna-timer",
+ "title": "Sauna timer",
+ "title_a": "Sand timer",
+ "title_b": "and thermometer",
+ "accent": "#c97f58",
+ "text": "A board for the sauna wall. The sand timer turns over and the dial shows the heat.",
+ "hero": [
+  -0.55,
+  0.25,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_spa",
+   "colors": [
+    "#ffffff",
+    "#d9a05f",
+    "#8a5f42"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Turn the sand timer",
+   "back": "Turn it back",
+   "node": "sand_glass",
+   "turn": [
+    0,
+    0,
+    180
+   ]
+  }
+ ]
+}

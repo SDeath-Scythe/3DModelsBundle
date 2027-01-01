@@ -1,0 +1,115 @@
+{
+ "key": "hammam",
+ "title": "Hotel hammam",
+ "title_a": "Hammam",
+ "title_b": "with a steam room",
+ "accent": "#3f8f94",
+ "text": "A warm marble slab under a star dome, four basins against blue tiles, and a steam room behind a glass front.",
+ "hero": [
+  -0.55,
+  0.75,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Open the door",
+   "back": "Close the door",
+   "node": "room-door_1/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open the steam room",
+   "back": "Close the steam room",
+   "node": "steam-room-front_1/door",
+   "turn": [
+    0,
+    -80,
+    0
+   ]
+  },
+  {
+   "label": "Turn a tap",
+   "back": "Close the tap",
+   "node": "hammam-basin_1/tap_handle",
+   "turn": [
+    0,
+    90,
+    0
+   ]
+  }
+ ],
+ "cutaway": {
+  "wall_back": [
+   0,
+   0,
+   -1
+  ],
+  "wall_front": [
+   0,
+   0,
+   1
+  ],
+  "wall_left": [
+   -1,
+   0,
+   0
+  ],
+  "wall_right": [
+   1,
+   0,
+   0
+  ],
+  "ceiling": [
+   0,
+   1,
+   0
+  ]
+ },
+ "exposure": 0.82,
+ "inside": [
+  {
+   "label": "From the door",
+   "eye": [
+    1.5,
+    1.6,
+    2.2
+   ],
+   "look": [
+    -0.5,
+    1.0,
+    -1.6
+   ]
+  },
+  {
+   "label": "Under the dome",
+   "eye": [
+    -0.4,
+    1.5,
+    1.6
+   ],
+   "look": [
+    -0.1,
+    1.62,
+    -1.2
+   ]
+  },
+  {
+   "label": "Steam room",
+   "eye": [
+    2.1,
+    1.5,
+    -2.95
+   ],
+   "look": [
+    -1.2,
+    0.8,
+    -4.6
+   ]
+  }
+ ]
+}

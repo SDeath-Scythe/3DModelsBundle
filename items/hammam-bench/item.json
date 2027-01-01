@@ -1,0 +1,15 @@
+{
+ "key": "hammam-bench",
+ "title": "Hammam bench",
+ "title_a": "Hammam bench",
+ "title_b": "with tiled arches",
+ "accent": "#1f4f8f",
+ "text": "A marble seat for the wall of a hammam, with star tiles in three arches under it.",
+ "hero": [
+  -0.6,
+  0.5,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}

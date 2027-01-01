@@ -1,0 +1,25 @@
+{
+ "key": "hammam-dome",
+ "title": "Hammam dome",
+ "title_a": "Star dome",
+ "title_b": "light through glass",
+ "accent": "#3d9a94",
+ "text": "A plaster dome with stars of colored glass. It sits over the warm stone and shows on the roof.",
+ "hero": [
+  -0.5,
+  0.6,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Glass",
+   "material": "glass_star_aqua",
+   "colors": [
+    "#9fe0da",
+    "#8ab6ea",
+    "#f2a7a0"
+   ]
+  }
+ ],
+ "moves": []
+}

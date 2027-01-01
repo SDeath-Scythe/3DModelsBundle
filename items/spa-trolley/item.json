@@ -1,0 +1,25 @@
+{
+ "key": "spa-trolley",
+ "title": "Spa trolley",
+ "title_a": "Spa trolley",
+ "title_b": "towels and oils",
+ "accent": "#9a7b55",
+ "text": "A trolley with rolled towels, oils and warm stones for the massage room.",
+ "hero": [
+  -0.55,
+  0.45,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Towels",
+   "material": "towel_sand",
+   "colors": [
+    "#d9c6a8",
+    "#9fb8b0",
+    "#f4f1ea"
+   ]
+  }
+ ],
+ "moves": []
+}

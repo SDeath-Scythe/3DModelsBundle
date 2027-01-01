@@ -16,6 +16,8 @@ Where every room of the hotel goes, floor by floor. The floors in `rooms/` are p
   gather in before the doors open.
 - **The courtyard is a quiet place at the end of a straight walk.** It stands behind the hotel. Guests reach it from the lift
   lobby, through a studded door under the stairs, and never pass a staff door on the way.
+- **The roof is shared, but not mixed.** The spa fills the quiet end, next to the staff lift that brings its towels. The playroom is
+  at the other end, past the lifts. The machines stand on the open roof behind a staff door, where nobody hears them.
 - **Every public floor has toilets near the lifts.**
 - **Two ways out.** The guest stairs are in the middle and the staff stairs at one end. Upstairs both have an exit sign over
   the door, and anyone can push through them.

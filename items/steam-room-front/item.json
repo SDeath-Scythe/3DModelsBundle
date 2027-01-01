@@ -1,0 +1,36 @@
+{
+ "key": "steam-room-front",
+ "title": "Steam room front",
+ "title_a": "Steam room",
+ "title_b": "glass front and door",
+ "accent": "#3d9a94",
+ "text": "Frosted glass up to the shoulder, clear glass above, and a door that opens.",
+ "hero": [
+  -0.5,
+  0.2,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Brass",
+   "material": "brass_polished",
+   "colors": [
+    "#c9a251",
+    "#b5714a",
+    "#c9ccce"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open the door",
+   "back": "Close the door",
+   "node": "door",
+   "turn": [
+    0,
+    -80,
+    0
+   ]
+  }
+ ]
+}

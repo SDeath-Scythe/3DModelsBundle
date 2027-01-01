@@ -1,0 +1,25 @@
+{
+ "key": "hammam-bowl",
+ "title": "Hammam bowl",
+ "title_a": "Hammam bowl",
+ "title_b": "in ribbed brass",
+ "accent": "#c9a251",
+ "text": "The brass bowl for pouring warm water, ribbed all round, with a raised middle.",
+ "hero": [
+  -0.5,
+  0.8,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Brass",
+   "material": "brass_polished",
+   "colors": [
+    "#c9a251",
+    "#b5714a",
+    "#c9ccce"
+   ]
+  }
+ ],
+ "moves": []
+}

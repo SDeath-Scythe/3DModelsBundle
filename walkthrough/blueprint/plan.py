@@ -79,7 +79,24 @@ BEDROOMS = {
         (-8.94, -.96, 'h', .9, 'guest'), (-4.02, -.96, 'h', .9, 'guest'), (6.42, -.96, 'h', .9, 'guest'),
         (-6.42, .96, 'h', .9, 'guest'), (4.02, .96, 'h', .9, 'guest'), (8.94, .96, 'h', .9, 'guest')],
 }
-FLOORS = {'ground': GROUND, 'middle': MIDDLE, 'bedroom': BEDROOMS}
+ROOF_EAST = 7.62                              # the roof's rooms end here; the open roof behind this line is for the machines
+ROOF = {
+    'title': 'Roof floor', 'about': 'Spa on one side, children on the other, machines outside', 'front': -6.44,
+    'rooms': core('Spa linen') + [
+        ('Corridor', -12.54, -.90, ROOF_EAST, .90, 'way'),
+        ('Massage', -12.54, -6.44, -7.74, -1.02, 'guest'), ('Spa', -7.62, -6.44, -2.82, -1.02, 'guest'),
+        ('Roof lounge', -2.70, -6.44, 2.70, -.90, 'guest'),
+        ('Playroom', 2.82, -6.44, ROOF_EAST, -1.02, 'guest'),
+        ('Hammam', -7.62, 1.02, -2.82, 5.90, 'guest'), ('Steam room', -7.62, 6.02, -2.82, 8.34, 'guest'),
+        ('Hall', 2.82, 1.02, 7.62, 2.62, 'guest'),
+        ('Men', 2.82, 2.74, 5.16, 7.52, 'guest'), ('Women', 5.28, 2.74, 7.62, 7.52, 'guest')],
+    'open': [(-2.7, -.96, 2.7, -.96), (-2.7, .96, 2.7, .96)],
+    'doors': CORE_DOORS + [
+        (-3.99, -.96, 'h', .9, 'guest'), (-7.68, -2.2, 'v', .9, 'guest'), (-3.99, .96, 'h', .9, 'guest'), (-5.22, 5.96, 'h', .9, 'guest'),
+        (4.02, -.96, 'h', .9, 'guest'), (2.76, 1.82, 'v', .9, 'guest'), (3.99, 2.68, 'h', .9, 'guest'), (6.45, 2.68, 'h', .9, 'guest'),
+        (0, -6.44, 'h', 1.8, 'guest'), (ROOF_EAST + .33, 0, 'v', 1.0, 'staff')],
+}
+FLOORS = {'ground': GROUND, 'middle': MIDDLE, 'bedroom': BEDROOMS, 'roof': ROOF}
 
 
 def check():
@@ -95,7 +112,7 @@ def check():
         for x, y, way, w, who in f['doors']:
             sides = [(x, y - .5), (x, y + .5)] if way == 'h' else [(x - .5, y), (x + .5, y)]
             hit = [any(r[1] <= p <= r[3] and r[2] <= q <= r[4] for r in rs) for p, q in sides]
-            if not any(hit) or (not all(hit) and abs(x) < 12.6 and y != f['front']):
+            if not any(hit) or (not all(hit) and abs(x) < 12.6 and y != f['front'] and x != ROOF_EAST + .33):
                 bad.append(f'{key}: the door at {x}, {y} opens into nothing')
     return bad
 

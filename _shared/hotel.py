@@ -40,7 +40,7 @@ def doors_in(a, b, doors, key="wall-plain"):
 
 def lobby(R, number, up=RISE, down=None, y0=CW, side=None):
     """The lift lobby with its lifts, the way to the stairs and the stair room. number = what the plate says; up and down = metres to the next floor
-    (down=None: the floor is closed, there is nothing below); y0 = where its side walls start; side = "left" or "right" if a door there leads to the toilets.
+    (down=None: the floor is closed, there is nothing below; up=None: this is the highest floor); y0 = where its side walls start; side = "left" or "right" if a door there leads to the toilets.
     Its nodes are named core."""
     x0, x1 = UNITS["C"]
     with R.at("lobby", 0, 0, 0, x0, x1, CW, LOBBY):
@@ -73,7 +73,9 @@ def lobby(R, number, up=RISE, down=None, y0=CW, side=None):
 def flights(R, up, down, skirt=True):
     """The stairs in a room 2.50 m deep: the half landing is at the low end of x, the flight up starts in the front half and the flight down arrives in the back half.
     Gives back where the first step and the arrival are."""
-    x0, x1, y0, y1 = R.x0, R.x1, R.y0, R.y1; ym, top = (y0 + y1) / 2, up - .20           # the ceiling here is the underside of the next floor
+    x0, x1, y0, y1 = R.x0, R.x1, R.y0, R.y1; ym = (y0 + y1) / 2
+    if up is None: return top_of_stairs(R, down, skirt)
+    top = up - .20                                             # the ceiling here is the underside of the next floor
     size = lambda rise: ("stairs-ground", 4.002) if rise > RISE else ("stairs-upper", 3.44)
     key, run = size(up); front = x0 + .01 + run                # where the first step stands
     arrive = None if down is None else x0 + .01 + size(down)[1]
@@ -101,6 +103,19 @@ def flights(R, up, down, skirt=True):
     return front, arrive
 
 
+def top_of_stairs(R, down, skirt=True):
+    """The stairs on the highest floor: only the flight down, with a low wall where the next flight would begin."""
+    x0, x1, y0, y1 = R.x0, R.x1, R.y0, R.y1; ym = (y0 + y1) / 2; tail = "" if R.cell == "stairs" else "_2"
+    s = R.put("stairs-upper", x0 + .01 + 1.72, ym, -down, 90, name="stairs_down" + tail); s.scale.x = 1.033; arrive = x0 + .01 + 3.44
+    R.patch("floor-lobby", (2.4, 2.4), arrive - .03, x1 + UNDER, y0, ym, "floor_foot_" + R.cell); R.patch("floor-lobby", (2.4, 2.4), arrive + .098, x1 + UNDER, ym, y1 + UNDER, "floor_arrival_" + R.cell)
+    w = R.put("wall-plain", arrive + .03, (y0 + ym) / 2 - .01, 0, -90, "wall_back", name="wall_guard" + tail); w.scale = ((ym - y0 - .02) / 1.2, .5, 1.05 / 2.70)
+    c = R.put("wall-wood", arrive, (y0 + ym) / 2 - .01, 1.05, 90, "wall_back", name="wall_guard_top" + tail); c.scale = ((ym - y0 - .02) / 1.2, .75, .03 / 2.70)
+    if skirt: R.piece("back", "skirting", arrive + .10, x1)
+    R.patch("ceiling-room", (2.4, 2.4), x0 - UNDER, x1 + UNDER, y0, y1 + UNDER, "ceiling_" + R.cell, R.h, "ceiling")
+    for x in (x0 + 1.2, (arrive + x1) / 2): R.put("ceiling-light", x, ym, R.h + .072, 0, "ceiling")
+    return arrive + .10, arrive + .10
+
+
 def way_out(R, up):
     """The back wall of the stairs on the ground floor, with the way to the courtyard: a door section, and behind it one as deep as the way through to the courtyard's wall."""
     lo, hi = WAY_X - WAY_W / 2, WAY_X + WAY_W / 2
@@ -112,35 +127,39 @@ def way_out(R, up):
 
 
 def stairs_room(R, number, up=RISE, down=None):
-    x0, x1 = UNITS["C"]; top = up - .20
+    x0, x1 = UNITS["C"]; last = up is None; top = R.h if last else up - .20
+    tall = R.h if last else up                                 # how high its walls are: on the highest floor they end at the ceiling
     with R.at("stairs", 0, 0, 0, x0, x1, STAIR_Y, Y_OUT):
-        R.fit("left", plain(2.50), half=True, height=up, ends=(True, True))
+        R.fit("left", plain(2.50), half=True, height=tall, ends=(True, True))
         if down is None: way_out(R, up)
-        else: R.fit("back", plain(x1 - x0), height=up)
+        else: R.fit("back", plain(x1 - x0), height=tall)
         R.on("right", "floor-number-plate", 7.55, 1.62); R.number("right", number, 7.55, 1.67, .0184, .15)
         flights(R, up, down)
     # the way in from the fire door
     with R.at("stairs_way", 0, 0, 0, .90, x1, LOBBY + T, STAIR_Y):
-        R.zone(.90, x1, LOBBY + T, Y_OUT); R.fit("right", plain(Y_OUT - LOBBY - T), half=True, height=up, skirting=True)
-        R.zone(.90, x1, LOBBY + T, STAIR_Y); R.fit("left", plain(STAIR_Y - LOBBY - T), half=True, height=up, skirting=True, ends=(True, False))
+        R.zone(.90, x1, LOBBY + T, Y_OUT); R.fit("right", plain(Y_OUT - LOBBY - T), half=True, height=tall, skirting=True)
+        R.zone(.90, x1, LOBBY + T, STAIR_Y); R.fit("left", plain(STAIR_Y - LOBBY - T), half=True, height=tall, skirting=True, ends=(True, False))
         R.cover("floor-lobby", (2.4, 2.4), "floor", open=dict(back=.0005)); R.patch("ceiling-room", (2.4, 2.4), .90 - UNDER, x1 + UNDER, LOBBY + T - UNDER, STAIR_Y + .001, "ceiling_way", top, "ceiling")
         R.put("ceiling-light", 1.80, 4.60, top + .072, 0, "ceiling")
         w = R.on("front", "wall-door", FIRE_X, 0, out=.001); w.scale.y = .02
         for lo, hi in ((.90, FIRE_X - .529), (FIRE_X + .529, x1)): R.piece("front", "skirting", lo, hi)
-        w = R.on("front", "wall-plain", 1.80, 2.70, out=.001); w.scale = (1.5, .02, (up - 2.70) / 2.70); w = R.on("front", "wall-plain", 2.40, 0, out=.001); w.scale = (.5, .02, 1)
+        if not last: w = R.on("front", "wall-plain", 1.80, 2.70, out=.001); w.scale = (1.5, .02, (up - 2.70) / 2.70)
+        w = R.on("front", "wall-plain", 2.40, 0, out=.001); w.scale = (.5, .02, 1)
     with R.at("stairs", 0, 0, 0, x0, .90, STAIR_Y, Y_OUT):     # the wall between the stairs and the lift shaft; it faces the stairs
-        R.fit("front", plain(3.60), height=up, ends=(True, False))
+        R.fit("front", plain(3.60), height=tall, ends=(True, False))
 
 
 def staff_core(R, number, cell, furnish, up=RISE, down=None, laundry=False):
     """The staff's side of the hotel, in the same place on every floor: their stairs, the service lift, and between them a room that is a hall, a staff room or a linen room.
     cell = the name of that room, furnish = the function that fills it, laundry = whether a door leads on to the laundry. The doors to the corridor belong to the corridor."""
     outside = down is None                                     # on the ground floor the stairs also have a door to the outside
-    tall = lambda side, pieces, w, **k: (R.fit(side, pieces, **k), R.fit(side, plain(w), z=2.70, height=up - 2.70, **k))
+    def tall(side, pieces, w, **k):
+        R.fit(side, pieces, **k)
+        if up is not None: R.fit(side, plain(w), z=2.70, height=up - 2.70, **k)      # on the highest floor the walls end at the ceiling
     yc = (Y_IN + Y_OUT) / 2; L = Y_OUT - Y_IN
     with R.at("staff_stairs", STAFF_X["stairs"], yc, -90, -L / 2, L / 2, -1.25, 1.25):                 # x runs from the back of the hotel to the corridor, y to the service room
         dx, ox = yc - STAFF["door"], yc - SIDE_DOOR
-        R.fit("left", plain(2.50), height=up)
+        R.fit("left", plain(2.50), height=up or R.h)
         tall("back", doors_in(R.x0, R.x1, [(dx, DOOR)]), L, half=True); tall("front", doors_in(R.x0, R.x1, [(ox, DOOR)] if outside else []), L)
         tall("right", doors_in(-1.25, 1.25, [(0, DOOR)]), 2.5, half=True)
         front, arrive = flights(R, up, down, skirt=False)

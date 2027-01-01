@@ -1,0 +1,36 @@
+{
+ "key": "sauna-shower-bucket",
+ "title": "Cold water bucket",
+ "title_a": "Cold bucket",
+ "title_b": "pull the chain",
+ "accent": "#3d9a94",
+ "text": "After the sauna, pull the chain and the bucket tips cold water over you.",
+ "hero": [
+  -0.6,
+  0.25,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_spa",
+   "colors": [
+    "#ffffff",
+    "#d9a05f",
+    "#8a5f42"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Pull the chain",
+   "back": "Let it swing back",
+   "node": "bucket",
+   "turn": [
+    75,
+    0,
+    0
+   ]
+  }
+ ]
+}

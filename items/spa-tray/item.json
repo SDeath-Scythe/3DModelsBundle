@@ -1,0 +1,15 @@
+{
+ "key": "spa-tray",
+ "title": "Spa tray",
+ "title_a": "Spa tray",
+ "title_b": "stones and a candle",
+ "accent": "#9a7b55",
+ "text": "A little tray with warm stones, a candle, a flower and oil.",
+ "hero": [
+  -0.45,
+  0.7,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}

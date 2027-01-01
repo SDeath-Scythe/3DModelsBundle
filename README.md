@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **309 separate pieces**. The pieces are put together into **19 rooms, a hotel building and the town around it**, and you can use them again for other places.
+A hotel in 3D, made of **330 separate pieces**. The pieces are put together into **21 rooms, a hotel building and the town around it**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To walk through the whole hotel:** see [the walkthrough](walkthrough).
@@ -9,7 +9,7 @@ A hotel in 3D, made of **309 separate pieces**. The pieces are put together into
 
 ## Contents
 
-- [Rooms and building](#rooms-and-building) (21)
+- [Rooms and building](#rooms-and-building) (23)
 - [Beds and bedroom furniture](#beds-and-bedroom-furniture) (10)
 - [Bedroom fittings and decoration](#bedroom-fittings-and-decoration) (11)
 - [Small room items](#small-room-items) (9)
@@ -22,6 +22,7 @@ A hotel in 3D, made of **309 separate pieces**. The pieces are put together into
 - [Gym](#gym) (6)
 - [Billiard room](#billiard-room) (5)
 - [Event hall](#event-hall) (12)
+- [Hammam and spa](#hammam-and-spa) (21)
 - [Library](#library) (7)
 - [Laundry and housekeeping](#laundry-and-housekeeping) (7)
 - [Moroccan courtyard](#moroccan-courtyard) (15)
@@ -61,6 +62,8 @@ A hotel in 3D, made of **309 separate pieces**. The pieces are put together into
 | <a href="rooms/gym"><img src="rooms/gym/renders/01_overview.jpg" width="170" alt="Gym"></a> | **[Gym](rooms/gym)**<br>A gym with two treadmills, a cross trainer, a bike, a bench, dumbbells and a mirror along the whole back wall.<br>7.20 x 4.80 m, 2.70 m high.<br>[Viewer](rooms/gym/gym.html) or [GLB file](rooms/gym/gym.glb) |
 | <a href="rooms/billiard-room"><img src="rooms/billiard-room/renders/01_overview.jpg" width="170" alt="Billiard room"></a> | **[Billiard room](rooms/billiard-room)**<br>A billiard room with a pool table under a long lamp, a cue rack, two bar stools, and a corner with a leather sofa and two armchairs.<br>7.20 x 7.20 m, 2.70 m high.<br>[Viewer](rooms/billiard-room/billiard-room.html) or [GLB file](rooms/billiard-room/billiard-room.glb) |
 | <a href="rooms/event-hall"><img src="rooms/event-hall/renders/01_overview.jpg" width="170" alt="Event hall"></a> | **[Event hall](rooms/event-hall)**<br>An event hall with a low stage, a head table, a speaker's stand, a screen, and four round tables with six chairs each.<br>9.60 x 9.60 m, 2.70 m high.<br>[Viewer](rooms/event-hall/event-hall.html) or [GLB file](rooms/event-hall/event-hall.glb) |
+| <a href="rooms/hammam"><img src="rooms/hammam/renders/01_overview.jpg" width="170" alt="Hammam"></a> | **[Hammam](rooms/hammam)**<br>A hammam with a warm marble slab under a star dome and four basins against blue tiles, with the steam room behind its glass front.<br>4.80 x 4.88 m, and 4.80 x 2.32 m for the steam room; 2.70 m high, and the dome rises 1.20 m more.<br>[Viewer](rooms/hammam/hammam.html) or [GLB file](rooms/hammam/hammam.glb) |
+| <a href="rooms/spa"><img src="rooms/spa/renders/01_overview.jpg" width="170" alt="Spa"></a> | **[Spa](rooms/spa)**<br>A spa room with a wooden sauna, two warm loungers and a desk, and a massage room for two beside it.<br>Two rooms of 4.80 x 5.42 m, 2.70 m high.<br>[Viewer](rooms/spa/spa.html) or [GLB file](rooms/spa/spa.glb) |
 | <a href="rooms/library"><img src="rooms/library/renders/01_overview.jpg" width="170" alt="Library"></a> | **[Library](rooms/library)**<br>A small library with seven walnut bookcases, a rolling ladder, leather armchairs, a globe and a reading table by the window.<br>7.20 x 4.80 m, 2.70 m high.<br>[Viewer](rooms/library/library.html) or [GLB file](rooms/library/library.glb) |
 | <a href="rooms/laundry-room"><img src="rooms/laundry-room/renders/01_overview.jpg" width="170" alt="Laundry room"></a> | **[Laundry room](rooms/laundry-room)**<br>The housekeeping laundry with three washing machines, three dryers, linen shelves, a folding table, an ironing board and the carts.<br>4.80 x 4.80 m, 2.70 m high.<br>[Viewer](rooms/laundry-room/laundry-room.html) or [GLB file](rooms/laundry-room/laundry-room.glb) |
 | <a href="rooms/courtyard"><img src="rooms/courtyard/renders/01_overview.jpg" width="170" alt="Courtyard"></a> | **[Courtyard](rooms/courtyard)**<br>An open court with a fountain and a covered walk round it behind twenty horseshoe arches.<br>12.60 x 12.60 m between the walls.<br>[Viewer](rooms/courtyard/courtyard.html) or [GLB file](rooms/courtyard/courtyard.glb) |
@@ -249,6 +252,32 @@ A hotel in 3D, made of **309 separate pieces**. The pieces are put together into
 | <a href="items/notepad"><img src="items/notepad/renders/01_hero_three_quarter.jpg" width="170" alt="Notepad"></a> | **[Notepad](items/notepad)**<br>A yellow lined notepad with a black pen.<br>0.15 m wide, 0.21 m deep, 0.02 m high.<br>[Viewer](items/notepad/notepad.html) or [GLB file](items/notepad/notepad.glb) |
 | <a href="items/water-cooler"><img src="items/water-cooler/renders/01_hero_three_quarter.jpg" width="170" alt="Water cooler"></a> | **[Water cooler](items/water-cooler)**<br>A white floor unit with a blue water bottle, a cold tap and a hot tap over a drip tray.<br>0.31 m wide, 0.35 m deep, 1.37 m high.<br>[Viewer](items/water-cooler/water-cooler.html) or [GLB file](items/water-cooler/water-cooler.glb) |
 | <a href="items/paper-cups"><img src="items/paper-cups/renders/01_hero_three_quarter.jpg" width="170" alt="Paper cups"></a> | **[Paper cups](items/paper-cups)**<br>Two stacks of white paper cups in clear sleeves, with one loose cup.<br>0.17 m wide, 0.19 m deep, 0.35 m high.<br>[Viewer](items/paper-cups/paper-cups.html) or [GLB file](items/paper-cups/paper-cups.glb) |
+
+## Hammam and spa
+
+| Picture | Model |
+|---|---|
+| <a href="items/hammam-slab"><img src="items/hammam-slab/renders/01_hero_three_quarter.jpg" width="170" alt="Hammam slab"></a> | **[Hammam slab](items/hammam-slab)**<br>The heated marble stone in the middle of a hammam, 2 m across, with star tiles round its sides and a star laid into the top.<br>1.89 m wide, 1.89 m deep, 0.46 m high.<br>[Viewer](items/hammam-slab/hammam-slab.html) or [GLB file](items/hammam-slab/hammam-slab.glb) |
+| <a href="items/hammam-basin"><img src="items/hammam-basin/renders/01_hero_three_quarter.jpg" width="170" alt="Hammam basin"></a> | **[Hammam basin](items/hammam-basin)**<br>A marble wash basin for a hammam, with a ribbed bowl, star tiles in an arch and a brass tap.<br>0.70 m wide, 0.62 m deep, 1.34 m high.<br>[Viewer](items/hammam-basin/hammam-basin.html) or [GLB file](items/hammam-basin/hammam-basin.glb) |
+| <a href="items/hammam-bowl"><img src="items/hammam-bowl/renders/01_hero_three_quarter.jpg" width="170" alt="Hammam bowl"></a> | **[Hammam bowl](items/hammam-bowl)**<br>A ribbed brass bowl for pouring water in a hammam, 21 cm across.<br>0.21 m wide, 0.21 m deep, 0.06 m high.<br>[Viewer](items/hammam-bowl/hammam-bowl.html) or [GLB file](items/hammam-bowl/hammam-bowl.glb) |
+| <a href="items/hammam-bench"><img src="items/hammam-bench/renders/01_hero_three_quarter.jpg" width="170" alt="Hammam bench"></a> | **[Hammam bench](items/hammam-bench)**<br>A marble bench for a hammam, 1.60 m long, with star tiles in three pointed arches.<br>1.60 m wide, 0.46 m deep, 0.46 m high.<br>[Viewer](items/hammam-bench/hammam-bench.html) or [GLB file](items/hammam-bench/hammam-bench.glb) |
+| <a href="items/hammam-dome"><img src="items/hammam-dome/renders/01_hero_three_quarter.jpg" width="170" alt="Hammam dome"></a> | **[Hammam dome](items/hammam-dome)**<br>A plaster dome with star shaped colored glass, seen from inside and from the roof. Its square rim is 2.60 m wide.<br>2.60 m wide, 2.60 m deep, 1.30 m high.<br>[Viewer](items/hammam-dome/hammam-dome.html) or [GLB file](items/hammam-dome/hammam-dome.glb) |
+| <a href="items/steam-room-front"><img src="items/steam-room-front/renders/01_hero_three_quarter.jpg" width="170" alt="Steam room front"></a> | **[Steam room front](items/steam-room-front)**<br>The glass front of a steam room, 2.40 m wide and 2.70 m high, with a glass door in the middle.<br>2.40 m wide, 0.12 m deep, 2.70 m high.<br>[Viewer](items/steam-room-front/steam-room-front.html) or [GLB file](items/steam-room-front/steam-room-front.glb) |
+| <a href="items/steam-bench"><img src="items/steam-bench/renders/01_hero_three_quarter.jpg" width="170" alt="Steam bench"></a> | **[Steam bench](items/steam-bench)**<br>A two step bench for a steam room, 2.40 m long, in glass mosaic with light under the seats.<br>2.40 m wide, 1.03 m deep, 1.00 m high.<br>[Viewer](items/steam-bench/steam-bench.html) or [GLB file](items/steam-bench/steam-bench.glb) |
+| <a href="items/steam-outlet"><img src="items/steam-outlet/renders/01_hero_three_quarter.jpg" width="170" alt="Steam outlet"></a> | **[Steam outlet](items/steam-outlet)**<br>A steel steam outlet for the foot of a wall, with a brass cup for oils.<br>0.36 m wide, 0.16 m deep, 0.33 m high.<br>[Viewer](items/steam-outlet/steam-outlet.html) or [GLB file](items/steam-outlet/steam-outlet.glb) |
+| <a href="items/sign-spa"><img src="items/sign-spa/renders/01_hero_three_quarter.jpg" width="170" alt="Sign spa"></a> | **[Sign spa](items/sign-spa)**<br>A dark door sign with a lotus in brass and the word SPA.<br>0.16 m wide, 0.02 m deep, 0.22 m high.<br>[Viewer](items/sign-spa/sign-spa.html) or [GLB file](items/sign-spa/sign-spa.glb) |
+| <a href="items/sauna-cabin"><img src="items/sauna-cabin/renders/01_hero_three_quarter.jpg" width="170" alt="Sauna cabin"></a> | **[Sauna cabin](items/sauna-cabin)**<br>A timber sauna cabin, 2.10 m wide and 1.80 m deep, with a glass front and door.<br>2.16 m wide, 1.86 m deep, 2.15 m high.<br>[Viewer](items/sauna-cabin/sauna-cabin.html) or [GLB file](items/sauna-cabin/sauna-cabin.glb) |
+| <a href="items/sauna-bench"><img src="items/sauna-bench/renders/01_hero_three_quarter.jpg" width="170" alt="Sauna bench"></a> | **[Sauna bench](items/sauna-bench)**<br>Two slatted benches for the sauna cabin, one over the other, with a back rest and two head rests.<br>1.96 m wide, 1.02 m deep, 1.43 m high.<br>[Viewer](items/sauna-bench/sauna-bench.html) or [GLB file](items/sauna-bench/sauna-bench.glb) |
+| <a href="items/sauna-heater"><img src="items/sauna-heater/renders/01_hero_three_quarter.jpg" width="170" alt="Sauna heater"></a> | **[Sauna heater](items/sauna-heater)**<br>An electric sauna heater with stones on top and a wooden guard rail.<br>0.56 m wide, 0.46 m deep, 0.81 m high.<br>[Viewer](items/sauna-heater/sauna-heater.html) or [GLB file](items/sauna-heater/sauna-heater.glb) |
+| <a href="items/sauna-bucket"><img src="items/sauna-bucket/renders/01_hero_three_quarter.jpg" width="170" alt="Sauna bucket"></a> | **[Sauna bucket](items/sauna-bucket)**<br>A wooden sauna bucket with brass hoops, a rope handle and a brass ladle.<br>0.36 m wide, 0.28 m deep, 0.49 m high.<br>[Viewer](items/sauna-bucket/sauna-bucket.html) or [GLB file](items/sauna-bucket/sauna-bucket.glb) |
+| <a href="items/sauna-timer"><img src="items/sauna-timer/renders/01_hero_three_quarter.jpg" width="170" alt="Sauna timer"></a> | **[Sauna timer](items/sauna-timer)**<br>A board for the sauna wall with a sand timer and a thermometer.<br>0.17 m wide, 0.09 m deep, 0.46 m high.<br>[Viewer](items/sauna-timer/sauna-timer.html) or [GLB file](items/sauna-timer/sauna-timer.glb) |
+| <a href="items/sauna-shower-bucket"><img src="items/sauna-shower-bucket/renders/01_hero_three_quarter.jpg" width="170" alt="Sauna shower bucket"></a> | **[Sauna shower bucket](items/sauna-shower-bucket)**<br>A wall bucket that tips cold water when the chain is pulled.<br>0.52 m wide, 0.51 m deep, 1.11 m high.<br>[Viewer](items/sauna-shower-bucket/sauna-shower-bucket.html) or [GLB file](items/sauna-shower-bucket/sauna-shower-bucket.glb) |
+| <a href="items/massage-table"><img src="items/massage-table/renders/01_hero_three_quarter.jpg" width="170" alt="Massage table"></a> | **[Massage table](items/massage-table)**<br>A massage table with a walnut base with drawers, a face cradle, a blanket and a bolster.<br>0.74 m wide, 2.18 m deep, 0.79 m high.<br>[Viewer](items/massage-table/massage-table.html) or [GLB file](items/massage-table/massage-table.glb) |
+| <a href="items/massage-stool"><img src="items/massage-stool/renders/01_hero_three_quarter.jpg" width="170" alt="Massage stool"></a> | **[Massage stool](items/massage-stool)**<br>A round stool on five wheels for the massage room.<br>0.45 m wide, 0.43 m deep, 0.55 m high.<br>[Viewer](items/massage-stool/massage-stool.html) or [GLB file](items/massage-stool/massage-stool.glb) |
+| <a href="items/spa-trolley"><img src="items/spa-trolley/renders/01_hero_three_quarter.jpg" width="170" alt="Spa trolley"></a> | **[Spa trolley](items/spa-trolley)**<br>A walnut and brass trolley with towels, oils and hot stones.<br>0.66 m wide, 0.41 m deep, 0.93 m high.<br>[Viewer](items/spa-trolley/spa-trolley.html) or [GLB file](items/spa-trolley/spa-trolley.glb) |
+| <a href="items/spa-tray"><img src="items/spa-tray/renders/01_hero_three_quarter.jpg" width="170" alt="Spa tray"></a> | **[Spa tray](items/spa-tray)**<br>A wooden tray with hot stones, a candle, a flower and a bottle of oil.<br>0.34 m wide, 0.17 m deep, 0.11 m high.<br>[Viewer](items/spa-tray/spa-tray.html) or [GLB file](items/spa-tray/spa-tray.glb) |
+| <a href="items/warm-lounger"><img src="items/warm-lounger/renders/01_hero_three_quarter.jpg" width="170" alt="Warm lounger"></a> | **[Warm lounger](items/warm-lounger)**<br>A heated lounger for the spa, 1.85 m long, in glass mosaic with a neck pillow.<br>0.66 m wide, 1.88 m deep, 0.83 m high.<br>[Viewer](items/warm-lounger/warm-lounger.html) or [GLB file](items/warm-lounger/warm-lounger.glb) |
+| <a href="items/spa-counter"><img src="items/spa-counter/renders/01_hero_three_quarter.jpg" width="170" alt="Spa counter"></a> | **[Spa counter](items/spa-counter)**<br>The reception desk of the spa, 1.60 m wide, with wood strips, a marble top and brass lines.<br>1.60 m wide, 0.58 m deep, 1.05 m high.<br>[Viewer](items/spa-counter/spa-counter.html) or [GLB file](items/spa-counter/spa-counter.glb) |
 
 ## Library
 
@@ -511,4 +540,8 @@ A hotel in 3D, made of **309 separate pieces**. The pieces are put together into
 
 ## Not done yet
 
-Everything planned so far is finished: the three floors follow the [blueprint](walkthrough/blueprint/README.md), the small real things are on every floor, and the [walkthrough](walkthrough/README.md) has the Moroccan courtyard, evening light inside and TVs that turn on.
+- **Bar:** bottles, glasses, a beer tap and the tools behind the counter
+- **Wedding setup:** the couple's seat, a flower arch, the cake, a dance floor and the DJ desk in the event hall
+- **Kids' playroom:** on the roof floor, beside the spa
+- **Working side of the hotel:** the generator, solar panels, dishes, cameras and the front office
+- **Walkthrough:** the roof floor and the new sets inside it

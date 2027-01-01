@@ -122,6 +122,8 @@ class Floor:
     # --------------------------------------------------------------------------------------------- the floor
     def shell(self):
         f, front = self.f, self.f['front']
+        if f is P.ROOF:
+            return self.roof_shell()
         self.box(P.OUT[0], front - .56 if front < -8 else front - .3, P.OUT[2], P.OUT[3], INK)
         if front > -8:                                                                   # the porch in front
             self.box(P.OUT[0], P.OUT[1], P.OUT[2], front - .3, '#E8E2D8')
@@ -143,10 +145,27 @@ class Floor:
             if u not in (P.U1, P.C) and front < -8 and not (self.f is P.MIDDLE and u == P.U2):
                 self.box(m - .9, 8.44, m + .9, 8.78, '#CFE0E6')
 
+    def roof_shell(self):
+        """Rooms that stand back from the edge, with the open roof round them."""
+        f, e = self.f, P.ROOF_EAST
+        self.box(*P.OUT, '#DDD6CB', INK, 5)
+        for i in range(1, 18):                                                           # the roof's tiles
+            self.line([(P.OUT[0] + .1, P.OUT[1] + i), (P.OUT[2] - .1, P.OUT[1] + i)], '#D0C8BC', 1.2)
+        for i in range(1, 27):
+            self.line([(P.OUT[0] + i, P.OUT[1] + .1), (P.OUT[0] + i, P.OUT[3] - .1)], '#D0C8BC', 1.2)
+        self.box(P.OUT[0], f['front'] - .3, e + .56, P.OUT[3], INK)
+        for name, x0, y0, x1, y1, who in f['rooms']:
+            self.box(x0, y0, x1, y1, FILL[who])
+        for x0, y0, x1, y1 in f['open']:
+            self.box(x0, y0 - .07, x1, y1 + .07, FILL['way'])
+        for u in (P.U1, P.U2, P.C, P.U3):
+            self.box(u[0] + .1, f['front'] - .24, u[1] - .1, f['front'] - .08, '#CFE0E6')
+        self.box(e + .1, -5.6, e + .46, -2.2, '#CFE0E6')
+
     def doors(self):
         for x, y, way, w, who in self.f['doors']:
             c = ACC if who == 'staff' else INK
-            deep = .34 if abs(x) > 12.6 or y > 8.4 or y == self.f['front'] else .07
+            deep = .34 if abs(x) > 12.6 or x == P.ROOF_EAST + .33 or y > 8.4 or y == self.f['front'] else .07
             if y == self.f['front']:
                 self.box(x - w / 2, y - .32, x + w / 2, y + .02, PAPER); continue
             if way == 'h':
@@ -336,11 +355,56 @@ def bedrooms(f):
     f.label(0, -3.4, 'Lounge', ''); f.label(-1.35, 2.35, 'Lift lobby', '', INK, 28)
 
 
+def roof(f):
+    f.shell()
+    f.item(-12.0, -5.2, -10.0, -4.4, .1, '#F3EFE8'); f.item(-12.0, -3.2, -10.0, -2.4, .1, '#F3EFE8')        # massage beds
+    f.item(-8.4, -5.6, -7.85, -4.2, .05, '#DCD2C4')
+    f.item(-7.55, -6.37, -5.45, -4.67, .04, '#DCC7A8', '#A98E6B')                                           # the sauna
+    f.item(-7.45, -6.27, -5.55, -5.75, .03, '#EAD9BE', '#A98E6B'); f.item(-5.95, -5.4, -5.55, -4.95, .03, '#8E857B')
+    f.item(-7.3, -2.75, -5.9, -2.2, .05, '#DCD2C4')                                                        # its desk
+    for x in (-4.5, -3.5):
+        f.item(x - .33, -6.2, x + .33, -4.5, .12, '#F3EFE8')
+    f.item(-1.9, -5.6, .0, -4.85, .12, '#F3EFE8'); f.item(-1.4, -4.5, -.4, -4.0, .06); f.item(.9, -5.0, 1.6, -4.3, .16, '#F3EFE8')
+    f.item(2.95, -6.3, 4.65, -4.6, .2, '#F6DFD3', '#D9A98E')                                               # the ball pit
+    for i in range(5):
+        for j in range(5):
+            f.item(3.17 + i * .32, -6.09 + j * .32, 3.31 + i * .32, -5.95 + j * .32, .07, '#B4552D' if (i + j) % 3 == 0 else '#9FB3A9' if (i + j) % 3 == 1 else '#FFFFFF')
+    f.item(5.75, -6.3, 7.5, -5.0, .06, '#DCC7A8', '#A98E6B')                                               # the playhouse
+    f.round(6.1, -2.9, .42, 4); f.item(7.25, -4.4, 7.55, -2.0, .04, '#DCD2C4')
+    f.item(-6.02, 2.66, -4.42, 4.26, .5, '#FFFFFF', '#9FB3A9')                                             # the warm stone
+    for y in (2.3, 3.5, 4.7):
+        f.item(-7.57, y - .25, -7.15, y + .25, .18, '#CFE0E6', '#9FB3A9'); f.item(-3.29, y - .25, -2.87, y + .25, .18, '#CFE0E6', '#9FB3A9')
+    f.item(-7.57, 7.75, -2.87, 8.29, .03, '#DCE8E4', '#9FB3A9'); f.item(-7.57, 6.4, -7.05, 7.75, .03, '#DCE8E4', '#9FB3A9')
+    f.wc(2.82, 5.16, 2.74, 7.52); f.wc(5.28, 7.62, 2.74, 7.52)
+    f.core('Spa\nlinen')
+    # the machines
+    for y in (5.9, 7.5):
+        f.item(8.7, y - .6, 9.9, y + .6, .6, '#FFFFFF')
+    f.item(10.9, 5.2, 12.7, 8.3, .05, '#FFFFFF'); f.item(11.2, 5.5, 12.4, 6.6, .55, '#E9E3DA'); f.item(11.2, 6.9, 12.4, 8.0, .55, '#E9E3DA')
+    for x in (9.0, 10.4, 11.8):
+        f.item(x - .5, 3.0, x + .5, 4.0, .5, '#FFFFFF'); f.item(x - .1, 3.4, x + .1, 3.6, .1, '#A79C90')
+    for j in range(3):
+        for i in range(3):
+            f.item(8.7 + i * 1.3, -6.9 + j * 1.9, 9.9 + i * 1.3, -5.4 + j * 1.9, .02, '#5E7488', '#3F5263')
+    f.doors()
+    f.dots([(0, 2.6), (0, -7.6)], INK); f.dots([(-3.99, 0), (4.02, 0)], INK)
+    for y in (-1.5, 1.6):
+        f.dots([(-3.99, 0), (-3.99, y)], INK)
+    f.dots([(4.02, 0), (4.02, -1.5)], INK); f.dots([(0, 1.82), (3.6, 1.82)], INK); f.dots([(-3.99, -1.7), (-4.6, -2.2), (-8.3, -2.2)], INK)
+    f.dots([(-8.83, 6.1), (-8.83, 0), (-4.4, 0)], ACC); f.dots([(4.5, 0), (9.4, 0), (10.4, 2.4)], ACC)
+    f.label(-10.9, -1.6, 'Massage', '26 m²', INK, 30); f.label(-5.1, -3.55, 'Spa and\nsauna', '26 m²', INK, 30)
+    f.label(0, -2.4, 'Roof lounge', ''); f.label(5.0, -4.1, 'Playroom', '26 m²', INK, 30)
+    f.label(-5.22, 1.55, 'Hammam', '23 m²', INK, 28); f.label(-4.9, 7.1, 'Steam', '', INK, 28)
+    f.label(5.22, 2.2, 'Changing rooms', '', INK, 26); f.label(4.1, 4.95, 'Men', '', INK, 26); f.label(6.55, 4.95, 'Women', '', INK, 26)
+    f.label(-1.35, 2.35, 'Lift lobby', '', INK, 28); f.label(0, -7.9, 'Terrace', '', INK, 30, '#DDD6CB')
+    f.label(10.6, -1.0, 'Solar panels', '', ACC, 28, '#DDD6CB'); f.label(10.4, 2.35, 'Satellite dishes', '', ACC, 28, '#DDD6CB'); f.label(10.6, 4.65, 'Water and cooling', '', ACC, 28, '#DDD6CB')
+
+
 def sheet(out):
     ph = (P.OUT[3] - P.OUT[1]) * PX
-    head, gap, foot = 470, 320, 616
+    head, gap, foot = 470, 320, 672
     more = (P.COURT_OUT[3] - P.OUT[3]) * PX                                                 # the courtyard behind the ground floor
-    tops = [head + 150 + (more if i == 0 else more + i * (ph + gap)) for i in range(3)]
+    tops = [head + 150 + (more if i == 0 else more + i * (ph + gap)) for i in range(4)]
     H = int(tops[-1] + ph + foot)
     s = Sheet(H)
     left = (W - (P.OUT[2] - P.OUT[0]) * PX) / 2
@@ -355,7 +419,7 @@ def sheet(out):
         for i in range(4):
             s.d.ellipse([(x + i * 24) * S, 371 * S, (x + i * 24 + 12) * S, 383 * S], fill=c)
         s.text(x + 110, 378, name, 34, INK, 500, 'lm'); x += 150 + s.width(name, 34)
-    for (key, f), top, fn in zip(P.FLOORS.items(), tops, (ground, middle, bedrooms)):
+    for (key, f), top, fn in zip(P.FLOORS.items(), tops, (ground, middle, bedrooms, roof)):
         up = top - (more if key == 'ground' else 0)
         w = pill(s, left, up - 112, f['title'], 42, INK, '#FFFFFF', 34)
         s.text(left + w + 28, up - 72, f['about'], 38, SOFT, 500, 'lm')
@@ -366,15 +430,16 @@ def sheet(out):
             r = fl.p(13.2, 0)[0] / S + 14
             s.text(r, fl.p(0, 8.05)[1] / S, 'Delivery', 27, ACC, 600, 'lm'); s.text(r, fl.p(0, 7.75)[1] / S, 'door', 27, ACC, 600, 'lm')
     y = tops[-1] + ph + 90
-    s.text(left, y, 'What moves, and why', 52, INK, 600)
-    notes = ['Moroccan courtyard: new, behind the lifts, through the back wall of the stairs',
+    s.text(left, y, 'What is where, and why', 52, INK, 600)
+    notes = ['Roof floor: new, for the spa and the playroom, with the machines kept outside',
+             'Moroccan courtyard: new, behind the lifts, through the back wall of the stairs',
              'Kitchen: new, right behind the restaurant, with its own delivery door',
              'Laundry: off the guest floor, next to the service lift',
              'Staff stairs and service lift: new, so carts never meet guests',
              'Event hall and meeting room: together, with a pantery above the kitchen',
              'Gym: in the far corner, away from the meeting room',
-             'Toilets: on both public floors, a few steps from the lifts']
-    notes[4] = notes[4].replace('pantery', 'pantry')
+             'Toilets: on every public floor, a few steps from the lifts']
+    notes[5] = notes[5].replace('pantery', 'pantry')
     for i, n in enumerate(notes):
         a, b = n.split(': ', 1)
         yy = y + 96 + i * 56

@@ -1,0 +1,32 @@
+{
+ "key": "hammam",
+ "w": 4.92,
+ "d": 7.618,
+ "h": 3.98,
+ "tris": 219242,
+ "items": {
+  "wall-plain": 14,
+  "steam-room-front": 1,
+  "wall-door": 1,
+  "zellige-dado": 11,
+  "zellige-floor": 41,
+  "ceiling-room": 6,
+  "hammam-dome": 1,
+  "hammam-slab": 1,
+  "hammam-basin": 4,
+  "hammam-bowl": 3,
+  "hammam-bench": 3,
+  "wall-lantern": 4,
+  "towel-stack": 3,
+  "wall-hook": 3,
+  "bathrobe": 1,
+  "light-switch": 1,
+  "slippers": 1,
+  "ceiling-light": 7,
+  "wall-tiled": 10,
+  "steam-bench": 2,
+  "steam-outlet": 2,
+  "room-door": 1,
+  "floor-lobby": 1
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "key": "warm-lounger",
+ "title": "Warm lounger",
+ "title_a": "Warm lounger",
+ "title_b": "in glass mosaic",
+ "accent": "#3d9a94",
+ "text": "A warm stone lounger in one long curve, covered in small glass tiles.",
+ "hero": [
+  -1,
+  0.45,
+  0.8
+ ],
+ "swatches": [
+  {
+   "label": "Pillow",
+   "material": "towel_sand",
+   "colors": [
+    "#d9c6a8",
+    "#9fb8b0",
+    "#f4f1ea"
+   ]
+  }
+ ],
+ "moves": []
+}

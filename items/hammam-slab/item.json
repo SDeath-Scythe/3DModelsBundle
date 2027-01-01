@@ -1,0 +1,25 @@
+{
+ "key": "hammam-slab",
+ "title": "Hammam warm stone",
+ "title_a": "Warm stone",
+ "title_b": "with star tiles",
+ "accent": "#1f4f8f",
+ "text": "The heated marble stone that people lie on in a hammam: eight sides, star tiles round it and a star in the top.",
+ "hero": [
+  -0.5,
+  0.62,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Brass",
+   "material": "brass_polished",
+   "colors": [
+    "#c9a251",
+    "#b5714a",
+    "#c9ccce"
+   ]
+  }
+ ],
+ "moves": []
+}

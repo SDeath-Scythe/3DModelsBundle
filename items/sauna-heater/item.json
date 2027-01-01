@@ -1,0 +1,25 @@
+{
+ "key": "sauna-heater",
+ "title": "Sauna heater",
+ "title_a": "Sauna heater",
+ "title_b": "with hot stones",
+ "accent": "#d9a05f",
+ "text": "A heater full of stones, with a wooden rail so that nobody leans on it.",
+ "hero": [
+  -0.55,
+  0.55,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Rail",
+   "material": "wood_spa",
+   "colors": [
+    "#ffffff",
+    "#d9a05f",
+    "#8a5f42"
+   ]
+  }
+ ],
+ "moves": []
+}

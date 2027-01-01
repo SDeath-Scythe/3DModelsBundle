@@ -1,0 +1,36 @@
+{
+ "key": "hammam-basin",
+ "title": "Hammam wash basin",
+ "title_a": "Wash basin",
+ "title_b": "marble and brass",
+ "accent": "#1f4f8f",
+ "text": "A ribbed marble basin on a foot, with star tiles behind it and a brass tap whose handle turns.",
+ "hero": [
+  -0.55,
+  0.45,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Brass",
+   "material": "brass_polished",
+   "colors": [
+    "#c9a251",
+    "#b5714a",
+    "#c9ccce"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Turn the tap",
+   "back": "Close the tap",
+   "node": "tap_handle",
+   "turn": [
+    0,
+    90,
+    0
+   ]
+  }
+ ]
+}

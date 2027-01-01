@@ -1,0 +1,25 @@
+{
+ "key": "steam-outlet",
+ "title": "Steam outlet",
+ "title_a": "Steam outlet",
+ "title_b": "with a cup for oils",
+ "accent": "#3d9a94",
+ "text": "A steel box with slots for the steam and a small brass cup with leaves in oil.",
+ "hero": [
+  -0.55,
+  0.5,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Brass",
+   "material": "brass_polished",
+   "colors": [
+    "#c9a251",
+    "#b5714a",
+    "#c9ccce"
+   ]
+  }
+ ],
+ "moves": []
+}

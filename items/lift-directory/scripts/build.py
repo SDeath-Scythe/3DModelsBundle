@@ -19,14 +19,14 @@ def left(name, text, size, m, x, z, **k):              # lettering that starts a
     o.location = (x - min(v.co.x for v in o.data.vertices), -.0210, z)
 left("title", "HOTEL FLOORS", .030, brass, -.180, .236, spacing=1.2)
 box("line_top", (.360, .0012, .0022), (0, -.0206, .200), root, brass, bevel=0)
-rows = (("2 - 8", "Bedrooms", "Rooms 201 to 806"), ("1", "Events and leisure", "Event hall, meeting room, gym, billiards, library, toilets"), ("G", "Reception", "Restaurant, lounge, toilets"))
+rows = (("9", "Spa and play", "Hammam, sauna, massage, playroom, terrace"), ("2 - 8", "Bedrooms", "Rooms 201 to 806"), ("1", "Events and leisure", "Event hall, meeting room, gym, billiards, library, toilets"), ("G", "Reception", "Restaurant, lounge, toilets"))
 for i, (n, t, s) in enumerate(rows):
-    z = .110 - i * .150
+    z = .128 - i * .118
     left(f"floor_{i+1}", n, .046, brass, -.180, z)
     left(f"name_{i+1}", t, .028, cream, -.060, z + .014)
     left(f"places_{i+1}", s.split(", ", 2)[0] + (", " + s.split(", ", 2)[1] if ", " in s else "") + ("," if s.count(", ") > 1 else ""), .0190, cream, -.060, z - .022)
-    if s.count(", ") > 1: left(f"places_{i+1}b", s.split(", ", 2)[2], .0190, cream, -.060, z - .048)
-    if i < 2: box(f"line_{i+1}", (.360, .0012, .0012), (0, -.0206, z - .078), root, brass, bevel=0)
+    if s.count(", ") > 1: left(f"places_{i+1}b", s.split(", ", 2)[2], .0190, cream, -.060, z - .0445)
+    if i < 3: box(f"line_{i+1}", (.360, .0012, .0012), (0, -.0206, z - .064), root, brass, bevel=0)
 finish(a, {
     "02_closeup_lines": dict(direction=(-.4, -1, .2), box=((-.20, -.02, .02), (.06, 0, .20)), lens=80),
     "03_side": dict(direction=(-1, -.4, .2), box=((-.23, -.02, -.32), (.23, 0, .32)), lens=80),

@@ -1,0 +1,15 @@
+{
+ "key": "steam-bench",
+ "title": "Steam room bench",
+ "title_a": "Steam bench",
+ "title_b": "in glass mosaic",
+ "accent": "#3d9a94",
+ "text": "Two warm steps to sit or lie on, in small glass tiles with light under the edges.",
+ "hero": [
+  -0.7,
+  0.5,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}

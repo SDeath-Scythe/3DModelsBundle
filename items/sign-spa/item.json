@@ -1,0 +1,34 @@
+{
+ "key": "sign-spa",
+ "title": "Spa sign",
+ "title_a": "Spa sign",
+ "title_b": "with a lotus",
+ "accent": "#b08a3c",
+ "text": "A dark door sign with a lotus in brass, for the door of the spa.",
+ "hero": [
+  -0.5,
+  0.2,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Picture and word",
+   "material": "brass_brushed",
+   "colors": [
+    "#c8a45c",
+    "#d9dcde",
+    "#efece4"
+   ]
+  },
+  {
+   "label": "Plate",
+   "material": "plate_dark",
+   "colors": [
+    "#22262b",
+    "#5a4636",
+    "#2f4a3f"
+   ]
+  }
+ ],
+ "moves": []
+}

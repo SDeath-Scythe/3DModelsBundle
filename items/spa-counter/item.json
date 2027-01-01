@@ -1,0 +1,25 @@
+{
+ "key": "spa-counter",
+ "title": "Spa counter",
+ "title_a": "Spa counter",
+ "title_b": "wood and marble",
+ "accent": "#9a7b55",
+ "text": "A small desk for the door of the spa, with a front of round wood strips and a marble top.",
+ "hero": [
+  -0.55,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_light",
+   "colors": [
+    "#fff2e2",
+    "#a87247",
+    "#efe7da"
+   ]
+  }
+ ],
+ "moves": []
+}

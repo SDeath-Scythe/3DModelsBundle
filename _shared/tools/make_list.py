@@ -31,6 +31,14 @@ GROUPS = [
     ("Billiard room", "pool-table cue-rack billiard-lamp leather-sofa leather-armchair"),
     ("Event hall", "stage stage-steps head-table banquet-table banquet-chair lectern projector-screen "
      "covered-chair water-bottle notepad water-cooler paper-cups"),
+    ("Hammam and spa", "hammam-slab hammam-basin hammam-bowl hammam-bench hammam-dome steam-room-front steam-bench steam-outlet sign-spa sauna-cabin sauna-bench "
+     "sauna-heater sauna-bucket sauna-timer sauna-shower-bucket massage-table massage-stool spa-trolley spa-tray warm-lounger spa-counter"),
+    ("Bar drinks and tools", "whisky-bottle gin-bottle rum-bottle wine-bottle sparkling-bottle tumbler-glass cocktail-glass beer-glass back-bar beer-tap "
+     "cocktail-shaker ice-bucket glass-rack bar-tools bottle-fridge garnish-tray bar-till drink-menu"),
+    ("Wedding", "couple-seat flower-arch wedding-cake dance-floor dance-floor-edge dj-desk party-speaker "
+     "flower-stand table-flowers stage-drape stage-light welcome-board"),
+    ("Kids' playroom", "play-house ball-pit play-table play-chair building-blocks toy-shelf teddy-bear foam-mat "
+     "play-tunnel rocking-horse chalk-easel bean-bag activity-board sign-playroom"),
     ("Library", "bookcase bookcase-filler library-ladder globe newspaper-rack book-stack open-book"),
     ("Laundry and housekeeping", "staff-lockers washing-machine tumble-dryer ironing-board laundry-shelf laundry-cart housekeeping-cart"),
     ("Moroccan courtyard", "horseshoe-arch arch-column corner-pier plaster-frieze zellige-dado zellige-floor terracotta-floor courtyard-wall courtyard-wall-door studded-door lattice-screen beam-ceiling tiled-eave tiled-eave-corner courtyard-fountain"),
@@ -54,9 +62,11 @@ GROUPS = [
     ("Entrance and ground floor", "sliding-entrance shopfront-glass service-entrance service-steps granite-column granite-beam granite-wall "
      "granite-platform entrance-steps arcade-soffit terrace-railing stone-ball-plinth wall-lantern pavers"),
     ("Roof", "flat-roof roof-parapet roof-box roof-floodlight"),
+    ("Power, roof machines and cameras", "generator fuel-tank solar-panel satellite-dish antenna-mast rooftop-cooler dome-camera bullet-camera camera-screen"),
+    ("Front office", "office-desk filing-cabinet office-printer key-cabinet shift-board"),
 ]
 NAMES = {"ceiling-grid-led": "Ceiling grid with LED panels", "cassette-ac": "Cassette AC", "tv": "TV", "split-ac": "Split AC", "headboard-double": "Double headboard", "headboard-twin": "Twin headboard"}
-ROOMS = "hotel-building street ground-floor middle-floor bedroom-floor lift-lobby guest-room guest-room-blue guest-room-terracotta twin-room apartment corridor reception restaurant meeting-room gym billiard-room event-hall library laundry-room courtyard".split()
+ROOMS = "hotel-building street ground-floor middle-floor bedroom-floor roof-floor lift-lobby guest-room guest-room-blue guest-room-terracotta twin-room apartment corridor reception restaurant meeting-room gym billiard-room event-hall wedding-hall hammam spa playroom library laundry-room courtyard".split()
 
 
 def row(folder):

@@ -1,0 +1,25 @@
+{
+ "key": "massage-stool",
+ "title": "Massage stool",
+ "title_a": "Round stool",
+ "title_b": "on five wheels",
+ "accent": "#9a7b55",
+ "text": "A low round stool on wheels, in the same soft cover as the massage table.",
+ "hero": [
+  -0.5,
+  0.5,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Seat",
+   "material": "leather_cream",
+   "colors": [
+    "#e9e0d0",
+    "#8fa39a",
+    "#4a4642"
+   ]
+  }
+ ],
+ "moves": []
+}
