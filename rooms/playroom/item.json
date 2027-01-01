@@ -1,0 +1,115 @@
+{
+ "key": "playroom",
+ "title": "Playroom",
+ "title_a": "Playroom",
+ "title_b": "for small guests",
+ "accent": "#e07a5f",
+ "text": "A play house, a ball pit, a tunnel, a low table with crayons and a shelf of toys, on a soft mat by the windows.",
+ "hero": [
+  -0.6,
+  0.7,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Open the door",
+   "back": "Close the door",
+   "node": "room-door_1/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Rock the horse",
+   "back": "Let it rest",
+   "node": "rocking-horse_1/horse",
+   "turn": [
+    0,
+    0,
+    -9
+   ]
+  },
+  {
+   "label": "Open the little door",
+   "back": "Close the little door",
+   "node": "play-house_1/door",
+   "turn": [
+    0,
+    -95,
+    0
+   ]
+  }
+ ],
+ "inside": [
+  {
+   "label": "From the door",
+   "eye": [
+    -1.5,
+    1.5,
+    -2.0
+   ],
+   "look": [
+    0.7,
+    0.5,
+    1.6
+   ]
+  },
+  {
+   "label": "By the play house",
+   "eye": [
+    -0.4,
+    1.25,
+    0.5
+   ],
+   "look": [
+    1.6,
+    0.55,
+    -2.0
+   ]
+  },
+  {
+   "label": "At the low table",
+   "eye": [
+    0.3,
+    1.3,
+    -0.2
+   ],
+   "look": [
+    -1.7,
+    0.45,
+    1.4
+   ]
+  }
+ ],
+ "swatches": [],
+ "cutaway": {
+  "wall_back": [
+   0,
+   0,
+   -1
+  ],
+  "wall_front": [
+   0,
+   0,
+   1
+  ],
+  "wall_left": [
+   -1,
+   0,
+   0
+  ],
+  "wall_right": [
+   1,
+   0,
+   0
+  ],
+  "ceiling": [
+   0,
+   1,
+   0
+  ]
+ },
+ "exposure": 0.82
+}

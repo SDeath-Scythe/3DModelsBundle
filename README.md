@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **374 separate pieces**. The pieces are put together into **22 rooms, a hotel building and the town around it**, and you can use them again for other places.
+A hotel in 3D, made of **374 separate pieces**. The pieces are put together into **23 rooms, a hotel building and the town around it**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To walk through the whole hotel:** see [the walkthrough](walkthrough).
@@ -9,7 +9,7 @@ A hotel in 3D, made of **374 separate pieces**. The pieces are put together into
 
 ## Contents
 
-- [Rooms and building](#rooms-and-building) (24)
+- [Rooms and building](#rooms-and-building) (25)
 - [Beds and bedroom furniture](#beds-and-bedroom-furniture) (10)
 - [Bedroom fittings and decoration](#bedroom-fittings-and-decoration) (11)
 - [Small room items](#small-room-items) (9)
@@ -68,6 +68,7 @@ A hotel in 3D, made of **374 separate pieces**. The pieces are put together into
 | <a href="rooms/wedding-hall"><img src="rooms/wedding-hall/renders/01_overview.jpg" width="170" alt="Wedding hall"></a> | **[Wedding hall](rooms/wedding-hall)**<br>The event hall dressed for a wedding: a couple's seat on the stage in front of a white drape, a tall cake, a dance floor, a DJ desk and round tables for the guests.<br>9.72 x 7.32 m, 2.70 m high.<br>[Viewer](rooms/wedding-hall/wedding-hall.html) or [GLB file](rooms/wedding-hall/wedding-hall.glb) |
 | <a href="rooms/hammam"><img src="rooms/hammam/renders/01_overview.jpg" width="170" alt="Hammam"></a> | **[Hammam](rooms/hammam)**<br>A hammam with a warm marble slab under a star dome and four basins against blue tiles, with the steam room behind its glass front.<br>4.80 x 4.88 m, and 4.80 x 2.32 m for the steam room; 2.70 m high, and the dome rises 1.20 m more.<br>[Viewer](rooms/hammam/hammam.html) or [GLB file](rooms/hammam/hammam.glb) |
 | <a href="rooms/spa"><img src="rooms/spa/renders/01_overview.jpg" width="170" alt="Spa"></a> | **[Spa](rooms/spa)**<br>A spa room with a wooden sauna, two warm loungers and a desk, and a massage room for two beside it.<br>Two rooms of 4.80 x 5.42 m, 2.70 m high.<br>[Viewer](rooms/spa/spa.html) or [GLB file](rooms/spa/spa.glb) |
+| <a href="rooms/playroom"><img src="rooms/playroom/renders/01_overview.jpg" width="170" alt="Playroom"></a> | **[Playroom](rooms/playroom)**<br>A playroom for children with a play house, a ball pit, a tunnel, low tables, building blocks and a toy shelf.<br>4.80 x 5.42 m, 2.70 m high.<br>[Viewer](rooms/playroom/playroom.html) or [GLB file](rooms/playroom/playroom.glb) |
 | <a href="rooms/library"><img src="rooms/library/renders/01_overview.jpg" width="170" alt="Library"></a> | **[Library](rooms/library)**<br>A small library with seven walnut bookcases, a rolling ladder, leather armchairs, a globe and a reading table by the window.<br>7.20 x 4.80 m, 2.70 m high.<br>[Viewer](rooms/library/library.html) or [GLB file](rooms/library/library.glb) |
 | <a href="rooms/laundry-room"><img src="rooms/laundry-room/renders/01_overview.jpg" width="170" alt="Laundry room"></a> | **[Laundry room](rooms/laundry-room)**<br>The housekeeping laundry with three washing machines, three dryers, linen shelves, a folding table, an ironing board and the carts.<br>4.80 x 4.80 m, 2.70 m high.<br>[Viewer](rooms/laundry-room/laundry-room.html) or [GLB file](rooms/laundry-room/laundry-room.glb) |
 | <a href="rooms/courtyard"><img src="rooms/courtyard/renders/01_overview.jpg" width="170" alt="Courtyard"></a> | **[Courtyard](rooms/courtyard)**<br>An open court with a fountain and a covered walk round it behind twenty horseshoe arches.<br>12.60 x 12.60 m between the walls.<br>[Viewer](rooms/courtyard/courtyard.html) or [GLB file](rooms/courtyard/courtyard.glb) |
@@ -603,6 +604,5 @@ A hotel in 3D, made of **374 separate pieces**. The pieces are put together into
 
 ## Not done yet
 
-- **Kids' playroom:** on the roof floor, beside the spa
 - **Working side of the hotel:** the generator, solar panels, dishes, cameras and the front office
 - **Walkthrough:** the roof floor and the new sets inside it
