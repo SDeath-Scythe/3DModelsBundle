@@ -135,14 +135,15 @@ R.put("reception-desk", 0, LB + 3.2, P, 0, "entrance")
 R.light = True; behind_the_hotel(R, P); R.light = False       # the inside of the courtyard
 
 # ---- roof
-tiles(R, -13, 13, -8.7, Y0 - .002, TOP, "roof"); tiles(R, X1 + .002, 13, Y0 + .001, 8.7, TOP, "roof")      # not under the rooms of the roof floor: they have a floor of their own
+tiles(R, -13, 13, -8.7, Y0 - .002, TOP, "roof"); tiles(R, -1.6, 1.6, Y0 - .002, Y0 + .25, TOP, "roof")      # the sill under the terrace door
+tiles(R, X1 + .002, 13, Y0 + .001, 8.7, TOP, "roof")      # not under the rooms of the roof floor: they have a floor of their own
 pavilion(R, TOP); machines(R, TOP)
 for i in range(SN):
     y = (-7.2 + 2.4 * i) * SF
     sec("roof-parapet", -SX, y, TOP, -90, "roof", 2.4, SF); sec("roof-parapet", SX, y, TOP, 90, "roof", 2.4, SF)
 for i in range(11): sec("roof-parapet", (-12 + 2.4 * i) * .9985, Y, TOP, 180, "roof", 2.4, .9985)
 for i in range(7): sec("roof-parapet", -7.2 + 2.4 * i, -Y, TOP, 0, "roof", 2.4)
-R.put("facade-crown", 0, -Y, TOP, 0, "roof")
+R.put("facade-crown", 0, -Y, TOP - .62, 0, "roof")      # level with the parapet, so the terrace behind it keeps its view
 for s in (-1, 1):
     for x in (9.2, 12.4): R.put("roof-floodlight", s * x, -Y + .13, f(7) + 8.1, 0, "roof")
 

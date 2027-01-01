@@ -18,6 +18,7 @@ const real = Date.now(); new Function('window', `with(window){${code}\n}`)(g);
 const tick = () => { clock += 33; const f = q; q = []; f.forEach(x => x(clock)); }; let paint = null;
 for (let i = 0; i < 1200 && !w.HOTEL && !errs.some(e => !e.startsWith('warn')); i++) await new Promise(r => setTimeout(r, 50));
 if (!w.HOTEL) { console.log('FAIL did not open', errs.join('\n').slice(0, 3000)); process.exit(1); }
+for (let i = 0; i < 1200 && !process.env.EARLY && !w.HOTEL.ready.has('ground'); i++) await new Promise(r => setTimeout(r, 50));      // EARLY=1 begins as soon as the outside shows
 const HOTEL = w.HOTEL, R = HOTEL.renderer, render = R.render.bind(R); R.render = () => { R.info.render.frame++; }; HOTEL.__render = render; console.log('open after', Date.now() - real, 'ms');
 const wait = async s => { for (let i = 0; i < s * 30; i++) { tick(); if (i % 6 === 0) await new Promise(r => setTimeout(r, 1)); } };
 const shot = async name => { HOTEL.S.dirty = 2; tick(); R.info.reset(); const t = Date.now(); render(HOTEL.scene, HOTEL.cam); gl.finish(); const px = new Uint8Array(W * H * 4); gl.readPixels(0, 0, W, H, gl.RGBA, gl.UNSIGNED_BYTE, px);

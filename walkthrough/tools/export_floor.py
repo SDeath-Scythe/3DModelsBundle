@@ -1,5 +1,5 @@
 """Gets one floor of the hotel ready for the walkthrough page: the scene, a list of its rooms, where you can walk, what you can see from where, and its baked light by day and in the evening.
-Run from the repo root: python3 walkthrough/tools/export_floor.py ground|middle|bedroom OUT_FOLDER [--quick]
+Run from the repo root: python3 walkthrough/tools/export_floor.py ground|middle|bedroom|roof OUT_FOLDER [--quick]
 Then node walkthrough/tools/pack.mjs makes the files that the page loads."""
 import sys, os, json, math, random, base64
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.join(HERE, "..", "..")
@@ -30,23 +30,27 @@ R = ns["R"]
 from layouts import *
 import layouts, courtyard
 if which == "ground": ns["ground"](R); ns["behind_the_hotel"](R); ns["glass_front"](R)
+elif which == "roof": layouts.roof_floor(R)
 elif which == "middle": (ns.get("middle_floor") or layouts.middle_floor)(R)
 else: bedroom_floor(R)
 see_through(R)
-up = GROUND_RISE if which == "ground" else RISE
+up = GROUND_RISE if which == "ground" else RISE; high = 2.70 if which == "roof" else up - .20      # on the roof no flight goes on up
 for z in ZONES:
-    if z["cell"] == "stairs_way": z["h"] = up - .20
+    if z["cell"] == "stairs_way": z["h"] = high
 ZONES[:] = [z for z in ZONES if z["cell"] not in ("stairs", "staff_stairs", "courtyard")]
-if which != "ground": ZONES.append(dict(cell="corridor", x0=UNITS["U1"][0], x1=UNITS["U4"][1], y0=-CW, y1=CW, h=2.70))
-ZONES.append(dict(cell="stairs", x0=UNITS["C"][0], x1=UNITS["C"][1], y0=STAIR_Y, y1=Y_OUT, h=up - .20))
-ZONES.append(dict(cell="staff_stairs", x0=STAFF["stairs"][0], x1=STAFF["stairs"][1], y0=Y_IN, y1=Y_OUT, h=up - .20))
+if which != "ground": ZONES.append(dict(cell="corridor", x0=UNITS["U1"][0], x1=layouts.ROOF_EAST if which == "roof" else UNITS["U4"][1], y0=-CW, y1=CW, h=2.70))
+ZONES.append(dict(cell="stairs", x0=UNITS["C"][0], x1=UNITS["C"][1], y0=STAIR_Y, y1=Y_OUT, h=high))
+ZONES.append(dict(cell="staff_stairs", x0=STAFF["stairs"][0], x1=STAFF["stairs"][1], y0=Y_IN, y1=Y_OUT, h=high))
 for i, (x, y) in enumerate([(x, LOBBY) for x in LIFTS] + [(STAFF_X["room"], STAFF["lift_y"])]): ZONES.append(dict(cell=f"lift_{i+1}", x0=x - .80, x1=x + .80, y0=y + T + .06, y1=y + T + 1.46, h=2.25))
 if which == "ground":                                      # the way through the back wall, and the courtyard: the open court and its four galleries
     ZONES.append(dict(cell="courtyard_way", x0=courtyard.WAY_X - .555, x1=courtyard.WAY_X + .555, y0=Y_OUT, y1=courtyard.WALL_IN - .12, h=2.085)); ZONES.extend(courtyard.zones())
+if which == "roof":                                        # the terrace in front lies under the open sky; what stands on it belongs to the building
+    import rooftop
+    ZONES.append(dict(cell="terrace", x0=-12.85, x1=rooftop.X1 + .05, y0=-8.50, y1=rooftop.Y0, h=2.70, open=True))
 R.put("sign-digits", 0, -40, -60, 0, "furniture", name="spare_digits")
 bpy.context.view_layer.update()
 
-DOORS = {"room-door": ("door_leaf",), "bathroom-door": ("door_leaf",), "fire-door": ("door_leaf",), "swing-door": ("door_leaf",), "hall-door": ("door_leaf_left", "door_leaf_right"), "lift-doors": ("leaf_left", "leaf_right"), "sliding-entrance": ("door_left", "door_right"), "studded-door": ("leaf_left", "leaf_right")}
+DOORS = {"room-door": ("door_leaf",), "bathroom-door": ("door_leaf",), "fire-door": ("door_leaf",), "swing-door": ("door_leaf",), "hall-door": ("door_leaf_left", "door_leaf_right"), "lift-doors": ("leaf_left", "leaf_right"), "sliding-entrance": ("door_left", "door_right"), "studded-door": ("leaf_left", "leaf_right"), "steam-room-front": ("door",)}
 FIXED = ("wall-plain", "wall-door", "wall-door-narrow", "wall-door-double", "wall-end", "wall-marble", "wall-tiled", "wall-tiled-door", "wall-tiled-door-wide", "wall-window", "wall-wood", "floor-corridor", "floor-lobby", "floor-room", "floor-wood",
          "ceiling-corridor", "ceiling-grid", "ceiling-grid-led", "ceiling-room", "ceiling-tray", "courtyard-wall", "courtyard-wall-door", "zellige-floor", "terracotta-floor", "beam-ceiling")
 roots = [o for o in R.root.children_recursive if o.get("item")]
@@ -77,13 +81,13 @@ for o in roots:
     if o["item"] in DOORS:
         c = Vector((m.translation.x, m.translation.y, 0))
         side = [zone_of(c + facing * s * .45) for s in (1, -1)]
-        if o["item"] == "sliding-entrance": side = [-1, zone_of(c - facing * .6)]
+        if o["item"] == "sliding-entrance": side = [next((i for i, z in enumerate(ZONES) if z["cell"] == "terrace"), -1), zone_of(c - facing * .6)]
         if o["item"] == "lift-doors": side = [zone_of(c + facing * .45), next(i for i, z in enumerate(ZONES) if z["cell"] == "lift_" + o.name[-1])]
         def inside_one(p): return any(z["x0"] - .02 <= p.x <= z["x1"] + .02 and z["y0"] - .02 <= p.y <= z["y1"] + .02 for z in ZONES)
-        if o["item"] not in ("sliding-entrance", "lift-doors") and not (inside_one(c + facing * .45) and inside_one(c - facing * .45)):
+        if o["item"] not in ("sliding-entrance", "lift-doors", "steam-room-front") and not (inside_one(c + facing * .45) and inside_one(c - facing * .45)):
             print("a door that stays shut:", o.name); items.append(it); continue
         it["door"] = len(doors)
-        doors.append(dict(node=o.name, key=o["item"], x=round(c.x, 3), y=round(c.y, 3), fx=round(facing.x, 3), fy=round(facing.y, 3), zones=side, leaves=[f"{o.name}/{n}" for n in DOORS[o["item"]]]))
+        doors.append(dict(node=o.name, key=o["item"], x=round(c.x, 3), y=round(c.y, 3), fx=round(facing.x, 3), fy=round(facing.y, 3), zones=side, leaves=[f"{o.name}/{n}" for n in DOORS[o["item"]]], **({"turn": -1} if o["item"] == "steam-room-front" else {})))
         for n in DOORS[o["item"]]:
             top = next(q for q in o.children_recursive if q.name.split(".")[0] == f"{o.name}/{n}")
             for q in (top, *top.children_recursive): leaf_of[q.name] = it["door"]
@@ -94,6 +98,8 @@ print(len(items), "items", len(ZONES), "zones", len(doors), "doors")
 bpy.context.view_layer.active_layer_collection = bpy.context.view_layer.layer_collection.children[R.key]
 bpy.ops.export_scene.gltf(filepath=os.path.join(out, "floor.glb"), export_format="GLB", use_active_collection=True, export_apply=False, export_yup=True,
                           export_image_format="JPEG", export_image_quality=92, export_cameras=False, export_lights=False, export_extras=False, export_animations=False)
+
+if which == "roof": R.groups.update({g: empty(g, R.root) for g in ("roof", "pavilion_top")}); rooftop.machines(R, 0); bpy.context.view_layer.update()      # only to walk round them and for their shade
 
 # ---- where you can walk: a grid of 5 cm, looked at from above and sideways with every door open
 sc, dg = bpy.context.scene, bpy.context.evaluated_depsgraph_get()
@@ -138,6 +144,7 @@ for j in range(ny):
         if not inside[j, i]: continue
         x, y = gx0 + (i + .5) * STEP, gy0 + (j + .5) * STEP
         if ray(Vector((x, y, 1.9)), down, 1.86): full[j, i] = True; continue
+        if which == "roof" and any(z["cell"].endswith("stairs") and z["x0"] < x < z["x1"] and z["y0"] < y < z["y1"] for z in ZONES) and not ray(Vector((x, y, 1.9)), down, 1.95): full[j, i] = True; continue      # the open well over the last flight
         for h in (.10, .45, .95, 1.5):
             p = Vector((x, y, h))
             if ray(p, ax, STEP): full[j, i] = True; full[j, min(nx - 1, i + 1)] = True
@@ -341,10 +348,11 @@ def dusk():
         c = z["cell"]
         if c.startswith("room_"): k, col = (.62, WARM) if wet(z) else (.30, WARM) if (z["x1"] - z["x0"]) * (z["y1"] - z["y0"]) < 9 else (.20, WARM) if lamps_in(z) else (.48, WARM)      # a bedroom has its reading lamps, a living room hasn't
         elif c in ("kitchen", "laundry_room", "front_office", "staff_room", "service_hall", "event_pantry", "linen_room", "staff_stairs", "gym"): k, col = .85, PLAIN
-        elif c == "courtyard": k, col = .22, WARM
+        elif c in ("courtyard", "terrace"): k, col = .22, WARM
         elif c.startswith("lift_"): k, col = .9, PLAIN
         elif c.startswith("toilet"): k, col = .75, PLAIN
-        elif c in ("restaurant", "billiard_room", "library", "lounge"): k, col = .42, WARM
+        elif c in ("hammam", "spa", "massage", "steam_room"): k, col = .34, WARM
+        elif c in ("restaurant", "billiard_room", "library", "lounge", "roof_lounge"): k, col = .42, WARM
         else: k, col = .55, WARM
         z["dim"] = round(k ** .5, 2)                        # how bright the lamps in the ceiling still look
         for li in bpy.data.lights:

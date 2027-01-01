@@ -4,11 +4,17 @@ import * as THREE from './lib/three.module.min.js';
 import { MeshoptDecoder } from './lib/meshopt_decoder.js';
 import { roomMaterial, setZone, openAirMaterial, windowsOf } from './light.js';
 
-export const RISE = 3.2, FIRST = 5, PLATFORM = .8, LEVELS = [0, 1, 2, 3, 4, 5, 6, 7, 8];
+export const RISE = 3.2, FIRST = 5, PLATFORM = .8, LEVELS = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9], ALL = 12;
 export const heightOf = n => n ? FIRST + RISE * (n - 1) : PLATFORM;          // how high the floor of each level lies
-export const kindOf = n => n === 0 ? 'ground' : n === 1 ? 'middle' : 'bedroom';
+export const kindOf = n => n === 0 ? 'ground' : n === 1 ? 'middle' : n === 9 ? 'roof' : 'bedroom';
 const SMALL = .38, OUT = new Set(['window', 'shopfront-glass', 'glass-curtain-wall', 'sliding-entrance']);
 
+// the stairs under the roof floor: the same room without its ceiling, its walls drawn up to the floor above
+function roofless(g, top = 2.66) {
+  const p = g.attributes.position, P = new Float32Array(p.count * 3), X = []; for (let i = 0; i < p.count; i++) { P[3 * i] = p.getX(i); P[3 * i + 1] = p.getY(i) > top ? RISE + .01 : p.getY(i); P[3 * i + 2] = p.getZ(i); }
+  const x = g.index.array; for (let i = 0; i < x.length; i += 3) if (Math.min(p.getY(x[i]), p.getY(x[i + 1]), p.getY(x[i + 2])) < top - .1) X.push(x[i], x[i + 1], x[i + 2]);
+  const n = new THREE.BufferGeometry(); for (const [a, b] of Object.entries(g.attributes)) n.setAttribute(a, a === 'position' ? new THREE.BufferAttribute(P, 3) : b); n.setIndex(X); n.computeBoundingSphere(); return n;
+}
 async function get(url, onBytes) {                                          // a file, with word on how much has come in
   const r = await fetch(url); if (!r.ok) throw new Error(`${url} did not load`);
   if (!r.body || !r.body.getReader || !onBytes) { const b = await r.arrayBuffer(); onBytes?.(b.byteLength); return b; }
@@ -89,7 +95,7 @@ export class Hotel {
     F.eve = { full: { value: F.full }, bare: { value: F.bare }, round: { value: F.round }, on: { value: 0 } };              // the evening light comes in when somebody first asks for it
     F.evening = () => F.eve.asked ||= info.zones[0].dim === undefined ? Promise.resolve() : (async () => { const from = this.wait.length, t = ['full', 'bare', 'round'].map(k => this.texture(`${kind}-eve-${k}.webp`, false, true)); await Promise.all(this.wait.slice(from)); [F.eve.full.value, F.eve.bare.value, F.eve.round.value] = t; F.eve.on.value = 1; this.changed(); })().catch(e => { F.eve.asked = null; console.warn(e); });
     const bags = new Map(), at = new THREE.Matrix4(), out = new Set(), glass = [];
-    const add = (p, id = p.id) => { const s = shapes.get(id), z = Math.max(0, p.z), c = p.top ? 'top' : p.s < SMALL ? 'small' : 'base'; if (OUT.has(s.key) || F.info.zones[z].cell === 'courtyard') out.add(z);
+    const add = (p, id = p.id) => { const s = shapes.get(id), z = Math.max(0, p.z), c = p.top ? 'top' : p.s < SMALL ? 'small' : 'base'; if (OUT.has(s.key) || F.info.zones[z].cell === 'courtyard' || F.info.zones[z].open) out.add(z);
       for (const q of this.parts(s)) { const k = [z, q.look, +!!s.fixed, c].join(); (bags.get(k) || bags.set(k, { z, look: q.look, fixed: s.fixed, c, list: [] }).get(k)).list.push([q, p.m]); } };
     F.shapeMesh = (id, z, m) => { const o = new THREE.Group(), s = shapes.get(id); for (const q of this.parts(s)) { const geo = join([[q, null]]), mat = roomMaterial(info.looks[q.look], z, F, s.fixed); mat.uniforms.uAt.value = m; const e = new THREE.Mesh(geo, mat); e.frustumCulled = false; e.renderOrder = 1; o.add(e); } return o; };
     F.doors = info.doors.map((d, i) => ({ ...d, i, open: 0, want: 0, leaves: [], mats: [] }));
@@ -106,10 +112,10 @@ export class Hotel {
     for (let z = 0; z < info.zones.length; z++) { const g = new THREE.Group(); g.userData = { z, base: [], small: [], top: [] }; F.zones.push(g); group.add(g); }
     for (const b of bags.values()) { await breathe(); const m = new THREE.Mesh(join(b.list), roomMaterial(info.looks[b.look], b.z, F, b.fixed)); if (info.looks[b.look].blend) { m.renderOrder = 9; } m.userData.fixed = b.fixed; F.zones[b.z].add(m); F.zones[b.z].userData[b.c].push(m); }
     F.more = []; if (kind !== 'ground') info.zones.forEach((q, z) => {          // the stairs go on: the same flight again one floor up and one floor down, so nobody looks into the open air there
-      if (!/stairs$/.test(q.cell)) return; const g = new THREE.Group(), k = 1.002, cx = (q.x0 + q.x1) / 2, cz = -(q.y0 + q.y1) / 2; for (const c of [...F.zones[z].children]) for (const up of [-1, 1]) { const m = new THREE.Mesh(c.geometry, c.material); m.renderOrder = c.renderOrder; m.matrixAutoUpdate = false; m.matrix.makeScale(k, 1, k).setPosition(cx * (1 - k), up * (RISE + .002), cz * (1 - k)); g.add(m); } g.visible = false; F.zones[z].add(g); F.more.push(g); });
-    if (kind === 'ground') info.zones.forEach((q, z) => {                          // the ground floor's stairs end at a plain wall and ceiling higher up
-      if (!/stairs$/.test(q.cell)) return; const h = 4.4, m = new THREE.Mesh(new THREE.BoxGeometry(q.x1 - q.x0 + .2, h, q.y1 - q.y0 + .2), new THREE.MeshBasicMaterial({ side: THREE.BackSide })), warm = q.cell === 'stairs'; m.position.set((q.x0 + q.x1) / 2, FIRST - 1.7 + h / 2, -(q.y0 + q.y1) / 2); m.updateMatrix(); m.matrixAutoUpdate = false;
-      m.onBeforeRender = () => m.material.color.set(!F.eve.on.value ? '#9a9288' : warm ? '#75614d' : '#8c857a'); m.visible = false; F.zones[z].add(m); F.more.push(m); });
+      if (!/stairs$/.test(q.cell)) return; const g = new THREE.Group(), k = 1.002, cx = (q.x0 + q.x1) / 2, cz = -(q.y0 + q.y1) / 2; for (const c of [...F.zones[z].children]) for (const up of kind === 'roof' ? [-1] : [-1, 1]) { const m = new THREE.Mesh(kind === 'roof' ? roofless(c.geometry) : c.geometry, c.material); m.renderOrder = c.renderOrder; m.matrixAutoUpdate = false; m.matrix.makeScale(k, 1, k).setPosition(cx * (1 - k), up * (RISE + .002), cz * (1 - k)); g.add(m); } g.visible = false; F.zones[z].add(g); F.more.push(g); });
+    if (kind === 'ground' || kind === 'roof') info.zones.forEach((q, z) => {       // the ground floor's stairs end at a plain wall and ceiling higher up; under the roof floor the same plain wall stands behind the stairs
+      if (!/stairs$/.test(q.cell)) return; const h = kind === 'roof' ? 4.4 : 5.3, m = new THREE.Mesh(new THREE.BoxGeometry(q.x1 - q.x0 + .2, h, q.y1 - q.y0 + .2), new THREE.MeshBasicMaterial({ side: THREE.BackSide })), warm = q.cell === 'stairs'; m.position.set((q.x0 + q.x1) / 2, kind === 'roof' ? -.12 - h / 2 : FIRST - 2.6 + h / 2, -(q.y0 + q.y1) / 2); m.updateMatrix(); m.matrixAutoUpdate = false;
+      m.onBeforeRender = () => m.material.color.set(kind === 'roof' && warm ? (F.eve.on.value ? '#7d6650' : '#a08a72') : !F.eve.on.value ? '#9a9288' : warm ? '#75614d' : '#8c857a'); m.visible = false; F.zones[z].add(m); F.more.push(m); });
     for (const s of shapes.values()) if (!Object.values(info.digits || {}).includes(s.id)) s.open = null;
     F.tvs = places.filter(p => shapes.get(p.id).key === 'tv').map((p, i) => { const z = Math.max(0, p.z), m = new THREE.Mesh(panel(), new THREE.MeshBasicMaterial({ map: this.texture(i % 2 ? 'tv-sea.webp' : 'tv-welcome.webp', true), toneMapped: false, color: '#dcdcdc' })); matrix(m.matrix, p.m).multiply(new THREE.Matrix4().makeTranslation(0, .286, .0635)); m.matrixAutoUpdate = false; m.visible = false; F.zones[z].add(m); const e = m.matrix.elements; return { m, z, x: e[12], y: -e[14], on: null }; });
     F.out = out; F.digit = null; F.setLevel = n => {                         // the same floor plan serves floors 2 to 8, with its own numbers

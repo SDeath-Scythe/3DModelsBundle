@@ -1,6 +1,6 @@
 // The page itself: the hotel seen from outside, and the walk through it.
 import * as THREE from './lib/three.module.min.js';
-import { Hotel, Ground, heightOf, kindOf, turnDoor, LEVELS, PLATFORM } from './hotel.js';
+import { Hotel, Ground, heightOf, kindOf, turnDoor, LEVELS, ALL, PLATFORM } from './hotel.js';
 import { DUSK, lampLight } from './light.js';
 
 const $ = id => document.getElementById(id), clamp = (v, a, b) => Math.min(b, Math.max(a, v)), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, touch = matchMedia('(hover: none), (pointer: coarse)').matches;
@@ -8,9 +8,9 @@ const plain = (() => { try { const g = window.GL_OPTS?.context || document.creat
 const dense = Math.min(devicePixelRatio || 1, 1.5), canvas = $('c'), renderer = new THREE.WebGLRenderer({ canvas, antialias: dense < 1.5 && !plain, powerPreference: 'high-performance', ...(window.GL_OPTS || {}) });
 renderer.toneMapping = THREE.AgXToneMapping; renderer.toneMappingExposure = 1.5; renderer.shadowMap.enabled = true; renderer.shadowMap.type = touch || plain ? THREE.PCFShadowMap : THREE.PCFSoftShadowMap; renderer.shadowMap.autoUpdate = false;
 const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(40, 1, .06, 700), hotel = new Hotel(renderer); hotel.sharp = plain ? 1 : touch ? 2 : 4;
-const PLACES = { lobby: 'Lift lobby', stairs_way: 'Way to the stairs', courtyard_way: 'Way to the courtyard', toilets_hall: 'Hall to the toilets', toilet_men: "Men's toilets", toilet_women: "Women's toilets", staff_stairs: 'Staff stairs', lift_1: 'Left lift', lift_2: 'Right lift', lift_3: 'Service lift' };      // other places are called what the plan calls them
-const ABOUT = ['Reception and restaurant, a Moroccan courtyard behind the lifts, and the kitchen, laundry and staff hall', 'Library, meeting room, event hall, gym and billiard room', ...Array(7).fill('Five bedrooms and an apartment')];
-const say = { 0: 'Ground floor' }; for (let n = 1; n < 9; n++) say[n] = `Floor ${n}`;
+const PLACES = { lobby: 'Lift lobby', stairs_way: 'Way to the stairs', courtyard_way: 'Way to the courtyard', toilets_hall: 'Hall to the toilets', toilet_men: "Men's toilets", toilet_women: "Women's toilets", staff_stairs: 'Staff stairs', terrace: 'Roof terrace', massage: 'Massage room', playroom: 'Children\'s playroom', roof_lounge: 'Roof lounge', lift_1: 'Left lift', lift_2: 'Right lift', lift_3: 'Service lift' };      // other places are called what the plan calls them
+const ABOUT = ['Reception and restaurant, a Moroccan courtyard behind the lifts, and the kitchen, laundry and staff hall', 'Library, meeting room, event hall, gym and billiard room', ...Array(7).fill('Five bedrooms and an apartment'), 'Spa, hammam, massage room and a children\'s playroom, with a terrace in front'];
+const say = { 0: 'Ground floor' }; for (let n = 1; n < 9; n++) say[n] = `Floor ${n}`; say[9] = 'Roof floor';
 const own = (F, i) => F.info.zones.map((z, k) => [z, k]).filter(([z]) => z.cell === F.info.zones[i].cell).map(q => q[1]);      // the parts of one room, the room itself first
 function nameOf(F, i, level) {
   const z = F.info.zones[i], t = PLACES[z.cell], m = z.cell.match(/^room_(\d+)$/); if (t) return t;
@@ -75,7 +75,7 @@ async function show(level) {                                              // nul
   S.pick = level; S.mode = 'over'; for (const b of $('floors').children) b.setAttribute('aria-pressed', String(b.dataset.n === String(level ?? 'all')));
   $('say').hidden = level === null; if (level !== null) { $('say').innerHTML = `<b></b><p></p>`; $('say').firstChild.textContent = say[level]; $('say').lastChild.textContent = ABOUT[level] + '. Tap a room to stand in it.'; }
   $('go').firstChild.textContent = level === null ? 'Walk in ' : level ? 'Walk this floor ' : 'Walk in '; frame(); O.to = { y: level === null ? 13 : heightOf(level) + 1, pitch: level === null ? .36 : .92, yaw: level === null ? O.yaw : .3, far: 1 };
-  if (hotel.outside) { hotel.outside.visible = true; hotel.outside.userData.upTo(level === null ? 10 : level); far(10); light(true); sky.visible = sand.visible = true; renderer.shadowMap.needsUpdate = true; }
+  if (hotel.outside) { hotel.outside.visible = true; hotel.outside.userData.upTo(level === null ? ALL : level === 9 ? 10 : level); far(10); light(true); sky.visible = sand.visible = true; renderer.shadowMap.needsUpdate = true; }
   const mine = level === null ? null : kindOf(level); let F = holds.get(mine); if (mine && !F) { F = await bring(mine, level); if (S.pick !== level || S.mode !== 'over') return; }
   if (F) put(F, level);
   for (const G of holds.values()) { const own = G === F, front = G.kind === 'ground' && !own; G.group.visible = own || front; G.zones.forEach(z => { z.visible = own || ['reception', 'restaurant', 'lobby', 'courtyard'].includes(G.info.zones[z.userData.z].cell); z.userData.top.forEach(m => { m.visible = !own; }); z.userData.small.forEach(m => { m.visible = own && !touch; }); }); G.doors.forEach(d => { d.want = 0; d.open = 0; turnDoor(d); d.leaves.forEach(l => { l.o.visible = true; }); }); if (front) put(G, 0); }
@@ -94,9 +94,9 @@ function placeOver() { const c = Math.cos(O.pitch), d = O.dist * O.far; cam.posi
 
 // ---- walking
 function enter(level, x, y, yaw) {                                        // start walking on a floor that has loaded
-  const F = holds.get(kindOf(level)) || S.F; S.mode = 'walk'; S.level = level; S.F = F; S.ground = F.ground ||= new Ground(F.info, level === 0 ? hotel.grid : null); put(F, level);
+  const F = holds.get(kindOf(level)) || S.F; to = level === 9 ? 10 : level ? .5 : ALL; S.mode = 'walk'; S.level = level; S.F = F; S.ground = F.ground ||= new Ground(F.info, level === 0 ? hotel.grid : null); put(F, level);
   F.more.forEach(g => { g.visible = true; }); for (const G of holds.values()) if (G !== F) G.group.visible = false; for (const z of F.zones) { for (const k of ['base', 'small', 'top']) z.userData[k].forEach(m => { m.visible = true; }); }
-  hotel.outside.userData.upTo(level ? .5 : 10); far(10); light(false); haze(0); aside(null); renderer.shadowMap.needsUpdate = true; S.outTo = level ? .5 : 10; sky.visible = sand.visible = true; slab.visible = false; Object.assign(S, { x, y, yaw, pitch: 0, path: [], zone: -2, shown: '' }); cam.clearViewOffset(); cam.fov = W < H ? 72 : 60; cam.updateProjectionMatrix();
+  hotel.outside.userData.upTo(to); far(10); light(false); haze(0); aside(null); renderer.shadowMap.needsUpdate = true; S.outTo = to; sky.visible = sand.visible = true; slab.visible = false; Object.assign(S, { x, y, yaw, pitch: 0, path: [], zone: -2, shown: '' }); cam.clearViewOffset(); cam.fov = W < H ? 72 : 60; cam.updateProjectionMatrix();
   $('over').hidden = true; $('walk').hidden = false; close(); redraw(4);
 }
 function leave() { $('over').hidden = false; $('walk').hidden = true; S.path = []; S.ride = null; $('fade').classList.remove('on'); hint(''); close(); O.at.y = heightOf(S.level); O.pitch = .6; show(S.zone < 0 ? null : S.level); }
@@ -104,11 +104,12 @@ const zoneAt = (F, x, y) => { let best = -1, d = 1e9; if (S.level === 0 && y < -
 function see() {                                                          // draw only the rooms that can be seen from here
   const F = S.F, z = S.zone, on = new Set(), from = z < 0 ? F.info.zones.map((q, i) => ['reception', 'restaurant', 'lobby'].includes(q.cell) ? i : -1).filter(i => i >= 0) : [z];
   for (const a of from) { on.add(a); for (const [b, ways] of Object.entries(F.info.see[a] || {})) if (ways.some(w => w.every(d => F.doors[d].open > 0))) on.add(+b); }
+  if (F.info.zones[z]?.cell === 'terrace') F.info.zones.forEach((q, i) => { if (q.y0 < -6) on.add(i); });      // from the terrace the rooms behind you show through their windows
   if (F.order !== z) { F.order = z; F.zones.forEach((g, i) => { const own = i === z ? 0 : 2; for (const m of g.children) if (m.isMesh && !m.material.transparent) m.renderOrder = own + (m.userData.fixed ? 1 : 0); }); }      // what stands in front is drawn first, so that the walls behind it cost nothing
   F.zones.forEach((g, i) => { g.visible = on.has(i); }); for (const d of F.doors) { const near = d.zones.some(q => q < 0 || on.has(q)); d.leaves.forEach(l => { l.o.visible = near; }); F.lightFrom(d, d.zones.includes(z) ? z : d.zones.find(q => q >= 0 && on.has(q)) ?? d.z); }
   const out = z < 0 || [...on].some(i => F.out.has(i)); hotel.outside.visible = sky.visible = sand.visible = out; if (hotel.road) hotel.road.visible = out;
   const yard = S.level && holds.get('ground'); if (yard) { yard.group.visible = out; if (out) yard.zones.forEach((g, i) => { g.visible = yard.info.zones[i].cell === 'courtyard'; }); }      // the back rooms look down on the courtyard
-  const to = S.level ? .5 : z < 0 || F.info.zones[z].cell === 'courtyard' ? 10 : 1; if (to !== S.outTo) { S.outTo = to; hotel.outside.userData.upTo(to); }       // from inside, the upper walls can't be seen
+  const here = z < 0 ? '' : F.info.zones[z].cell, to = S.level === 9 ? here === 'terrace' ? 11 : 10 : S.level || /stairs$/.test(here) ? .5 : z < 0 || here === 'courtyard' ? ALL : 1; if (to !== S.outTo) { S.outTo = to; hotel.outside.userData.upTo(to); }       // from inside, the upper walls can't be seen
 }
 function doors(dt) {
   let moving = false; const F = S.F;
@@ -135,7 +136,7 @@ function here() {                                                         // the
   const cell = S.zone < 0 ? 'outside' : S.F.info.zones[S.zone].cell, road = S.zone < 0 && S.y < -23.4, tv = tvNear(), id = `${S.level} ${S.zone} ${S.ride ? 1 : 0} ${road ? 1 : 0} ${tv ? lit(tv) : ''}`; if (S.shown === id) return; S.shown = id;
   $('where').textContent = road ? 'On the street' : S.zone < 0 ? 'In front of the hotel' : `${say[S.level]}, ${nameOf(S.F, S.zone, S.level).replace(/^[A-Z]/, c => c.toLowerCase())}`;
   const a = $('act'); a.replaceChildren(); const add = (t, f) => { const b = document.createElement('button'); b.className = 'main'; b.textContent = t; b.onclick = f; a.append(b); };
-  if (S.ride) return; if (/^lift_/.test(cell)) add('Pick a floor', lift); if (cell === 'stairs' || cell === 'staff_stairs') { if (S.level < 8) add(`Up to ${say[S.level + 1].toLowerCase()}`, () => climb(1)); if (S.level > 0) add(`Down to ${say[S.level - 1].toLowerCase()}`, () => climb(-1)); }
+  if (S.ride) return; if (/^lift_/.test(cell)) add('Pick a floor', lift); if (cell === 'stairs' || cell === 'staff_stairs') { if (S.level < 9) add(`Up to ${say[S.level + 1].toLowerCase()}`, () => climb(1)); if (S.level > 0) add(`Down to ${say[S.level - 1].toLowerCase()}`, () => climb(-1)); }
   if (tv) add(lit(tv) ? 'Turn off the TV' : 'Turn on the TV', () => turnTv(tv)); if (cell === 'outside') add('Go inside', () => go(0, -4)); if (/^lift_/.test(cell) && !S.stay) lift();
 }
 
@@ -151,8 +152,8 @@ async function ride(level) {
     if (S.mode !== 'walk') return; swap(level); const j = S.F.doors.findIndex(d => d.key === 'lift-doors' && Math.abs(d.x - D.x) < .1); S.ride = { door: j, open: true }; S.shown = ''; redraw(); await sleep(550);
   } catch (e) { fail(e); } S.ride = null; if (S.mode === 'walk') { S.shown = ''; S.stay = true; here(); S.stay = false; hint(touch ? 'Use the round pad to step out' : 'Walk out with W, or click the floor'); } redraw();
 }
-const lift = () => sheet('Pick a floor', b => { b.className = 'pad'; for (const n of [...LEVELS].reverse()) { const e = document.createElement('button'); e.textContent = n ? n : 'G'; e.setAttribute('aria-label', say[n]); e.setAttribute('aria-pressed', String(n === S.level)); e.onclick = () => ride(n); b.append(e); } }, 'G is the ground floor, 1 has the library, the gym and the event rooms, 2 to 8 are the bedrooms.');
-async function climb(d) { if (S.climb) return; S.climb = true; const level = S.level + d; S.path = []; $('fade').classList.add('on'); try { await Promise.all([change(level), sleep(380)]); if (S.mode === 'walk') { swap(level); S.shown = ''; } } catch (e) { fail(e); } S.climb = false; $('fade').classList.remove('on'); redraw(4); }
+const lift = () => sheet('Pick a floor', b => { b.className = 'pad'; for (const n of [...LEVELS].reverse()) { const e = document.createElement('button'); e.textContent = n ? n : 'G'; e.setAttribute('aria-label', say[n]); e.setAttribute('aria-pressed', String(n === S.level)); e.onclick = () => ride(n); b.append(e); } }, 'G is the ground floor, 1 has the library, the gym and the event rooms, 2 to 8 are the bedrooms, 9 has the spa and the playroom.');
+async function climb(d) { if (S.climb) return; S.climb = true; const level = S.level + d; S.path = []; $('fade').classList.add('on'); try { await Promise.all([change(level), sleep(380)]); const from = S.F.info.zones[S.zone]?.cell; if (S.mode === 'walk') { swap(level); if (/stairs$/.test(from)) stand(S.F.info.zones.findIndex(z => z.cell === from)); S.shown = ''; } } catch (e) { fail(e); } S.climb = false; $('fade').classList.remove('on'); redraw(4); }
 let turning = null; const turnTo = a => { turning = a; };
 function go(x, y) { const p = S.ground.near(x, y, 2.5); if (!p) return false; const w = S.ground.path(S.x, S.y, ...p); if (!w) return false; S.path = w; hint(''); redraw(); return true; }
 
@@ -161,7 +162,7 @@ function sheet(title, fill, note) { const b = $('sheet-body'); b.replaceChildren
 function close() { $('sheet').hidden = true; $('act').hidden = $('stick').hidden = false; }
 let hinted; function hint(t) { const h = $('hint'); h.hidden = !t; h.textContent = t; clearTimeout(hinted); if (t) hinted = setTimeout(() => { h.hidden = true; }, 7000); }
 let got = 0, need = 1; hotel.onBytes = n => { got += n; $('bar').style.width = `${Math.min(98, 100 * got / need)}%`; };
-function loading(t, all = 3.6e6) { got = 0; need = all; $('load-say').textContent = t; $('bar').style.width = '0'; $('load').hidden = false; } function loaded() { $('load').hidden = true; }
+function loading(t, all = 3.2e6) { got = 0; need = all; $('load-say').textContent = t; $('bar').style.width = '0'; $('load').hidden = false; } function loaded() { $('load').hidden = true; }
 function fail(e) { loaded(); $('err-say').textContent = 'Something did not load. Check your connection and try again.'; $('err').hidden = false; console.error(e); }
 for (const b of document.querySelectorAll('.eve-switch')) b.onclick = () => evening(!S.eve);
 $('shut').onclick = close; $('leave').onclick = leave;
@@ -225,8 +226,11 @@ function draw(now) {
   if (full > 0) { full--; both.forEach(g => g.userData.whole()); } else both.forEach(g => g.userData.inView(view)); renderer.render(scene, cam);
 }
 (async () => {
-  size(); loading('Building the hotel', 6.3e6); placeOver(); requestAnimationFrame(draw);
-  const later = hotel.floor('ground'), b = await hotel.building(); b.children.forEach(m => { m.renderOrder = 5; }); scene.add(b); await show(null); const g = await later; put(g, 0); await Promise.all(hotel.wait); ready.add('ground'); if (hotel.grid.street) { const r = await hotel.street(); r.children.forEach(m => { m.renderOrder = 5; }); scene.add(r); await Promise.all(hotel.wait); } lamps(); await show(null); loaded(); $('go').disabled = false; S.busy = false; await warm(g.group);
+  size(); loading('Building the hotel', 2.4e6); placeOver(); requestAnimationFrame(draw);
+  const first = g => { g.children.forEach(m => { m.renderOrder = 5; }); scene.add(g); };
+  first(await hotel.building()); await show(null); if (hotel.grid.street) first(await hotel.street()); await Promise.all(hotel.wait); lamps(); await show(null); loaded(); $('go').disabled = false; S.busy = false;
   window.HOTEL = { S, ready, quality: r => { ratio = r; rest = -1e9; size(); }, O, hotel, holds, scene, cam, renderer, enter, show, stand, spot, go, ride, climb, tap, Ground, THREE, kindOf, zoneAt, draw, evening };
-  for (const k of window.NO_AHEAD ? [] : ['middle', 'bedroom']) { await sleep(300); const F = await hotel.floor(k); await Promise.all(hotel.wait); await warm(F.group); ready.add(k); }      // the other floors come in while you look around, so that the lift doesn't have to wait
+  const g = await hotel.floor('ground'); await Promise.all(hotel.wait); ready.add('ground');                     // the lobby behind the windows comes in while you look at the outside
+  if (S.mode === 'over') { const to = O.to; if (!holds.has('ground')) put(g, 0); await show(S.pick); O.to = to; } else if (!holds.has('ground')) { put(g, 0); g.group.visible = false; } await warm(g.group);
+  for (const k of window.NO_AHEAD ? [] : ['middle', 'bedroom', 'roof']) { await sleep(300); const F = await hotel.floor(k); await Promise.all(hotel.wait); await warm(F.group); ready.add(k); }      // the other floors come in while you look around, so that the lift doesn't have to wait
 })().catch(fail);

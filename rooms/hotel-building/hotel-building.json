@@ -3,7 +3,7 @@
  "w": 33.6,
  "d": 45.52,
  "h": 36.22,
- "tris": 2037311,
+ "tris": 2038731,
  "items": {
   "facade-sign-band": 1,
   "glass-curtain-wall": 7,
@@ -38,7 +38,7 @@
   "courtyard-wall": 96,
   "lattice-screen": 16,
   "roof-parapet": 80,
-  "flat-roof": 54,
+  "flat-roof": 55,
   "granite-platform": 13,
   "arcade-soffit": 11,
   "granite-column": 6,

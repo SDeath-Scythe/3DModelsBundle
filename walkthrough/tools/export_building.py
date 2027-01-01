@@ -62,11 +62,11 @@ for o in [q for q in R.root.children_recursive if q.get("item")]:
     if group == "entrance" and key in ("sliding-entrance", "shopfront-glass", "granite-wall", "planter"):      # these belong to the ground floor
         for q in (*o.children_recursive, o): bpy.data.objects.remove(q)
         continue
-    # which floor it is part of: -1 the land and the platform, 0 the ground floor, then 1 to 8, and 9 the roof
-    lvl = 9 if group == "roof" else -1 if group in ("ground", "car_park") or z < .7 or key == "terrace-railing" else 0 if z < 4.6 else int((z - 5 + .4) // 3.2) + 1
+    # which floor it is part of: -1 the land and the platform, 0 the ground floor, then 1 to 8, 9 the roof, 10 the shell of the rooms on it and 11 their windows
+    lvl = {"roof": 9, "pavilion": 10, "pavilion_top": 10, "pavilion_glass": 11}.get(group) if group in ("roof", "pavilion", "pavilion_top", "pavilion_glass") else -1 if group in ("ground", "car_park") or z < .7 or key == "terrace-railing" else 0 if z < 4.6 else int((z - 5 + .4) // 3.2) + 1
     if group == "courtyard": lvl = -1 if z < .7 else .2          # the outside of the courtyard also shows from the floors above it
     items.append(dict(node=o.name, key=key, group=group, zone=0, fixed=0, size=9, lvl=lvl))
-print(len(items), "pieces", {n: sum(i["lvl"] == n for i in items) for n in range(-1, 10)})
+print(len(items), "pieces", {n: sum(i["lvl"] == n for i in items) for n in range(-1, 12)})
 save(R, out)
 # ---- where you can walk outside: 10 cm steps, and how high the ground is
 from mathutils.bvhtree import BVHTree

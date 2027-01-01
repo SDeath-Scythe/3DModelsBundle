@@ -631,4 +631,4 @@ A hotel in 3D, made of **388 separate pieces**. The pieces are put together into
 
 ## Not done yet
 
-- **Walkthrough:** the roof floor and the new sets inside it
+Nothing at the moment: every model picked so far is done. Walk through them in [the walkthrough](walkthrough).
