@@ -1,0 +1,25 @@
+{
+ "key": "back-bar",
+ "title": "Back bar",
+ "title_a": "Back bar",
+ "title_b": "with lit glass shelves",
+ "accent": "#b07a35",
+ "text": "The wall behind the counter: a low walnut cabinet, two glass shelves for the bottles with warm light behind them, and a dark mirror.",
+ "hero": [
+  -0.45,
+  0.2,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Light",
+   "material": "light_warm",
+   "colors": [
+    "#ffe2b0",
+    "#bfe6ff",
+    "#ffc2d6"
+   ]
+  }
+ ],
+ "moves": []
+}

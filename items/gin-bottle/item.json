@@ -1,0 +1,25 @@
+{
+ "key": "gin-bottle",
+ "title": "Gin bottle",
+ "title_a": "Gin bottle",
+ "title_b": "in pale blue glass",
+ "accent": "#3f7f95",
+ "text": "A tall round bottle in pale blue glass with fine ribs at the foot and a silver cap.",
+ "hero": [
+  -0.35,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Glass",
+   "material": "glass_blue_pale",
+   "colors": [
+    "#9fc4cf",
+    "#b9cfa8",
+    "#d8b9c6"
+   ]
+  }
+ ],
+ "moves": []
+}

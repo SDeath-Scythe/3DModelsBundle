@@ -1,0 +1,25 @@
+{
+ "key": "rum-bottle",
+ "title": "Rum bottle",
+ "title_a": "Rum bottle",
+ "title_b": "with a red wax seal",
+ "accent": "#8c1d1a",
+ "text": "A short round bottle of dark rum, closed with a cork and red wax.",
+ "hero": [
+  -0.35,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Wax",
+   "material": "wax_red",
+   "colors": [
+    "#8c1d1a",
+    "#22211f",
+    "#b48a3c"
+   ]
+  }
+ ],
+ "moves": []
+}

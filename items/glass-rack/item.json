@@ -1,0 +1,25 @@
+{
+ "key": "glass-rack",
+ "title": "Hanging glass rack",
+ "title_a": "Glass rack",
+ "title_b": "over the bar",
+ "accent": "#b07a35",
+ "text": "A brass rack that hangs over the counter, with sixteen wine glasses held by the foot.",
+ "hero": [
+  -0.5,
+  -0.12,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Brass",
+   "material": "brass_polished",
+   "colors": [
+    "#c9a251",
+    "#cfd2d4",
+    "#22211f"
+   ]
+  }
+ ],
+ "moves": []
+}

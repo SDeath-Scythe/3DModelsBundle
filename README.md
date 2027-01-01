@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **330 separate pieces**. The pieces are put together into **21 rooms, a hotel building and the town around it**, and you can use them again for other places.
+A hotel in 3D, made of **348 separate pieces**. The pieces are put together into **21 rooms, a hotel building and the town around it**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To walk through the whole hotel:** see [the walkthrough](walkthrough).
@@ -23,6 +23,7 @@ A hotel in 3D, made of **330 separate pieces**. The pieces are put together into
 - [Billiard room](#billiard-room) (5)
 - [Event hall](#event-hall) (12)
 - [Hammam and spa](#hammam-and-spa) (21)
+- [Bar drinks and tools](#bar-drinks-and-tools) (18)
 - [Library](#library) (7)
 - [Laundry and housekeeping](#laundry-and-housekeeping) (7)
 - [Moroccan courtyard](#moroccan-courtyard) (15)
@@ -278,6 +279,29 @@ A hotel in 3D, made of **330 separate pieces**. The pieces are put together into
 | <a href="items/spa-tray"><img src="items/spa-tray/renders/01_hero_three_quarter.jpg" width="170" alt="Spa tray"></a> | **[Spa tray](items/spa-tray)**<br>A wooden tray with hot stones, a candle, a flower and a bottle of oil.<br>0.34 m wide, 0.17 m deep, 0.11 m high.<br>[Viewer](items/spa-tray/spa-tray.html) or [GLB file](items/spa-tray/spa-tray.glb) |
 | <a href="items/warm-lounger"><img src="items/warm-lounger/renders/01_hero_three_quarter.jpg" width="170" alt="Warm lounger"></a> | **[Warm lounger](items/warm-lounger)**<br>A heated lounger for the spa, 1.85 m long, in glass mosaic with a neck pillow.<br>0.66 m wide, 1.88 m deep, 0.83 m high.<br>[Viewer](items/warm-lounger/warm-lounger.html) or [GLB file](items/warm-lounger/warm-lounger.glb) |
 | <a href="items/spa-counter"><img src="items/spa-counter/renders/01_hero_three_quarter.jpg" width="170" alt="Spa counter"></a> | **[Spa counter](items/spa-counter)**<br>The reception desk of the spa, 1.60 m wide, with wood strips, a marble top and brass lines.<br>1.60 m wide, 0.58 m deep, 1.05 m high.<br>[Viewer](items/spa-counter/spa-counter.html) or [GLB file](items/spa-counter/spa-counter.glb) |
+
+## Bar drinks and tools
+
+| Picture | Model |
+|---|---|
+| <a href="items/whisky-bottle"><img src="items/whisky-bottle/renders/01_hero_three_quarter.jpg" width="170" alt="Whisky bottle"></a> | **[Whisky bottle](items/whisky-bottle)**<br>A square whisky bottle, two thirds full.<br>0.09 m wide, 0.09 m deep, 0.25 m high.<br>[Viewer](items/whisky-bottle/whisky-bottle.html) or [GLB file](items/whisky-bottle/whisky-bottle.glb) |
+| <a href="items/gin-bottle"><img src="items/gin-bottle/renders/01_hero_three_quarter.jpg" width="170" alt="Gin bottle"></a> | **[Gin bottle](items/gin-bottle)**<br>A tall round gin bottle.<br>0.08 m wide, 0.08 m deep, 0.29 m high.<br>[Viewer](items/gin-bottle/gin-bottle.html) or [GLB file](items/gin-bottle/gin-bottle.glb) |
+| <a href="items/rum-bottle"><img src="items/rum-bottle/renders/01_hero_three_quarter.jpg" width="170" alt="Rum bottle"></a> | **[Rum bottle](items/rum-bottle)**<br>A short round rum bottle with a wax seal.<br>0.10 m wide, 0.10 m deep, 0.23 m high.<br>[Viewer](items/rum-bottle/rum-bottle.html) or [GLB file](items/rum-bottle/rum-bottle.glb) |
+| <a href="items/wine-bottle"><img src="items/wine-bottle/renders/01_hero_three_quarter.jpg" width="170" alt="Wine bottle"></a> | **[Wine bottle](items/wine-bottle)**<br>A bottle of red wine.<br>0.07 m wide, 0.08 m deep, 0.30 m high.<br>[Viewer](items/wine-bottle/wine-bottle.html) or [GLB file](items/wine-bottle/wine-bottle.glb) |
+| <a href="items/sparkling-bottle"><img src="items/sparkling-bottle/renders/01_hero_three_quarter.jpg" width="170" alt="Sparkling bottle"></a> | **[Sparkling bottle](items/sparkling-bottle)**<br>A bottle of sparkling wine.<br>0.09 m wide, 0.09 m deep, 0.31 m high.<br>[Viewer](items/sparkling-bottle/sparkling-bottle.html) or [GLB file](items/sparkling-bottle/sparkling-bottle.glb) |
+| <a href="items/tumbler-glass"><img src="items/tumbler-glass/renders/01_hero_three_quarter.jpg" width="170" alt="Tumbler glass"></a> | **[Tumbler glass](items/tumbler-glass)**<br>A short heavy glass with a drink and ice.<br>0.08 m wide, 0.08 m deep, 0.09 m high.<br>[Viewer](items/tumbler-glass/tumbler-glass.html) or [GLB file](items/tumbler-glass/tumbler-glass.glb) |
+| <a href="items/cocktail-glass"><img src="items/cocktail-glass/renders/01_hero_three_quarter.jpg" width="170" alt="Cocktail glass"></a> | **[Cocktail glass](items/cocktail-glass)**<br>A cocktail glass with a drink and a slice of lime.<br>0.11 m wide, 0.10 m deep, 0.17 m high.<br>[Viewer](items/cocktail-glass/cocktail-glass.html) or [GLB file](items/cocktail-glass/cocktail-glass.glb) |
+| <a href="items/beer-glass"><img src="items/beer-glass/renders/01_hero_three_quarter.jpg" width="170" alt="Beer glass"></a> | **[Beer glass](items/beer-glass)**<br>A tall glass of beer.<br>0.08 m wide, 0.08 m deep, 0.18 m high.<br>[Viewer](items/beer-glass/beer-glass.html) or [GLB file](items/beer-glass/beer-glass.glb) |
+| <a href="items/back-bar"><img src="items/back-bar/renders/01_hero_three_quarter.jpg" width="170" alt="Back bar"></a> | **[Back bar](items/back-bar)**<br>The wall behind a bar counter with lit shelves for bottles.<br>2.42 m wide, 0.41 m deep, 2.25 m high.<br>[Viewer](items/back-bar/back-bar.html) or [GLB file](items/back-bar/back-bar.glb) |
+| <a href="items/beer-tap"><img src="items/beer-tap/renders/01_hero_three_quarter.jpg" width="170" alt="Beer tap"></a> | **[Beer tap](items/beer-tap)**<br>A beer tower with three taps and a drip tray.<br>0.48 m wide, 0.21 m deep, 0.56 m high.<br>[Viewer](items/beer-tap/beer-tap.html) or [GLB file](items/beer-tap/beer-tap.glb) |
+| <a href="items/cocktail-shaker"><img src="items/cocktail-shaker/renders/01_hero_three_quarter.jpg" width="170" alt="Cocktail shaker"></a> | **[Cocktail shaker](items/cocktail-shaker)**<br>A cocktail shaker in three parts.<br>0.09 m wide, 0.09 m deep, 0.25 m high.<br>[Viewer](items/cocktail-shaker/cocktail-shaker.html) or [GLB file](items/cocktail-shaker/cocktail-shaker.glb) |
+| <a href="items/ice-bucket"><img src="items/ice-bucket/renders/01_hero_three_quarter.jpg" width="170" alt="Ice bucket"></a> | **[Ice bucket](items/ice-bucket)**<br>An ice bucket with ice and tongs.<br>0.25 m wide, 0.20 m deep, 0.19 m high.<br>[Viewer](items/ice-bucket/ice-bucket.html) or [GLB file](items/ice-bucket/ice-bucket.glb) |
+| <a href="items/glass-rack"><img src="items/glass-rack/renders/01_hero_three_quarter.jpg" width="170" alt="Glass rack"></a> | **[Glass rack](items/glass-rack)**<br>A hanging rack with sixteen wine glasses.<br>1.20 m wide, 0.44 m deep, 0.74 m high.<br>[Viewer](items/glass-rack/glass-rack.html) or [GLB file](items/glass-rack/glass-rack.glb) |
+| <a href="items/bar-tools"><img src="items/bar-tools/renders/01_hero_three_quarter.jpg" width="170" alt="Bar tools"></a> | **[Bar tools](items/bar-tools)**<br>A mat with a measure, a strainer, a spoon, a muddler and a knife.<br>0.45 m wide, 0.30 m deep, 0.09 m high.<br>[Viewer](items/bar-tools/bar-tools.html) or [GLB file](items/bar-tools/bar-tools.glb) |
+| <a href="items/bottle-fridge"><img src="items/bottle-fridge/renders/01_hero_three_quarter.jpg" width="170" alt="Bottle fridge"></a> | **[Bottle fridge](items/bottle-fridge)**<br>A low lit fridge full of small bottles.<br>0.60 m wide, 0.55 m deep, 0.84 m high.<br>[Viewer](items/bottle-fridge/bottle-fridge.html) or [GLB file](items/bottle-fridge/bottle-fridge.glb) |
+| <a href="items/garnish-tray"><img src="items/garnish-tray/renders/01_hero_three_quarter.jpg" width="170" alt="Garnish tray"></a> | **[Garnish tray](items/garnish-tray)**<br>A tray with lemon, lime, cherries, olives and mint.<br>0.50 m wide, 0.17 m deep, 0.12 m high.<br>[Viewer](items/garnish-tray/garnish-tray.html) or [GLB file](items/garnish-tray/garnish-tray.glb) |
+| <a href="items/bar-till"><img src="items/bar-till/renders/01_hero_three_quarter.jpg" width="170" alt="Bar till"></a> | **[Bar till](items/bar-till)**<br>A till with a touch screen, a printer and a cash drawer.<br>0.41 m wide, 0.42 m deep, 0.37 m high.<br>[Viewer](items/bar-till/bar-till.html) or [GLB file](items/bar-till/bar-till.glb) |
+| <a href="items/drink-menu"><img src="items/drink-menu/renders/01_hero_three_quarter.jpg" width="170" alt="Drink menu"></a> | **[Drink menu](items/drink-menu)**<br>A drinks card in a wooden block.<br>0.14 m wide, 0.05 m deep, 0.24 m high.<br>[Viewer](items/drink-menu/drink-menu.html) or [GLB file](items/drink-menu/drink-menu.glb) |
 
 ## Library
 
@@ -540,7 +564,6 @@ A hotel in 3D, made of **330 separate pieces**. The pieces are put together into
 
 ## Not done yet
 
-- **Bar:** bottles, glasses, a beer tap and the tools behind the counter
 - **Wedding setup:** the couple's seat, a flower arch, the cake, a dance floor and the DJ desk in the event hall
 - **Kids' playroom:** on the roof floor, beside the spa
 - **Working side of the hotel:** the generator, solar panels, dishes, cameras and the front office

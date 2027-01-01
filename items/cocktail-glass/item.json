@@ -1,0 +1,25 @@
+{
+ "key": "cocktail-glass",
+ "title": "Cocktail glass",
+ "title_a": "Cocktail glass",
+ "title_b": "a pink drink with lime",
+ "accent": "#c44d59",
+ "text": "A wide glass on a thin stem, with a pink drink and a slice of lime on the rim.",
+ "hero": [
+  -0.35,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Drink",
+   "material": "drink_pink",
+   "colors": [
+    "#d8606a",
+    "#e9b94c",
+    "#7fb9a2"
+   ]
+  }
+ ],
+ "moves": []
+}

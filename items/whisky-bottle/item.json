@@ -1,0 +1,25 @@
+{
+ "key": "whisky-bottle",
+ "title": "Whisky bottle",
+ "title_a": "Whisky bottle",
+ "title_b": "square, with a wooden stopper",
+ "accent": "#a5641f",
+ "text": "A heavy square bottle, two thirds full, with a wooden stopper and a plain paper label.",
+ "hero": [
+  -0.35,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Label",
+   "material": "label_paper",
+   "colors": [
+    "#efe6d2",
+    "#2d2a28",
+    "#7a1f22"
+   ]
+  }
+ ],
+ "moves": []
+}

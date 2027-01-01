@@ -1,0 +1,25 @@
+{
+ "key": "bar-tools",
+ "title": "Bar tools",
+ "title_a": "Bar tools",
+ "title_b": "on a rubber mat",
+ "accent": "#4a4642",
+ "text": "What the barman needs at hand: a measure, a strainer, a long spoon, a muddler and a small knife, on a rubber mat.",
+ "hero": [
+  -0.45,
+  0.9,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Steel",
+   "material": "steel_polished",
+   "colors": [
+    "#cfd2d4",
+    "#c9a251",
+    "#b8735a"
+   ]
+  }
+ ],
+ "moves": []
+}

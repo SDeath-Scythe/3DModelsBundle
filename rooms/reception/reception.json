@@ -3,7 +3,7 @@
  "w": 7.578,
  "d": 8.52,
  "h": 3.014,
- "tris": 612808,
+ "tris": 995520,
  "items": {
   "wall-wood": 9,
   "wall-marble": 1,
@@ -34,6 +34,24 @@
   "side-table": 2,
   "bar-counter": 1,
   "bar-stool": 3,
+  "back-bar": 1,
+  "bottle-fridge": 1,
+  "whisky-bottle": 3,
+  "gin-bottle": 3,
+  "rum-bottle": 3,
+  "wine-bottle": 7,
+  "sparkling-bottle": 3,
+  "tumbler-glass": 6,
+  "cocktail-glass": 7,
+  "ice-bucket": 1,
+  "beer-tap": 1,
+  "bar-tools": 1,
+  "garnish-tray": 1,
+  "cocktail-shaker": 1,
+  "bar-till": 1,
+  "drink-menu": 2,
+  "beer-glass": 1,
+  "glass-rack": 1,
   "luggage-cart": 1
  }
 }

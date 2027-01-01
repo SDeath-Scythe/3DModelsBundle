@@ -12,6 +12,8 @@ A reception with a desk, two lounge corners, a bar and a glass entrance, put tog
 
 **On the desk:** the staff's side has a check-in screen, a tray of key cards, the machine that writes them, a notepad and a telephone. The counter has a bell, a card reader and a stand with leaflets. The sign on the marble says only "Reception" and its letters glow.
 
+**At the bar:** a lit shelf with bottles on the wall, glasses hanging over the counter, a beer tap, a till, a shaker, an ice bucket, menus, two cocktails and a small fridge for drinks beside it. Every one is its own piece. The labels on the bottles name no brand.
+
 **Left as it is:** there are hair gaps round the glass doors, as in a real glass front. There is no hotel name, so any hotel's sign can go up.
 
 **Changed after review:** the lounge chairs moved away from the desk and their tables, the bar has more room behind it, and there is floor under the side door and outside the entrance. Painted walls have skirting. The wood wall no longer shows a line at each joint.

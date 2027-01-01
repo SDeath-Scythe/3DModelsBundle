@@ -1,0 +1,36 @@
+{
+ "key": "cocktail-shaker",
+ "title": "Cocktail shaker",
+ "title_a": "Cocktail shaker",
+ "title_b": "cup, strainer and cap",
+ "accent": "#7d8387",
+ "text": "A polished steel shaker in three parts. The top lifts off.",
+ "hero": [
+  -0.45,
+  0.3,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Steel",
+   "material": "steel_polished",
+   "colors": [
+    "#cfd2d4",
+    "#c9a251",
+    "#b8735a"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Lift the top",
+   "back": "Put it back",
+   "node": "top",
+   "slide": [
+    0,
+    0.07,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "key": "bar-till",
+ "title": "Bar till",
+ "title_a": "Bar till",
+ "title_b": "screen, printer and drawer",
+ "accent": "#2f8a56",
+ "text": "A till for the bar with a touch screen and a receipt printer, on top of the cash drawer. The drawer opens.",
+ "hero": [
+  -0.45,
+  0.5,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Case",
+   "material": "till_dark",
+   "colors": [
+    "#2b2c30",
+    "#d9dadb",
+    "#6b4a34"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open the drawer",
+   "back": "Close the drawer",
+   "node": "drawer",
+   "slide": [
+    0,
+    0,
+    0.14
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "key": "tumbler-glass",
+ "title": "Tumbler",
+ "title_a": "Tumbler",
+ "title_b": "with whisky and ice",
+ "accent": "#a5641f",
+ "text": "A short heavy glass with cut lines round the foot, a measure of whisky and two ice cubes.",
+ "hero": [
+  -0.35,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Drink",
+   "material": "drink_amber",
+   "colors": [
+    "#c17a2a",
+    "#e6f0ef",
+    "#b3372c"
+   ]
+  }
+ ],
+ "moves": []
+}

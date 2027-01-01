@@ -1,0 +1,36 @@
+{
+ "key": "garnish-tray",
+ "title": "Garnish tray",
+ "title_a": "Garnish tray",
+ "title_b": "lemon, lime, cherry, olive, mint",
+ "accent": "#5c8f2c",
+ "text": "Five small boxes with what goes on a drink, in a steel tray under a clear lid. The lid opens.",
+ "hero": [
+  -0.4,
+  0.9,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Cherries",
+   "material": "cherries",
+   "colors": [
+    "#a3141c",
+    "#5a1420",
+    "#e0a02c"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open the lid",
+   "back": "Close the lid",
+   "node": "lid",
+   "turn": [
+    -100,
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "key": "sparkling-bottle",
+ "title": "Sparkling bottle",
+ "title_a": "Sparkling bottle",
+ "title_b": "gold foil and a wire cage",
+ "accent": "#a9803a",
+ "text": "A bottle of sparkling wine in green glass, with gold foil and its wire.",
+ "hero": [
+  -0.35,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Foil",
+   "material": "foil_gold",
+   "colors": [
+    "#c9a251",
+    "#c6c8c9",
+    "#c98a7a"
+   ]
+  }
+ ],
+ "moves": []
+}

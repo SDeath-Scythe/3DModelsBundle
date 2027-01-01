@@ -454,7 +454,7 @@ def middle_floor(R, number="1", up=RISE, down=GROUND_RISE):
 
 
 def safety(R):
-    """A smoke detector in the middle of every ceiling and a sprinkler for about every 12 square metres, clear of lamps and air vents. Call it when the floor is finished."""
+    """A smoke detector in the middle of every ceiling, a camera in the rooms that everybody uses, and a sprinkler for about every 12 square metres, clear of lamps and air vents. Call it when the floor is finished."""
     from grid import SPOTS
     for c in R.ceilings:
         q = R.cells.get(c["cell"]) or dict(x=0, y=0, turn=0); x0, x1, y0, y1 = c["box"]; W, D = x1 - x0, y1 - y0
@@ -465,6 +465,7 @@ def safety(R):
             def free(x, y):                                 # the nearest clear place
                 best = min(((x + .15 * i, y + .15 * j) for i in range(-9, 10) for j in range(-9, 10)), key=lambda p: math.hypot(p[0] - x, p[1] - y) + 9 * (min((math.hypot(p[0] - u, p[1] - v) - r for u, v, r in used), default=1) < 0) + 9 * (not (x0 + .3 < p[0] < x1 - .3 and y0 + .3 < p[1] < y1 - .3)))
                 used.append((*best, .55)); return best
+            if c["cell"] in ("corridor", "lobby", "reception", "restaurant", "roof_lounge"): R.put("dome-camera", *free(x1 - .55, y1 - .55), c["z"] + (.28 if c["key"] == "ceiling-tray" else 0), 0, "ceiling")      # the front desk watches the shared rooms
             k = max(1, round(W / 8))
             for i in range(k): R.put("smoke-detector", *free(x0 + W * (i + .5) / k, (y0 + y1) / 2), c["z"], 0, "ceiling")
             nx, ny = max(1, round(W / 3.6)), max(1, round(D / 3.6))

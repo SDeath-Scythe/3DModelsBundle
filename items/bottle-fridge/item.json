@@ -1,0 +1,36 @@
+{
+ "key": "bottle-fridge",
+ "title": "Bottle fridge",
+ "title_a": "Bottle fridge",
+ "title_b": "with a glass door",
+ "accent": "#2f6f92",
+ "text": "A low fridge that stands under the counter or the shelves, with three rows of small bottles. The door opens.",
+ "hero": [
+  -0.5,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Fridge",
+   "material": "fridge_black",
+   "colors": [
+    "#26262a",
+    "#c6c8c9",
+    "#7a1f22"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open the door",
+   "back": "Close the door",
+   "node": "door",
+   "turn": [
+    0,
+    -95,
+    0
+   ]
+  }
+ ]
+}

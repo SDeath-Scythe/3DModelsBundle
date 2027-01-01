@@ -1,0 +1,25 @@
+{
+ "key": "drink-menu",
+ "title": "Drinks card",
+ "title_a": "Drinks card",
+ "title_b": "in a walnut block",
+ "accent": "#8c1d1a",
+ "text": "A small drinks card that stands in a walnut block, for the counter and the tables.",
+ "hero": [
+  -0.45,
+  0.3,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Card",
+   "material": "card_cream",
+   "colors": [
+    "#f4ecdb",
+    "#2d2a28",
+    "#d9e3dc"
+   ]
+  }
+ ],
+ "moves": []
+}

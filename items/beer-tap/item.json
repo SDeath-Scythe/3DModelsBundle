@@ -1,0 +1,36 @@
+{
+ "key": "beer-tap",
+ "title": "Beer tap",
+ "title_a": "Beer tower",
+ "title_b": "with three taps",
+ "accent": "#b07a35",
+ "text": "A brass tower with three taps over a drip tray. Each handle pulls forward.",
+ "hero": [
+  -0.55,
+  0.3,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Brass",
+   "material": "brass_polished",
+   "colors": [
+    "#c9a251",
+    "#cfd2d4",
+    "#3a3633"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Pull the tap",
+   "back": "Close the tap",
+   "node": "handle_2",
+   "turn": [
+    28,
+    0,
+    0
+   ]
+  }
+ ]
+}

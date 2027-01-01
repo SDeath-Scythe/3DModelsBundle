@@ -1,0 +1,25 @@
+{
+ "key": "ice-bucket",
+ "title": "Ice bucket",
+ "title_a": "Ice bucket",
+ "title_b": "full of ice, with tongs",
+ "accent": "#7d8387",
+ "text": "A double steel bucket with brass handles, filled with ice, and tongs across the rim.",
+ "hero": [
+  -0.45,
+  0.55,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Steel",
+   "material": "steel_brushed",
+   "colors": [
+    "#c6c8c9",
+    "#c9a251",
+    "#8a5a44"
+   ]
+  }
+ ],
+ "moves": []
+}

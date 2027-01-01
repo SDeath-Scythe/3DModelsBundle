@@ -30,8 +30,7 @@ for y in (-1.85, .25):
     R.put("lounge-chair", -2.90, y, 0, 90); R.put("lounge-chair", -1.05, y, 0, -90); R.put("side-table", -1.975, y)
 R.put("planter", -2.90, -.80); R.put("planter", -2.90, -3.05)
 # bar on the right
-R.put("bar-counter", 2.45, -.30, 0, -90)
-for y in (-1.05, -.30, .45): R.put("bar-stool", 1.70, y, 0, 90)
+bar(R, "right", 3.6, -.30, coffee=False)
 R.put("luggage-cart", 1.75, -2.95, 0, 0)
 
 CUT = ("ceiling", "wall_front", "wall_left")

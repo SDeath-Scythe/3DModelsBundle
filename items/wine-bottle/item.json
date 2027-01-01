@@ -1,0 +1,25 @@
+{
+ "key": "wine-bottle",
+ "title": "Wine bottle",
+ "title_a": "Wine bottle",
+ "title_b": "red wine in dark green glass",
+ "accent": "#6d1523",
+ "text": "A bottle of red wine in dark green glass, with a foil top and a cream label.",
+ "hero": [
+  -0.35,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Foil",
+   "material": "foil_red",
+   "colors": [
+    "#6d1523",
+    "#b48a3c",
+    "#22211f"
+   ]
+  }
+ ],
+ "moves": []
+}

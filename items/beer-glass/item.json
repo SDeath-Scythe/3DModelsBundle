@@ -1,0 +1,25 @@
+{
+ "key": "beer-glass",
+ "title": "Beer glass",
+ "title_a": "Beer glass",
+ "title_b": "with a head of foam",
+ "accent": "#c9861a",
+ "text": "A tall curved glass of cold beer with a thick head of foam.",
+ "hero": [
+  -0.35,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Beer",
+   "material": "beer",
+   "colors": [
+    "#e0a02c",
+    "#5a2c14",
+    "#c9571f"
+   ]
+  }
+ ],
+ "moves": []
+}
