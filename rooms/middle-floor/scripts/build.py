@@ -31,4 +31,4 @@ if __name__ == "__main__":
         + grid(-7.62, -5.28, 2.74, 7.52, 1, 1, 45) + grid(-5.16, -2.82, 2.74, 7.52, 1, 1, 45) + grid(-9.92, -7.74, 1.02, 6.42, 1, 2, 28)
         + [dict(loc=(1.8, 4.6, 2.90), size=(.8, 1.2), power=30), dict(loc=(1.8, 7.09, 2.90), size=(1.0, 1.4), power=45)] + [dict(loc=(x, 4.2, 2.20), size=(.8, .8), power=9) for x in LIFTS]
         + [dict(loc=(-11.29, 2.6, 2.90), size=(1.6, 1.8), power=70), dict(loc=(-8.83, 7.3, 2.20), size=(.8, .8), power=9)],
-        exposure=.05, sky=1.0)
+        exposure=.05, sky=1.0, max_mb=32)

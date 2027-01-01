@@ -1,13 +1,15 @@
 # Hotel building
 
-A nine floor hotel from the outside, put together only from the pieces in `items/`. It uses 52 kinds of piece, 919 in all.
+A nine floor hotel with a tenth floor on its roof, from the outside, put together only from the pieces in `items/`. It uses 52 kinds of piece, 919 in all.
 
-- **Size of the building:** 26.40 m wide, 17.80 m deep, 30.60 m to the roof and 32.27 m to the top of the crown. A floor is 3.20 m high and the ground floor is 5.00 m.
+- **Size of the building:** 26.40 m wide, 17.80 m deep, 30.60 m to the roof terrace, and the roof floor stands on top of that. A floor is 3.20 m high and the ground floor is 5.00 m.
 - **Files:** `hotel-building.glb`, `hotel-building.html` (viewer), `scripts/build.py`, `renders/`, `hotel-building.json` (every piece used and how many times).
 - **Origin:** on the ground, in the middle of the building. The front looks towards the viewer.
 - **With its car park:** 33.60 m wide and 32.72 m deep.
-- **Groups:** `car_park`, `ground`, `entrance`, `front`, `side_left`, `side_right`, `back`, `roof`, `courtyard`.
+- **Groups:** `car_park`, `ground`, `entrance`, `front`, `side_left`, `side_right`, `back`, `roof`, `courtyard`, `pavilion` (the walls of the roof floor), `pavilion_glass` and `pavilion_top`.
 - **Courtyard:** the Moroccan courtyard stands behind the hotel, with plain outer walls, a stone foot and lattice screens. You can look into it from above.
+- **Roof floor:** a plain warm storey set back from the edge, with a terrace in front of it. It holds the spa and the playroom; the rooms themselves are in `rooms/roof-floor`.
+- **Machines:** solar panels lie on top. Coolers, water tanks, satellite dishes and an antenna mast stand behind a staff door on the right, where guests do not see them. The generator and its fuel tank stand on the ground at the back left, and cameras watch the corners and doors.
 - **Moving parts:** both entrance doors and the shuttle's side door slide open on a tap in the viewer, and the two service doors swing in.
 - **Service doors:** `staff_entrance` on the left side and `supply_door` on the right side, each with its steps. They stand where the ground floor has its staff hall and its kitchen.
 - **To change the size:** the sections repeat. More floors is one number in `scripts/build.py`. More width needs more sections in each row.

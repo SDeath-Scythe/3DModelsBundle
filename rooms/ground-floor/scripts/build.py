@@ -46,14 +46,10 @@ def ground(R):
         R.put("planter", -2.75, -5.95)
         R.put("newspaper-rack", -6.60, -5.9, 0, 180)
         # bar along the left wall
-        R.put("bar-counter", XL + 1.25, -2.60, 0, 90)
-        for y in (-3.35, -2.60, -1.85): R.put("bar-stool", XL + 2.0, y, 0, -90)
-        R.art("left", "art-star-panel", -2.60, 1.85)
-        R.put("coffee-machine", XL + 1.27, -1.72, BAR, 90)
-        for i in range(4): R.put("cup-and-saucer", XL + 1.18 + .17 * (i % 2), -2.10 - .17 * (i // 2), BAR, 90 + 35 * i)
+        bar(R, "left", XL, -2.60)
         # the middle of the hall
         R.put("rug", 0, -2.35); R.put("round-table", 0, -2.35, .014); R.put("bud-vase", 0, -2.35, .735)
-        R.put("tea-trolley", XL + .45, -4.35, 0, 90)
+        R.put("tea-trolley", XL + .45, -4.75, 0, 90)
         # entrance
         R.put("luggage-cart", 2.05, -4.95, 0, 90)
         R.put("floor-bin", 1.45, -6.05)

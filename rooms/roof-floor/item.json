@@ -1,0 +1,189 @@
+{
+ "key": "roof-floor",
+ "title": "Hotel roof floor",
+ "title_a": "Roof floor",
+ "title_b": "spa, hammam and playroom",
+ "accent": "#3f8f94",
+ "text": "The spa with its sauna, a massage room, the hammam with its steam room, and the children's playroom, with changing rooms behind. The lifts open to a lounge and the roof terrace.",
+ "hero": [
+  -0.6,
+  0.95,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Open the lift",
+   "back": "Close the lift",
+   "node": "lift_doors_2/leaf_left",
+   "slide": [
+    -0.46,
+    0,
+    0
+   ],
+   "also": [
+    {
+     "node": "lift_doors_2/leaf_right",
+     "slide": [
+      0.46,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Open the spa",
+   "back": "Close the spa",
+   "node": "room-door_1/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open the sauna",
+   "back": "Close the sauna",
+   "node": "sauna-cabin_1/door",
+   "turn": [
+    0,
+    -85,
+    0
+   ]
+  },
+  {
+   "label": "Open the steam room",
+   "back": "Close the steam room",
+   "node": "steam-room-front_1/door",
+   "turn": [
+    0,
+    -80,
+    0
+   ]
+  }
+ ],
+ "cutaway": {
+  "wall_back": [
+   0,
+   0,
+   -1
+  ],
+  "wall_front": [
+   0,
+   0,
+   1
+  ],
+  "wall_left": [
+   -1,
+   0,
+   0
+  ],
+  "wall_right": [
+   1,
+   0,
+   0
+  ],
+  "ceiling": [
+   0,
+   1,
+   0
+  ]
+ },
+ "exposure": 0.82,
+ "inside": [
+  {
+   "label": "Roof lounge",
+   "eye": [
+    1.6,
+    1.6,
+    -1.6
+   ],
+   "look": [
+    -0.4,
+    1.1,
+    6.5
+   ]
+  },
+  {
+   "label": "Spa",
+   "eye": [
+    -3.1,
+    1.6,
+    1.35
+   ],
+   "look": [
+    -5.9,
+    0.9,
+    5.4
+   ]
+  },
+  {
+   "label": "Hammam",
+   "eye": [
+    -4.3,
+    1.6,
+    -1.3
+   ],
+   "look": [
+    -5.5,
+    1.2,
+    -5.4
+   ]
+  },
+  {
+   "label": "Steam room",
+   "eye": [
+    -3.1,
+    1.5,
+    -6.3
+   ],
+   "look": [
+    -6.3,
+    0.8,
+    -7.9
+   ]
+  },
+  {
+   "label": "Massage room",
+   "eye": [
+    -8.0,
+    1.6,
+    1.4
+   ],
+   "look": [
+    -10.8,
+    0.75,
+    5.0
+   ]
+  },
+  {
+   "label": "Playroom",
+   "eye": [
+    3.2,
+    1.6,
+    1.4
+   ],
+   "look": [
+    6.4,
+    0.7,
+    5.6
+   ]
+  },
+  {
+   "label": "Changing room",
+   "eye": [
+    3.0,
+    1.6,
+    -2.3
+   ],
+   "look": [
+    7.2,
+    1.0,
+    -1.6
+   ]
+  }
+ ],
+  "instance": true,
+  "floors": [-3.2, -3.0222, -2.8444, -2.6667, -2.4889, -2.3111, -2.1333, -1.9555, -1.7778, -1.6, -1.4222, -1.2444, -1.0666, -0.8889, -0.7111, -0.5333, -0.3555, -0.1777, 0.0]
+}

@@ -5,6 +5,7 @@ import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "_shared"))
 from assemble import *
 from courtyard import behind_the_hotel, outside
+from rooftop import X1, Y0, machines, pavilion, tiles
 
 a = args()
 FL, N = 3.20, 8                                   # height of a floor, floors above the ground floor
@@ -12,7 +13,7 @@ X, Y = 13.2, 8.9                                  # half the width and half the 
 P, G = .80, 5.00                                  # height of the platform, top of the ground floor
 TOP = G + N * FL
 BACK = -Y + 2.40                                  # wall behind the covered walk; the ground floor starts here (see _shared/hotel.py)
-R = Room("hotel-building", -X, X, -Y, Y, groups=("ground", "entrance", "front", "side_left", "side_right", "back", "roof", "car_park", "courtyard", "floor", "furniture", *OUT))
+R = Room("hotel-building", -X, X, -Y, Y, groups=("ground", "entrance", "front", "side_left", "side_right", "back", "roof", "car_park", "courtyard", "floor", "furniture", "pavilion", "pavilion_glass", "pavilion_top", "cameras", *OUT))
 f = lambda n: G + (n - 1) * FL                    # the foot of floor n
 
 
@@ -134,23 +135,28 @@ R.put("reception-desk", 0, LB + 3.2, P, 0, "entrance")
 R.light = True; behind_the_hotel(R, P); R.light = False       # the inside of the courtyard
 
 # ---- roof
-RX, RY = 26.0 / 26.4, 17.4 / 19.2                 # the tiles end inside the walls
-for i in range(11):
-    for j in range(4):
-        o = R.put("flat-roof", (-12 + 2.4 * i) * RX, (-7.2 + 4.8 * j) * RY, TOP, 0, "roof"); o.scale.x, o.scale.y = RX, RY
+tiles(R, -13, 13, -8.7, Y0 - .002, TOP, "roof"); tiles(R, X1 + .002, 13, Y0 + .001, 8.7, TOP, "roof")      # not under the rooms of the roof floor: they have a floor of their own
+pavilion(R, TOP); machines(R, TOP)
 for i in range(SN):
     y = (-7.2 + 2.4 * i) * SF
     sec("roof-parapet", -SX, y, TOP, -90, "roof", 2.4, SF); sec("roof-parapet", SX, y, TOP, 90, "roof", 2.4, SF)
 for i in range(11): sec("roof-parapet", (-12 + 2.4 * i) * .9985, Y, TOP, 180, "roof", 2.4, .9985)
 for i in range(7): sec("roof-parapet", -7.2 + 2.4 * i, -Y, TOP, 0, "roof", 2.4)
 R.put("facade-crown", 0, -Y, TOP, 0, "roof")
-R.put("roof-box", 0, -1.5, TOP, 0, "roof")
 for s in (-1, 1):
     for x in (9.2, 12.4): R.put("roof-floodlight", s * x, -Y + .13, f(7) + 8.1, 0, "roof")
 
 # ---- ground
 for i in range(14):
     for j in range(6): R.put("pavers", -15.6 + 2.4 * i, -Y - 1.2 - 2.4 * j, 0, 0, "ground")
+
+# ---- power: behind the hotel, next to the courtyard, on a block of stone
+for x in (-11.0, -8.3): R.put("granite-platform", x, Y + .27, -.65, 0, "ground").scale = (2.7 / 2.4, 1.5 / 2.4, 1)
+R.put("generator", -10.72, Y + 1.02, .15, 180, "ground"); R.put("fuel-tank", -7.95, Y + 1.02, .15, 180, "ground")
+
+# ---- cameras on the corners and by the doors
+for s in (-1, 1):
+    R.put("bullet-camera", s * 12.6, -Y, 4.35, 0, "cameras"); R.put("bullet-camera", s * X, Y - .9, 4.35, 90 * s, "cameras"); R.put("bullet-camera", s * 8.6, Y, 4.35, 180, "cameras")
 
 # ---- car park: the shuttle waits with its door towards the hotel, and two parking places are on the other side
 R.put("shuttle-van", 10.6, -Y - 5.4, 0, -90, "car_park")
@@ -172,4 +178,7 @@ finish_room(a, R, {
     "10_car_park": dict(eye=(-3.5, -28.2, 3.4), look=(4.6, -12.2, 1.9), lens=24),
     "12_courtyard": dict(eye=(17, 41, 21), look=(.3, 14.5, 1.5), lens=34),
     "11_side_door": dict(eye=(-23.5, -4.5, 2.6), look=(-13.2, 3.2, 1.9), lens=28),
+    "13_generator": dict(eye=(-15.5, 17.5, 2.6), look=(-9.3, 9.6, 1.1), lens=28),
+    "14_roof_terrace": dict(eye=(-17, -22, 38), look=(-.5, -3.6, 28.6), lens=36),
+    "15_machines_on_the_roof": dict(eye=(20, 17, 37.5), look=(8.2, 1.2, 31), lens=34),
 }, lamps=[dict(loc=(0, LB + 2.0, P + 2.60), size=(3, 3), power=320)], exposure=-.42, sky=.85, outside=True, max_mb=40)

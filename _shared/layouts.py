@@ -607,7 +607,7 @@ def roof_lounge(R):
     x0, x1, y0, y1 = R.x0, R.x1, R.y0, R.y1
     for s in ("left", "right"): R.fit(s, plain(y1 - y0), half=True, skirting=True, cornice=True, ends=(True, False))
     R.fit("front", [(WP, 1.2, 1.1), (None, 0, 3.2), (WP, 1.2, 1.1)], skirting=True)
-    o = R.put("sliding-entrance", 0, y0 - .06, 0, 0, "wall_front", name="terrace_door"); w, h = item_size("sliding-entrance"); o.scale = (3.2 / w, 1, (R.h + .01) / h)
+    o = R.put("sliding-entrance", 0, y0 - .06, 0, 0, "wall_front", name="terrace_door", leave=HIGH); o.scale = (3.2 / 2.28, 1, (R.h + .005) / 2.91)
     way = dict(open=dict(back=.0005 - UNDER))
     R.cover("floor-lobby", (2.4, 2.4), "floor", **way); R.cover("ceiling-room", (2.4, 2.4), "ceiling", R.h, **way)
     for s in (-1, 1): R.put("lounge-chair", s * 2.12, -4.55, 0, -90 * s); R.put("lounge-chair", s * 2.12, -2.95, 0, -90 * s); R.put("side-table", s * 2.25, -3.75)

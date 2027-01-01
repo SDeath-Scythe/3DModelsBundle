@@ -76,7 +76,7 @@ class Room:
         """Import an item once and hand back its top node."""
         if key in self.lib: return self.lib[key]
         old = set(bpy.data.objects)
-        f = os.path.join(REPO, "_shared", "light", key + ".glb") if self.light else os.path.join(REPO, "items", key, key + ".glb")
+        f = os.path.join(REPO, "_shared", "light", key + ".glb") if self.light and key != "sliding-entrance" else os.path.join(REPO, "items", key, key + ".glb")
         assert os.path.exists(f), f"{f} is missing" + (": run node _shared/tools/light_items.mjs first" if self.light else "")
         bpy.ops.import_scene.gltf(filepath=f)
         new = [o for o in bpy.data.objects if o not in old]

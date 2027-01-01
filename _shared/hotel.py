@@ -183,3 +183,4 @@ def staff_core(R, number, cell, furnish, up=RISE, down=None, laundry=False):
         if laundry:
             R.door("right", "swing-door", LAUNDRY_DOOR); R.patch("floor-lobby", (2.4, 2.4), x1 + UNDER, x1 + T - UNDER, LAUNDRY_DOOR - .47, LAUNDRY_DOOR + .47, "floor_laundry_door")
         furnish(R)
+HIGH = ("glass_top", "head", "rail_upper", "jamb_left", "jamb_right")           # the part of the sliding entrance above its panel, left out where the wall is lower

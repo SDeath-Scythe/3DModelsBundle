@@ -1,7 +1,7 @@
 """What stands on the flat roof of the hotel: the shell of the roof floor (its rooms are in layouts.roof_floor) and, outside behind the staff door, the machines.
 Everything is put together from pieces in items/. Used by rooms/hotel-building."""
 from assemble import item_size
-from hotel import UNITS, Y_OUT
+from hotel import HIGH, UNITS, Y_OUT
 
 X0, X1, Y0, Y1 = UNITS["U1"][0] - .25, UNITS["U3"][1] + .25, -6.44 - .25, Y_OUT + .185          # the outer faces of the shell
 TALL, ROOF_Z, DOME = 3.14, 3.13, (-5.22, 3.46, 1.18)                                               # height of its walls and of its flat roof; the hole for the dome: middle and half size
@@ -41,7 +41,7 @@ def pavilion(R, z):
     wall(R, "left", Y0 + .14, Y1 - .14, z); wall(R, "right", Y0 + .14, Y1 - .14, z, [win(east), (0, .50, 0, 2.13)])
     for s in fronts: R.put("window", s, Y0 + .16, z + .6205, 0, "pavilion_glass")                     # in the walkthrough the rooms bring their own
     R.put("window", X1 - .16, east, z + .6205, 90, "pavilion_glass"); R.put("fire-door", X1 - .25, 0, z, -90, "pavilion_glass")
-    o = R.put("sliding-entrance", 0, Y0 + .19, z, 0, "pavilion_glass"); o.scale = (3.2 / 2.4, 1, 2.71 / 3.4)
+    o = R.put("sliding-entrance", 0, Y0 + .19, z, 0, "pavilion_glass", leave=HIGH); o.scale = (3.2 / 2.28, 1, 2.705 / 2.91)
     a, b, h = DOME; x0, x1, y0, y1, t = X0 + .10, X1 - .10, Y0 + .10, Y1 - .10, z + ROOF_Z
     tiles(R, x0, a - h, y0, y1, t, "pavilion_top"); tiles(R, a + h, x1, y0, y1, t, "pavilion_top")
     tiles(R, a - h, a + h, y0, b - h, t, "pavilion_top"); tiles(R, a - h, a + h, b + h, y1, t, "pavilion_top")

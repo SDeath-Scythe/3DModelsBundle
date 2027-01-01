@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **374 separate pieces**. The pieces are put together into **23 rooms, a hotel building and the town around it**, and you can use them again for other places.
+A hotel in 3D, made of **388 separate pieces**. The pieces are put together into **24 rooms, a hotel building and the town around it**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To walk through the whole hotel:** see [the walkthrough](walkthrough).
@@ -9,7 +9,7 @@ A hotel in 3D, made of **374 separate pieces**. The pieces are put together into
 
 ## Contents
 
-- [Rooms and building](#rooms-and-building) (25)
+- [Rooms and building](#rooms-and-building) (26)
 - [Beds and bedroom furniture](#beds-and-bedroom-furniture) (10)
 - [Bedroom fittings and decoration](#bedroom-fittings-and-decoration) (11)
 - [Small room items](#small-room-items) (9)
@@ -41,17 +41,20 @@ A hotel in 3D, made of **374 separate pieces**. The pieces are put together into
 - [Outside walls and windows](#outside-walls-and-windows) (26)
 - [Entrance and ground floor](#entrance-and-ground-floor) (14)
 - [Roof](#roof) (4)
+- [Power, roof machines and cameras](#power-roof-machines-and-cameras) (9)
+- [Front office](#front-office) (5)
 - [Not done yet](#not-done-yet)
 
 ## Rooms and building
 
 | Picture | Model |
 |---|---|
-| <a href="rooms/hotel-building"><img src="rooms/hotel-building/renders/01_front_corner.jpg" width="170" alt="Hotel building"></a> | **[Hotel building](rooms/hotel-building)**<br>A nine floor hotel from the outside. It uses 52 kinds of piece, 919 in all.<br>26.40 m wide, 17.80 m deep, 30.60 m to the roof and 32.27 m to the top of the crown.<br>[Viewer](rooms/hotel-building/hotel-building.html) or [GLB file](rooms/hotel-building/hotel-building.glb) |
+| <a href="rooms/hotel-building"><img src="rooms/hotel-building/renders/01_front_corner.jpg" width="170" alt="Hotel building"></a> | **[Hotel building](rooms/hotel-building)**<br>A nine floor hotel with a tenth floor on its roof, from the outside. It uses 52 kinds of piece, 919 in all.<br>26.40 m wide, 17.80 m deep, 30.60 m to the roof terrace, and the roof floor stands on top of that.<br>[Viewer](rooms/hotel-building/hotel-building.html) or [GLB file](rooms/hotel-building/hotel-building.glb) |
 | <a href="rooms/street"><img src="rooms/street/renders/01_from_the_hotel.jpg" width="170" alt="Street"></a> | **[Street](rooms/street)**<br>The street in front of the hotel and the town around it. It uses 32 kinds of piece, 1,411 in all.<br>367.41 m wide and deep with the hills, 27.17 m high; the front street is about 114 m long. 6.2 MB, 770,324 triangles.<br>[Viewer](rooms/street/street.html) or [GLB file](rooms/street/street.glb) |
-| <a href="rooms/ground-floor"><img src="rooms/ground-floor/renders/01_overview.jpg" width="170" alt="Ground floor"></a> | **[Ground floor](rooms/ground-floor)**<br>The whole ground floor in one place. Guests have the front: the sliding entrance, a reception with a lounge and a small bar, the restaurant, the toilets, and the lifts and stairs straight ahead. Staff have the back: a front office behind the desk, the laundry, a hall with the service lift, their own stairs, and the kitchen behind the restaurant. Behind the guest stairs a studded door leads out to a Moroccan courtyard with a fountain, open to the sky. It is put together only from the pieces in `items/`.<br>25.1 m wide.<br>[Viewer](rooms/ground-floor/ground-floor.html) or [GLB file](rooms/ground-floor/ground-floor.glb) |
-| <a href="rooms/middle-floor"><img src="rooms/middle-floor/renders/01_overview.jpg" width="170" alt="Middle floor"></a> | **[Middle floor](rooms/middle-floor)**<br>One floor for events on one side and free time on the other. On the right: an event hall with two double doors, a pantry behind it with a food lift from the kitchen, and a meeting room. On the left: a gym in the far corner, a billiard room, and toilets. The library is the lounge in the middle, across from the lifts. It is put together only from the pieces in `items/`.<br>25.1 x 16.7 m, 2.70 m high.<br>[Viewer](rooms/middle-floor/middle-floor.html) or [GLB file](rooms/middle-floor/middle-floor.glb) |
+| <a href="rooms/ground-floor"><img src="rooms/ground-floor/renders/01_overview.jpg" width="170" alt="Ground floor"></a> | **[Ground floor](rooms/ground-floor)**<br>The whole ground floor in one place. Guests have the front: the sliding entrance, a reception with a lounge and a small bar, the restaurant, the toilets, and the lifts and stairs straight ahead. Staff have the back: a front office behind the desk with work desks, a printer, filing cabinets, a key cabinet and a screen for the cameras, the laundry, a hall with the service lift, their own stairs, and the kitchen behind the restaurant. Behind the guest stairs a studded door leads out to a Moroccan courtyard with a fountain, open to the sky. It is put together only from the pieces in `items/`.<br>25.1 m wide.<br>[Viewer](rooms/ground-floor/ground-floor.html) or [GLB file](rooms/ground-floor/ground-floor.glb) |
+| <a href="rooms/middle-floor"><img src="rooms/middle-floor/renders/01_overview.jpg" width="170" alt="Middle floor"></a> | **[Middle floor](rooms/middle-floor)**<br>One floor for events on one side and free time on the other. On the right: an event hall with two double doors, set for a wedding with a stage, a dance floor and a DJ desk, a pantry behind it with a food lift from the kitchen, and a meeting room. On the left: a gym in the far corner, a billiard room, and toilets. The library is the lounge in the middle, across from the lifts. It is put together only from the pieces in `items/`.<br>25.1 x 16.7 m, 2.70 m high.<br>[Viewer](rooms/middle-floor/middle-floor.html) or [GLB file](rooms/middle-floor/middle-floor.glb) |
 | <a href="rooms/bedroom-floor"><img src="rooms/bedroom-floor/renders/01_overview.jpg" width="170" alt="Bedroom floor"></a> | **[Bedroom floor](rooms/bedroom-floor)**<br>Five rooms and an apartment on one corridor, numbered 201 to 206, each with its own bathroom. The lift lobby, the stairs and a small lounge are in the middle. At the left end stand the staff stairs, the service lift and a linen room, so carts and laundry never wait at the guests' lifts. It is put together only from the pieces in `items/`, and it can be used again for every floor above.<br>25.1 x 16.7 m, 2.70 m high.<br>[Viewer](rooms/bedroom-floor/bedroom-floor.html) or [GLB file](rooms/bedroom-floor/bedroom-floor.glb) |
+| <a href="rooms/roof-floor"><img src="rooms/roof-floor/renders/01_overview.jpg" width="170" alt="Roof floor"></a> | **[Roof floor](rooms/roof-floor)**<br>The whole roof floor: the spa, the massage room, the hammam and the steam room on one side, the playroom on the other, a lounge in front of the lifts that opens to the terrace, and changing rooms at the back.<br>25.08 x 16.68 m, 2.70 m high.<br>[Viewer](rooms/roof-floor/roof-floor.html) or [GLB file](rooms/roof-floor/roof-floor.glb) |
 | <a href="rooms/lift-lobby"><img src="rooms/lift-lobby/renders/01_overview.jpg" width="170" alt="Lift lobby"></a> | **[Lift lobby](rooms/lift-lobby)**<br>Two lifts, a floor directory, a fire door and the stairs behind it, on a piece of corridor. This part repeats on every floor and joins the floors of the hotel.<br>5.40 x 2.40 m for the lobby, open to a corridor 1.80 m wide, 2.70 m high.<br>[Viewer](rooms/lift-lobby/lift-lobby.html) or [GLB file](rooms/lift-lobby/lift-lobby.glb) |
 | <a href="rooms/guest-room"><img src="rooms/guest-room/renders/01_overview.jpg" width="170" alt="Guest room"></a> | **[Guest room](rooms/guest-room)**<br>A bedroom and its bathroom in one model.<br>Bedroom 4.80 x 4.80 m, bathroom 2.40 x 2.40 m, 2.70 m high.<br>[Viewer](rooms/guest-room/guest-room.html) or [GLB file](rooms/guest-room/guest-room.glb) |
 | <a href="rooms/guest-room-blue"><img src="rooms/guest-room-blue/renders/01_overview.jpg" width="170" alt="Guest room blue"></a> | **[Guest room blue](rooms/guest-room-blue)**<br>A bedroom and its bathroom in one model.<br>Bedroom 4.80 x 4.80 m, bathroom 2.40 x 2.40 m, 2.70 m high.<br>[Viewer](rooms/guest-room-blue/guest-room-blue.html) or [GLB file](rooms/guest-room-blue/guest-room-blue.glb) |
@@ -602,7 +605,30 @@ A hotel in 3D, made of **374 separate pieces**. The pieces are put together into
 | <a href="items/roof-box"><img src="items/roof-box/renders/01_hero_three_quarter.jpg" width="170" alt="Roof box"></a> | **[Roof box](items/roof-box)**<br>A low box on a roof with a row of small square openings and a flat lid.<br>5.24 m wide, 3.04 m deep, 1.84 m high.<br>[Viewer](items/roof-box/roof-box.html) or [GLB file](items/roof-box/roof-box.glb) |
 | <a href="items/roof-floodlight"><img src="items/roof-floodlight/renders/01_hero_three_quarter.jpg" width="170" alt="Roof floodlight"></a> | **[Roof floodlight](items/roof-floodlight)**<br>A floodlight on a short pole for a roof edge.<br>0.40 m wide, 0.23 m deep, 0.93 m high.<br>[Viewer](items/roof-floodlight/roof-floodlight.html) or [GLB file](items/roof-floodlight/roof-floodlight.glb) |
 
+## Power, roof machines and cameras
+
+| Picture | Model |
+|---|---|
+| <a href="items/generator"><img src="items/generator/renders/01_hero_three_quarter.jpg" width="170" alt="Generator"></a> | **[Generator](items/generator)**<br>A standby power generator.<br>3.07 m wide, 1.20 m deep, 1.91 m high.<br>[Viewer](items/generator/generator.html) or [GLB file](items/generator/generator.glb) |
+| <a href="items/fuel-tank"><img src="items/fuel-tank/renders/01_hero_three_quarter.jpg" width="170" alt="Fuel tank"></a> | **[Fuel tank](items/fuel-tank)**<br>A tank with fuel for the generator.<br>1.60 m wide, 0.73 m deep, 1.14 m high.<br>[Viewer](items/fuel-tank/fuel-tank.html) or [GLB file](items/fuel-tank/fuel-tank.glb) |
+| <a href="items/solar-panel"><img src="items/solar-panel/renders/01_hero_three_quarter.jpg" width="170" alt="Solar panel"></a> | **[Solar panel](items/solar-panel)**<br>Two solar panels for a flat roof.<br>2.28 m wide, 1.68 m deep, 0.89 m high.<br>[Viewer](items/solar-panel/solar-panel.html) or [GLB file](items/solar-panel/solar-panel.glb) |
+| <a href="items/satellite-dish"><img src="items/satellite-dish/renders/01_hero_three_quarter.jpg" width="170" alt="Satellite dish"></a> | **[Satellite dish](items/satellite-dish)**<br>A satellite dish for the roof.<br>0.92 m wide, 0.84 m deep, 1.19 m high.<br>[Viewer](items/satellite-dish/satellite-dish.html) or [GLB file](items/satellite-dish/satellite-dish.glb) |
+| <a href="items/antenna-mast"><img src="items/antenna-mast/renders/01_hero_three_quarter.jpg" width="170" alt="Antenna mast"></a> | **[Antenna mast](items/antenna-mast)**<br>A mast with antennas for the roof.<br>2.01 m wide, 2.04 m deep, 4.09 m high.<br>[Viewer](items/antenna-mast/antenna-mast.html) or [GLB file](items/antenna-mast/antenna-mast.glb) |
+| <a href="items/rooftop-cooler"><img src="items/rooftop-cooler/renders/01_hero_three_quarter.jpg" width="170" alt="Rooftop cooler"></a> | **[Rooftop cooler](items/rooftop-cooler)**<br>The big cooling machine on the roof.<br>2.32 m wide, 1.23 m deep, 1.43 m high.<br>[Viewer](items/rooftop-cooler/rooftop-cooler.html) or [GLB file](items/rooftop-cooler/rooftop-cooler.glb) |
+| <a href="items/dome-camera"><img src="items/dome-camera/renders/01_hero_three_quarter.jpg" width="170" alt="Dome camera"></a> | **[Dome camera](items/dome-camera)**<br>A security camera for the ceiling.<br>0.13 m wide, 0.13 m deep, 0.07 m high.<br>[Viewer](items/dome-camera/dome-camera.html) or [GLB file](items/dome-camera/dome-camera.glb) |
+| <a href="items/bullet-camera"><img src="items/bullet-camera/renders/01_hero_three_quarter.jpg" width="170" alt="Bullet camera"></a> | **[Bullet camera](items/bullet-camera)**<br>A security camera for an outside wall.<br>0.10 m wide, 0.34 m deep, 0.22 m high.<br>[Viewer](items/bullet-camera/bullet-camera.html) or [GLB file](items/bullet-camera/bullet-camera.glb) |
+| <a href="items/camera-screen"><img src="items/camera-screen/renders/01_hero_three_quarter.jpg" width="170" alt="Camera screen"></a> | **[Camera screen](items/camera-screen)**<br>A screen with the pictures of the security cameras.<br>1.10 m wide, 0.05 m deep, 0.64 m high.<br>[Viewer](items/camera-screen/camera-screen.html) or [GLB file](items/camera-screen/camera-screen.glb) |
+
+## Front office
+
+| Picture | Model |
+|---|---|
+| <a href="items/office-desk"><img src="items/office-desk/renders/01_hero_three_quarter.jpg" width="170" alt="Office desk"></a> | **[Office desk](items/office-desk)**<br>A work desk for the front office.<br>1.60 m wide, 1.44 m deep, 1.07 m high.<br>[Viewer](items/office-desk/office-desk.html) or [GLB file](items/office-desk/office-desk.glb) |
+| <a href="items/filing-cabinet"><img src="items/filing-cabinet/renders/01_hero_three_quarter.jpg" width="170" alt="Filing cabinet"></a> | **[Filing cabinet](items/filing-cabinet)**<br>A steel cabinet for paper files.<br>0.46 m wide, 0.62 m deep, 1.32 m high.<br>[Viewer](items/filing-cabinet/filing-cabinet.html) or [GLB file](items/filing-cabinet/filing-cabinet.glb) |
+| <a href="items/office-printer"><img src="items/office-printer/renders/01_hero_three_quarter.jpg" width="170" alt="Office printer"></a> | **[Office printer](items/office-printer)**<br>A floor printer.<br>0.58 m wide, 0.66 m deep, 1.02 m high.<br>[Viewer](items/office-printer/office-printer.html) or [GLB file](items/office-printer/office-printer.glb) |
+| <a href="items/key-cabinet"><img src="items/key-cabinet/renders/01_hero_three_quarter.jpg" width="170" alt="Key cabinet"></a> | **[Key cabinet](items/key-cabinet)**<br>A wall cabinet with keys.<br>0.58 m wide, 0.52 m deep, 0.55 m high.<br>[Viewer](items/key-cabinet/key-cabinet.html) or [GLB file](items/key-cabinet/key-cabinet.glb) |
+| <a href="items/shift-board"><img src="items/shift-board/renders/01_hero_three_quarter.jpg" width="170" alt="Shift board"></a> | **[Shift board](items/shift-board)**<br>A board with the work plan of the week.<br>1.20 m wide, 0.07 m deep, 0.81 m high.<br>[Viewer](items/shift-board/shift-board.html) or [GLB file](items/shift-board/shift-board.glb) |
+
 ## Not done yet
 
-- **Working side of the hotel:** the generator, solar panels, dishes, cameras and the front office
 - **Walkthrough:** the roof floor and the new sets inside it

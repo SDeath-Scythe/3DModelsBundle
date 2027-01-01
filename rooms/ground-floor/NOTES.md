@@ -1,6 +1,6 @@
 # Hotel ground floor
 
-The whole ground floor in one place. Guests have the front: the sliding entrance, a reception with a lounge and a small bar, the restaurant, the toilets, and the lifts and stairs straight ahead. Staff have the back: a front office behind the desk, the laundry, a hall with the service lift, their own stairs, and the kitchen behind the restaurant. Behind the guest stairs a studded door leads out to a Moroccan courtyard with a fountain, open to the sky. It is put together only from the pieces in `items/`.
+The whole ground floor in one place. Guests have the front: the sliding entrance, a reception with a lounge and a small bar, the restaurant, the toilets, and the lifts and stairs straight ahead. Staff have the back: a front office behind the desk with work desks, a printer, filing cabinets, a key cabinet and a screen for the cameras, the laundry, a hall with the service lift, their own stairs, and the kitchen behind the restaurant. Behind the guest stairs a studded door leads out to a Moroccan courtyard with a fountain, open to the sky. It is put together only from the pieces in `items/`.
 
 - **Size inside:** 25.1 m wide. The front hall is 7.3 m deep, and everything else stands behind it. The rooms are 2.70 m high, and both stairs climb 4.20 m to the first floor.
 - **Files:** `ground-floor.glb`, `ground-floor.html` (viewer), `scripts/build.py`, `renders/`, `ground-floor.json` (every piece used and how many times).
