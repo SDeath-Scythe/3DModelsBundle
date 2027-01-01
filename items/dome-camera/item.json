@@ -1,0 +1,25 @@
+{
+ "key": "dome-camera",
+ "title": "Dome camera",
+ "title_a": "Dome camera",
+ "title_b": "for the ceiling",
+ "accent": "#3f6fb0",
+ "text": "A small camera behind dark glass that watches the lobby, the corridors and the lifts.",
+ "hero": [
+  -0.4,
+  -0.65,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Shell",
+   "material": "shell_white",
+   "colors": [
+    "#f3f2ee",
+    "#2b2e33",
+    "#c9bfa9"
+   ]
+  }
+ ],
+ "moves": []
+}

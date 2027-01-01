@@ -1,0 +1,46 @@
+{
+ "key": "generator",
+ "title": "Generator",
+ "title_a": "Generator",
+ "title_b": "keeps the lights on",
+ "accent": "#4f6f62",
+ "text": "A standby generator in a closed steel house, so the hotel keeps its lights when the city's power goes.",
+ "hero": [
+  -0.5,
+  0.4,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "House",
+   "material": "steel_green",
+   "colors": [
+    "#4f6f62",
+    "#c9ccca",
+    "#4f6a86"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open the panel",
+   "back": "Close the panel",
+   "node": "panel_door",
+   "turn": [
+    0,
+    110,
+    0
+   ]
+  },
+  {
+   "label": "Lift the rain cap",
+   "back": "Close the rain cap",
+   "node": "rain_cap",
+   "turn": [
+    0,
+    0,
+    -55
+   ]
+  }
+ ]
+}

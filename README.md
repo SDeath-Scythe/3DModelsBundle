@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **348 separate pieces**. The pieces are put together into **21 rooms, a hotel building and the town around it**, and you can use them again for other places.
+A hotel in 3D, made of **374 separate pieces**. The pieces are put together into **22 rooms, a hotel building and the town around it**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To walk through the whole hotel:** see [the walkthrough](walkthrough).
@@ -9,7 +9,7 @@ A hotel in 3D, made of **348 separate pieces**. The pieces are put together into
 
 ## Contents
 
-- [Rooms and building](#rooms-and-building) (23)
+- [Rooms and building](#rooms-and-building) (24)
 - [Beds and bedroom furniture](#beds-and-bedroom-furniture) (10)
 - [Bedroom fittings and decoration](#bedroom-fittings-and-decoration) (11)
 - [Small room items](#small-room-items) (9)
@@ -24,6 +24,8 @@ A hotel in 3D, made of **348 separate pieces**. The pieces are put together into
 - [Event hall](#event-hall) (12)
 - [Hammam and spa](#hammam-and-spa) (21)
 - [Bar drinks and tools](#bar-drinks-and-tools) (18)
+- [Wedding](#wedding) (12)
+- [Kids' playroom](#kids-playroom) (14)
 - [Library](#library) (7)
 - [Laundry and housekeeping](#laundry-and-housekeeping) (7)
 - [Moroccan courtyard](#moroccan-courtyard) (15)
@@ -63,6 +65,7 @@ A hotel in 3D, made of **348 separate pieces**. The pieces are put together into
 | <a href="rooms/gym"><img src="rooms/gym/renders/01_overview.jpg" width="170" alt="Gym"></a> | **[Gym](rooms/gym)**<br>A gym with two treadmills, a cross trainer, a bike, a bench, dumbbells and a mirror along the whole back wall.<br>7.20 x 4.80 m, 2.70 m high.<br>[Viewer](rooms/gym/gym.html) or [GLB file](rooms/gym/gym.glb) |
 | <a href="rooms/billiard-room"><img src="rooms/billiard-room/renders/01_overview.jpg" width="170" alt="Billiard room"></a> | **[Billiard room](rooms/billiard-room)**<br>A billiard room with a pool table under a long lamp, a cue rack, two bar stools, and a corner with a leather sofa and two armchairs.<br>7.20 x 7.20 m, 2.70 m high.<br>[Viewer](rooms/billiard-room/billiard-room.html) or [GLB file](rooms/billiard-room/billiard-room.glb) |
 | <a href="rooms/event-hall"><img src="rooms/event-hall/renders/01_overview.jpg" width="170" alt="Event hall"></a> | **[Event hall](rooms/event-hall)**<br>An event hall with a low stage, a head table, a speaker's stand, a screen, and four round tables with six chairs each.<br>9.60 x 9.60 m, 2.70 m high.<br>[Viewer](rooms/event-hall/event-hall.html) or [GLB file](rooms/event-hall/event-hall.glb) |
+| <a href="rooms/wedding-hall"><img src="rooms/wedding-hall/renders/01_overview.jpg" width="170" alt="Wedding hall"></a> | **[Wedding hall](rooms/wedding-hall)**<br>The event hall dressed for a wedding: a couple's seat on the stage in front of a white drape, a tall cake, a dance floor, a DJ desk and round tables for the guests.<br>9.72 x 7.32 m, 2.70 m high.<br>[Viewer](rooms/wedding-hall/wedding-hall.html) or [GLB file](rooms/wedding-hall/wedding-hall.glb) |
 | <a href="rooms/hammam"><img src="rooms/hammam/renders/01_overview.jpg" width="170" alt="Hammam"></a> | **[Hammam](rooms/hammam)**<br>A hammam with a warm marble slab under a star dome and four basins against blue tiles, with the steam room behind its glass front.<br>4.80 x 4.88 m, and 4.80 x 2.32 m for the steam room; 2.70 m high, and the dome rises 1.20 m more.<br>[Viewer](rooms/hammam/hammam.html) or [GLB file](rooms/hammam/hammam.glb) |
 | <a href="rooms/spa"><img src="rooms/spa/renders/01_overview.jpg" width="170" alt="Spa"></a> | **[Spa](rooms/spa)**<br>A spa room with a wooden sauna, two warm loungers and a desk, and a massage room for two beside it.<br>Two rooms of 4.80 x 5.42 m, 2.70 m high.<br>[Viewer](rooms/spa/spa.html) or [GLB file](rooms/spa/spa.glb) |
 | <a href="rooms/library"><img src="rooms/library/renders/01_overview.jpg" width="170" alt="Library"></a> | **[Library](rooms/library)**<br>A small library with seven walnut bookcases, a rolling ladder, leather armchairs, a globe and a reading table by the window.<br>7.20 x 4.80 m, 2.70 m high.<br>[Viewer](rooms/library/library.html) or [GLB file](rooms/library/library.glb) |
@@ -302,6 +305,42 @@ A hotel in 3D, made of **348 separate pieces**. The pieces are put together into
 | <a href="items/garnish-tray"><img src="items/garnish-tray/renders/01_hero_three_quarter.jpg" width="170" alt="Garnish tray"></a> | **[Garnish tray](items/garnish-tray)**<br>A tray with lemon, lime, cherries, olives and mint.<br>0.50 m wide, 0.17 m deep, 0.12 m high.<br>[Viewer](items/garnish-tray/garnish-tray.html) or [GLB file](items/garnish-tray/garnish-tray.glb) |
 | <a href="items/bar-till"><img src="items/bar-till/renders/01_hero_three_quarter.jpg" width="170" alt="Bar till"></a> | **[Bar till](items/bar-till)**<br>A till with a touch screen, a printer and a cash drawer.<br>0.41 m wide, 0.42 m deep, 0.37 m high.<br>[Viewer](items/bar-till/bar-till.html) or [GLB file](items/bar-till/bar-till.glb) |
 | <a href="items/drink-menu"><img src="items/drink-menu/renders/01_hero_three_quarter.jpg" width="170" alt="Drink menu"></a> | **[Drink menu](items/drink-menu)**<br>A drinks card in a wooden block.<br>0.14 m wide, 0.05 m deep, 0.24 m high.<br>[Viewer](items/drink-menu/drink-menu.html) or [GLB file](items/drink-menu/drink-menu.glb) |
+
+## Wedding
+
+| Picture | Model |
+|---|---|
+| <a href="items/couple-seat"><img src="items/couple-seat/renders/01_hero_three_quarter.jpg" width="170" alt="Couple seat"></a> | **[Couple seat](items/couple-seat)**<br>A wide throne sofa for the couple on the stage.<br>1.73 m wide, 0.77 m deep, 1.43 m high.<br>[Viewer](items/couple-seat/couple-seat.html) or [GLB file](items/couple-seat/couple-seat.glb) |
+| <a href="items/flower-arch"><img src="items/flower-arch/renders/01_hero_three_quarter.jpg" width="170" alt="Flower arch"></a> | **[Flower arch](items/flower-arch)**<br>A round arch with flowers for the couple.<br>2.52 m wide, 0.72 m deep, 2.55 m high.<br>[Viewer](items/flower-arch/flower-arch.html) or [GLB file](items/flower-arch/flower-arch.glb) |
+| <a href="items/wedding-cake"><img src="items/wedding-cake/renders/01_hero_three_quarter.jpg" width="170" alt="Wedding cake"></a> | **[Wedding cake](items/wedding-cake)**<br>A tall tiered cake on a small round table.<br>0.94 m wide, 0.94 m deep, 1.77 m high.<br>[Viewer](items/wedding-cake/wedding-cake.html) or [GLB file](items/wedding-cake/wedding-cake.glb) |
+| <a href="items/dance-floor"><img src="items/dance-floor/renders/01_hero_three_quarter.jpg" width="170" alt="Dance floor"></a> | **[Dance floor](items/dance-floor)**<br>A square of glossy dance floor.<br>1.20 m wide, 1.20 m deep, 0.02 m high.<br>[Viewer](items/dance-floor/dance-floor.html) or [GLB file](items/dance-floor/dance-floor.glb) |
+| <a href="items/dance-floor-edge"><img src="items/dance-floor-edge/renders/01_hero_three_quarter.jpg" width="170" alt="Dance floor edge"></a> | **[Dance floor edge](items/dance-floor-edge)**<br>The ramp at the side of the dance floor.<br>1.20 m wide, 0.12 m deep, 0.02 m high.<br>[Viewer](items/dance-floor-edge/dance-floor-edge.html) or [GLB file](items/dance-floor-edge/dance-floor-edge.glb) |
+| <a href="items/dj-desk"><img src="items/dj-desk/renders/01_hero_three_quarter.jpg" width="170" alt="Dj desk"></a> | **[Dj desk](items/dj-desk)**<br>A desk for the music with two decks and a mixer.<br>1.82 m wide, 0.67 m deep, 1.07 m high.<br>[Viewer](items/dj-desk/dj-desk.html) or [GLB file](items/dj-desk/dj-desk.glb) |
+| <a href="items/party-speaker"><img src="items/party-speaker/renders/01_hero_three_quarter.jpg" width="170" alt="Party speaker"></a> | **[Party speaker](items/party-speaker)**<br>A loudspeaker on a pole.<br>0.50 m wide, 0.50 m deep, 2.00 m high.<br>[Viewer](items/party-speaker/party-speaker.html) or [GLB file](items/party-speaker/party-speaker.glb) |
+| <a href="items/flower-stand"><img src="items/flower-stand/renders/01_hero_three_quarter.jpg" width="170" alt="Flower stand"></a> | **[Flower stand](items/flower-stand)**<br>A tall stand with a ball of flowers.<br>0.57 m wide, 0.54 m deep, 1.59 m high.<br>[Viewer](items/flower-stand/flower-stand.html) or [GLB file](items/flower-stand/flower-stand.glb) |
+| <a href="items/table-flowers"><img src="items/table-flowers/renders/01_hero_three_quarter.jpg" width="170" alt="Table flowers"></a> | **[Table flowers](items/table-flowers)**<br>Flowers and candles for the middle of a table.<br>0.43 m wide, 0.42 m deep, 0.25 m high.<br>[Viewer](items/table-flowers/table-flowers.html) or [GLB file](items/table-flowers/table-flowers.glb) |
+| <a href="items/stage-drape"><img src="items/stage-drape/renders/01_hero_three_quarter.jpg" width="170" alt="Stage drape"></a> | **[Stage drape](items/stage-drape)**<br>A cloth wall with small lights for behind the stage.<br>3.00 m wide, 0.44 m deep, 2.23 m high.<br>[Viewer](items/stage-drape/stage-drape.html) or [GLB file](items/stage-drape/stage-drape.glb) |
+| <a href="items/stage-light"><img src="items/stage-light/renders/01_hero_three_quarter.jpg" width="170" alt="Stage light"></a> | **[Stage light](items/stage-light)**<br>A small floor lamp that colors a wall.<br>0.26 m wide, 0.23 m deep, 0.23 m high.<br>[Viewer](items/stage-light/stage-light.html) or [GLB file](items/stage-light/stage-light.glb) |
+| <a href="items/welcome-board"><img src="items/welcome-board/renders/01_hero_three_quarter.jpg" width="170" alt="Welcome board"></a> | **[Welcome board](items/welcome-board)**<br>A welcome board on an easel for the door of the hall.<br>0.63 m wide, 0.60 m deep, 1.53 m high.<br>[Viewer](items/welcome-board/welcome-board.html) or [GLB file](items/welcome-board/welcome-board.glb) |
+
+## Kids' playroom
+
+| Picture | Model |
+|---|---|
+| <a href="items/play-house"><img src="items/play-house/renders/01_hero_three_quarter.jpg" width="170" alt="Play house"></a> | **[Play house](items/play-house)**<br>A small play house.<br>1.44 m wide, 1.08 m deep, 1.47 m high.<br>[Viewer](items/play-house/play-house.html) or [GLB file](items/play-house/play-house.glb) |
+| <a href="items/ball-pit"><img src="items/ball-pit/renders/01_hero_three_quarter.jpg" width="170" alt="Ball pit"></a> | **[Ball pit](items/ball-pit)**<br>A round soft pit with balls.<br>1.60 m wide, 1.61 m deep, 0.42 m high.<br>[Viewer](items/ball-pit/ball-pit.html) or [GLB file](items/ball-pit/ball-pit.glb) |
+| <a href="items/play-table"><img src="items/play-table/renders/01_hero_three_quarter.jpg" width="170" alt="Play table"></a> | **[Play table](items/play-table)**<br>A low round table with crayons and paper.<br>0.91 m wide, 0.91 m deep, 0.65 m high.<br>[Viewer](items/play-table/play-table.html) or [GLB file](items/play-table/play-table.glb) |
+| <a href="items/play-chair"><img src="items/play-chair/renders/01_hero_three_quarter.jpg" width="170" alt="Play chair"></a> | **[Play chair](items/play-chair)**<br>A small chair with a bear's face.<br>0.34 m wide, 0.35 m deep, 0.58 m high.<br>[Viewer](items/play-chair/play-chair.html) or [GLB file](items/play-chair/play-chair.glb) |
+| <a href="items/building-blocks"><img src="items/building-blocks/renders/01_hero_three_quarter.jpg" width="170" alt="Building blocks"></a> | **[Building blocks](items/building-blocks)**<br>Big wooden blocks for children.<br>0.72 m wide, 0.26 m deep, 0.46 m high.<br>[Viewer](items/building-blocks/building-blocks.html) or [GLB file](items/building-blocks/building-blocks.glb) |
+| <a href="items/toy-shelf"><img src="items/toy-shelf/renders/01_hero_three_quarter.jpg" width="170" alt="Toy shelf"></a> | **[Toy shelf](items/toy-shelf)**<br>A low shelf with boxes of toys.<br>1.20 m wide, 0.37 m deep, 1.00 m high.<br>[Viewer](items/toy-shelf/toy-shelf.html) or [GLB file](items/toy-shelf/toy-shelf.glb) |
+| <a href="items/teddy-bear"><img src="items/teddy-bear/renders/01_hero_three_quarter.jpg" width="170" alt="Teddy bear"></a> | **[Teddy bear](items/teddy-bear)**<br>A sitting teddy bear.<br>0.33 m wide, 0.29 m deep, 0.40 m high.<br>[Viewer](items/teddy-bear/teddy-bear.html) or [GLB file](items/teddy-bear/teddy-bear.glb) |
+| <a href="items/foam-mat"><img src="items/foam-mat/renders/01_hero_three_quarter.jpg" width="170" alt="Foam mat"></a> | **[Foam mat](items/foam-mat)**<br>A soft mat of foam squares.<br>1.50 m wide, 1.50 m deep, 0.01 m high.<br>[Viewer](items/foam-mat/foam-mat.html) or [GLB file](items/foam-mat/foam-mat.glb) |
+| <a href="items/play-tunnel"><img src="items/play-tunnel/renders/01_hero_three_quarter.jpg" width="170" alt="Play tunnel"></a> | **[Play tunnel](items/play-tunnel)**<br>A soft tunnel for small children.<br>1.50 m wide, 0.71 m deep, 0.71 m high.<br>[Viewer](items/play-tunnel/play-tunnel.html) or [GLB file](items/play-tunnel/play-tunnel.glb) |
+| <a href="items/rocking-horse"><img src="items/rocking-horse/renders/01_hero_three_quarter.jpg" width="170" alt="Rocking horse"></a> | **[Rocking horse](items/rocking-horse)**<br>A wooden rocking horse.<br>0.85 m wide, 0.33 m deep, 0.71 m high.<br>[Viewer](items/rocking-horse/rocking-horse.html) or [GLB file](items/rocking-horse/rocking-horse.glb) |
+| <a href="items/chalk-easel"><img src="items/chalk-easel/renders/01_hero_three_quarter.jpg" width="170" alt="Chalk easel"></a> | **[Chalk easel](items/chalk-easel)**<br>A child's easel with a chalkboard.<br>0.60 m wide, 0.46 m deep, 1.10 m high.<br>[Viewer](items/chalk-easel/chalk-easel.html) or [GLB file](items/chalk-easel/chalk-easel.glb) |
+| <a href="items/bean-bag"><img src="items/bean-bag/renders/01_hero_three_quarter.jpg" width="170" alt="Bean bag"></a> | **[Bean bag](items/bean-bag)**<br>A small bean bag for children.<br>0.68 m wide, 0.64 m deep, 0.54 m high.<br>[Viewer](items/bean-bag/bean-bag.html) or [GLB file](items/bean-bag/bean-bag.glb) |
+| <a href="items/activity-board"><img src="items/activity-board/renders/01_hero_three_quarter.jpg" width="170" alt="Activity board"></a> | **[Activity board](items/activity-board)**<br>A play board for the wall.<br>1.03 m wide, 0.07 m deep, 0.63 m high.<br>[Viewer](items/activity-board/activity-board.html) or [GLB file](items/activity-board/activity-board.glb) |
+| <a href="items/sign-playroom"><img src="items/sign-playroom/renders/01_hero_three_quarter.jpg" width="170" alt="Sign playroom"></a> | **[Sign playroom](items/sign-playroom)**<br>A sign for the playroom's door.<br>0.38 m wide, 0.03 m deep, 0.31 m high.<br>[Viewer](items/sign-playroom/sign-playroom.html) or [GLB file](items/sign-playroom/sign-playroom.glb) |
 
 ## Library
 
@@ -564,7 +603,6 @@ A hotel in 3D, made of **348 separate pieces**. The pieces are put together into
 
 ## Not done yet
 
-- **Wedding setup:** the couple's seat, a flower arch, the cake, a dance floor and the DJ desk in the event hall
 - **Kids' playroom:** on the roof floor, beside the spa
 - **Working side of the hotel:** the generator, solar panels, dishes, cameras and the front office
 - **Walkthrough:** the roof floor and the new sets inside it

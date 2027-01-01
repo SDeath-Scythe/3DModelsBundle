@@ -1,0 +1,36 @@
+{
+ "key": "bullet-camera",
+ "title": "Wall camera",
+ "title_a": "Wall camera",
+ "title_b": "for outside",
+ "accent": "#3f6fb0",
+ "text": "A camera on an arm that watches the entrance, the car park and the roof.",
+ "hero": [
+  -0.7,
+  0.2,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Shell",
+   "material": "shell_white",
+   "colors": [
+    "#f3f2ee",
+    "#2b2e33",
+    "#c9bfa9"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Turn the camera",
+   "back": "Turn it back",
+   "node": "camera",
+   "turn": [
+    0,
+    45,
+    0
+   ]
+  }
+ ]
+}

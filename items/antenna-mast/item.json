@@ -1,0 +1,36 @@
+{
+ "key": "antenna-mast",
+ "title": "Antenna mast",
+ "title_a": "Antenna mast",
+ "title_b": "with a small red lamp",
+ "accent": "#c8352c",
+ "text": "A thin mast with two antennas and a red lamp, held by three wires.",
+ "hero": [
+  -0.6,
+  0.15,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Lamp",
+   "material": "glow_red",
+   "colors": [
+    "#ff3a2c",
+    "#ffb43a",
+    "#ffffff"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Turn the antenna",
+   "back": "Turn it back",
+   "node": "antenna_high",
+   "turn": [
+    0,
+    60,
+    0
+   ]
+  }
+ ]
+}

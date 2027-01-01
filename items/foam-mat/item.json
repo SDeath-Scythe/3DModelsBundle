@@ -1,0 +1,25 @@
+{
+ "key": "foam-mat",
+ "title": "Foam mat",
+ "title_a": "Foam mat",
+ "title_b": "nine soft squares",
+ "accent": "#81a684",
+ "text": "A soft mat of foam squares that lock together, so small children can sit and fall safely.",
+ "hero": [
+  -0.6,
+  0.9,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Green squares",
+   "material": "foam_sage",
+   "colors": [
+    "#81a684",
+    "#e07a5f",
+    "#7d6aa8"
+   ]
+  }
+ ],
+ "moves": []
+}

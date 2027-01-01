@@ -1,0 +1,25 @@
+{
+ "key": "party-speaker",
+ "title": "Party speaker",
+ "title_a": "Party speaker",
+ "title_b": "on a pole",
+ "accent": "#4a4a50",
+ "text": "A tall loudspeaker on a round foot, for the music beside the stage.",
+ "hero": [
+  -0.5,
+  0.2,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Case",
+   "material": "case_black",
+   "colors": [
+    "#232326",
+    "#f6f3ec",
+    "#6b4a34"
+   ]
+  }
+ ],
+ "moves": []
+}

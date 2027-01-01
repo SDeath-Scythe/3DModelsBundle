@@ -1,0 +1,25 @@
+{
+ "key": "dance-floor-edge",
+ "title": "Dance floor edge",
+ "title_a": "Dance floor edge",
+ "title_b": "a low metal ramp",
+ "accent": "#6b7280",
+ "text": "The low ramp that closes the side of the dance floor.",
+ "hero": [
+  -0.6,
+  0.6,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Metal",
+   "material": "metal_aluminium",
+   "colors": [
+    "#c5c8cb",
+    "#c9a251",
+    "#2b2c30"
+   ]
+  }
+ ],
+ "moves": []
+}

@@ -1,0 +1,25 @@
+{
+ "key": "welcome-board",
+ "title": "Welcome board",
+ "title_a": "Welcome board",
+ "title_b": "on a gold easel",
+ "accent": "#a9803a",
+ "text": "A board on a gold easel that greets the guests at the door of the hall, with flowers on one corner.",
+ "hero": [
+  -0.45,
+  0.15,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Board",
+   "material": "board_ivory",
+   "colors": [
+    "#f7f1e6",
+    "#26332e",
+    "#e3c1ba"
+   ]
+  }
+ ],
+ "moves": []
+}

@@ -1,0 +1,25 @@
+{
+ "key": "chalk-easel",
+ "title": "Chalk easel",
+ "title_a": "Chalk easel",
+ "title_b": "with a child's drawing",
+ "accent": "#2f6f5b",
+ "text": "A low easel with a chalkboard on both sides and a ledge for the chalk.",
+ "hero": [
+  -0.5,
+  0.3,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Board",
+   "material": "chalk_board",
+   "colors": [
+    "#2f4a41",
+    "#2b2c30",
+    "#33506b"
+   ]
+  }
+ ],
+ "moves": []
+}

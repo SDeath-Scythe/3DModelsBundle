@@ -1,0 +1,25 @@
+{
+ "key": "play-chair",
+ "title": "Play chair",
+ "title_a": "Play chair",
+ "title_b": "with a bear's face",
+ "accent": "#6fa3bf",
+ "text": "A small sturdy chair whose back is a bear's head.",
+ "hero": [
+  -0.5,
+  0.5,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Color",
+   "material": "paint_sky",
+   "colors": [
+    "#6fa3bf",
+    "#e07a5f",
+    "#e9b44c"
+   ]
+  }
+ ],
+ "moves": []
+}

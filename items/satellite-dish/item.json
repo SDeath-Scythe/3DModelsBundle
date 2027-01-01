@@ -1,0 +1,36 @@
+{
+ "key": "satellite-dish",
+ "title": "Satellite dish",
+ "title_a": "Satellite dish",
+ "title_b": "for the television",
+ "accent": "#7a8794",
+ "text": "A dish on a post that brings the television channels to every room.",
+ "hero": [
+  -0.6,
+  0.3,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Dish",
+   "material": "steel_light",
+   "colors": [
+    "#e4e5e2",
+    "#3a3f44",
+    "#c9a98a"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Turn the dish",
+   "back": "Turn it back",
+   "node": "dish",
+   "turn": [
+    0,
+    40,
+    0
+   ]
+  }
+ ]
+}

@@ -9,6 +9,7 @@ const { NodeIO, Logger } = require('@gltf-transform/core'), { ALL_EXTENSIONS } =
 const { dedup, join, prune, weld, simplify, textureCompress } = require('@gltf-transform/functions'), { MeshoptSimplifier } = require('meshoptimizer');
 const ROOT = path.join(import.meta.dirname, '..', '..'), OUT = path.join(ROOT, '_shared', 'light');
 const KEEP = ['bookcase', 'laundry-shelf', 'meeting-table', 'mirror-wall', 'sign-digits'];      // rooms change single parts of these
+const FINE = { 'flower-arch': .004, 'foam-mat': .0005, 'play-house': .0004, 'toy-shelf': .0008 };                              // the largest change allowed, where thin hoops would get corners and flat boards would get creases
 const io = new NodeIO().registerExtensions(ALL_EXTENSIONS);
 fs.mkdirSync(OUT, { recursive: true });
 const tris = d => d.getRoot().listNodes().reduce((n, o) => n + (o.getMesh() ? o.getMesh().listPrimitives().reduce((s, p) => s + p.getIndices().getCount() / 3, 0) : 0), 0);
@@ -21,7 +22,7 @@ for (const k of want) {
   await doc.transform(weld());
   const goal = 2500 + .10 * a;                                     // small items stay as they are, heavy ones keep about a tenth
   for (const [e, r] of [[.0012, 1], [.003, 1.1], [.008, 1.3], [.02, 1.7]]) {
-    const t = tris(doc); if (t <= goal * r) break;
+    const t = tris(doc); if (t <= goal * r || e > (FINE[k] || 1)) break;
     await doc.transform(simplify({ simplifier: MeshoptSimplifier, ratio: goal / t, error: e, lockBorder: false }));
   }
   await doc.transform(dedup(), prune(), textureCompress({ encoder: sharp, resize: [512, 512], quality: 82 }));

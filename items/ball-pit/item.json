@@ -1,0 +1,34 @@
+{
+ "key": "ball-pit",
+ "title": "Ball pit",
+ "title_a": "Ball pit",
+ "title_b": "soft walls and many balls",
+ "accent": "#6fa3bf",
+ "text": "A round pit with soft walls, filled with balls in five colors.",
+ "hero": [
+  -0.5,
+  0.75,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Coral balls",
+   "material": "paint_coral",
+   "colors": [
+    "#e07a5f",
+    "#6fa3bf",
+    "#81a684"
+   ]
+  },
+  {
+   "label": "Blue wall",
+   "material": "foam_sky",
+   "colors": [
+    "#6fa3bf",
+    "#d99a9a",
+    "#e9b44c"
+   ]
+  }
+ ],
+ "moves": []
+}

@@ -1,0 +1,15 @@
+{
+ "key": "camera-screen",
+ "title": "Camera screen",
+ "title_a": "Camera screen",
+ "title_b": "six views at once",
+ "accent": "#3f6fb0",
+ "text": "A screen on the wall of the front office that shows what the cameras see.",
+ "hero": [
+  -0.4,
+  0.15,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}

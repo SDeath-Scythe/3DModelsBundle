@@ -1,0 +1,74 @@
+{
+ "key": "activity-board",
+ "title": "Activity board",
+ "title_a": "Activity board",
+ "title_b": "clock, gears and beads",
+ "accent": "#6fa3bf",
+ "text": "A board on the wall for small hands, with a clock to set, gears to turn and beads on a track.",
+ "hero": [
+  -0.45,
+  0.2,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Board",
+   "material": "paint_cream",
+   "colors": [
+    "#f4ead7",
+    "#cfdcd0",
+    "#d9e6ee"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Turn the gears",
+   "back": "Turn them back",
+   "node": "gear_big",
+   "turn": [
+    0,
+    0,
+    -90
+   ],
+   "also": [
+    {
+     "node": "gear_mid",
+     "turn": [
+      0,
+      0,
+      120
+     ]
+    },
+    {
+     "node": "gear_small",
+     "turn": [
+      0,
+      0,
+      -154
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Move the clock",
+   "back": "Set it back",
+   "node": "hand_minute",
+   "turn": [
+    0,
+    0,
+    -180
+   ],
+   "also": [
+    {
+     "node": "hand_hour",
+     "turn": [
+      0,
+      0,
+      -15
+     ]
+    }
+   ]
+  }
+ ]
+}

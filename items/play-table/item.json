@@ -1,0 +1,25 @@
+{
+ "key": "play-table",
+ "title": "Play table",
+ "title_a": "Play table",
+ "title_b": "with paper and crayons",
+ "accent": "#e9b44c",
+ "text": "A low round table with rounded edges, paper to draw on and a cup of crayons.",
+ "hero": [
+  -0.5,
+  0.6,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Top",
+   "material": "paint_cream",
+   "colors": [
+    "#f4ead7",
+    "#cfdcd0",
+    "#d9e6ee"
+   ]
+  }
+ ],
+ "moves": []
+}

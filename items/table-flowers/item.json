@@ -1,0 +1,25 @@
+{
+ "key": "table-flowers",
+ "title": "Table flowers",
+ "title_a": "Table flowers",
+ "title_b": "with three candles",
+ "accent": "#b9485a",
+ "text": "A low gold bowl of flowers with three candles in glass, for the middle of each round table.",
+ "hero": [
+  -0.45,
+  0.5,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Flowers",
+   "material": "petal_blush",
+   "colors": [
+    "#e3aaa3",
+    "#f0c987",
+    "#b7a6d6"
+   ]
+  }
+ ],
+ "moves": []
+}

@@ -1,0 +1,46 @@
+{
+ "key": "office-desk",
+ "title": "Office desk",
+ "title_a": "Office desk",
+ "title_b": "with a side wing",
+ "accent": "#b9803f",
+ "text": "A work desk for the front office with a side wing, three drawers and a felt divider for notes.",
+ "hero": [
+  0.5,
+  0.55,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Divider",
+   "material": "felt_grey",
+   "colors": [
+    "#8d9896",
+    "#6f8fa3",
+    "#b98a72"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open the drawers",
+   "back": "Close the drawers",
+   "node": "drawer_1",
+   "slide": [
+    0,
+    0,
+    0.26
+   ],
+   "also": [
+    {
+     "node": "drawer_3",
+     "slide": [
+      0,
+      0,
+      0.12
+     ]
+    }
+   ]
+  }
+ ]
+}

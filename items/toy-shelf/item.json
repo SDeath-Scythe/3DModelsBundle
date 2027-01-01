@@ -1,0 +1,25 @@
+{
+ "key": "toy-shelf",
+ "title": "Toy shelf",
+ "title_a": "Toy shelf",
+ "title_b": "with soft boxes and a train",
+ "accent": "#e9b44c",
+ "text": "A low shelf that children can reach, with six soft boxes of toys and a wooden train on top.",
+ "hero": [
+  -0.5,
+  0.45,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Shelf",
+   "material": "paint_cream",
+   "colors": [
+    "#f4ead7",
+    "#cfdcd0",
+    "#d9e6ee"
+   ]
+  }
+ ],
+ "moves": []
+}

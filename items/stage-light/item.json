@@ -1,0 +1,25 @@
+{
+ "key": "stage-light",
+ "title": "Stage light",
+ "title_a": "Stage light",
+ "title_b": "for washing a wall in color",
+ "accent": "#e07a4f",
+ "text": "A small round lamp that stands on the floor beside the stage and colors the wall.",
+ "hero": [
+  -0.5,
+  0.6,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Light",
+   "material": "light_colour",
+   "colors": [
+    "#ffd0b8",
+    "#b8c9ff",
+    "#e7b8ff"
+   ]
+  }
+ ],
+ "moves": []
+}

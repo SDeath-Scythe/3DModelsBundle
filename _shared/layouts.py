@@ -115,7 +115,7 @@ def wedding_hall(R, doors=None):
     SY, SH = y1 - 1.245, .400; F = SY - 1.2
     R.put("stage", 0, SY); R.put("stage-steps", .0, SY - 1.222); R.put("stage-drape", 0, y1 - .30, SH)
     R.put("couple-seat", 0, SY + .25, SH)
-    for s in (-1, 1): R.put("flower-stand", s * 1.35, SY + .05, SH, 30 * s); R.put("stage-light", s * 1.90, SY + .45, SH, -20 * s); R.put("party-speaker", s * 2.80, F + .30, 0, 14 * -s)
+    for s in (-1, 1): R.put("flower-stand", s * 1.35, SY + .05, SH, 30 * s); R.put("stage-light", s * 1.90, SY + .45, SH, -20 * s)
     # the dance floor: three by two squares, with a sloping edge on the three open sides
     DY = F - .62 - 1.2
     for i in range(3):
@@ -123,7 +123,7 @@ def wedding_hall(R, doors=None):
         R.put("dance-floor-edge", (i - 1) * 1.2, DY - 1.2, 0, 0)
     for s in (-1, 1):
         for j in range(2): R.put("dance-floor-edge", s * 1.8, DY + (j - .5) * 1.2, 0, 90 * s)
-    R.put("dj-desk", x1 - .95, DY + .10, 0, -90); R.put("wedding-cake", x0 + .62, F + 1.25)
+    R.put("dj-desk", x1 - .95, DY + .10, 0, -90); R.put("wedding-cake", x0 + .66, F - .12); R.put("party-speaker", 2.80, F + .30, 0, -14); R.put("party-speaker", -2.95, F + 1.0, 0, 20)          # the cake stands in front, where everybody sees it
     for s in (-1, 1): R.put("flower-stand", s * 2.10, DY - 1.35, 0, 70 * s)
     for n, (tx, ty) in enumerate(((-1.55, -2.95), (1.75, -2.65))):
         R.put("banquet-table", tx, ty); R.put("table-flowers", tx, ty, .7495, 40 * n)

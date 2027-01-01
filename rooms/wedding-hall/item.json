@@ -1,0 +1,142 @@
+{
+ "key": "wedding-hall",
+ "title": "Wedding hall",
+ "title_a": "Wedding hall",
+ "title_b": "ready for the couple",
+ "accent": "#b98a2f",
+ "text": "The event hall set for a wedding: a couple's seat on the stage, flowers, a tall cake, a dance floor and a DJ desk.",
+ "hero": [
+  -0.7,
+  0.62,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Open door 1",
+   "back": "Close door 1",
+   "node": "hall-door_1/door_leaf_left",
+   "turn": [
+    0,
+    80,
+    0
+   ],
+   "also": [
+    {
+     "node": "hall-door_1/door_leaf_right",
+     "turn": [
+      0,
+      -80,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Open door 2",
+   "back": "Close door 2",
+   "node": "hall-door_2/door_leaf_left",
+   "turn": [
+    0,
+    80,
+    0
+   ],
+   "also": [
+    {
+     "node": "hall-door_2/door_leaf_right",
+     "turn": [
+      0,
+      -80,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "floors": [
+  0,
+  0.4
+ ],
+ "inside": [
+  {
+   "label": "From the door",
+   "eye": [
+    -3.1,
+    1.6,
+    4.1
+   ],
+   "look": [
+    0.6,
+    1,
+    -2.6
+   ]
+  },
+  {
+   "label": "On the dance floor",
+   "eye": [
+    0,
+    1.6,
+    0.2
+   ],
+   "look": [
+    0,
+    1.3,
+    -4.8
+   ]
+  },
+  {
+   "label": "On the couple's seat",
+   "eye": [
+    0,
+    2.0,
+    -2.9
+   ],
+   "look": [
+    0.1,
+    0.9,
+    3.6
+   ]
+  },
+  {
+   "label": "By the cake",
+   "eye": [
+    -1.1,
+    1.55,
+    -0.2
+   ],
+   "look": [
+    -3.0,
+    1.0,
+    -2.5
+   ]
+  }
+ ],
+ "swatches": [],
+ "cutaway": {
+  "wall_back": [
+   0,
+   0,
+   -1
+  ],
+  "wall_front": [
+   0,
+   0,
+   1
+  ],
+  "wall_left": [
+   -1,
+   0,
+   0
+  ],
+  "wall_right": [
+   1,
+   0,
+   0
+  ],
+  "ceiling": [
+   0,
+   1,
+   0
+  ]
+ },
+ "exposure": 0.82
+}

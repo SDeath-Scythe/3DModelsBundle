@@ -1,0 +1,25 @@
+{
+ "key": "play-tunnel",
+ "title": "Play tunnel",
+ "title_a": "Play tunnel",
+ "title_b": "five soft rings",
+ "accent": "#81a684",
+ "text": "A soft tunnel to crawl through, made of five thick foam rings.",
+ "hero": [
+  -0.9,
+  0.5,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Green ring",
+   "material": "foam_sage",
+   "colors": [
+    "#81a684",
+    "#e9b44c",
+    "#7d6aa8"
+   ]
+  }
+ ],
+ "moves": []
+}

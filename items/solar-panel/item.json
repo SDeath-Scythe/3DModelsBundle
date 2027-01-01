@@ -1,0 +1,25 @@
+{
+ "key": "solar-panel",
+ "title": "Solar panel",
+ "title_a": "Solar panels",
+ "title_b": "power from the sun",
+ "accent": "#3f6fb0",
+ "text": "Two solar panels on a tilted frame, held down by concrete blocks so nothing is drilled into the roof.",
+ "hero": [
+  -0.6,
+  0.5,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Cells",
+   "material": "solar_cell",
+   "colors": [
+    "#0f1e3a",
+    "#15171c",
+    "#1c2b2b"
+   ]
+  }
+ ],
+ "moves": []
+}

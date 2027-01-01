@@ -1,0 +1,25 @@
+{
+ "key": "teddy-bear",
+ "title": "Teddy bear",
+ "title_a": "Teddy bear",
+ "title_b": "with a red bow",
+ "accent": "#a8744a",
+ "text": "A soft brown bear with a bow, for the playroom and for a child's bed.",
+ "hero": [
+  -0.45,
+  0.25,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Plush",
+   "material": "plush_brown",
+   "colors": [
+    "#a8744a",
+    "#d8c3a0",
+    "#8c8f96"
+   ]
+  }
+ ],
+ "moves": []
+}

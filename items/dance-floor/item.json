@@ -1,0 +1,34 @@
+{
+ "key": "dance-floor",
+ "title": "Dance floor",
+ "title_a": "Dance floor",
+ "title_b": "black and white gloss panels",
+ "accent": "#3a3633",
+ "text": "One square of the dance floor, with four gloss panels. Squares lie side by side to make a floor of any size.",
+ "hero": [
+  -0.6,
+  0.8,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Light panels",
+   "material": "panel_white",
+   "colors": [
+    "#f4f2ec",
+    "#d9c08a",
+    "#e3aaa3"
+   ]
+  },
+  {
+   "label": "Dark panels",
+   "material": "panel_black",
+   "colors": [
+    "#1a1a1d",
+    "#5a3a26",
+    "#f4f2ec"
+   ]
+  }
+ ],
+ "moves": []
+}

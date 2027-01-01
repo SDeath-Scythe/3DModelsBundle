@@ -1,0 +1,34 @@
+{
+ "key": "flower-arch",
+ "title": "Flower arch",
+ "title_a": "Flower arch",
+ "title_b": "cream, blush and rose",
+ "accent": "#b9485a",
+ "text": "A round gold arch for the couple to stand in, with flowers and leaves climbing one side.",
+ "hero": [
+  -0.45,
+  0.15,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Flowers",
+   "material": "petal_rose",
+   "colors": [
+    "#b9485a",
+    "#d98a3f",
+    "#8f79b8"
+   ]
+  },
+  {
+   "label": "Arch",
+   "material": "gold_satin_metal",
+   "colors": [
+    "#c9a251",
+    "#f6f3ec",
+    "#232326"
+   ]
+  }
+ ],
+ "moves": []
+}

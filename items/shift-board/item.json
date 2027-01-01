@@ -1,0 +1,15 @@
+{
+ "key": "shift-board",
+ "title": "Shift board",
+ "title_a": "Shift board",
+ "title_b": "who works when",
+ "accent": "#e0a93a",
+ "text": "A white board for the front office with the week's shifts on colored cards.",
+ "hero": [
+  -0.4,
+  0.15,
+  1
+ ],
+ "swatches": [],
+ "moves": []
+}

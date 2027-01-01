@@ -1,0 +1,25 @@
+{
+ "key": "building-blocks",
+ "title": "Building blocks",
+ "title_a": "Building blocks",
+ "title_b": "a small castle gate",
+ "accent": "#e07a5f",
+ "text": "Big wooden blocks, built into a castle gate with a few left over on the floor.",
+ "hero": [
+  -0.5,
+  0.45,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Red blocks",
+   "material": "paint_coral",
+   "colors": [
+    "#e07a5f",
+    "#7d6aa8",
+    "#d99a9a"
+   ]
+  }
+ ],
+ "moves": []
+}

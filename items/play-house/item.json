@@ -1,0 +1,45 @@
+{
+ "key": "play-house",
+ "title": "Play house",
+ "title_a": "Play house",
+ "title_b": "with a little half door",
+ "accent": "#e07a5f",
+ "text": "A small wooden house to hide in, with a round window, a flower box and a half door that opens.",
+ "hero": [
+  -0.6,
+  0.4,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Roof",
+   "material": "paint_coral",
+   "colors": [
+    "#e07a5f",
+    "#6fa3bf",
+    "#81a684"
+   ]
+  },
+  {
+   "label": "Door",
+   "material": "paint_sage",
+   "colors": [
+    "#81a684",
+    "#e9b44c",
+    "#6fa3bf"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open the door",
+   "back": "Close the door",
+   "node": "door",
+   "turn": [
+    0,
+    -95,
+    0
+   ]
+  }
+ ]
+}

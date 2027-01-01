@@ -1,0 +1,36 @@
+{
+ "key": "filing-cabinet",
+ "title": "Filing cabinet",
+ "title_a": "Filing cabinet",
+ "title_b": "four drawers of paper",
+ "accent": "#7a8794",
+ "text": "A steel cabinet with four drawers. The top one opens and holds paper folders.",
+ "hero": [
+  -0.5,
+  0.3,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Steel",
+   "material": "steel_light",
+   "colors": [
+    "#e4e5e2",
+    "#6f7f86",
+    "#3a3f44"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open the top drawer",
+   "back": "Close the drawer",
+   "node": "drawer_4",
+   "slide": [
+    0,
+    0,
+    0.44
+   ]
+  }
+ ]
+}

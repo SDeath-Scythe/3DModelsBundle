@@ -1,0 +1,46 @@
+{
+ "key": "office-printer",
+ "title": "Office printer",
+ "title_a": "Office printer",
+ "title_b": "prints, copies and scans",
+ "accent": "#4f86c6",
+ "text": "A floor printer for the front office, with three paper drawers, a tilted screen and pages just printed.",
+ "hero": [
+  -0.5,
+  0.5,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Side",
+   "material": "shell_grey",
+   "colors": [
+    "#8c949a",
+    "#3a3f44",
+    "#6f8fa3"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open the lid",
+   "back": "Close the lid",
+   "node": "lid",
+   "turn": [
+    -60,
+    0,
+    0
+   ]
+  },
+  {
+   "label": "Open a paper drawer",
+   "back": "Close it",
+   "node": "paper_drawer_3",
+   "slide": [
+    0,
+    0,
+    0.3
+   ]
+  }
+ ]
+}

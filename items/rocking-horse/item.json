@@ -1,0 +1,36 @@
+{
+ "key": "rocking-horse",
+ "title": "Rocking horse",
+ "title_a": "Rocking horse",
+ "title_b": "wood with a red saddle",
+ "accent": "#e07a5f",
+ "text": "A wooden horse that rocks, with a red saddle and a wool mane.",
+ "hero": [
+  -0.25,
+  0.3,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Saddle",
+   "material": "paint_coral",
+   "colors": [
+    "#e07a5f",
+    "#6fa3bf",
+    "#81a684"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Rock forward",
+   "back": "Rock back",
+   "node": "horse",
+   "turn": [
+    0,
+    0,
+    -9
+   ]
+  }
+ ]
+}

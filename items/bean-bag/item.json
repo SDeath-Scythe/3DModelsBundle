@@ -1,0 +1,25 @@
+{
+ "key": "bean-bag",
+ "title": "Bean bag",
+ "title_a": "Bean bag",
+ "title_b": "small and soft",
+ "accent": "#e9b44c",
+ "text": "A small bean bag with six seams and a loop to carry it.",
+ "hero": [
+  -0.5,
+  0.5,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Cloth",
+   "material": "foam_mustard",
+   "colors": [
+    "#e9b44c",
+    "#6fa3bf",
+    "#d99a9a"
+   ]
+  }
+ ],
+ "moves": []
+}

@@ -1,0 +1,25 @@
+{
+ "key": "stage-drape",
+ "title": "Stage drape",
+ "title_a": "Stage drape",
+ "title_b": "white cloth and small lights",
+ "accent": "#b48a3c",
+ "text": "The wall of soft white cloth behind the couple, with small lights between the folds.",
+ "hero": [
+  -0.45,
+  0.12,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Cloth",
+   "material": "fabric_ivory",
+   "colors": [
+    "#efe7d8",
+    "#e3c1ba",
+    "#c8d3cf"
+   ]
+  }
+ ],
+ "moves": []
+}

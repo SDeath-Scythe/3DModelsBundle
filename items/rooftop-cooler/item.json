@@ -1,0 +1,46 @@
+{
+ "key": "rooftop-cooler",
+ "title": "Rooftop cooler",
+ "title_a": "Rooftop cooler",
+ "title_b": "two big fans",
+ "accent": "#4f86a8",
+ "text": "The machine on the roof that makes the cold air for the whole hotel. Its two fans turn.",
+ "hero": [
+  -0.6,
+  0.55,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "House",
+   "material": "steel_light",
+   "colors": [
+    "#e4e5e2",
+    "#c9bfa9",
+    "#8f9ba3"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Turn the fans",
+   "back": "Turn them back",
+   "node": "fan_1",
+   "turn": [
+    0,
+    720,
+    0
+   ],
+   "also": [
+    {
+     "node": "fan_2",
+     "turn": [
+      0,
+      -720,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

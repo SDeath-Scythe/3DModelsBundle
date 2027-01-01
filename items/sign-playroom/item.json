@@ -1,0 +1,25 @@
+{
+ "key": "sign-playroom",
+ "title": "Playroom sign",
+ "title_a": "Playroom sign",
+ "title_b": "a cloud with balloons",
+ "accent": "#e07a5f",
+ "text": "A wooden cloud with three balloons that marks the door of the playroom.",
+ "hero": [
+  -0.4,
+  0.15,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Cloud",
+   "material": "paint_cream",
+   "colors": [
+    "#f4ead7",
+    "#cfdcd0",
+    "#d9e6ee"
+   ]
+  }
+ ],
+ "moves": []
+}

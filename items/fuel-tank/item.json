@@ -1,0 +1,25 @@
+{
+ "key": "fuel-tank",
+ "title": "Fuel tank",
+ "title_a": "Fuel tank",
+ "title_b": "diesel for the generator",
+ "accent": "#b3271e",
+ "text": "A small steel tank beside the generator, with a level glass that shows how much fuel is left.",
+ "hero": [
+  -0.6,
+  0.4,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Tank",
+   "material": "steel_light",
+   "colors": [
+    "#e4e5e2",
+    "#4f6f62",
+    "#d9b23c"
+   ]
+  }
+ ],
+ "moves": []
+}

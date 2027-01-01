@@ -1,0 +1,34 @@
+{
+ "key": "flower-stand",
+ "title": "Flower stand",
+ "title_a": "Flower stand",
+ "title_b": "a ball of flowers on gold legs",
+ "accent": "#b9485a",
+ "text": "A slim gold stand with a full ball of flowers, to stand along the aisle and beside the stage.",
+ "hero": [
+  -0.45,
+  0.25,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Flowers",
+   "material": "petal_blush",
+   "colors": [
+    "#e3aaa3",
+    "#f0c987",
+    "#b7a6d6"
+   ]
+  },
+  {
+   "label": "Stand",
+   "material": "gold_satin_metal",
+   "colors": [
+    "#c9a251",
+    "#f6f3ec",
+    "#232326"
+   ]
+  }
+ ],
+ "moves": []
+}
