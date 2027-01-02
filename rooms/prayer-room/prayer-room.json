@@ -1,0 +1,31 @@
+{
+ "key": "prayer-room",
+ "w": 3.3,
+ "d": 7.575,
+ "h": 2.79,
+ "tris": 461695,
+ "items": {
+  "wall-plain": 15,
+  "skirting": 17,
+  "cornice": 18,
+  "wall-door": 1,
+  "wall-tiled": 2,
+  "floor-lobby": 4,
+  "ceiling-room": 3,
+  "prayer-carpet": 8,
+  "wash-station": 2,
+  "wash-stool": 2,
+  "hand-dryer": 1,
+  "floor-bin": 1,
+  "lattice-screen": 2,
+  "shoe-rack": 1,
+  "wall-hook": 3,
+  "mihrab-panel": 1,
+  "qibla-sign": 1,
+  "prayer-clock": 1,
+  "book-stand": 1,
+  "light-switch": 1,
+  "ceiling-light": 3,
+  "room-door": 1
+ }
+}

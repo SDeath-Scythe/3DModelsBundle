@@ -1,0 +1,95 @@
+{
+ "key": "prayer-room",
+ "title": "Hotel prayer room",
+ "title_a": "Prayer room",
+ "title_b": "with a place to wash",
+ "accent": "#2c5a55",
+ "text": "Shoes come off at the door, two places to wash stand behind a carved screen, and the green carpet has sixteen places up to the niche.",
+ "hero": [
+  0.6,
+  0.8,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Open the door",
+   "back": "Close the door",
+   "node": "room-door_1/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  }
+ ],
+ "cutaway": {
+  "wall_back": [
+   0,
+   0,
+   -1
+  ],
+  "wall_front": [
+   0,
+   0,
+   1
+  ],
+  "wall_left": [
+   -1,
+   0,
+   0
+  ],
+  "wall_right": [
+   1,
+   0,
+   0
+  ],
+  "ceiling": [
+   0,
+   1,
+   0
+  ]
+ },
+ "exposure": 0.82,
+ "inside": [
+  {
+   "label": "From the door",
+   "eye": [
+    0.95,
+    1.6,
+    3.3
+   ],
+   "look": [
+    -0.25,
+    1.0,
+    -2.2
+   ]
+  },
+  {
+   "label": "Washing place",
+   "eye": [
+    1.2,
+    1.5,
+    1.8
+   ],
+   "look": [
+    -1.5,
+    0.6,
+    2.5
+   ]
+  },
+  {
+   "label": "On the carpet",
+   "eye": [
+    0.1,
+    1.3,
+    0.6
+   ],
+   "look": [
+    0,
+    1.1,
+    -3.6
+   ]
+  }
+ ]
+}

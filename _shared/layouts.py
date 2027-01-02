@@ -364,7 +364,8 @@ def prayer_room(R):
     for i in range(2):
         for j in range(4): R.put("prayer-carpet", x0 + a * (i + .5), C + b * (j + .5), .0005).scale = (a / 1.2, b / 1.2, 1)
     for y in (1.52, 2.36): R.on("left", "wash-station", y); R.put("wash-stool", x0 + .92, y)
-    R.on("front", "hand-dryer", x0 + .55, 1.15); R.put("floor-bin", x0 + 1.22, y0 + .20); R.put("lattice-screen", x0 + .63, C - .17)
+    R.on("front", "hand-dryer", x0 + .55, 1.15); R.put("floor-bin", x0 + 1.22, y0 + .20)
+    for s in (0, 180): R.put("lattice-screen", x0 + .63, C - .20 + (.003 if s else -.003), 0, s).scale.y = .5         # two thin ones back to back, carved on both sides
     R.on("right", "shoe-rack", 2.25)
     for i in range(3): R.on("right", "wall-hook", 1.95 + .30 * i, 1.70)
     R.on("back", "mihrab-panel", m); R.on("right", "qibla-sign", 4.35, 1.62); R.on("left", "prayer-clock", 4.35, 1.62)
