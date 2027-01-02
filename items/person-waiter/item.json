@@ -1,0 +1,25 @@
+{
+ "key": "person-waiter",
+ "title": "Waiter",
+ "title_a": "The waiter",
+ "title_b": "with a tray of drinks",
+ "accent": "#4b4f56",
+ "text": "A waiter in a black waistcoat, bow tie and long apron, with three cold drinks on a tray.",
+ "hero": [
+  -0.45,
+  0.18,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Apron",
+   "material": "apron_grey",
+   "colors": [
+    "#4b4f56",
+    "#6b2f35",
+    "#2f4a42"
+   ]
+  }
+ ],
+ "moves": []
+}

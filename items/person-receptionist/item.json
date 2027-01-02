@@ -1,0 +1,34 @@
+{
+ "key": "person-receptionist",
+ "title": "Receptionist",
+ "title_a": "The receptionist",
+ "title_b": "at the front desk",
+ "accent": "#22304a",
+ "text": "A receptionist in a navy suit with a cream scarf and a brass badge, hands folded, ready to check a guest in.",
+ "hero": [
+  -0.45,
+  0.18,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Suit",
+   "material": "suit_blue",
+   "colors": [
+    "#22304a",
+    "#5b2f3a",
+    "#2f4a42"
+   ]
+  },
+  {
+   "label": "Scarf",
+   "material": "scarf_cream",
+   "colors": [
+    "#dcc9ae",
+    "#c99a94",
+    "#8fa3ad"
+   ]
+  }
+ ],
+ "moves": []
+}

@@ -1,0 +1,34 @@
+{
+ "key": "person-child",
+ "title": "Child with a ball",
+ "title_a": "A child",
+ "title_b": "ready to play",
+ "accent": "#4a6b93",
+ "text": "A child in a yellow top and a denim pinafore, holding a striped ball.",
+ "hero": [
+  -0.45,
+  0.18,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Pinafore",
+   "material": "pinafore_denim",
+   "colors": [
+    "#4a6b93",
+    "#7a5a86",
+    "#5f8a6c"
+   ]
+  },
+  {
+   "label": "Top",
+   "material": "top_yellow",
+   "colors": [
+    "#eebb45",
+    "#f1ece0",
+    "#e59a86"
+   ]
+  }
+ ],
+ "moves": []
+}

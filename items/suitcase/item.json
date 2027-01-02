@@ -1,0 +1,25 @@
+{
+ "key": "suitcase",
+ "title": "Suitcase",
+ "title_a": "A suitcase",
+ "title_b": "on four wheels",
+ "accent": "#5f7a6c",
+ "text": "A hard sage suitcase with its handle up, to stand beside an arriving guest.",
+ "hero": [
+  -0.55,
+  0.35,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Shell",
+   "material": "shell_sage",
+   "colors": [
+    "#7f9a8c",
+    "#c9a46a",
+    "#7b2f35"
+   ]
+  }
+ ],
+ "moves": []
+}

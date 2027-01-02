@@ -1,0 +1,25 @@
+{
+ "key": "person-guest-phone",
+ "title": "Seated guest with a phone",
+ "title_a": "A seated guest",
+ "title_b": "reading a phone",
+ "accent": "#6d7355",
+ "text": "A guest in an olive shirt and sand trousers, sitting back and reading a phone.",
+ "hero": [
+  -0.45,
+  0.18,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Shirt",
+   "material": "shirt_olive",
+   "colors": [
+    "#6d7355",
+    "#3f5870",
+    "#b5654a"
+   ]
+  }
+ ],
+ "moves": []
+}

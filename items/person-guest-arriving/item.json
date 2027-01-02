@@ -1,0 +1,25 @@
+{
+ "key": "person-guest-arriving",
+ "title": "Guest arriving",
+ "title_a": "A guest",
+ "title_b": "who has just arrived",
+ "accent": "#b88a5a",
+ "text": "A guest in a camel coat and jeans, one hand ready for the handle of a suitcase.",
+ "hero": [
+  -0.45,
+  0.18,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Coat",
+   "material": "coat_camel",
+   "colors": [
+    "#b88a5a",
+    "#5f6b5c",
+    "#8c3f35"
+   ]
+  }
+ ],
+ "moves": []
+}

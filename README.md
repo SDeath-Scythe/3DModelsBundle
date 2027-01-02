@@ -1,6 +1,6 @@
 # 3D models bundle
 
-A hotel in 3D, made of **388 separate pieces**. The pieces are put together into **24 rooms, a hotel building and the town around it**, and you can use them again for other places.
+A hotel in 3D, made of **397 separate pieces**. The pieces are put together into **24 rooms, a hotel building and the town around it**, and you can use them again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To walk through the whole hotel:** see [the walkthrough](walkthrough).
@@ -10,6 +10,7 @@ A hotel in 3D, made of **388 separate pieces**. The pieces are put together into
 ## Contents
 
 - [Rooms and building](#rooms-and-building) (26)
+- [People](#people) (9)
 - [Beds and bedroom furniture](#beds-and-bedroom-furniture) (10)
 - [Bedroom fittings and decoration](#bedroom-fittings-and-decoration) (11)
 - [Small room items](#small-room-items) (9)
@@ -75,6 +76,20 @@ A hotel in 3D, made of **388 separate pieces**. The pieces are put together into
 | <a href="rooms/library"><img src="rooms/library/renders/01_overview.jpg" width="170" alt="Library"></a> | **[Library](rooms/library)**<br>A small library with seven walnut bookcases, a rolling ladder, leather armchairs, a globe and a reading table by the window.<br>7.20 x 4.80 m, 2.70 m high.<br>[Viewer](rooms/library/library.html) or [GLB file](rooms/library/library.glb) |
 | <a href="rooms/laundry-room"><img src="rooms/laundry-room/renders/01_overview.jpg" width="170" alt="Laundry room"></a> | **[Laundry room](rooms/laundry-room)**<br>The housekeeping laundry with three washing machines, three dryers, linen shelves, a folding table, an ironing board and the carts.<br>4.80 x 4.80 m, 2.70 m high.<br>[Viewer](rooms/laundry-room/laundry-room.html) or [GLB file](rooms/laundry-room/laundry-room.glb) |
 | <a href="rooms/courtyard"><img src="rooms/courtyard/renders/01_overview.jpg" width="170" alt="Courtyard"></a> | **[Courtyard](rooms/courtyard)**<br>An open court with a fountain and a covered walk round it behind twenty horseshoe arches.<br>12.60 x 12.60 m between the walls.<br>[Viewer](rooms/courtyard/courtyard.html) or [GLB file](rooms/courtyard/courtyard.glb) |
+
+## People
+
+| Picture | Model |
+|---|---|
+| <a href="items/person-receptionist"><img src="items/person-receptionist/renders/01_hero_three_quarter.jpg" width="170" alt="Receptionist"></a> | **[Receptionist](items/person-receptionist)**<br>A standing receptionist in a navy trouser suit, with a cream scarf and a blank badge.<br>0.53 m wide, 0.36 m deep, 1.67 m high.<br>[Viewer](items/person-receptionist/person-receptionist.html) or [GLB file](items/person-receptionist/person-receptionist.glb) |
+| <a href="items/person-waiter"><img src="items/person-waiter/renders/01_hero_three_quarter.jpg" width="170" alt="Waiter"></a> | **[Waiter](items/person-waiter)**<br>A standing waiter in a waistcoat, bow tie and long apron, carrying a tray with three drinks.<br>0.82 m wide, 0.67 m deep, 1.79 m high.<br>[Viewer](items/person-waiter/person-waiter.html) or [GLB file](items/person-waiter/person-waiter.glb) |
+| <a href="items/person-guest-dishdasha"><img src="items/person-guest-dishdasha/renders/01_hero_three_quarter.jpg" width="170" alt="Guest in a dishdasha"></a> | **[Guest in a dishdasha](items/person-guest-dishdasha)**<br>A standing guest in a long white dishdasha, an embroidered cap and sandals.<br>0.70 m wide, 0.48 m deep, 1.73 m high.<br>[Viewer](items/person-guest-dishdasha/person-guest-dishdasha.html) or [GLB file](items/person-guest-dishdasha/person-guest-dishdasha.glb) |
+| <a href="items/person-guest-abaya"><img src="items/person-guest-abaya/renders/01_hero_three_quarter.jpg" width="170" alt="Guest in an abaya"></a> | **[Guest in an abaya](items/person-guest-abaya)**<br>A standing guest in a plum abaya with a gold edge, a rose scarf and a handbag.<br>0.61 m wide, 0.52 m deep, 1.65 m high.<br>[Viewer](items/person-guest-abaya/person-guest-abaya.html) or [GLB file](items/person-guest-abaya/person-guest-abaya.glb) |
+| <a href="items/person-guest-arriving"><img src="items/person-guest-arriving/renders/01_hero_three_quarter.jpg" width="170" alt="Guest arriving"></a> | **[Guest arriving](items/person-guest-arriving)**<br>A standing guest in a long camel coat, jumper and jeans, one hand ready for a suitcase handle.<br>0.60 m wide, 0.46 m deep, 1.71 m high.<br>[Viewer](items/person-guest-arriving/person-guest-arriving.html) or [GLB file](items/person-guest-arriving/person-guest-arriving.glb) |
+| <a href="items/person-guest-phone"><img src="items/person-guest-phone/renders/01_hero_three_quarter.jpg" width="170" alt="Seated guest with a phone"></a> | **[Seated guest with a phone](items/person-guest-phone)**<br>A seated guest in an olive shirt and sand trousers, reading a phone.<br>0.61 m wide, 0.87 m deep, 1.35 m high.<br>[Viewer](items/person-guest-phone/person-guest-phone.html) or [GLB file](items/person-guest-phone/person-guest-phone.glb) |
+| <a href="items/person-guest-coffee"><img src="items/person-guest-coffee/renders/01_hero_three_quarter.jpg" width="170" alt="Seated guest with a coffee"></a> | **[Seated guest with a coffee](items/person-guest-coffee)**<br>A seated guest in a terracotta dress, one hand on the table and a cup of coffee in the other.<br>0.54 m wide, 0.70 m deep, 1.34 m high.<br>[Viewer](items/person-guest-coffee/person-guest-coffee.html) or [GLB file](items/person-guest-coffee/person-guest-coffee.glb) |
+| <a href="items/person-child"><img src="items/person-child/renders/01_hero_three_quarter.jpg" width="170" alt="Child with a ball"></a> | **[Child with a ball](items/person-child)**<br>A standing child in a yellow top and a denim pinafore, holding a striped ball.<br>0.39 m wide, 0.48 m deep, 1.14 m high.<br>[Viewer](items/person-child/person-child.html) or [GLB file](items/person-child/person-child.glb) |
+| <a href="items/suitcase"><img src="items/suitcase/renders/01_hero_three_quarter.jpg" width="170" alt="Suitcase"></a> | **[Suitcase](items/suitcase)**<br>A hard suitcase on four wheels, with its handle up.<br>0.44 m wide, 0.24 m deep, 1.01 m high.<br>[Viewer](items/suitcase/suitcase.html) or [GLB file](items/suitcase/suitcase.glb) |
 
 ## Beds and bedroom furniture
 
@@ -631,9 +646,8 @@ A hotel in 3D, made of **388 separate pieces**. The pieces are put together into
 
 ## Not done yet
 
-Picked and on the way, in this order. Each one goes up as soon as it's ready.
+Picked and on the way, in this order. The people above are ready as models and take their places in the walkthrough together with the pieces below. Each one goes up as soon as it's ready.
 
-- **People:** a receptionist, a waiter and a few guests.
 - **Wheelchair access:** a ramp beside the entrance steps, and a bedroom with a wider bathroom.
 - **Prayer room:** carpet, qibla sign, shoe rack and a washing area.
 - **Sound in the walkthrough:** the fountain, quiet lobby music and the lift bell.

@@ -1,0 +1,18 @@
+"""A guest who sits and reads his phone: olive shirt, sand trousers, short beard. Made for a seat 0.44 m high; the middle of the seat is the origin."""
+import sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "_shared"))
+from people import *
+a = args(); root = start("person-guest-phone")
+look = dict(skin="#d09a72", hair="#2a1b13", eye="#3b2a1c", jaw=1.06, nose=1.08, lips=.95, smile=.55, lid=.72, brow=.0040, brow_z=.1325, lip="#a5625a", gaze=(0, 22))
+B = Body(MAN, (0, .100, .535), (0, -6, 0), elbow={-1: (-.245, .020, .735), 1: (.240, -.010, .740)}, wrist={-1: (-.135, -.215, .640), 1: (.085, -.250, .800)}, knee={-1: (-.125, -.345, .520), 1: (.120, -.350, .525)}, ankle={-1: (-.120, -.330, .095), 1: (.140, -.400, .095)}, hip=.092)
+olive, sand, skin, shoe_m, sole, black, scr = mat("shirt_olive", "#6d7355", .80, normal="linen_n.jpg", nstr=.3, sheen=.1), mat("trousers_sand", "#c8b08a", .85, normal="weave_n.jpg", nstr=.25), mat("skin", look["skin"], .55), mat("shoe_tan", "#8a5532", .35, coat=.3), mat("sole_dark", "#2a1c12", .7), mat("phone_black", "#121316", .15, coat=.6), mat("phone_screen", "#dfe9f2", .2, emit="#cfe0f0", estr=.6)
+H = At(B.T.out((0, -.008, .562)), turn(4, 22), 1.03); shirt = lambda P: melt(.030, B.trunk(P) - .010, B.sleeve(P, -1, .013, .34), B.sleeve(P, 1, .013, .34)) + creases(B, P, 3, .011)
+def shirt2(P): q = B.T.to(P); return smax(smax(shirt(P), -.045 - q[:, 2], .006), -np.maximum(np.abs(q[:, 0]) - (q[:, 2] - .455) * .42, q[:, 1]) * .92, .002)
+skin_of("shirt", shirt2, *B.box(.10), .0058, root, olive, 5200, uv=.1); skin_of("placket", patch(shirt, B.T, [(-.014, .455), (.014, .455), (.014, -.03), (-.014, -.03)], -.002, .0028), B.T.out((-.03, -.25, -.05)), B.T.out((.03, .05, .48)), .0032, root, olive, 500, uv=.1); buttons(root, "button", shirt, B.T, [(0, .43 - .085 * i) for i in range(5)], sand, .0052); collar(root, H, B, olive, .0655, z=.540, front=.022)
+for k, n in ((-1, "left"), (1, "right")): b, c = np.asarray(B.el[k], float), np.asarray(B.wr[k], float); skin_of(f"forearm_{n}", lambda P: smin(limb(P, b + .45 * (c - b), b + .8 * (c - b), .039, .033), limb(P, b + .8 * (c - b), c, .033, .028), .01), np.minimum(b, c) - .06, np.maximum(b, c) + .06, .0045, root, skin, 400)
+trousers(B, root, sand, .012, .7, tris=3200, lo=(-.28, -.52, .04), hi=(.28, .28, .66), depth=.009); head(root, H, look, (B.T.out((0, .014, .53)), .057, .052), 5000)
+hr = short_hair(look, .026, .007, side=.104); skin_of("hair", lambda P: hr(H.to(P)), H.o - .16, H.o + V(.15, .17, .30), .0030, root, streaks(look["hair"], "hair_dark"), 2800, uv=.05); bd = beard(look, .0035); skin_of("beard", lambda P: bd(H.to(P)), H.o - .15, H.o + V(.12, .14, .17), .0022, root, streaks(look["hair"], "hair_dark"), 2400, uv=.05)
+hand(root, "hand_left", hand_at(B.wr[-1], (.25, -1, -.25), (-.1, -.2, 1), 1), skin, side=1, curl=(.12, .16, .20, .24), thumb=(.3, .2)); rh = hand_at(B.wr[1], (-.10, -.62, .78), (.25, -.85, -.55), -1); hand(root, "hand_right", rh, skin, side=-1, curl=(.42, .46, .50, .55), thumb=(.0, .9))
+A = At(rh.out((.004, .034, -.098)), rh.M @ turn(0, 0, 0)); bm = bmesh.new(); bm_box(bm, (.074, .0085, .152), (0, 0, -.020), .0038, 3); pin(root, "phone", A, bm, black); bm = bmesh.new(); bm_box(bm, (.067, .0012, .142), (0, .0044, -.020), .0004); pin(root, "phone_screen", A, bm, scr)
+for k, n in ((-1, "left"), (1, "right")): shoe(root, f"shoe_{n}", (B.an[k][0], B.an[k][1], 0), k * 10, shoe_m, sole, size=1.03)
+finish(a, {"02_face": dict(direction=(-.35, -1, .05), box=((-.18, -.25, 1.00), (.18, 0, 1.40)), lens=85), "03_phone": dict(direction=(.6, .5, 1), box=((-.15, -.5, .6), (.25, -.15, 1.0)), lens=60)}, hero=(-.55, -1, .25))

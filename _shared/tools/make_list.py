@@ -13,6 +13,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 KEEP = "## Not done yet"
 
 GROUPS = [
+    ("People", "person-receptionist person-waiter person-guest-dishdasha person-guest-abaya person-guest-arriving person-guest-phone person-guest-coffee person-child suitcase"),
     ("Beds and bedroom furniture", "double-bed single-bed headboard-double headboard-twin bedside-table wardrobe desk "
      "round-table tub-armchair coat-stand"),
     ("Bedroom fittings and decoration", "curtains rug wall-hanging-red wall-hanging-brown oval-mirror reading-lamp telephone tv split-ac light-switch key-card-switch"),
@@ -65,7 +66,9 @@ GROUPS = [
     ("Power, roof machines and cameras", "generator fuel-tank solar-panel satellite-dish antenna-mast rooftop-cooler dome-camera bullet-camera camera-screen"),
     ("Front office", "office-desk filing-cabinet office-printer key-cabinet shift-board"),
 ]
-NAMES = {"ceiling-grid-led": "Ceiling grid with LED panels", "cassette-ac": "Cassette AC", "tv": "TV", "split-ac": "Split AC", "headboard-double": "Double headboard", "headboard-twin": "Twin headboard"}
+NAMES = {"person-receptionist": "Receptionist", "person-waiter": "Waiter", "person-guest-dishdasha": "Guest in a dishdasha", "person-guest-abaya": "Guest in an abaya", "person-guest-arriving": "Guest arriving", "person-guest-phone": "Seated guest with a phone",
+         "person-guest-coffee": "Seated guest with a coffee", "person-child": "Child with a ball",
+         "ceiling-grid-led": "Ceiling grid with LED panels", "cassette-ac": "Cassette AC", "tv": "TV", "split-ac": "Split AC", "headboard-double": "Double headboard", "headboard-twin": "Twin headboard"}
 ROOMS = "hotel-building street ground-floor middle-floor bedroom-floor roof-floor lift-lobby guest-room guest-room-blue guest-room-terracotta twin-room apartment corridor reception restaurant meeting-room gym billiard-room event-hall wedding-hall hammam spa playroom library laundry-room courtyard".split()
 
 

@@ -1,0 +1,25 @@
+{
+ "key": "person-guest-coffee",
+ "title": "Seated guest with a coffee",
+ "title_a": "A seated guest",
+ "title_b": "with a cup of coffee",
+ "accent": "#b2583d",
+ "text": "A guest in a terracotta dress, sitting at a table with a cup of coffee in one hand.",
+ "hero": [
+  -0.45,
+  0.18,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Dress",
+   "material": "dress_terracotta",
+   "colors": [
+    "#b2583d",
+    "#2f5d62",
+    "#c9a14a"
+   ]
+  }
+ ],
+ "moves": []
+}

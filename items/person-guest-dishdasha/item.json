@@ -1,0 +1,25 @@
+{
+ "key": "person-guest-dishdasha",
+ "title": "Guest in a dishdasha",
+ "title_a": "A guest",
+ "title_b": "in a white dishdasha",
+ "accent": "#9a8457",
+ "text": "A guest in a long white dishdasha and an embroidered cap, standing with the hands behind the back.",
+ "hero": [
+  -0.45,
+  0.18,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Dishdasha",
+   "material": "dishdasha_white",
+   "colors": [
+    "#f6f3ec",
+    "#d9c9a8",
+    "#9fb0b8"
+   ]
+  }
+ ],
+ "moves": []
+}

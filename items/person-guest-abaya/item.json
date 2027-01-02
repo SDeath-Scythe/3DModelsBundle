@@ -1,0 +1,34 @@
+{
+ "key": "person-guest-abaya",
+ "title": "Guest in an abaya",
+ "title_a": "A guest",
+ "title_b": "in a plum abaya",
+ "accent": "#3d2233",
+ "text": "A guest in a plum abaya with a gold edge, a rose scarf and a small leather handbag.",
+ "hero": [
+  -0.45,
+  0.18,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Abaya",
+   "material": "abaya_plum",
+   "colors": [
+    "#3d2233",
+    "#1f2024",
+    "#23434a"
+   ]
+  },
+  {
+   "label": "Scarf",
+   "material": "scarf_rose",
+   "colors": [
+    "#c99a94",
+    "#dcc9ae",
+    "#7f8fa0"
+   ]
+  }
+ ],
+ "moves": []
+}
