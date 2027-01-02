@@ -74,7 +74,7 @@ sys.path.insert(0, str(ROOT / "restaurant"))
 import pieces  # noqa: E402  the restaurant's list: key, name and description of each piece
 RESTAURANT = [(f"Restaurant: {t[0].lower() + t[1:]}", pieces.rows(r)) for t, r in pieces.SETS]
 GROUPS += [(t, " ".join(k for k, *_ in r if (ROOT / "items" / k / "NOTES.md").exists())) for t, r in RESTAURANT]
-ROOMS = "hotel-building street ground-floor middle-floor bedroom-floor roof-floor lift-lobby guest-room guest-room-blue guest-room-terracotta twin-room accessible-room apartment corridor reception restaurant meeting-room gym billiard-room event-hall wedding-hall hammam spa playroom library laundry-room courtyard prayer-room".split()
+ROOMS = "hotel-building street ground-floor middle-floor bedroom-floor roof-floor lift-lobby guest-room guest-room-blue guest-room-terracotta twin-room accessible-room apartment corridor reception restaurant meeting-room gym billiard-room event-hall wedding-hall hammam spa playroom library laundry-room courtyard prayer-room lounge-building lounge-street lounge-ground lounge-upper lounge-roof".split()
 
 
 def named(folder):
@@ -148,10 +148,11 @@ def main():
     rooms = "Rooms and building"
     out = ["# 3D models bundle", "",
            f"A hotel and a restaurant in 3D, made of **{len(listed)} separate pieces**. The pieces are put together into "
-           f"**{len(rooms_done) - 2} rooms, a hotel building and the town around it**, and you can use them again for other places. The restaurant is being built: [what is done so far](restaurant).", "",
+           f"**{sum(not k.startswith('lounge-') for k in rooms_done) - 2} hotel rooms and floors, a hotel building, a two-floor restaurant with a roof terrace, and a town around each of them**. You can use the pieces again for other places.", "",
            "- **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in "
            "your browser.",
            *(["- **To walk through the whole hotel:** see [the walkthrough](walkthrough)."] if (ROOT / "walkthrough/README.md").exists() else []),
+           *(["- **To walk through the whole restaurant:** see [its walkthrough](restaurant/walkthrough), and [its blueprint and pieces](restaurant)."] if (ROOT / "restaurant/walkthrough/README.md").exists() else []),
            *(["- **To hear the sounds of the hotel:** see [the sounds](sounds)."] if (ROOT / "sounds/README.md").exists() else []),
            "- **To use a model on a website:** take its GLB file.",
            "- **To make a new one:** follow [How we make the models](HOW-WE-MAKE-MODELS.md).", "",

@@ -45,6 +45,7 @@ class Room:
         self.lib, self.n, self.groups, self.same, self.trimmed, self.cell, self.cells = {}, {}, {}, {}, {}, None, {}
         self.ceilings = []                                      # every ceiling, for the smoke detectors
         self.look, self.dyed = None, {}                          # a set of room colors, see looks.py
+        self.lift = 0.0                                          # height of the floor that is being placed, when several floors go into one room
         for g in groups:
             self.groups[g] = empty(g, self.root)
 
@@ -58,7 +59,7 @@ class Room:
         and which way it is turned. Everything placed inside the `with` block goes into nodes named group/cell."""
         old = (self.cell, self.x0, self.x1, self.y0, self.y1)
         self.cell = cell
-        self.cells.setdefault(cell, dict(x=x, y=y, z=z, turn=turn, box=[x0, x1, y0, y1], top={}))
+        self.cells.setdefault(cell, dict(x=x, y=y, z=z + self.lift, turn=turn, box=[x0, x1, y0, y1], top={}))
         self.zone(x0, x1, y0, y1)
         yield self.cells[cell]
         self.cell, self.x0, self.x1, self.y0, self.y1 = old

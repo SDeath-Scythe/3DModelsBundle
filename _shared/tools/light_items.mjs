@@ -8,7 +8,7 @@ const require = createRequire(path.join(import.meta.dirname, '../viewer/package.
 const { NodeIO, Logger } = require('@gltf-transform/core'), { ALL_EXTENSIONS } = require('@gltf-transform/extensions'), sharp = require('sharp');
 const { dedup, join, prune, weld, simplify, textureCompress } = require('@gltf-transform/functions'), { MeshoptSimplifier } = require('meshoptimizer');
 const ROOT = path.join(import.meta.dirname, '..', '..'), OUT = path.join(ROOT, '_shared', 'light');
-const KEEP = ['bookcase', 'laundry-shelf', 'meeting-table', 'mirror-wall', 'sign-digits'];      // rooms change single parts of these
+const KEEP = ['bookcase', 'laundry-shelf', 'long-table', 'meeting-table', 'mirror-wall', 'sign-digits'];      // rooms change single parts of these
 const FINE = { 'flower-arch': .004, 'foam-mat': .0005, 'play-house': .0004, 'toy-shelf': .0008 };                              // the largest change allowed, where thin hoops would get corners and flat boards would get creases
 const io = new NodeIO().registerExtensions(ALL_EXTENSIONS);
 fs.mkdirSync(OUT, { recursive: true });

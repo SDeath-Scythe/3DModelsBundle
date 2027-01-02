@@ -1,0 +1,396 @@
+{
+ "key": "lounge-ground",
+ "title": "Restaurant ground floor",
+ "title_a": "Restaurant ground floor",
+ "title_b": "terrace, lounge and courtyard",
+ "accent": "#a4573a",
+ "text": "Guests come over the terrace into the lounge and order at the counter. Behind it are a hall with one long table, a courtyard with a tree and a stage, the stairs, the kitchen and the toilets. Pick a place, then tap the floor to walk.",
+ "hero": [
+  -0.6,
+  0.95,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Open the entrance",
+   "back": "Close the entrance",
+   "node": "entrance/door_left",
+   "turn": [
+    0,
+    80,
+    0
+   ],
+   "also": [
+    {
+     "node": "entrance/door_right",
+     "turn": [
+      0,
+      -80,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Fold the first glass wall",
+   "back": "Close the first glass wall",
+   "node": "folding-glass_1/leaf_1",
+   "turn": [
+    0,
+    82,
+    0
+   ],
+   "also": [
+    {
+     "node": "folding-glass_1/leaf_2",
+     "turn": [
+      0,
+      -164,
+      0
+     ]
+    },
+    {
+     "node": "folding-glass_1/leaf_4",
+     "turn": [
+      0,
+      -82,
+      0
+     ]
+    },
+    {
+     "node": "folding-glass_1/leaf_3",
+     "turn": [
+      0,
+      164,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Fold the second glass wall",
+   "back": "Close the second glass wall",
+   "node": "folding-glass_2/leaf_1",
+   "turn": [
+    0,
+    82,
+    0
+   ],
+   "also": [
+    {
+     "node": "folding-glass_2/leaf_2",
+     "turn": [
+      0,
+      -164,
+      0
+     ]
+    },
+    {
+     "node": "folding-glass_2/leaf_4",
+     "turn": [
+      0,
+      -82,
+      0
+     ]
+    },
+    {
+     "node": "folding-glass_2/leaf_3",
+     "turn": [
+      0,
+      164,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Fold the third glass wall",
+   "back": "Close the third glass wall",
+   "node": "folding-glass_3/leaf_1",
+   "turn": [
+    0,
+    82,
+    0
+   ],
+   "also": [
+    {
+     "node": "folding-glass_3/leaf_2",
+     "turn": [
+      0,
+      -164,
+      0
+     ]
+    },
+    {
+     "node": "folding-glass_3/leaf_4",
+     "turn": [
+      0,
+      -82,
+      0
+     ]
+    },
+    {
+     "node": "folding-glass_3/leaf_3",
+     "turn": [
+      0,
+      164,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Open the way to the courtyard",
+   "back": "Close the way to the courtyard",
+   "node": "arched-door-wall_1/door_left",
+   "turn": [
+    0,
+    -80,
+    0
+   ],
+   "also": [
+    {
+     "node": "arched-door-wall_1/door_right",
+     "turn": [
+      0,
+      80,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Open the hall",
+   "back": "Close the hall",
+   "node": "arched-door-wall_2/door_left",
+   "turn": [
+    0,
+    -80,
+    0
+   ],
+   "also": [
+    {
+     "node": "arched-door-wall_2/door_right",
+     "turn": [
+      0,
+      80,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Open the kitchen",
+   "back": "Close the kitchen",
+   "node": "kitchen_door/door_leaf",
+   "turn": [
+    0,
+    75,
+    0
+   ]
+  },
+  {
+   "label": "Open the washroom",
+   "back": "Close the washroom",
+   "node": "wash_door/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open the women's toilet",
+   "back": "Close the women's toilet",
+   "node": "wc1_door/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open the men's toilet",
+   "back": "Close the men's toilet",
+   "node": "wc2_door/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open the delivery door",
+   "back": "Close the delivery door",
+   "node": "supply_door/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  }
+ ],
+ "cutaway": {
+  "wall_back": [
+   0,
+   0,
+   -1
+  ],
+  "wall_front": [
+   0,
+   0,
+   1
+  ],
+  "wall_left": [
+   -1,
+   0,
+   0
+  ],
+  "wall_right": [
+   1,
+   0,
+   0
+  ],
+  "ceiling": [
+   0,
+   1,
+   0
+  ]
+ },
+ "exposure": 0.85,
+ "instance": true,
+ "floors": [
+  0.0,
+  0.175,
+  0.35,
+  0.525,
+  0.7,
+  0.875,
+  1.05,
+  1.225,
+  1.4,
+  1.575,
+  1.75,
+  1.925,
+  2.1,
+  2.275,
+  2.45,
+  2.625,
+  2.8,
+  2.975,
+  3.15,
+  3.325,
+  3.5,
+  3.675,
+  3.85,
+  4.025,
+  4.2
+ ],
+ "inside": [
+  {
+   "label": "Terrace",
+   "eye": [
+    3.6,
+    1.6,
+    4.2
+   ],
+   "look": [
+    -6,
+    1.2,
+    1.2
+   ]
+  },
+  {
+   "label": "Lounge",
+   "eye": [
+    7.6,
+    1.6,
+    -2.0
+   ],
+   "look": [
+    -4,
+    1.2,
+    -6.0
+   ]
+  },
+  {
+   "label": "Order counter",
+   "eye": [
+    3.2,
+    1.6,
+    -3.4
+   ],
+   "look": [
+    7.0,
+    1.2,
+    -7.4
+   ]
+  },
+  {
+   "label": "Courtyard hall",
+   "eye": [
+    -4.3,
+    1.6,
+    -9.3
+   ],
+   "look": [
+    -6.6,
+    1.2,
+    -16
+   ]
+  },
+  {
+   "label": "Courtyard",
+   "eye": [
+    1.9,
+    1.6,
+    -9.4
+   ],
+   "look": [
+    -1.6,
+    1.6,
+    -15.4
+   ]
+  },
+  {
+   "label": "By the stairs",
+   "eye": [
+    3.75,
+    1.6,
+    -9.3
+   ],
+   "look": [
+    7.4,
+    1.8,
+    -10.2
+   ]
+  },
+  {
+   "label": "Kitchen",
+   "eye": [
+    3.7,
+    1.6,
+    -11.9
+   ],
+   "look": [
+    7.6,
+    1.2,
+    -13.4
+   ]
+  },
+  {
+   "label": "Washroom",
+   "eye": [
+    8,
+    1.6,
+    -15.9
+   ],
+   "look": [
+    4,
+    1.2,
+    -15.4
+   ]
+  }
+ ]
+}

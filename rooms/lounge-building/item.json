@@ -1,0 +1,206 @@
+{
+ "key": "lounge-building",
+ "title": "Restaurant building",
+ "title_a": "Restaurant building",
+ "title_b": "seen from the street",
+ "accent": "#a4573a",
+ "text": "Two floors and a roof terrace in white plaster, with a wide window over the street, a red slatted canopy and a terrace four steps up. Stand in front, then tap the ground to walk.",
+ "hero": [
+  -0.6,
+  0.12,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Plaster",
+   "material": "render_white",
+   "colors": [
+    "#eeebe4",
+    "#d9c9ae",
+    "#b9b4ab"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Open the entrance",
+   "back": "Close the entrance",
+   "node": "entrance/door_left",
+   "turn": [
+    0,
+    80,
+    0
+   ],
+   "also": [
+    {
+     "node": "entrance/door_right",
+     "turn": [
+      0,
+      -80,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Fold the first glass wall",
+   "back": "Close the first glass wall",
+   "node": "folding-glass_1/leaf_1",
+   "turn": [
+    0,
+    82,
+    0
+   ],
+   "also": [
+    {
+     "node": "folding-glass_1/leaf_2",
+     "turn": [
+      0,
+      -164,
+      0
+     ]
+    },
+    {
+     "node": "folding-glass_1/leaf_4",
+     "turn": [
+      0,
+      -82,
+      0
+     ]
+    },
+    {
+     "node": "folding-glass_1/leaf_3",
+     "turn": [
+      0,
+      164,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Fold the second glass wall",
+   "back": "Close the second glass wall",
+   "node": "folding-glass_2/leaf_1",
+   "turn": [
+    0,
+    82,
+    0
+   ],
+   "also": [
+    {
+     "node": "folding-glass_2/leaf_2",
+     "turn": [
+      0,
+      -164,
+      0
+     ]
+    },
+    {
+     "node": "folding-glass_2/leaf_4",
+     "turn": [
+      0,
+      -82,
+      0
+     ]
+    },
+    {
+     "node": "folding-glass_2/leaf_3",
+     "turn": [
+      0,
+      164,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Fold the third glass wall",
+   "back": "Close the third glass wall",
+   "node": "folding-glass_3/leaf_1",
+   "turn": [
+    0,
+    82,
+    0
+   ],
+   "also": [
+    {
+     "node": "folding-glass_3/leaf_2",
+     "turn": [
+      0,
+      -164,
+      0
+     ]
+    },
+    {
+     "node": "folding-glass_3/leaf_4",
+     "turn": [
+      0,
+      -82,
+      0
+     ]
+    },
+    {
+     "node": "folding-glass_3/leaf_3",
+     "turn": [
+      0,
+      164,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "outside": true,
+ "exposure": 0.9,
+ "instance": true,
+ "floors": [
+  0,
+  0.12,
+  0.27,
+  0.42,
+  0.57,
+  0.72
+ ],
+ "inside": [
+  {
+   "label": "In front",
+   "eye": [
+    -5.5,
+    1.72,
+    14
+   ],
+   "look": [
+    2,
+    3.4,
+    0
+   ]
+  },
+  {
+   "label": "At the steps",
+   "eye": [
+    6,
+    1.72,
+    9.2
+   ],
+   "look": [
+    5.6,
+    2.2,
+    0
+   ]
+  },
+  {
+   "label": "On the terrace",
+   "eye": [
+    3.4,
+    2.32,
+    4.1
+   ],
+   "look": [
+    -6,
+    1.9,
+    1.2
+   ]
+  }
+ ]
+}

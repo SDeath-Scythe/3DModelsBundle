@@ -1,0 +1,119 @@
+{
+ "key": "lounge-upper",
+ "title": "Restaurant upper floor",
+ "title_a": "Restaurant upper floor",
+ "title_b": "lounge over the street, private room",
+ "accent": "#a4573a",
+ "text": "A long lounge behind a window as wide as the building, and a private room with one oval table for eight behind arched doors. Pick a place, then tap the floor to walk.",
+ "hero": [
+  -0.6,
+  0.95,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Open the private room",
+   "back": "Close the private room",
+   "node": "arched-door-wall_1/door_left",
+   "turn": [
+    0,
+    -80,
+    0
+   ],
+   "also": [
+    {
+     "node": "arched-door-wall_1/door_right",
+     "turn": [
+      0,
+      80,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "cutaway": {
+  "wall_back": [
+   0,
+   0,
+   -1
+  ],
+  "wall_front": [
+   0,
+   0,
+   1
+  ],
+  "wall_left": [
+   -1,
+   0,
+   0
+  ],
+  "wall_right": [
+   1,
+   0,
+   0
+  ],
+  "ceiling": [
+   0,
+   1,
+   0
+  ]
+ },
+ "exposure": 0.85,
+ "instance": true,
+ "inside": [
+  {
+   "label": "At the window",
+   "eye": [
+    -7.2,
+    1.6,
+    -2.3
+   ],
+   "look": [
+    4,
+    1.2,
+    1.4
+   ]
+  },
+  {
+   "label": "Upper lounge",
+   "eye": [
+    7.7,
+    1.6,
+    -2.5
+   ],
+   "look": [
+    -4,
+    1.2,
+    1
+   ]
+  },
+  {
+   "label": "Private room",
+   "eye": [
+    -4.4,
+    1.6,
+    -4.0
+   ],
+   "look": [
+    -6.6,
+    1.2,
+    -7.4
+   ]
+  },
+  {
+   "label": "At the stairs",
+   "eye": [
+    3.75,
+    1.6,
+    -9.3
+   ],
+   "look": [
+    5.0,
+    1.2,
+    -2.0
+   ]
+  }
+ ]
+}

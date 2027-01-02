@@ -1,0 +1,66 @@
+{
+ "key": "lounge-roof",
+ "title": "Restaurant roof terrace",
+ "title_a": "Restaurant roof terrace",
+ "title_b": "tables in the open air",
+ "accent": "#a4573a",
+ "text": "A wooden deck behind a white parapet, with tables, woven sofas, grass planters and slatted screens. The small house at the back holds the stairs.",
+ "hero": [
+  -0.6,
+  0.95,
+  1
+ ],
+ "swatches": [],
+ "moves": [],
+ "cutaway": {
+  "ceiling": [
+   0,
+   1,
+   0
+  ]
+ },
+ "outside": true,
+ "exposure": 0.82,
+ "instance": true,
+ "inside": [
+  {
+   "label": "On the deck",
+   "eye": [
+    -0.5,
+    1.6,
+    -7.2
+   ],
+   "look": [
+    -4,
+    0.9,
+    1
+   ]
+  },
+  {
+   "label": "By the sofas",
+   "eye": [
+    -3.6,
+    1.6,
+    -4.4
+   ],
+   "look": [
+    1.5,
+    0.9,
+    2.4
+   ]
+  },
+  {
+   "label": "Out of the stairs",
+   "eye": [
+    3.75,
+    1.6,
+    -8.9
+   ],
+   "look": [
+    -2,
+    1.1,
+    0
+   ]
+  }
+ ]
+}

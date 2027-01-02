@@ -132,12 +132,16 @@ slatted-screen|Slatted screen|orange-brown slats between black posts"""),
 ]
 REUSED = [
  ('People', 'person-waiter person-guest-dishdasha person-guest-abaya person-guest-phone person-guest-coffee person-child'),
- ('Counter and tables', 'bar-till card-reader coffee-machine back-bar bottle-fridge drink-menu tumbler-glass juice-dispenser plate-setting cup-and-saucer cruet-set bud-vase water-bottle'),
- ('Kitchen', 'gas-range extractor-hood steel-table pot-sink steel-fridge pass-dishwasher serving-pass wire-shelf stock-pot frying-pan utensil-rail chopping-board swing-door'),
- ('Toilets', 'toilet basin-wide mirror-tilt hand-dryer pedal-bin sign-men sign-women sign-access grab-rail wall-tiled wall-tiled-door'),
- ('Stairs, safety and air', 'stairs-ground exit-sign fire-extinguisher smoke-detector bullet-camera dome-camera light-switch party-speaker roof-box rooftop-cooler water-tank flat-roof'),
- ('Street', 'road-straight kerb pavement pavers street-lamp street-bollard litter-bin flat-house flat-house-b house-terrace shop-row office-block flats-block mosque city-bus parking-bays'),
+ ('Counter and tables', 'bar-till card-reader coffee-machine back-bar bottle-fridge drink-menu tumbler-glass juice-dispenser bud-vase'),
+ ('Kitchen', 'gas-range extractor-hood steel-table pot-sink steel-fridge pass-dishwasher serving-pass wire-shelf stock-pot frying-pan utensil-rail chopping-board swing-door ceiling-grid-led wall-plain'),
+ ('Toilets', 'toilet basin-wide mirror-tilt hand-dryer pedal-bin sign-men sign-women grab-rail toilet-brush toilet-roll-holder floor-bin bathroom-door wall-tiled wall-tiled-door wall-tiled-door-wide'),
+ ('Stairs, safety and air', 'stairs-ground terrace-railing fire-door exit-sign-door fire-extinguisher smoke-detector bullet-camera dome-camera light-switch party-speaker ceiling-room'),
+ ('Roof and outside', 'flat-roof rooftop-cooler water-tank fuel-tank solar-panel antenna-mast wall-lantern service-steps planter'),
+ ('Street and town', 'road-straight road-crossing road-junction kerb drain-grate pavement pavement-corner pavers yard-slab parking-bays parking-sign crossing-sign street-lamp street-bollard litter-bin bus-shelter city-bus shuttle-van box-truck taxi-sign flat-house flat-house-b house-terrace arched-house corner-flats shop-row office-block flats-block mosque hill-range'),
 ]
+
+
+PLACES = [('the building', 'lounge-building'), ('the ground floor', 'lounge-ground'), ('the upper floor', 'lounge-upper'), ('the roof terrace', 'lounge-roof'), ('the street and town', 'lounge-street')]
 
 
 def done(key): return all((ROOT / 'items' / key / f).exists() for f in ('NOTES.md', f'{key}.glb', f'{key}.html'))
@@ -153,6 +157,8 @@ if __name__ == '__main__':
     if gone: sys.exit(f'not in the repo: {gone}')
     out = ['# Restaurant', '', 'A two-floor restaurant with a terrace, a courtyard and a roof deck, made from separate pieces that are all in [items](../items).', '',
            f'**{n} of {len(every)} new pieces are done.** It also uses {sum(len(t.split()) for _, t in REUSED)} pieces that were already in this repo.', '',
+           '- **To walk through it:** see [the walkthrough](walkthrough).',
+           '- **The whole places, each as one model:** ' + ', '.join(f'[{t}](../rooms/{k})' for t, k in PLACES) + '.', '',
            '![Blueprint](blueprint/blueprint.jpg)', '', '## New pieces', '']
     for title, t in SETS:
         r = rows(t); out += [f'### {title} ({sum(done(k) for k, *_ in r)} of {len(r)})', '', '| Done | Piece | What it is |', '|---|---|---|']

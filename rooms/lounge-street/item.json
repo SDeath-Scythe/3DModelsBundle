@@ -1,0 +1,63 @@
+{
+ "key": "lounge-street",
+ "title": "Street and town around the restaurant",
+ "title_a": "Street and town around the restaurant",
+ "title_b": "shops, houses and hills",
+ "accent": "#a4573a",
+ "text": "The street in front of the restaurant with its parking places and crossing, the neighbours on both sides, and the town behind it. The restaurant is a model of its own and fits in the gap.",
+ "hero": [
+  -0.35,
+  0.42,
+  1
+ ],
+ "swatches": [],
+ "moves": [],
+ "outside": true,
+ "floors": [
+  0,
+  0.12
+ ],
+ "exposure": 0.9,
+ "instance": true,
+ "inside": [
+  {
+   "label": "Where the restaurant stands",
+   "eye": [
+    0,
+    1.72,
+    6
+   ],
+   "look": [
+    2,
+    3,
+    30
+   ]
+  },
+  {
+   "label": "At the crossing",
+   "eye": [
+    15,
+    1.72,
+    8.6
+   ],
+   "look": [
+    15,
+    1.8,
+    30
+   ]
+  },
+  {
+   "label": "Across the road",
+   "eye": [
+    -5,
+    1.72,
+    18.5
+   ],
+   "look": [
+    4,
+    3,
+    4
+   ]
+  }
+ ]
+}

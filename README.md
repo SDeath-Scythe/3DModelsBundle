@@ -1,16 +1,17 @@
 # 3D models bundle
 
-A hotel and a restaurant in 3D, made of **537 separate pieces**. The pieces are put together into **26 rooms, a hotel building and the town around it**, and you can use them again for other places. The restaurant is being built: [what is done so far](restaurant).
+A hotel and a restaurant in 3D, made of **537 separate pieces**. The pieces are put together into **26 hotel rooms and floors, a hotel building, a two-floor restaurant with a roof terrace, and a town around each of them**. You can use the pieces again for other places.
 
 - **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in your browser.
 - **To walk through the whole hotel:** see [the walkthrough](walkthrough).
+- **To walk through the whole restaurant:** see [its walkthrough](restaurant/walkthrough), and [its blueprint and pieces](restaurant).
 - **To hear the sounds of the hotel:** see [the sounds](sounds).
 - **To use a model on a website:** take its GLB file.
 - **To make a new one:** follow [How we make the models](HOW-WE-MAKE-MODELS.md).
 
 ## Contents
 
-- [Rooms and building](#rooms-and-building) (28)
+- [Rooms and building](#rooms-and-building) (33)
 - [People](#people) (9)
 - [Wheelchair access](#wheelchair-access) (16)
 - [Prayer room](#prayer-room) (9)
@@ -91,6 +92,11 @@ A hotel and a restaurant in 3D, made of **537 separate pieces**. The pieces are 
 | <a href="rooms/laundry-room"><img src="rooms/laundry-room/renders/01_overview.jpg" width="170" alt="Laundry room"></a> | **[Laundry room](rooms/laundry-room)**<br>The housekeeping laundry with three washing machines, three dryers, linen shelves, a folding table, an ironing board and the carts.<br>4.80 x 4.80 m, 2.70 m high.<br>Folder `laundry-room`: [Viewer](rooms/laundry-room/laundry-room.html) or [GLB file](rooms/laundry-room/laundry-room.glb) |
 | <a href="rooms/courtyard"><img src="rooms/courtyard/renders/01_overview.jpg" width="170" alt="Moroccan courtyard"></a> | **[Moroccan courtyard](rooms/courtyard)**<br>An open court with a fountain and a covered walk round it behind twenty horseshoe arches.<br>12.60 x 12.60 m between the walls.<br>Folder `courtyard`: [Viewer](rooms/courtyard/courtyard.html) or [GLB file](rooms/courtyard/courtyard.glb) |
 | <a href="rooms/prayer-room"><img src="rooms/prayer-room/renders/01_overview.jpg" width="170" alt="Prayer room"></a> | **[Prayer room](rooms/prayer-room)**<br>A small prayer room with a green carpet in rows, a tiled niche that shows the direction to face, a prayer times board, a shoe rack, and a place to wash next to it.<br>3.06 x 7.32 m, 2.70 m high, with sixteen places on the carpet.<br>Folder `prayer-room`: [Viewer](rooms/prayer-room/prayer-room.html) or [GLB file](rooms/prayer-room/prayer-room.glb) |
+| <a href="rooms/lounge-building"><img src="rooms/lounge-building/renders/01_front_corner.jpg" width="170" alt="Restaurant building"></a> | **[Restaurant building](rooms/lounge-building)**<br>The whole restaurant seen from outside: two floors and a roof terrace in white plaster, with a wide window over the street in a white frame, a red slatted canopy, a terrace four steps up, and an open courtyard behind.<br>17.52 m wide and 18.48 m deep, and the terrace adds 4.80 m in front.<br>Folder `lounge-building`: [Viewer](rooms/lounge-building/lounge-building.html) or [GLB file](rooms/lounge-building/lounge-building.glb) |
+| <a href="rooms/lounge-street"><img src="rooms/lounge-street/renders/01_from_the_restaurant.jpg" width="170" alt="Street and town around the restaurant"></a> | **[Street and town around the restaurant](rooms/lounge-street)**<br>The street in front of the restaurant with its parking places, crossing and bus stops, the neighbours on both sides, the shops across the road, and the town with hills behind it.<br>367 m wide and deep with the hills.<br>Folder `lounge-street`: [Viewer](rooms/lounge-street/lounge-street.html) or [GLB file](rooms/lounge-street/lounge-street.glb) |
+| <a href="rooms/lounge-ground"><img src="rooms/lounge-ground/renders/01_overview.jpg" width="170" alt="Restaurant ground floor"></a> | **[Restaurant ground floor](rooms/lounge-ground)**<br>The whole ground floor of the restaurant: a terrace on the street, a lounge with the order counter, a hall with one long table, a courtyard with a tree, a fountain and a small stage, the stairs, the kitchen and the toilets.<br>16.80 m wide and 22.92 m deep with the terrace.<br>Folder `lounge-ground`: [Viewer](rooms/lounge-ground/lounge-ground.html) or [GLB file](rooms/lounge-ground/lounge-ground.glb) |
+| <a href="rooms/lounge-upper"><img src="rooms/lounge-upper/renders/01_overview.jpg" width="170" alt="Restaurant upper floor"></a> | **[Restaurant upper floor](rooms/lounge-upper)**<br>The upper floor of the restaurant: a long lounge behind a window as wide as the building, a private room with one oval table for eight, and the stairs.<br>16.80 m wide, and 10.80 m deep from the window to the back wall, with the stairs behind that.<br>Folder `lounge-upper`: [Viewer](rooms/lounge-upper/lounge-upper.html) or [GLB file](rooms/lounge-upper/lounge-upper.glb) |
+| <a href="rooms/lounge-roof"><img src="rooms/lounge-roof/renders/01_overview.jpg" width="170" alt="Restaurant roof terrace"></a> | **[Restaurant roof terrace](rooms/lounge-roof)**<br>A wooden deck on top of the restaurant, with tables in the open air, woven sofas, grass planters and slatted screens behind a white parapet, and the small house the stairs come out of.<br>16.80 m wide and 10.80 m deep.<br>Folder `lounge-roof`: [Viewer](rooms/lounge-roof/lounge-roof.html) or [GLB file](rooms/lounge-roof/lounge-roof.glb) |
 
 ## People
 

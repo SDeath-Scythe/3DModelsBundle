@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Restaurant walkthrough</title>
+<meta name="claude:search" content="An interactive 3D walk through a whole restaurant, for phones and computers. Look at the building from outside, open any of its three floors from above, take the guided tour, or walk in from the terrace. It has a lounge with a long counter, a courtyard with a fountain, a kitchen, an upper lounge, a private room and a roof terrace, with an evening mode and sound.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="modulepreload" href="lib/three.module.min.js"><link rel="modulepreload" href="lib/meshopt_decoder.js"><link rel="modulepreload" href="light.js"><link rel="modulepreload" href="house.js"><link rel="modulepreload" href="tour.js">
+<link rel="preload" as="fetch" href="data/building.json" crossorigin><link rel="preload" as="fetch" href="data/ground.json" crossorigin><link rel="preload" as="fetch" href="data/upper.json" crossorigin><link rel="preload" as="fetch" href="data/roof.json" crossorigin>
+<script type="module" src="main.js"></script>
+<style>
+@font-face { font-family: Poppins; font-weight: 400; font-display: swap; src: url(fonts/poppins-latin-400-normal.woff2) format('woff2'); }
+@font-face { font-family: Poppins; font-weight: 500; font-display: swap; src: url(fonts/poppins-latin-500-normal.woff2) format('woff2'); }
+@font-face { font-family: Poppins; font-weight: 600; font-display: swap; src: url(fonts/poppins-latin-600-normal.woff2) format('woff2'); }
+:root { color-scheme: light; --paper: #f3f1ec; --ink: #1b1c1a; --soft: #62625b; --card: #fffefb; --accent: #8f2f36; --line: #dcdad1; --shade: 0 10px 30px rgb(60 40 20 / .14); --gap: 16px;
+  --t: max(var(--gap), env(safe-area-inset-top)); --b: max(var(--gap), env(safe-area-inset-bottom)); --l: max(var(--gap), env(safe-area-inset-left)); --r: max(var(--gap), env(safe-area-inset-right)); }
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; overflow: hidden; overscroll-behavior: none; background: var(--paper); color: var(--ink); font: 400 15px/1.5 Poppins, system-ui, sans-serif; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
+#c { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; outline: none; }
+#c:active { cursor: grabbing; }
+button { font: 500 15px/1 Poppins, system-ui, sans-serif; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 999px; min-height: 44px; padding: 0 18px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 10px; touch-action: manipulation; }
+button:hover { border-color: var(--ink); } button:focus-visible, #c:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; } button[disabled] { opacity: .45; cursor: default; }
+button.main { background: var(--ink); color: #fff; border-color: var(--ink); min-height: 50px; padding: 0 24px; box-shadow: var(--shade); } button.main:hover { background: #363833; }
+button[aria-pressed=true] { background: var(--ink); border-color: var(--ink); color: #fff; }
+svg { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+[hidden] { display: none !important; }
+h1 { font-size: clamp(27px, 4.4vw, 50px); line-height: 1.1; font-weight: 600; margin: 0; letter-spacing: -.02em; text-wrap: balance; } h1 span { color: var(--accent); display: block; }
+#over::before { content: ''; position: fixed; inset: 0; pointer-events: none; background: linear-gradient(105deg, rgb(243 241 236 / .94), rgb(243 241 236 / .8) 20%, rgb(243 241 236 / 0) 46%); }
+@media (orientation: portrait) { #over::before { background: linear-gradient(180deg, rgb(243 241 236 / .95), rgb(243 241 236 / .8) 18%, rgb(243 241 236 / 0) 36%); } }
+.head { position: fixed; top: var(--t); left: var(--l); right: var(--r); max-width: 560px; pointer-events: none; } .head p { margin: 8px 0 0; color: var(--soft); max-width: 40ch; }
+.foot { position: fixed; left: 0; right: 0; bottom: 0; padding: 0 var(--r) var(--b) var(--l); display: flex; flex-direction: column; gap: 14px; align-items: center; pointer-events: none; } .foot > * { pointer-events: auto; }
+.row { display: flex; gap: 8px; } .row .eve-switch { min-height: 50px; box-shadow: var(--shade); } .sun, .eve .moon { display: none; } .eve .sun { display: inline; } @media (max-width: 480px) { .row .eve-switch { width: 50px; padding: 0; } .row .eve-switch span { display: none; } }
+.head h1, .head p, .head span { transition: color 1.1s; } .eve .head h1 { color: #fff; } .eve .head h1 span { color: #f3a59a; } .eve .head p { color: #c9cbdc; } #over::before { transition: opacity 1.1s; } .eve #over::before { opacity: 0; } #over { isolation: isolate; } #over::after { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: 0; transition: opacity 1.1s; background: linear-gradient(105deg, rgb(30 32 52 / .82), rgb(30 32 52 / .6) 20%, rgb(30 32 52 / 0) 46%); } .eve #over::after { opacity: 1; } @media (orientation: portrait) { #over::after { background: linear-gradient(180deg, rgb(30 32 52 / .85), rgb(30 32 52 / .6) 18%, rgb(30 32 52 / 0) 36%); } }
+.floors { display: flex; gap: 6px; background: var(--card); border-radius: 999px; padding: 6px; box-shadow: var(--shade); max-width: 100%; overflow-x: auto; scrollbar-width: none; touch-action: pan-x; } .floors::-webkit-scrollbar { display: none; }
+.floors button { min-width: 44px; padding: 0 12px; border-color: transparent; background: none; flex: none; } .floors button[aria-pressed=true] { background: var(--ink); }
+.say { background: var(--card); border-radius: 18px; padding: 12px 18px; box-shadow: var(--shade); text-align: center; max-width: 440px; } .say b { font-weight: 600; } .say p { margin: 2px 0 0; color: var(--soft); font-size: 14px; }
+.top { position: fixed; top: var(--t); left: var(--l); right: var(--r); display: flex; gap: 8px; align-items: center; justify-content: space-between; pointer-events: none; } .top > * { pointer-events: auto; }
+.where { background: rgb(255 254 251 / .94); border-radius: 999px; padding: 0 18px; min-height: 44px; display: flex; align-items: center; gap: 10px; box-shadow: var(--shade); font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .where i { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex: none; }
+.set { display: flex; gap: 8px; } #flip, .set .eve-switch, .snd { padding: 0 13px; } .snd .wave, .snd.loud .mute { display: none; } .snd.loud .wave { display: inline; } .snd.loud { color: var(--accent); } .set button { box-shadow: var(--shade); }
+@media (max-width: 480px) { .set { position: relative; } #flip, .set .eve-switch, .set .snd { position: absolute; top: 52px; right: 0; } .set .eve-switch { top: 104px; } .set .snd { top: 156px; } }
+.stick { position: fixed; left: calc(var(--l) + 6px); bottom: calc(var(--b) + 6px); width: 124px; height: 124px; border-radius: 50%; background: rgb(255 254 251 / .5); border: 1px solid rgb(255 255 255 / .8); box-shadow: var(--shade); touch-action: none; }
+.stick i { position: absolute; left: 50%; top: 50%; width: 54px; height: 54px; margin: -27px; border-radius: 50%; background: var(--card); box-shadow: 0 4px 14px rgb(40 30 20 / .3); }
+@media (hover: hover) and (pointer: fine) { .stick { display: none; } }
+.act { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(var(--b) + 10px); display: flex; gap: 8px; } .act button { box-shadow: var(--shade); white-space: nowrap; }
+@media (hover: none), (pointer: coarse) { .act { left: auto; right: var(--r); transform: none; flex-direction: column; align-items: flex-end; } }
+.sheet { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(var(--b) + 6px); width: min(420px, calc(100% - 32px)); max-height: calc(100% - 100px); overflow: auto; background: var(--card); border-radius: 26px; box-shadow: 0 20px 60px rgb(40 30 20 / .3); padding: 18px; } .sheet h2 { margin: 0 0 12px; font-size: 18px; font-weight: 600; } .sheet header { display: flex; justify-content: space-between; align-items: center; margin: -4px -4px 10px 0; } .sheet header h2 { margin: 0; }
+.pad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; } .pad button { min-height: 52px; font-size: 18px; } .rooms { display: flex; flex-wrap: wrap; gap: 8px; }
+.rooms h3 { flex: 1 0 100%; margin: 8px 0 0; font-size: 14px; font-weight: 500; color: var(--soft); } .rooms h3:first-child { margin-top: 0; }
+.note { margin: 12px 0 0; color: var(--soft); font-size: 14px; }
+.hint { position: fixed; left: 50%; top: calc(var(--t) + 60px); transform: translateX(-50%); background: rgb(27 28 26 / .86); color: #fff; border-radius: 18px; padding: 10px 18px; font-size: 14px; text-align: center; width: max-content; max-width: calc(100% - 32px); pointer-events: none; transition: opacity .5s; }
+.row #go { min-height: 50px; box-shadow: var(--shade); } @media (max-width: 480px) { .row button { white-space: nowrap; } .row #start { padding: 0 18px; } .row { flex-wrap: wrap; justify-content: center; } #tour-count { display: none; } }
+.touring #walk, .touring #over { display: none; }
+#tour { position: fixed; z-index: 3; left: 50%; transform: translateX(-50%); bottom: var(--b); width: min(480px, calc(100% - 24px)); background: var(--card); border-radius: 26px; padding: 14px 18px 18px; box-shadow: 0 20px 60px rgb(40 30 20 / .3); } #tour h2 { margin: 8px 0 2px; font-size: 24px; line-height: 1.2; font-weight: 600; letter-spacing: -.01em; } #tour p { margin: 0; color: var(--soft); min-height: 3em; text-wrap: pretty; }
+.tour-top { display: flex; align-items: center; gap: 12px; } #tour-dots { flex: 1; display: flex; gap: 5px; } #tour-dots i { flex: 1; height: 5px; border-radius: 9px; background: linear-gradient(90deg, var(--accent) calc(var(--k, 0) * 100%), var(--line) 0); } #tour-dots .done { background: var(--accent); } #tour-dots .now { flex: 2.4; }
+#tour button { min-width: 44px; } #tour-shut { border-color: transparent; padding: 0; margin: -4px -8px -4px 0; } .tour-row { display: flex; gap: 8px; align-items: center; margin-top: 12px; } .tour-row button { padding: 0 13px; } .tour-row #tour-walk { margin-left: auto; padding: 0 18px; min-height: 44px; } #tour-count { color: var(--soft); font-size: 14px; white-space: nowrap; } #tour-play .run, #tour-play.paused .hold { display: none; } #tour-play.paused .run { display: inline; fill: currentColor; }
+@media (max-height: 520px) { #tour { left: var(--l); transform: none; width: 340px; padding: 10px 14px 12px; } #tour h2 { font-size: 19px; margin-top: 4px; } #tour p { font-size: 13px; } }
+.load { z-index: 4; position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(280px, 74vw); text-align: center; background: var(--card); border-radius: 18px; padding: 14px 18px 18px; box-shadow: var(--shade); font-size: 14px; } .bar { height: 6px; border-radius: 9px; background: var(--line); overflow: hidden; margin-top: 8px; } .bar i { display: block; height: 100%; width: 0; background: var(--accent); border-radius: 9px; }
+#fade { position: fixed; inset: 0; background: #17130f; opacity: 0; pointer-events: none; transition: opacity .35s; } #fade.on { opacity: 1; }
+#err { position: fixed; inset: auto var(--l) var(--b) var(--r); background: var(--card); border-radius: 18px; padding: 16px; box-shadow: var(--shade); z-index: 9; } #err p { margin: 0 0 10px; }
+@media (max-height: 520px) { .head p, .say p { display: none; } .foot { gap: 8px; } h1 { font-size: 24px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<canvas id="c" tabindex="0" aria-label="3D view of the restaurant"></canvas>
+<div id="over">
+  <div class="head"><h1>Come in, and <span>stay all day</span></h1><p id="lead">A restaurant on three floors, from the street terrace up to the roof. Drag to turn it.</p></div>
+  <div class="foot"><div class="say" id="say" hidden></div><div class="row"><button class="main" id="start" disabled>Start the tour <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button id="go" disabled>Walk in </button><button class="eve-switch" aria-label="Evening" title="Evening"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/><path class="sun" d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6L19 19M5 19l1.4-1.4M17.6 6.4L19 5"/></svg><span>Evening</span></button></div><div class="floors" id="floors" role="group" aria-label="Show a floor"></div></div>
+</div>
+<div id="walk" hidden>
+  <div class="top"><div class="where" role="status"><i></i><span id="where"></span></div><div class="set"><button id="flip" title="Turn the drag direction round" aria-label="Turn the drag direction round"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4"/></svg></button><button class="eve-switch" aria-label="Evening" title="Evening"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/><path class="sun" d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6L19 19M5 19l1.4-1.4M17.6 6.4L19 5"/></svg></button><button class="snd" aria-label="Turn the sound on" title="Turn the sound on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="wave" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="mute" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button><button id="rooms">Rooms</button><button id="leave" aria-label="Back to the whole restaurant"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></div>
+  <div class="stick" id="stick" aria-hidden="true"><i></i></div>
+  <div class="act" id="act"></div>
+  <div class="hint" id="hint" hidden></div>
+</div>
+<section id="tour" aria-label="Guided tour" hidden><div class="tour-top"><div id="tour-dots" aria-hidden="true"></div><button class="snd" aria-label="Turn the sound on" title="Turn the sound on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="wave" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="mute" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button><button id="tour-shut" aria-label="End the tour"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div aria-live="polite"><h2 id="tour-title"></h2><p id="tour-text"></p></div>
+  <div class="tour-row"><button id="tour-back" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button id="tour-play" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="hold" d="M9 6v12M15 6v12"/><path class="run" d="M8 5.5v13l11-6.5z"/></svg></button><button id="tour-next" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><span id="tour-count"></span><button id="tour-walk">Walk here </button></div></section>
+<div class="sheet" id="sheet" role="dialog" aria-labelledby="sheet-title" hidden><header><h2 id="sheet-title"></h2><button id="shut" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header><div id="sheet-body"></div></div>
+<div class="load" id="load" role="status"><span id="load-say">Opening the restaurant</span><div class="bar"><i id="bar"></i></div></div>
+<div id="fade"></div>
+<div id="err" role="alert" hidden><p id="err-say"></p><button id="again">Try again</button></div>
+<script>
+addEventListener('error', e => { const b = document.getElementById('err'); if (!b.hidden || !e.message) return; document.getElementById('err-say').textContent = 'The restaurant could not open here. ' + e.message; b.hidden = false; });
+document.getElementById('again').onclick = () => location.reload();
+</script>
+
+</body>
+</html>
