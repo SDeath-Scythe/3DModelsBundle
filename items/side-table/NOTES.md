@@ -1,6 +1,6 @@
 # Small lobby table
 
-A small round lobby table.
+A small round table with a dark top on a thin black column and a round foot, to stand between two `lounge-chair`s.
 
 - **Size:** 0.50 m wide, 0.50 m deep, 0.50 m high.
 - **Origin:** on the floor in the middle of the item.

@@ -1,6 +1,6 @@
 # Luggage rack
 
-A folding wood stand with four dark straps, for a suitcase.
+A folding stand in brown wood with four dark straps across the top, to hold an open suitcase.
 
 - **Size:** 0.62 m wide, 0.43 m deep, 0.48 m high.
 - **Origin:** on the floor in the middle of the item.

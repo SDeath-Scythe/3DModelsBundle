@@ -1,6 +1,6 @@
 # Courtyard fountain
 
-An eight-sided star tile fountain with a marble bowl and running water.
+An eight-sided fountain in blue star tiles with a marble edge. Water runs from a scalloped marble bowl into the basin.
 
 - **Size:** 1.99 m wide, 1.99 m deep, 1.13 m high.
 - **Origin:** on the floor in the middle of the fountain.

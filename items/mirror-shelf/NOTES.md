@@ -1,4 +1,4 @@
-# Bathroom mirror and shelf
+# Bathroom mirror with a shelf
 
 A square mirror with a thick black frame, a glass shelf, small bottles, a soap dish and a cup.
 

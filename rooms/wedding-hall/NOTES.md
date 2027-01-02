@@ -1,4 +1,4 @@
-# Hotel wedding hall
+# Wedding hall
 
 The event hall dressed for a wedding: a couple's seat on the stage in front of a white drape, a tall cake, a dance floor, a DJ desk and round tables for the guests, put together only from the pieces in `items/`.
 

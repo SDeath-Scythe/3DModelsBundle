@@ -1,6 +1,6 @@
 # Wood panel wall
 
-A 1.2 m wood panel wall with thin black inlay lines. It repeats side by side.
+A wall for inside, 1.2 m wide, in wood panels with thin black lines between them. It repeats side by side.
 
 - **Size:** 1.20 m wide, 0.12 m deep, 2.70 m high.
 - **Origin:** on the floor, middle; the wood face is on y = 0.

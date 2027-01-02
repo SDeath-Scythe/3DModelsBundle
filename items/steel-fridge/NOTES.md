@@ -1,6 +1,6 @@
 # Kitchen fridge
 
-A tall steel fridge with two doors for a hotel kitchen.
+A tall steel fridge for a restaurant kitchen, with a small display on top. Its two doors open on shelves of food boxes.
 
 - **Size:** 1.32 m wide, 0.85 m deep, 2.02 m high.
 - **Origin:** at the back, in the middle; the back is on y = 0 and it comes forward.

@@ -1,6 +1,6 @@
 # Room number plate
 
-A dark door plate with a thin brass line. Put `sign-digits` on it for the number.
+A dark plate with a thin brass frame, for beside a room door. Put `sign-digits` on it for the number.
 
 - **Size:** 0.17 m wide, 0.01 m deep, 0.12 m high.
 - **Origin:** on the wall, middle of the lowest point; the back is on y = 0 and it comes forward into the room.

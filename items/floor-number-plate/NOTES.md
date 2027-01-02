@@ -1,6 +1,6 @@
 # Floor number plate
 
-A larger dark plate with the word FLOOR. Put one of `sign-digits` above it.
+A big dark plate with the word FLOOR in brass and an empty field above it, where one of `sign-digits` goes.
 
 - **Size:** 0.30 m wide, 0.02 m deep, 0.38 m high.
 - **Origin:** on the wall, middle of the lowest point; the back is on y = 0 and it comes forward into the room.

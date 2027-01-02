@@ -1,6 +1,6 @@
-# Wall camera
+# Outside security camera
 
-A security camera for an outside wall.
+A white security camera on an arm with a sun shade and a ring of red night lamps, for the entrance, the car park and the roof. It turns.
 
 - **Size:** 0.10 m wide, 0.34 m deep, 0.22 m high.
 - **Origin:** on the wall: the plate is on y = 0, in the middle.

@@ -1,6 +1,6 @@
-# Corridor ceiling section
+# Corridor ceiling
 
-A 1.8 x 2.4 m corridor ceiling with a raised middle. It repeats along the corridor.
+A corridor ceiling, 1.8 m wide and 2.4 m long, with a raised middle between two lower sides. It repeats along the corridor.
 
 - **Size:** 1.80 m wide, 2.40 m deep, 0.08 m high.
 - **Origin:** middle; the lowest face is z = 0 and it goes up from there.

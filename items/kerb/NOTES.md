@@ -1,6 +1,6 @@
 # Kerb stones
 
-Four kerb stones with a round upper edge. They repeat end to end.
+Four grey kerb stones with a round upper edge, for the line between the road and the pavement. They repeat end to end.
 
 - **Size:** 2.40 m wide, 0.15 m deep, 0.18 m high.
 - **Origin:** middle; the road surface is z = 0 and the stones stand 12 cm above it. The road side is the front.

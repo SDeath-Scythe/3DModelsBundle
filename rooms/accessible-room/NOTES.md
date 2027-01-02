@@ -1,6 +1,6 @@
-# Accessible room
+# Accessible double room
 
-A double room for a guest in a wheelchair, with a wide bathroom behind a sliding door, put together only from the pieces in `items/`.
+A double room for a guest in a wheelchair: room to turn, and a wide bathroom behind a sliding door with a shower floor without a step, rails to hold and a cord to call for help, put together only from the pieces in `items/`.
 
 - **Size inside:** 7.32 x 4.80 m, 2.70 m high. The bathroom is 3.60 x 2.40 m, 1.20 m wider than in the other rooms.
 - **Files:** `accessible-room.glb`, `accessible-room.html` (viewer), `scripts/build.py`, `renders/`, `accessible-room.json` (every piece used and how many times).

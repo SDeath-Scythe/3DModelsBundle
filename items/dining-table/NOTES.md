@@ -1,6 +1,6 @@
-# Restaurant table
+# Restaurant table for two
 
-A square restaurant table on a dark pedestal.
+A square table for two with a white marble top on a black column and foot. Push two together for four.
 
 - **Size:** 0.80 m wide, 0.80 m deep, 0.75 m high.
 - **Origin:** on the floor in the middle of the item.

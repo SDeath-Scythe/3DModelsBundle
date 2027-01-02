@@ -1,6 +1,6 @@
-# Cocktail glass
+# Cocktail
 
-A cocktail glass with a drink and a slice of lime.
+A wide glass on a thin stem, with a pink drink and a slice of lime on the rim.
 
 - **Size:** 0.11 m wide, 0.10 m deep, 0.17 m high.
 - **Origin:** on its foot, in the middle.

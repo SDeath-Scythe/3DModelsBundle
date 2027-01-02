@@ -1,4 +1,4 @@
-# Old town drawing
+# Old town ink drawing
 
 A wide ink drawing of an old town on a hill, in a walnut frame with a gold strip and a mount.
 

@@ -1,4 +1,4 @@
-# Minibar
+# Minibar fridge
 
 A small black fridge with a door that opens, two glass shelves, door racks, bottles, cans and snacks.
 

@@ -1,6 +1,6 @@
-# Slatted window blind
+# Slatted blind
 
-A tall narrow blind with grey and cream slats in turn, for a narrow window.
+A tall narrow blind with grey and cream slats in turn, for a narrow window. The slats tilt shut.
 
 - **Size:** 0.60 m wide, 0.09 m deep, 2.25 m high.
 - **Origin:** at the bottom bar, middle; the back is on y = 0 and it comes forward into the room.

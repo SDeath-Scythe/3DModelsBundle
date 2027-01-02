@@ -1,6 +1,6 @@
-# Lit reception sign
+# Reception sign
 
-The word RECEPTION in lit letters on a dark panel, for the wall behind the desk.
+The word RECEPTION in brass letters with lit faces on a long dark panel, for the wall behind the desk.
 
 - **Size:** 1.67 m wide, 0.07 m deep, 0.39 m high.
 - **Origin:** at the back, middle of the lower edge; the back is on y = 0.

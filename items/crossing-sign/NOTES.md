@@ -1,6 +1,6 @@
 # Pedestrian crossing sign
 
-A blue sign with a walking figure in a white triangle, on a steel pole.
+A square blue road sign with a walking figure in a white triangle, on a steel post. It goes with `road-crossing`.
 
 - **Size:** 0.62 m wide, 0.28 m deep, 2.70 m high.
 - **Origin:** on the ground in the middle of the item. The sign faces the front.

@@ -1,6 +1,6 @@
-# Drinks station
+# Drinks cabinet
 
-A walnut cupboard with a marble top, for the coffee machine and the juice dispenser.
+A walnut cabinet with a marble top, where `coffee-machine` and `juice-dispenser` stand. It has three drawers, and three doors with plates and bowls behind them.
 
 - **Size:** 1.42 m wide, 0.59 m deep, 0.90 m high.
 - **Origin:** on the floor in the middle of the item.

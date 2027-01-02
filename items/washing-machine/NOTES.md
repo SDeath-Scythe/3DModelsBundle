@@ -1,6 +1,6 @@
 # Washing machine
 
-A white washing machine with a glass door you can open.
+A white front loading washing machine with a round glass door, a soap drawer and a steel drum inside. The door and the drawer open. No brand.
 
 - **Size:** 0.60 m wide, 0.68 m deep, 0.85 m high.
 - **Origin:** on the floor in the middle of the item.

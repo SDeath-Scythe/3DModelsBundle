@@ -1,6 +1,6 @@
-# Towel rail with bath towels
+# Bath towel rail
 
-A chrome towel rail with two folded bath towels.
+A chrome rail for the bathroom wall, with two folded white bath towels that have sand coloured stripes.
 
 - **Size:** 0.66 m wide, 0.12 m deep, 0.58 m high.
 - **Origin:** in the middle of the rail; the back is on y = 0.

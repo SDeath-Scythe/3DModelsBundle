@@ -1,6 +1,6 @@
 # Cheese board
 
-A round oak board with cheese, dates, walnuts and crackers.
+A round oak board with a wheel of cheese that has a wedge cut out, cheese cubes, dates, walnuts and crackers.
 
 - **Size:** 0.45 m wide, 0.37 m deep, 0.07 m high.
 - **Origin:** on the floor or table in the middle of the item.

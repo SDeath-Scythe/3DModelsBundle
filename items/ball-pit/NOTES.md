@@ -1,6 +1,6 @@
 # Ball pit
 
-A round soft pit with balls.
+A round pit with soft coloured walls, filled with small balls in five colours.
 
 - **Size:** 1.60 m wide, 1.61 m deep, 0.42 m high.
 - **Origin:** on the floor, in the middle.

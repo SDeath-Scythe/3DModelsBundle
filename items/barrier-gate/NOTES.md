@@ -1,6 +1,6 @@
 # Car park barrier
 
-An orange cabinet with a red and white arm, and a post where the arm rests.
+An orange cabinet with a red and white arm that lifts to let cars in, and a post where the arm rests.
 
 - **Size:** 3.71 m wide, 0.51 m deep, 1.05 m high.
 - **Origin:** on the floor in the middle of the item. The arm reaches to the left.

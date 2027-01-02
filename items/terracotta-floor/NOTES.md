@@ -1,6 +1,6 @@
-# Terracotta floor
+# Herringbone brick floor
 
-A 0.90 m square of terracotta tiles for the walk around a courtyard.
+Fired clay bricks laid in a herringbone, 0.90 x 0.90 m, for the covered walk round a courtyard. It repeats in both directions.
 
 - **Size:** 0.90 m wide, 0.90 m deep, 0.03 m high.
 - **Origin:** the middle of the top; the tiles go down from z = 0.

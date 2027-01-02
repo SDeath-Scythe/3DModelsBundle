@@ -1,6 +1,6 @@
-# Outside wall block with tall slits
+# Dark stone wall with tall slits
 
-An outside wall section, two floors high: a dark split stone block with three tall window slits.
+An outside wall, two floors high: a block of dark split stone with three tall, narrow window slits.
 
 - **Size:** 4.80 m wide, 0.49 m deep, 6.40 m high.
 - **Origin:** on the floor line z = 0, middle; the outer face of the wall is on y = 0 and looks to the front. The wall goes back from it.

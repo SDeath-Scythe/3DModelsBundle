@@ -1,6 +1,6 @@
-# Level shower floor
+# Shower floor without a step
 
-The floor of a shower that a wheelchair can roll into: small rough tiles and a long drain.
+The floor of a shower that a wheelchair can roll into: small rough grey tiles that fall gently to a long steel drain.
 
 - **Size:** 1.20 m wide, 1.20 m deep, 0.01 m high.
 - **Origin:** on the floor, in the middle of the back edge; the back is on y = 0.

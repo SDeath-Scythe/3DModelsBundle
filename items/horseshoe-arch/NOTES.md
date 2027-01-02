@@ -1,6 +1,6 @@
 # Horseshoe arch
 
-One horseshoe arch in carved plaster, 1.80 m wide. Put them side by side for an arcade.
+One horseshoe arch in cream carved plaster, 1.80 m wide. Put them side by side, with `arch-column` between them, for an arcade.
 
 - **Size:** 1.80 m wide, 0.30 m deep, 1.50 m high.
 - **Origin:** middle of the lower edge. Put it 2.10 m up, on two `arch-column` pieces.

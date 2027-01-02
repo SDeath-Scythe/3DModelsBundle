@@ -1,6 +1,6 @@
-# Lift directory board
+# Floor directory
 
-A framed board that says what is on each floor.
+A dark board in a brass frame that says what is on each floor: reception, events and leisure, the bedrooms, and the spa.
 
 - **Size:** 0.46 m wide, 0.03 m deep, 0.64 m high.
 - **Origin:** on the wall, middle of the lowest point; the back is on y = 0 and it comes forward into the room.

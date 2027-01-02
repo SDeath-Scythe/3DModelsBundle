@@ -1,6 +1,6 @@
-# Shower side panel
+# Fixed shower side panel
 
-The fixed glass side of the shower. It runs from the wall to the post of `shower-screen`.
+The fixed glass side of a shower. It runs from the wall to the post of `shower-screen` and closes the corner.
 
 - **Size:** 0.76 m wide, 0.03 m deep, 1.91 m high.
 - **Origin:** on the floor, middle, on the line of the glass.

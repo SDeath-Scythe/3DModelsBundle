@@ -1,6 +1,6 @@
-# Wall hook for a robe or towel
+# Robe hook
 
-A chrome double hook on a round plate, for a robe or a towel.
+A chrome hook on a round wall plate, with a long arm for a robe and a short one below it for a towel.
 
 - **Size:** 0.05 m wide, 0.10 m deep, 0.08 m high.
 - **Origin:** in the middle of the round plate; the back is on y = 0 and it comes forward into the room.

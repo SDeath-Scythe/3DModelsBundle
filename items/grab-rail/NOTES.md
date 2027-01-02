@@ -1,6 +1,6 @@
 # Grab rail
 
-A grab rail for the wall beside a toilet or a shower. It works lying or upright.
+A white rail to hold on to, 0.60 m long, for the wall beside a toilet or a shower. It works lying or upright.
 
 - **Size:** 0.68 m wide, 0.09 m deep, 0.08 m high.
 - **Origin:** in the middle of the rail, on the wall at y = 0.

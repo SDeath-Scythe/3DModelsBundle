@@ -1,6 +1,6 @@
-# Wall section with a window opening
+# Wall with a window opening
 
-A wall section with a 1.80 x 1.70 m window opening, for `window`.
+A painted wall, seen from inside, with an opening of 1.80 x 1.70 m and a stone sill for `window`.
 
 - **Size:** 2.40 m wide, 0.22 m deep, 2.70 m high.
 - **Origin:** on the floor, middle; the room face is on y = 0. The sill is at 0.60 m.

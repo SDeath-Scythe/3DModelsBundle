@@ -1,6 +1,6 @@
-# Tiled eave
+# Green tiled eave
 
-A 1.80 m long eave of green glazed roof tiles on cedar brackets.
+A small roof of green glazed tiles that stands out over the courtyard on carved cedar brackets, 1.80 m wide. It repeats side by side.
 
 - **Size:** 1.85 m wide, 1.24 m deep, 0.73 m high.
 - **Origin:** middle of the lower edge, on the face of the wall. Put it 3.96 m up, on `plaster-frieze`; the front hangs over the courtyard.

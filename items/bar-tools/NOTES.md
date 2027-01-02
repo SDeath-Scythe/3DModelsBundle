@@ -1,6 +1,6 @@
 # Bar tools
 
-A mat with a measure, a strainer, a spoon, a muddler and a knife.
+What the barman needs at hand on a black rubber mat: a measure, a strainer, a long spoon, a wooden muddler and a small knife.
 
 - **Size:** 0.45 m wide, 0.30 m deep, 0.09 m high.
 - **Origin:** on the counter, in the middle.

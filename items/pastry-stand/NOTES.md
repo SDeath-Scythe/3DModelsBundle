@@ -1,6 +1,6 @@
 # Pastry stand
 
-Three plates of croissants, muffins and small cakes on a brass post.
+Three white plates on a brass post: croissants below, muffins in the middle and small cakes on top.
 
 - **Size:** 0.30 m wide, 0.30 m deep, 0.40 m high.
 - **Origin:** on the floor or table in the middle of the item.

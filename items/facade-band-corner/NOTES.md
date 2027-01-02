@@ -1,4 +1,4 @@
-# Corner piece for the white band
+# White stone band, corner
 
 The corner of `facade-band`: the white band with its bronze line turns 90 degrees round a building.
 

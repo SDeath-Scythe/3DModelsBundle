@@ -1,6 +1,6 @@
 # Teddy bear
 
-A sitting teddy bear.
+A soft brown bear, sitting, with a cream belly and a red bow, for the playroom and for a child's bed.
 
 - **Size:** 0.33 m wide, 0.29 m deep, 0.40 m high.
 - **Origin:** on the floor, in the middle; it looks to the front.

@@ -1,6 +1,6 @@
-# Stone corner blocks for an outside wall
+# Corner stones
 
-White corner stones for the outer corner of a building, one floor high: long and short stones by turns. Sections stack.
+White stones for the outer corner of a building, one floor high, long and short by turns. Sections stack.
 
 - **Size:** 0.68 m wide, 0.35 m deep, 3.18 m high.
 - **Origin:** the outer corner of the two walls is at x = 0, y = 0, and the foot is on z = 0. Flip it for the other corner.

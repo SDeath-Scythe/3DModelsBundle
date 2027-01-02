@@ -1,6 +1,6 @@
 # Wedding cake
 
-A tall tiered cake on a small round table.
+A white cake of five tiers with gold bands, sugar pearls and a garland of flowers, on a round table with a long white cloth.
 
 - **Size:** 0.94 m wide, 0.94 m deep, 1.77 m high.
 - **Origin:** on the floor, in the middle.

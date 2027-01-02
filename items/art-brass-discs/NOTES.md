@@ -1,6 +1,6 @@
-# Hammered discs
+# Brass disc wall sculpture
 
-A wall sculpture of eleven hammered discs in brass, bronze and cream, one in front of the other.
+A wall sculpture of eleven hammered discs in brass, bronze and cream, some in front of the others.
 
 - **Size:** 1.31 m wide, 0.09 m deep, 0.60 m high.
 - **Origin:** middle of the lower edge; the back is on y = 0.

@@ -1,6 +1,6 @@
-# Narrow plain outside wall section
+# Plain outside wall, narrow
 
-A narrow plain cream stone wall, 0.8 m wide and one floor high, for gaps where a full section is too wide.
+A plain outside wall in cream stone, 0.8 m wide and one floor high, for gaps where a full section is too wide.
 
 - **Size:** 0.80 m wide, 0.25 m deep, 3.20 m high.
 - **Origin:** on the floor line z = 0, middle; the outer face of the wall is on y = 0 and looks to the front. The wall goes back from it.

@@ -1,6 +1,6 @@
 # Ramp landing
 
-The flat part between the two runs of the ramp, 0.40 m high, with a kerb on three sides.
+The flat dark granite part between the two halves of the ramp, 0.40 m high, where a wheelchair turns. It has a kerb on three sides.
 
 - **Size:** 2.64 m wide, 1.50 m deep, 0.48 m high.
 - **Origin:** on the floor, in the middle of the open side; both lanes of the ramp meet it on y = 0.

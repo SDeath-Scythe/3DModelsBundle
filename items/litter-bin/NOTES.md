@@ -1,6 +1,6 @@
 # Street litter bin
 
-A round street bin of dark slats under a small roof, hung between two posts.
+A round street bin of dark slats under a small roof, hung between two posts. The drum tips forward to be emptied.
 
 - **Size:** 0.62 m wide, 0.54 m deep, 1.10 m high.
 - **Origin:** on the ground in the middle of the item.

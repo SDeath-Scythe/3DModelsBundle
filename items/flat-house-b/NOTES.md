@@ -1,6 +1,6 @@
-# Cream house, three floors
+# Cream house with three floors
 
-A cream house with three floors and a room on the roof, the sister of `flat-house`. It is for the background, so it is empty inside.
+A cream house with three floors, a green door and a room on the roof, the taller sister of `flat-house`. It is for the background, so it is empty inside.
 
 - **Size:** 11.30 m wide, 11.95 m deep, 12.74 m high.
 - **Origin:** on the ground in the middle of the item. The door faces the front.

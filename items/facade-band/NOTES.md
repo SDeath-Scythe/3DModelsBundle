@@ -1,4 +1,4 @@
-# Stone band for an outside wall
+# White stone band
 
 A white moulded band with a thin bronze line that runs round a building between floors. It repeats side by side.
 

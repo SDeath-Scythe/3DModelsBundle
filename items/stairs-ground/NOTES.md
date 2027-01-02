@@ -1,6 +1,6 @@
-# Ground floor stairs
+# Stairs from the ground floor
 
-The longer stairs from the ground floor, 4.20 m high, in the same marble and railings as `stairs-upper`.
+The longer stairs from the ground floor, which is 4.20 m high, in the same marble and with the same black railings as `stairs-upper`.
 
 - **Size:** 2.41 m wide, 4.10 m deep, 5.19 m high.
 - **Origin:** on the floor, in the middle. The first step is at the front left, and you arrive at the front right, one floor up.

@@ -1,6 +1,6 @@
 # Dance floor edge
 
-The ramp at the side of the dance floor.
+The low ribbed aluminium ramp that closes the side of a floor made of `dance-floor`, so nobody trips.
 
 - **Size:** 1.20 m wide, 0.12 m deep, 0.02 m high.
 - **Origin:** on the floor, middle of its length; y = 0 lies against the dance floor and it slopes to the front.

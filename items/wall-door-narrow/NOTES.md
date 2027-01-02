@@ -1,6 +1,6 @@
-# Wall section for the bathroom door
+# Inside wall with a bathroom door opening
 
-A 1.2 m wall section with a narrower opening for `bathroom-door`.
+A painted inside wall, 1.2 m wide, with a narrower opening that fits `bathroom-door` and its frame.
 
 - **Size:** 1.20 m wide, 0.12 m deep, 2.70 m high.
 - **Origin:** on the floor in the middle of the opening; the room face is on y = 0.

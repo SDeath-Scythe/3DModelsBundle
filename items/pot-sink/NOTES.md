@@ -1,6 +1,6 @@
-# Kitchen pot sink
+# Double pot sink
 
-A large double sink for a hotel kitchen, with a spring spray tap.
+A steel sink with two deep bowls for washing pots, a tall spray tap on a spring and a shelf below.
 
 - **Size:** 1.40 m wide, 0.70 m deep, 1.52 m high.
 - **Origin:** at the back, in the middle; the back is on y = 0 and it comes forward.

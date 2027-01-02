@@ -1,6 +1,6 @@
 # Office printer
 
-A floor printer.
+A grey and white printer that stands on the floor, with a tilted touch screen, three paper drawers and pages just printed. The lid and a drawer open.
 
 - **Size:** 0.58 m wide, 0.66 m deep, 1.02 m high.
 - **Origin:** on the floor, in the middle.

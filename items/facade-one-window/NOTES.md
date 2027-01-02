@@ -1,6 +1,6 @@
-# Outside wall section with one window
+# Outside wall with one window
 
-An outside wall section, one floor high, with one sliding window in a white stone surround and a bronze grille under it. It repeats side by side.
+An outside wall, one floor high, with one sliding window in a white stone surround and a bronze grille under it. It repeats side by side.
 
 - **Size:** 2.40 m wide, 0.39 m deep, 3.20 m high.
 - **Origin:** on the floor line z = 0, middle; the outer face of the wall is on y = 0 and looks to the front. The wall goes back from it.

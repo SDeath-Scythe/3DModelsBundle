@@ -1,6 +1,6 @@
 # Block of flats
 
-A five floor block of flats with balconies, a painted ground floor, and water tanks and dishes on the roof. It is for the background, so it is empty inside.
+A block with five floors of flats with balconies over a painted ground floor, in cream and terracotta, with water tanks and dishes on the roof. It is for the background, so it is empty inside.
 
 - **Size:** 16.20 m wide, 13.57 m deep, 21.64 m high.
 - **Origin:** on the ground in the middle of the item. The entrance faces the front.

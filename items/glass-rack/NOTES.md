@@ -1,6 +1,6 @@
 # Hanging glass rack
 
-A hanging rack with sixteen wine glasses.
+A brass rack that hangs from the ceiling over the bar counter, with sixteen wine glasses held by the foot.
 
 - **Size:** 1.20 m wide, 0.44 m deep, 0.74 m high.
 - **Origin:** at the ceiling, in the middle; it hangs down.

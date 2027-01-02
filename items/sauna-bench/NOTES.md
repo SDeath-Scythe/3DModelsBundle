@@ -1,6 +1,6 @@
-# Sauna bench
+# Sauna benches
 
-Two slatted benches for the sauna cabin, one over the other, with a back rest and two head rests.
+Two slatted wood benches for `sauna-cabin`, one above the other, with a back rest and two head rests.
 
 - **Size:** 1.96 m wide, 1.02 m deep, 1.43 m high.
 - **Origin:** on the floor, middle; the back is on y = 0 and it comes forward into the room.

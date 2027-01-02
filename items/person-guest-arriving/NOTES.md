@@ -1,6 +1,6 @@
 # Guest arriving
 
-A standing guest in a long camel coat, jumper and jeans, one hand ready for a suitcase handle.
+A standing guest in a long camel coat, a white jumper and jeans, one hand ready for the handle of `suitcase`.
 
 - **Size:** 0.60 m wide, 0.46 m deep, 1.71 m high.
 - **Origin:** on the floor, in the middle; faces the front. Put `suitcase` beside the hand at x +.

@@ -1,6 +1,6 @@
 # Wheelchair
 
-A folding wheelchair with a blue seat, for guests who need one during their stay.
+A folding wheelchair with a dark blue seat, push rims and foot rests, for guests who need one during their stay. The big wheels are their own parts.
 
 - **Size:** 0.64 m wide, 0.95 m deep, 0.93 m high.
 - **Origin:** on the floor, in the middle; faces the front.

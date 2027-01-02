@@ -1,6 +1,6 @@
-# Hall door
+# Event hall double door
 
-A walnut double door with brass lines and pull bars.
+A double door for the event hall: two walnut leaves with thin brass lines and tall brass pull bars. Both leaves swing open.
 
 - **Size:** 1.79 m wide, 0.19 m deep, 2.15 m high.
 - **Origin:** on the floor in the middle of the frame, half way through a 12 cm wall. The corridor side is the front. It fits `wall-door-double`.

@@ -1,6 +1,6 @@
-# Outside wall section with a tall glass strip
+# Outside wall with a tall glass strip
 
-An outside wall section, four floors high, with one tall strip of glass in a deep stepped frame.
+An outside wall, four floors high, with one tall strip of glass in a deep stepped frame.
 
 - **Size:** 4.00 m wide, 0.37 m deep, 12.80 m high.
 - **Origin:** on the floor line z = 0, middle; the outer face of the wall is on y = 0 and looks to the front. The wall goes back from it.

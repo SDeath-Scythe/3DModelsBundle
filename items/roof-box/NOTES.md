@@ -1,6 +1,6 @@
-# Roof box with square openings
+# Roof machine box
 
-A low box on a roof with a row of small square openings and a flat lid.
+A low cream box with a row of small square openings and a flat lid, which hides the lift motor or water tanks on a roof.
 
 - **Size:** 5.24 m wide, 3.04 m deep, 1.84 m high.
 - **Origin:** on the floor in the middle of the item.

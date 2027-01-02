@@ -1,6 +1,6 @@
 # Steam outlet
 
-A steel steam outlet for the foot of a wall, with a brass cup for oils.
+The steel box at the foot of a steam room's wall where the steam comes out through slots, with a brass cup of leaves in oil on top.
 
 - **Size:** 0.36 m wide, 0.16 m deep, 0.33 m high.
 - **Origin:** on the floor, middle; the back is on y = 0.

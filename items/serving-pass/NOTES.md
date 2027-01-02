@@ -1,6 +1,6 @@
-# Serving counter
+# Serving counter with heat lamps
 
-The counter where the cooks hand over the plates, with two heat lamps.
+The steel counter where the cooks hand over the plates: a warm cupboard below, a shelf with two copper heat lamps above, and a rail of order slips.
 
 - **Size:** 1.80 m wide, 0.60 m deep, 1.46 m high.
 - **Origin:** on the floor in the middle. The cooks stand at +Y, the waiters at -Y.

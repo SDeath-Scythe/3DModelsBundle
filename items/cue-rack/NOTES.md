@@ -1,6 +1,6 @@
 # Cue rack
 
-A wood cue rack for the wall with six cues.
+A dark wood rack for the wall of a billiard room, with six cues, a green felt shelf and two cubes of chalk. A cue comes out.
 
 - **Size:** 0.82 m wide, 0.14 m deep, 1.52 m high.
 - **Origin:** middle of the lower edge; the back is on y = 0.

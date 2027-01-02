@@ -1,6 +1,6 @@
 # Rounded pavement corner
 
-A rounded pavement corner with its kerb, for a crossroads.
+A rounded corner of brick pavement with its kerb, for the four corners of `road-junction`. The bricks match `pavement`.
 
 - **Size:** 2.70 m wide, 2.70 m deep, 0.18 m high.
 - **Origin:** on the ground in the middle; the top is z = 0. Turn it for the other corners.

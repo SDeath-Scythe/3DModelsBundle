@@ -1,4 +1,4 @@
-# Hotel library
+# Library
 
 A small library with seven walnut bookcases, a rolling ladder, leather armchairs, a globe and a reading table by the window, put together only from the pieces in `items/`.
 

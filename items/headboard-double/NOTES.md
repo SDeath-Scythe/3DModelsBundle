@@ -1,6 +1,6 @@
-# Hotel headboard for a double bed
+# Headboard for a double bed
 
-A 3 m walnut wall panel behind a double bed, with aluminium strips, sockets and switches.
+A walnut wall panel, 3 m wide, for behind a double bed and its two bedside tables, with aluminium strips, sockets and switches.
 
 - **Size:** 3.00 m wide, 0.07 m deep, 1.17 m high.
 - **Origin:** on the floor, middle, the back is on y = 0 and it comes forward into the room. Put it 1.035 m behind the bed's origin.

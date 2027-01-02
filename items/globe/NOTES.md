@@ -1,4 +1,4 @@
-# Globe
+# Floor globe
 
 A floor globe with a map of the world, in a brass ring on a walnut stand with three legs.
 

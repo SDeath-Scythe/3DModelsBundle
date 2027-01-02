@@ -1,6 +1,6 @@
 # Zigzag rug
 
-A beige herringbone rug.
+A flat beige rug woven in a fine zigzag, with a bound edge. It lies slightly uneven, the way a real one does.
 
 - **Size:** 2.40 m wide, 1.70 m deep, 0.01 m high.
 - **Origin:** on the floor in the middle.

@@ -1,6 +1,6 @@
 # Leather armchair
 
-A black leather armchair with a tufted back and metal legs. It goes with `leather-sofa`.
+A black leather armchair with a buttoned back cushion, padded arms and slim chrome legs. It goes with `leather-sofa`.
 
 - **Size:** 0.92 m wide, 0.83 m deep, 0.81 m high.
 - **Origin:** on the floor in the middle of the item.

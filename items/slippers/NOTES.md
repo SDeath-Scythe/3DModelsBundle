@@ -1,6 +1,6 @@
-# Hotel slippers a white pair
+# Hotel slippers
 
-A pair of white terry hotel slippers with closed toes and soft soles.
+A pair of white terry slippers with closed toes, soft soles and a sand coloured edge.
 
 - **Size:** 0.22 m wide, 0.29 m deep, 0.06 m high.
 - **Origin:** on the floor in the middle of the item. The toes point to the front.

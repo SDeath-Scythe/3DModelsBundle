@@ -1,6 +1,6 @@
-# Cold buffet table
+# Cold buffet
 
-A long table for cold food, with a draped cloth, a marble top and a glass guard.
+A long buffet table for cold food, with a marble top, a wooden step at the back and a glass guard on brass posts, over a draped red cloth.
 
 - **Size:** 2.41 m wide, 0.76 m deep, 1.37 m high.
 - **Origin:** on the floor or table in the middle of the item.

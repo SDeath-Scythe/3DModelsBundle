@@ -1,4 +1,4 @@
-# Corner piece for the roof cornice
+# Roof cornice, corner
 
 The corner of `facade-cornice`: the roof cornice turns 90 degrees round a building, with a bracket on each side.
 

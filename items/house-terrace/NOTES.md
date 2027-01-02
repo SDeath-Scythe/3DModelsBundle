@@ -1,4 +1,4 @@
-# Three houses in a row
+# Row of three houses
 
 Three houses joined in a row, each with its own colour, door and height. It is for the background, so it is empty inside.
 

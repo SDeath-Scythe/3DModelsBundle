@@ -1,6 +1,6 @@
-# Low wall for a roof edge
+# Roof edge wall
 
-A low wall for a roof edge with a sloping cap. It repeats side by side.
+A low wall in cream stone with a sloping white cap for the edge of a roof, 2.4 m long and 1 m high. It repeats side by side.
 
 - **Size:** 2.40 m wide, 0.37 m deep, 1.10 m high.
 - **Origin:** on the roof, middle; the outer face is on y = 0.

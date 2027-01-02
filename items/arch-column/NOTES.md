@@ -1,6 +1,6 @@
 # Marble column
 
-A marble column with a carved capital, for `horseshoe-arch` and `corner-pier`.
+A round marble column with two rows of carved leaves and a carved band on top. It carries the ends of two `horseshoe-arch` pieces.
 
 - **Size:** 0.52 m wide, 0.42 m deep, 2.10 m high.
 - **Origin:** on the floor in the middle, under the column.

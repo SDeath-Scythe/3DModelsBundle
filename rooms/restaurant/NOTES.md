@@ -1,4 +1,4 @@
-# Hotel breakfast restaurant
+# Breakfast restaurant
 
 A breakfast room with six laid tables, a buffet and a drinks station, put together only from the pieces in `items/`.
 

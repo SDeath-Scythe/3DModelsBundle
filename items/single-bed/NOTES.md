@@ -1,6 +1,6 @@
-# Hotel single bed
+# Single bed
 
-A hotel single divan bed: velvet base, mattress, white duvet, runner with a fan bow, a white pillow and a velvet cushion.
+A hotel single bed: a green velvet base, a mattress, a white duvet, a runner with a fan bow, a white pillow and a velvet cushion. Two of them make a twin room.
 
 - **Size:** 1.14 m wide, 2.07 m deep, 1.13 m high.
 - **Origin:** on the floor in the middle of the item. The foot faces the front. The headboard face goes 1.00 m behind the origin.

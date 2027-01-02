@@ -1,6 +1,6 @@
-# Hotel writing desk
+# Writing desk
 
-A walnut writing desk with three drawers.
+A walnut writing desk for a hotel room, with a side panel on the left, three drawers on the right that slide open, and a hole for cables in the top.
 
 - **Size:** 1.20 m wide, 0.53 m deep, 0.75 m high.
 - **Origin:** on the floor in the middle of the item.

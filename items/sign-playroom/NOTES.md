@@ -1,6 +1,6 @@
 # Playroom sign
 
-A sign for the playroom's door.
+A white wooden cloud with three balloons and the word Playroom, for the door of the playroom.
 
 - **Size:** 0.38 m wide, 0.03 m deep, 0.31 m high.
 - **Origin:** on the wall: the back is on y = 0 and the middle of the cloud on z = 0.

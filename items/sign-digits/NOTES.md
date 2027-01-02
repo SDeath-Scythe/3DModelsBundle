@@ -1,6 +1,6 @@
 # Brass digits
 
-Brass figures 0 to 9 and the letter G, each its own part, for room and floor plates.
+The digits 0 to 9 and the letter G in brass, 5 cm high, each a part of its own. They make every room number and floor number.
 
 - **Size:** 0.31 m wide, 0.00 m deep, 0.12 m high.
 - **Origin:** under the row, middle. Every figure has its own origin at its foot, so one can be used alone.

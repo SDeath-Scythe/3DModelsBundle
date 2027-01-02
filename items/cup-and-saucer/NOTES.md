@@ -1,6 +1,6 @@
 # Cup and saucer
 
-A white coffee cup with coffee in it, on its saucer.
+A white china cup of black coffee on its saucer.
 
 - **Size:** 0.15 m wide, 0.15 m deep, 0.07 m high.
 - **Origin:** under the saucer, middle.

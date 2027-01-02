@@ -1,6 +1,6 @@
 # Open book
 
-An open book with a red ribbon.
+A book with a green cover lying open, with printed pages and a red ribbon. The text is made up.
 
 - **Size:** 0.31 m wide, 0.26 m deep, 0.02 m high.
 - **Origin:** on the table top, under the middle.

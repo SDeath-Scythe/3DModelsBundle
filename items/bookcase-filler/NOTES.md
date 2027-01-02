@@ -1,4 +1,4 @@
-# Bookcase filler
+# Bookcase gap strip
 
 A narrow walnut strip that closes the gap between two bookcases and carries the ladder rail across it.
 

@@ -1,6 +1,6 @@
 # Carved star panel
 
-A carved walnut panel of eight pointed stars and crosses in front of a cream board.
+A carved walnut panel of nine eight pointed stars with crosses between them, in front of a cream board.
 
 - **Size:** 0.79 m wide, 0.03 m deep, 0.79 m high.
 - **Origin:** middle of the lower edge; the back is on y = 0.

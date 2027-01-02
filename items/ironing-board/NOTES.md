@@ -1,6 +1,6 @@
-# Ironing board
+# Ironing board and iron
 
-A blue ironing board with an iron on its rest.
+A folding board with a light blue cover, and a steam iron on its wire rest. The iron lifts.
 
 - **Size:** 1.54 m wide, 0.38 m deep, 1.03 m high.
 - **Origin:** on the floor in the middle of the item.

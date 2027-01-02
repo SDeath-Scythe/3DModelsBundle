@@ -1,6 +1,6 @@
 # Gin bottle
 
-A tall round gin bottle.
+A tall round bottle in pale blue glass with fine ribs at the foot, a silver cap and a plain label. No brand.
 
 - **Size:** 0.08 m wide, 0.08 m deep, 0.29 m high.
 - **Origin:** on its foot, in the middle.

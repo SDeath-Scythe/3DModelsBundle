@@ -1,6 +1,6 @@
-# Plain outside wall section, second half
+# Plain outside wall, second half
 
-The second half of the plain cream stone wall, 1.2 m wide and one floor high. It goes to the right of `facade-plain`.
+The second half of the plain cream stone wall, 1.2 m wide and one floor high. It goes to the right of `facade-plain`, so the stones run on.
 
 - **Size:** 1.20 m wide, 0.25 m deep, 3.20 m high.
 - **Origin:** on the floor line z = 0, middle; the outer face of the wall is on y = 0 and looks to the front. The wall goes back from it.

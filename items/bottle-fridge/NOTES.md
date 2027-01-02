@@ -1,6 +1,6 @@
 # Bottle fridge
 
-A low lit fridge full of small bottles.
+A low black fridge with a lit glass door that opens, for under the bar counter, with three rows of small blue, green and brown bottles.
 
 - **Size:** 0.60 m wide, 0.55 m deep, 0.84 m high.
 - **Origin:** on the floor, middle; the back is on y = 0 and it comes forward into the room.

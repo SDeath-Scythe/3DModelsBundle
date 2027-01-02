@@ -1,6 +1,6 @@
-# Corridor floor section
+# Corridor floor with a border
 
-A 2.4 m long corridor floor, 1.80 m wide, with a dark marble border.
+A corridor floor, 1.80 m wide and 2.4 m long, in speckled tiles between two dark red marble borders. It repeats end to end.
 
 - **Size:** 1.80 m wide, 2.40 m deep, 0.01 m high.
 - **Origin:** middle; the walking surface is z = 0. It repeats along the corridor.

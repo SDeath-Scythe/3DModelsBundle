@@ -1,6 +1,6 @@
-# Fuel tank
+# Diesel tank
 
-A tank with fuel for the generator.
+A white steel drum marked DIESEL on two black feet, with a red cap and a level glass, to stand beside `generator`.
 
 - **Size:** 1.60 m wide, 0.73 m deep, 1.14 m high.
 - **Origin:** on the floor, in the middle; it lies from left to right, the level glass is on the left end.

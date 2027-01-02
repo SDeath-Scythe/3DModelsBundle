@@ -1,6 +1,6 @@
-# Beam ceiling
+# Painted beam ceiling
 
-A 1.80 m square of cedar ceiling with painted beams.
+Cedar beams with painted star boards between them, 1.80 x 1.80 m, for the covered walk round a courtyard. It repeats in both directions.
 
 - **Size:** 1.80 m wide, 1.80 m deep, 0.20 m high.
 - **Origin:** the middle of the lowest edge.

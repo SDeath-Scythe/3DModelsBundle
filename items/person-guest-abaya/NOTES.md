@@ -1,6 +1,6 @@
 # Guest in an abaya
 
-A standing guest in a plum abaya with a gold edge, a rose scarf and a handbag.
+A standing guest in a plum abaya with a gold edge, a rose scarf and a small brown handbag.
 
 - **Size:** 0.61 m wide, 0.52 m deep, 1.65 m high.
 - **Origin:** on the floor, in the middle; faces the front.

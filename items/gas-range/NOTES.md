@@ -1,6 +1,6 @@
-# Hotel kitchen range
+# Restaurant cooker
 
-A hotel kitchen range with six burners over two ovens.
+A large steel cooker for a restaurant kitchen, with six gas burners under iron grates and two ovens. Both oven doors open.
 
 - **Size:** 1.20 m wide, 0.86 m deep, 1.13 m high.
 - **Origin:** at the back, in the middle; the back is on y = 0 and it comes forward.

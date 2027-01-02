@@ -1,6 +1,6 @@
-# Wall section
+# Inside wall with a double door opening
 
-A 2.4 m wall section with an opening 1.69 m wide and 2.09 m high.
+A painted inside wall, 2.4 m wide, with an opening 1.69 m wide and 2.09 m high for the double door `hall-door`.
 
 - **Size:** 2.40 m wide, 0.12 m deep, 2.70 m high.
 - **Origin:** on the floor, middle; the room face is on y = 0.

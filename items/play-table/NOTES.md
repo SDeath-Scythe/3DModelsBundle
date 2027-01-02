@@ -1,6 +1,6 @@
-# Play table
+# Drawing table for children
 
-A low round table with crayons and paper.
+A low round white table with rounded edges, paper to draw on, children's drawings and a cup of crayons.
 
 - **Size:** 0.91 m wide, 0.91 m deep, 0.65 m high.
 - **Origin:** on the floor, in the middle.

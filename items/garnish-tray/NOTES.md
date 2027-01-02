@@ -1,6 +1,6 @@
 # Garnish tray
 
-A tray with lemon, lime, cherries, olives and mint.
+Five small boxes in a steel tray with what goes on a drink: lemon, lime, cherries, olives and mint. The clear lid opens.
 
 - **Size:** 0.50 m wide, 0.17 m deep, 0.12 m high.
 - **Origin:** on the counter, in the middle.

@@ -1,6 +1,6 @@
 # Car park lane
 
-A 12 m lane for a car park, with a dashed middle line and open sides.
+A plain asphalt lane, 12 m long, between rows of parked cars, with a dashed middle line and open sides. It repeats end to end.
 
 - **Size:** 12.00 m wide, 7.60 m deep, 0.05 m high.
 - **Origin:** on the ground in the middle; the surface is z = 0. It repeats along x.

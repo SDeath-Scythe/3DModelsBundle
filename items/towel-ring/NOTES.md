@@ -1,6 +1,6 @@
-# Towel ring with a towel
+# Towel ring
 
-A chrome towel ring with a folded towel.
+A chrome ring on a wall plate, with a folded white hand towel in it, for beside the basin.
 
 - **Size:** 0.18 m wide, 0.08 m deep, 0.47 m high.
 - **Origin:** middle of the wall plate; the back is on y = 0.

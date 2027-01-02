@@ -1,6 +1,6 @@
 # Toilet brush
 
-A toilet brush in a tall steel holder.
+A toilet brush in a tall steel holder on a black foot. The brush lifts out.
 
 - **Size:** 0.10 m wide, 0.10 m deep, 0.47 m high.
 - **Origin:** on the floor or table in the middle of the item.

@@ -1,6 +1,6 @@
 # Round ceiling light
 
-A frosted round ceiling light with a chrome rim.
+A round light with a frosted cover and a chrome rim, for the ceilings of corridors and bathrooms.
 
 - **Size:** 0.33 m wide, 0.33 m deep, 0.08 m high.
 - **Origin:** middle, on the ceiling line z = 0; it hangs below.

@@ -1,6 +1,6 @@
 # Play house
 
-A small play house.
+A small cream wooden house to hide in, with a red striped roof, a round window, a flower box and a green half door that opens.
 
 - **Size:** 1.44 m wide, 1.08 m deep, 1.47 m high.
 - **Origin:** on the floor, in the middle; the door looks to the front.

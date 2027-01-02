@@ -1,6 +1,6 @@
 # Steam room front
 
-The glass front of a steam room, 2.40 m wide and 2.70 m high, with a glass door in the middle.
+The glass front of a steam room in a black frame, 2.40 m wide and 2.70 m high, with a glass door with a brass handle in the middle.
 
 - **Size:** 2.40 m wide, 0.12 m deep, 2.70 m high.
 - **Origin:** on the floor, middle, half way through the glass. The hammam side is the front.

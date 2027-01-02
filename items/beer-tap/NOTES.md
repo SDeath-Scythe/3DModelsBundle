@@ -1,6 +1,6 @@
-# Beer tap
+# Beer taps
 
-A beer tower with three taps and a drip tray.
+A brass tower with three taps over a steel drip tray, with a red, a black and a green handle. Each handle pulls forward.
 
 - **Size:** 0.48 m wide, 0.21 m deep, 0.56 m high.
 - **Origin:** on its foot, in the middle; it stands on the counter and the taps look to the front.

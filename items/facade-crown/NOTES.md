@@ -1,6 +1,6 @@
-# Curved crown for a building front
+# Curved roof crown
 
-The curved top of a building front: five white bands with dark gaps.
+The curved top of a building's front: five white bands with dark gaps between them.
 
 - **Size:** 12.40 m wide, 1.74 m deep, 1.67 m high.
 - **Origin:** the foot is z = 0, middle; the wall line is y = 0 and the bands bend forward.

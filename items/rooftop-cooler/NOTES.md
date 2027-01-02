@@ -1,6 +1,6 @@
-# Rooftop cooler
+# Rooftop cooling machine
 
-The big cooling machine on the roof.
+A large white machine for a flat roof that makes the cold air for the whole hotel, with dark side grilles and two fans on top that turn.
 
 - **Size:** 2.32 m wide, 1.23 m deep, 1.43 m high.
 - **Origin:** on the floor, in the middle; the service door looks to the front.

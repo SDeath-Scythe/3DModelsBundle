@@ -1,4 +1,4 @@
-# End piece for the roof cornice
+# Roof cornice, end
 
 A closed end for `facade-cornice`, where the cornice stops on a wall.
 

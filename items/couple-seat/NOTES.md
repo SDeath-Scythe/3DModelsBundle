@@ -1,6 +1,6 @@
-# Couple's seat
+# Wedding couple's seat
 
-A wide throne sofa for the couple on the stage.
+A wide seat for the couple on the stage: ivory cloth, a tall buttoned back, a carved gold frame and two pink cushions.
 
 - **Size:** 1.73 m wide, 0.77 m deep, 1.43 m high.
 - **Origin:** on the floor, in the middle; it looks to the front.

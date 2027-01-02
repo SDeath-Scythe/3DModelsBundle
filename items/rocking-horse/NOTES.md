@@ -1,6 +1,6 @@
 # Rocking horse
 
-A wooden rocking horse.
+A light wood horse that rocks on red runners, with a red saddle and a wool mane and tail.
 
 - **Size:** 0.85 m wide, 0.33 m deep, 0.71 m high.
 - **Origin:** on the floor, in the middle; it looks to the right.

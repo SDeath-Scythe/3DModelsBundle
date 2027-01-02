@@ -1,6 +1,6 @@
 # Double light switch
 
-A double light switch with a brass plate.
+Two white rocker switches in a brushed brass plate. One is on and one is off.
 
 - **Size:** 0.09 m wide, 0.01 m deep, 0.09 m high.
 - **Origin:** in the middle of the plate; the back is on y = 0.

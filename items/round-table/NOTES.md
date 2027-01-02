@@ -1,6 +1,6 @@
-# Small round hotel table
+# Small round table
 
-A small round wood table on a chrome pedestal.
+A small round table with a walnut top on a chrome column and a flat round foot, for beside the armchairs of a bedroom.
 
 - **Size:** 0.70 m wide, 0.70 m deep, 0.72 m high.
 - **Origin:** on the floor in the middle of the item.

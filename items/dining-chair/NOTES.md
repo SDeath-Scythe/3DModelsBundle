@@ -1,6 +1,6 @@
 # Restaurant chair
 
-A restaurant chair with a channelled back on slim dark legs.
+A dark green padded chair with long channels in its curved back, on slim black legs.
 
 - **Size:** 0.55 m wide, 0.59 m deep, 0.84 m high.
 - **Origin:** on the floor in the middle of the item.

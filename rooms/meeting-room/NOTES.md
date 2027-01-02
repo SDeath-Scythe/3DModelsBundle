@@ -1,4 +1,4 @@
-# Hotel meeting room
+# Meeting room
 
 Five skirted tables in a U shape with ten chairs, facing a screen, put together only from the pieces in `items/`.
 

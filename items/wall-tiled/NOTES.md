@@ -1,6 +1,6 @@
-# Tiled bathroom wall section
+# Tiled bathroom wall
 
-A 1.2 m bathroom wall section with white wave tiles. It repeats side by side.
+A bathroom wall, 1.2 m wide, covered in white tiles with a wave pattern. It repeats side by side.
 
 - **Size:** 1.20 m wide, 0.12 m deep, 2.70 m high.
 - **Origin:** on the floor, middle; the tile face is on y = 0.

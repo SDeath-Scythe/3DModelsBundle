@@ -1,6 +1,6 @@
 # Hammam warm stone
 
-The heated marble stone in the middle of a hammam, 2 m across, with star tiles round its sides and a star laid into the top.
+The heated marble stone in the middle of a hammam to lie on, eight-sided and 2 m across, with blue star tiles round its sides and a star laid into the top.
 
 - **Size:** 1.89 m wide, 1.89 m deep, 0.46 m high.
 - **Origin:** on the floor in the middle of the item.

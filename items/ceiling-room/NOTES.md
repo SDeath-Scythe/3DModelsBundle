@@ -1,6 +1,6 @@
-# Hotel room ceiling section
+# White ceiling with a downlight
 
-A bedroom ceiling section with a round light.
+A square of plain white ceiling, 2.4 x 2.4 m, with one round light sunk into it, for bedrooms. It repeats in both directions.
 
 - **Size:** 2.40 m wide, 2.40 m deep, 0.08 m high.
 - **Origin:** the visible face is z = 0 and it goes up from there.

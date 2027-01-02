@@ -1,6 +1,6 @@
-# Coffee machine
+# Self service coffee machine
 
-A self service coffee machine with a bean hopper, a touch screen with six drinks and a drip tray.
+A black self service coffee machine with beans in the top, a touch screen with six drinks, and a cup on the drip tray.
 
 - **Size:** 0.32 m wide, 0.47 m deep, 0.68 m high.
 - **Origin:** under the machine, middle of its base.

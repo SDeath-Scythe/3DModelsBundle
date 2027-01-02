@@ -1,6 +1,6 @@
 # Fruit bowl
 
-A white footed bowl heaped with fruit.
+A white footed bowl heaped with oranges, apples, bananas and grapes.
 
 - **Size:** 0.35 m wide, 0.33 m deep, 0.22 m high.
 - **Origin:** on the floor or table in the middle of the item.

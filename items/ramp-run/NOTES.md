@@ -1,6 +1,6 @@
 # Ramp, lower half
 
-One run of a ramp in dark granite: 4.80 m long, climbing 0.40 m, which is 1 in 12. It has rough strips across and a kerb on both sides.
+The first half of a wheelchair ramp in dark granite: 4.80 m long, climbing 0.40 m, which is 1 in 12. It has rough strips across and a kerb on both sides.
 
 - **Size:** 1.32 m wide, 4.80 m deep, 0.48 m high.
 - **Origin:** on the floor; the low edge is on y = 0 in the middle of the lane, and the ramp climbs towards y +.

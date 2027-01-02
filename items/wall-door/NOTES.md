@@ -1,6 +1,6 @@
-# Wall section with a door opening
+# Inside wall with a room door opening
 
-A 1.2 m wall section with an opening for `room-door`.
+A painted inside wall, 1.2 m wide, with an opening that fits `room-door` and its frame.
 
 - **Size:** 1.20 m wide, 0.12 m deep, 2.70 m high.
 - **Origin:** on the floor in the middle of the opening; the room face is on y = 0.

@@ -1,6 +1,6 @@
-# Dance floor
+# Dance floor square
 
-A square of glossy dance floor.
+A square of dance floor, 1.20 x 1.20 m, with two black and two white gloss panels. Squares lie side by side to make a floor of any size.
 
 - **Size:** 1.20 m wide, 1.20 m deep, 0.02 m high.
 - **Origin:** on the floor, in the middle; squares lie side by side.

@@ -1,6 +1,6 @@
 # Tray of key cards
 
-A walnut tray with two stacks of key cards in paper sleeves, and one loose card.
+A walnut tray with a stack of room key cards and a stack of paper sleeves. One loose card lies in front and lifts.
 
 - **Size:** 0.23 m wide, 0.20 m deep, 0.03 m high.
 - **Origin:** on the floor or table in the middle of the item.

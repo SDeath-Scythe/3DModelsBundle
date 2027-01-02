@@ -1,6 +1,6 @@
 # Banquet chair
 
-A gold metal banquet chair with a brown padded seat and a rounded back.
+A gold metal chair with a dark brown padded seat and a pointed back, for meetings and events.
 
 - **Size:** 0.44 m wide, 0.51 m deep, 0.94 m high.
 - **Origin:** on the floor in the middle of the item.

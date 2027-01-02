@@ -1,6 +1,6 @@
 # Terrace railing
 
-A silver railing with thin upright bars. It repeats side by side.
+A silver railing with thin upright bars, 2.4 m long, for the edge of a terrace. It repeats side by side.
 
 - **Size:** 2.40 m wide, 0.09 m deep, 1.00 m high.
 - **Origin:** on the floor in the middle of the item.

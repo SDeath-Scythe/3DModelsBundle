@@ -1,6 +1,6 @@
-# Plain wall section
+# Plain inside wall
 
-A 1.2 m wall section, 2.70 m high and 0.12 m thick. It repeats side by side.
+A plain painted wall for inside, 1.2 m wide, 2.70 m high and 0.12 m thick. Sections join side by side without a gap.
 
 - **Size:** 1.20 m wide, 0.12 m deep, 2.70 m high.
 - **Origin:** on the floor, middle; the room face is on y = 0 and the wall goes back from it.

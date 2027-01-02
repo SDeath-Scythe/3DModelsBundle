@@ -1,6 +1,6 @@
-# Notepad
+# Notepad and pen
 
-A yellow lined notepad with a black pen.
+A yellow lined pad with a red binding and a black pen, one for each place at a meeting.
 
 - **Size:** 0.15 m wide, 0.21 m deep, 0.02 m high.
 - **Origin:** middle of the underside.

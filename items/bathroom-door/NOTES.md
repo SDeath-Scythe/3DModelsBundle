@@ -1,6 +1,6 @@
 # Bathroom door
 
-The bathroom door: orange wood leaf, frame and lever handles.
+A narrower door that matches `room-door`, in orange wood with lever handles and a turn that locks it from inside. It swings open into the bathroom.
 
 - **Size:** 0.91 m wide, 0.19 m deep, 2.13 m high.
 - **Origin:** on the floor in the middle of the frame, half way through a 12 cm wall. The bedroom side is the front. It fits `wall-door-narrow`.

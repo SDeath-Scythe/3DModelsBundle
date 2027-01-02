@@ -1,6 +1,6 @@
 # Key card switch
 
-The switch by the door that holds the key card.
+The switch by a room's door that turns the lights on while a key card stands in its slot, in a brass plate with a small green light. The card comes out.
 
 - **Size:** 0.09 m wide, 0.02 m deep, 0.10 m high.
 - **Origin:** in the middle of the plate; the back is on y = 0.

@@ -1,6 +1,6 @@
-# Book stand
+# Folding book stand
 
-A folding wooden stand with a closed book on it.
+Two crossed walnut boards that hold a closed green book. The cover carries a gold star and no writing.
 
 - **Size:** 0.24 m wide, 0.34 m deep, 0.30 m high.
 - **Origin:** on the floor, in the middle; faces the front.

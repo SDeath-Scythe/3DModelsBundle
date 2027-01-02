@@ -1,6 +1,6 @@
 # Shower tray
 
-A low white shower tray with a chrome drain.
+A low white shower tray with a raised edge and a gentle fall to its chrome drain. `shower-screen` and `shower-panel` stand on it.
 
 - **Size:** 1.20 m wide, 0.80 m deep, 0.07 m high.
 - **Origin:** on the floor in the middle.

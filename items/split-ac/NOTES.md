@@ -1,6 +1,6 @@
-# Split air conditioner
+# Wall air conditioner
 
-A white split air conditioner with dark louvres.
+A white air conditioner for high on the wall, with a dark outlet, louvres and a small display that shows 22 degrees.
 
 - **Size:** 0.90 m wide, 0.22 m deep, 0.30 m high.
 - **Origin:** middle of the lower edge; the back is on y = 0 and it comes forward into the room. Hang it 2.18 m up, below the ceiling edge.

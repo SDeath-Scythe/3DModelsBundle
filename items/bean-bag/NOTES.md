@@ -1,6 +1,6 @@
 # Bean bag
 
-A small bean bag for children.
+A small yellow bean bag with six red seams and a loop to carry it, for a child to sit on.
 
 - **Size:** 0.68 m wide, 0.64 m deep, 0.54 m high.
 - **Origin:** on the floor, in the middle.

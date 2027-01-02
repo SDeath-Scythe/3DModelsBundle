@@ -1,6 +1,6 @@
-# Stage light
+# Stage floor light
 
-A small floor lamp that colors a wall.
+A small round black lamp on a bracket that stands on the floor beside the stage and lights the wall in a warm colour.
 
 - **Size:** 0.26 m wide, 0.23 m deep, 0.23 m high.
 - **Origin:** on the floor, in the middle.

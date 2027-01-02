@@ -1,6 +1,6 @@
 # Steam room bench
 
-A two step bench for a steam room, 2.40 m long, in glass mosaic with light under the seats.
+A bench in two steps for a steam room, 2.40 m long, covered in turquoise and white glass mosaic, with light under the seats.
 
 - **Size:** 2.40 m wide, 1.03 m deep, 1.00 m high.
 - **Origin:** on the floor, middle; the back is on y = 0 and it comes forward into the room.

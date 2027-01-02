@@ -1,6 +1,6 @@
-# Sauna timer
+# Sauna timer and thermometer
 
-A board for the sauna wall with a sand timer and a thermometer.
+A wood board for the sauna wall with a sand timer that turns over and a round dial that shows the heat.
 
 - **Size:** 0.17 m wide, 0.09 m deep, 0.46 m high.
 - **Origin:** middle of the lower edge; the back is on y = 0.

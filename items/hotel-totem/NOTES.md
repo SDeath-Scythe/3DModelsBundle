@@ -1,4 +1,4 @@
-# Hotel sign by the road
+# Roadside hotel sign
 
 A tall roadside sign of dark stone and bronze with the word HOTEL from top to bottom. The letters shine at night. Any hotel's name can go there.
 

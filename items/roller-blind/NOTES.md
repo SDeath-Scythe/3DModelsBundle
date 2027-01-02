@@ -1,6 +1,6 @@
 # Roller blind
 
-A wide cream roller blind with a top case, a bottom bar and a bead chain.
+A wide cream blind that hangs from a slim white case, with a bar at the bottom and a bead chain at the side.
 
 - **Size:** 1.85 m wide, 0.09 m deep, 2.40 m high.
 - **Origin:** at the bottom bar, middle; the back is on y = 0 and it comes forward into the room.

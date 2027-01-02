@@ -1,6 +1,6 @@
 # Ramp handrail
 
-The handrail of one run of the ramp in satin steel, at two heights, 0.30 m longer than the ramp at each end.
+The handrail for one half of the ramp in satin steel, at two heights. It runs 0.30 m past the ramp at each end.
 
 - **Size:** 0.12 m wide, 5.44 m deep, 1.23 m high.
 - **Origin:** at the foot of the ramp, on the floor below the kerb; the low end is at y = 0 and it climbs towards y +.

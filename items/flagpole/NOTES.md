@@ -1,4 +1,4 @@
-# Flagpole with a flag
+# Flagpole
 
 A white pole on a stone foot with a plain waving cloth. Any flag or logo can go on it.
 

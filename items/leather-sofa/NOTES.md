@@ -1,6 +1,6 @@
-# Leather sofa
+# Two seat leather sofa
 
-A black leather sofa for two with a tufted back and metal legs.
+A black leather sofa for two with buttoned back cushions, padded arms and slim chrome legs.
 
 - **Size:** 1.64 m wide, 0.83 m deep, 0.81 m high.
 - **Origin:** on the floor in the middle of the item.

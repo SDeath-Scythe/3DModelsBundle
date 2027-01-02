@@ -1,6 +1,6 @@
 # Granite beam
 
-A polished dark granite band for the top of a row of columns, or for the foot of a wall. It repeats side by side.
+A band of polished dark granite for the top of a row of columns, or for the foot of a wall. It repeats side by side.
 
 - **Size:** 2.40 m wide, 1.00 m deep, 0.80 m high.
 - **Origin:** middle of the lower edge; the outer face is on y = 0.

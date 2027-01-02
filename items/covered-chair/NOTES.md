@@ -1,4 +1,4 @@
-# Covered chair
+# Covered party chair
 
 A party chair under a gold satin cover down to the floor, with a black sash tied in a bow at the back.
 

@@ -1,6 +1,6 @@
-# Drinks card
+# Drinks menu
 
-A drinks card in a wooden block.
+A cream drinks card that stands in a walnut block, for the bar counter and the tables. The lines of text are only drawn.
 
 - **Size:** 0.14 m wide, 0.05 m deep, 0.24 m high.
 - **Origin:** on its foot, in the middle; it reads from both sides.

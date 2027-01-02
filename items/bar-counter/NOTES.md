@@ -1,6 +1,6 @@
-# Lounge bar counter
+# Bar counter
 
-A 2.4 m lounge bar counter in wood and stone with a brass foot rail.
+A bar counter, 2.4 m long, in warm wood panels with a marble top and a brass foot rail, with open shelves on the staff side.
 
 - **Size:** 2.44 m wide, 0.62 m deep, 1.08 m high.
 - **Origin:** on the floor in the middle of the item.

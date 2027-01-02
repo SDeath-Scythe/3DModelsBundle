@@ -1,6 +1,6 @@
 # Courtyard wall
 
-A plain plaster wall section, 1.80 m wide and 3.60 m high. `zellige-dado` and `lattice-screen` go on it.
+A plain sand coloured plaster wall, 1.80 m wide and 3.60 m high. `zellige-dado` and `lattice-screen` go on it.
 
 - **Size:** 1.80 m wide, 0.14 m deep, 3.60 m high.
 - **Origin:** on the floor, middle; the front of the wall is on y = 0.

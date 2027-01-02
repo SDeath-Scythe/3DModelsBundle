@@ -1,6 +1,6 @@
 # DJ desk
 
-A desk for the music with two decks and a mixer.
+A white desk with a glowing front, two record decks, a mixer and headphones on top.
 
 - **Size:** 1.82 m wide, 0.67 m deep, 1.07 m high.
 - **Origin:** on the floor, in the middle; the guests see the lit front, and the music is played from behind.

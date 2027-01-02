@@ -1,6 +1,6 @@
 # Laundry cart
 
-A canvas cart on four wheels, full of linen.
+A cream canvas bag on a steel frame with four wheels, full of white sheets for the wash.
 
 - **Size:** 0.85 m wide, 0.61 m deep, 0.86 m high.
 - **Origin:** on the floor in the middle of the item.

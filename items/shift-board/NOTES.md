@@ -1,6 +1,6 @@
-# Shift board
+# Staff shift board
 
-A board with the work plan of the week.
+A white board for the office wall with the week's shifts on coloured cards, one row for each team, and pens in a tray.
 
 - **Size:** 1.20 m wide, 0.07 m deep, 0.81 m high.
 - **Origin:** on the wall: the back is on y = 0 and the middle of the board on z = 0.

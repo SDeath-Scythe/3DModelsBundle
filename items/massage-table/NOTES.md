@@ -1,6 +1,6 @@
 # Massage table
 
-A massage table with a walnut base with drawers, a face cradle, a blanket and a bolster.
+A long cream padded table on a walnut base with drawers, with a ring for the face, a folded blanket and a rolled cushion.
 
 - **Size:** 0.74 m wide, 2.18 m deep, 0.79 m high.
 - **Origin:** on the floor, near the middle; the head is at the far end.

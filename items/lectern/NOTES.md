@@ -1,6 +1,6 @@
 # Lectern
 
-A wood stand for a speaker, with a slanted top, a crest, two shelves and a bendy microphone.
+A wood stand for a speaker, with a slanted top, a brass crest on the front, two shelves and a bendy microphone.
 
 - **Size:** 0.74 m wide, 0.51 m deep, 1.45 m high.
 - **Origin:** on the floor in the middle of the item. The speaker stands at the back.

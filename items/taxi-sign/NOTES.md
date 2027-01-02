@@ -1,6 +1,6 @@
 # Taxi stand sign
 
-A yellow box on a pole for the taxi stand. It shines at night.
+A yellow TAXI box with a checked band on a steel post, for the place where taxis wait. It shines at night.
 
 - **Size:** 0.86 m wide, 0.30 m deep, 2.72 m high.
 - **Origin:** on the ground in the middle of the item.

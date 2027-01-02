@@ -1,6 +1,6 @@
 # Seated guest with a coffee
 
-A seated guest in a terracotta dress, one hand on the table and a cup of coffee in the other.
+A seated guest in a terracotta dress, one hand on the table and a cup of coffee in the other. Made to sit at a table.
 
 - **Size:** 0.54 m wide, 0.70 m deep, 1.34 m high.
 - **Origin:** on the floor, under the middle of the seat; faces the front. Made for a seat 0.45 m high and a table 0.75 m high.

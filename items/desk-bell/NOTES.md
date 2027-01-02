@@ -1,6 +1,6 @@
-# Brass desk bell
+# Reception bell
 
-A brass counter bell on a dark wooden foot.
+A round brass bell on a dark wood foot, with a button on top to call someone to the desk.
 
 - **Size:** 0.09 m wide, 0.09 m deep, 0.06 m high.
 - **Origin:** on the floor or table in the middle of the item.

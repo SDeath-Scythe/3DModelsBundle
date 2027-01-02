@@ -1,6 +1,6 @@
-# Tea trolley
+# Serving trolley
 
-A three tier trolley on castors.
+A white trolley with three shelves between steel posts, on four wheels, for serving tea and clearing tables.
 
 - **Size:** 0.81 m wide, 0.46 m deep, 0.93 m high.
 - **Origin:** on the floor in the middle of the item.

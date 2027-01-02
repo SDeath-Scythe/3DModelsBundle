@@ -1,6 +1,6 @@
-# Glass shower screen
+# Sliding shower screen
 
-A clear glass shower screen with chrome posts and a sliding door.
+The front of a shower in clear glass: one fixed and one sliding panel between chrome posts. The door slides open.
 
 - **Size:** 1.20 m wide, 0.08 m deep, 1.94 m high.
 - **Origin:** on the floor, middle, on the line of the glass. It stands on the front edge of `shower-tray`.

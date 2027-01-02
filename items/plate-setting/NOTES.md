@@ -1,4 +1,4 @@
-# Plate setting
+# Place setting
 
 One place at the table: a woven mat, a dinner plate with a folded napkin and a small bread plate.
 

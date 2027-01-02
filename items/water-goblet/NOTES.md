@@ -1,6 +1,6 @@
-# Water goblet
+# Water glass
 
-A stemmed water glass, two thirds full.
+A clear glass on a stem, two thirds full of water, for a laid table.
 
 - **Size:** 0.08 m wide, 0.08 m deep, 0.17 m high.
 - **Origin:** under the foot, middle.

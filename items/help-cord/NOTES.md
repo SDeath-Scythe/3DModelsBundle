@@ -1,6 +1,6 @@
 # Help cord
 
-A cord to call for help in a bathroom, with a small red lamp and two handles.
+A red cord to call for help, from a box high on a bathroom wall, with a small red lamp and two handles. The low one can be reached by someone who has fallen.
 
 - **Size:** 0.09 m wide, 0.03 m deep, 2.02 m high.
 - **Origin:** on the wall at y = 0 and the floor at z = 0; the box ends at 2.10 m.

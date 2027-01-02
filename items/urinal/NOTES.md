@@ -1,6 +1,6 @@
 # Urinal
 
-A white wall urinal with a steel flush valve.
+A white ceramic urinal that hangs on the wall, with a steel sensor plate above it that flushes by itself.
 
 - **Size:** 0.35 m wide, 0.35 m deep, 0.83 m high.
 - **Origin:** on the wall, middle of the lowest point; the back is on y = 0 and it comes forward into the room.

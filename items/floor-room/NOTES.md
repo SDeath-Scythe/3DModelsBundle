@@ -1,6 +1,6 @@
-# Bedroom floor section
+# Bedroom tile floor
 
-A 2.4 m square of large glossy tiles. It repeats in both directions.
+A square of floor, 2.4 x 2.4 m, in large glossy off-white tiles with fine joints. It repeats in both directions.
 
 - **Size:** 2.40 m wide, 2.40 m deep, 0.01 m high.
 - **Origin:** middle; the walking surface is z = 0 and it goes down from there.

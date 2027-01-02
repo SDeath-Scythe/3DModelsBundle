@@ -1,6 +1,6 @@
 # Paper cups
 
-Two stacks of white paper cups in clear sleeves, with one loose cup.
+Two stacks of white paper cups in clear sleeves, with one loose cup beside them, for `water-cooler`.
 
 - **Size:** 0.17 m wide, 0.19 m deep, 0.35 m high.
 - **Origin:** on the table, middle.

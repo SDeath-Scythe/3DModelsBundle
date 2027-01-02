@@ -1,6 +1,6 @@
 # Front desk computer
 
-The computer at a hotel's front desk: a touch screen on a slanted metal foot.
+The computer on a reception desk: a touch screen on a slanted metal foot that shows the hotel's rooms, free and taken. The screen turns.
 
 - **Size:** 0.50 m wide, 0.23 m deep, 0.43 m high.
 - **Origin:** on the floor or table in the middle of the item.

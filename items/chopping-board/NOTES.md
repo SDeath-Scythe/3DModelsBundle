@@ -1,6 +1,6 @@
 # Chopping board
 
-A wooden chopping board with a knife, a tomato, herbs and lemons.
+A light wood chopping board with a knife, a cut tomato, herbs and a small bowl of lemons beside it. The knife lifts.
 
 - **Size:** 0.60 m wide, 0.30 m deep, 0.08 m high.
 - **Origin:** on the floor or table in the middle of the item.

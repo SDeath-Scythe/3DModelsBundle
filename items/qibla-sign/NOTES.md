@@ -1,6 +1,6 @@
 # Qibla sign
 
-A sign that shows the direction of prayer, with the word in Arabic and in English.
+A dark sign that shows the direction of prayer, with a brass arrow in a ring and the word qibla in Arabic and in English.
 
 - **Size:** 0.36 m wide, 0.01 m deep, 0.16 m high.
 - **Origin:** in the middle of the plate, on the wall at y = 0. The arrow points to x -.

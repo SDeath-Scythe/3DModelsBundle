@@ -1,6 +1,6 @@
-# Sliding glass entrance
+# Automatic sliding entrance
 
-A glass entrance with two sliding doors, a motor box, a cream panel and a glass strip on top.
+A glass entrance in a silver frame with two doors that slide apart, a motor box with a sensor, a cream panel and a strip of blue glass on top.
 
 - **Size:** 2.40 m wide, 0.27 m deep, 3.40 m high.
 - **Origin:** on the floor, middle; the outer face is on y = 0.

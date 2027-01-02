@@ -1,6 +1,6 @@
 # Red woven wall hanging
 
-A woven panel in red, pink and cream, in a dark red wood frame, hung on its corner. The pattern is our own.
+A square woven panel in red, pink and cream, in a dark red wood frame, hung on its corner. The pattern is our own.
 
 - **Size:** 0.79 m wide, 0.03 m deep, 0.79 m high.
 - **Origin:** on the wall, middle of the lowest point; the back is on y = 0 and it comes forward into the room.

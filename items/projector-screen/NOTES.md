@@ -1,6 +1,6 @@
 # Projector screen
 
-A pull-down screen, 2.4 m wide, in a white case.
+A pull-down screen, 2.4 m wide, in a white case. It shows a sample welcome slide that you can change.
 
 - **Size:** 2.60 m wide, 0.10 m deep, 1.77 m high.
 - **Origin:** middle; the back is on y = 0 and the pull loop hangs a little below z = 0.

@@ -1,6 +1,6 @@
-# Three parking places
+# Three parking spaces
 
-Three parking places side by side, with white lines on asphalt.
+Three parking spaces side by side, with white lines on worn asphalt. It repeats sideways to any number.
 
 - **Size:** 7.50 m wide, 5.40 m deep, 0.05 m high.
 - **Origin:** on the ground in the middle; the surface is z = 0. You drive in from the front, and it repeats sideways.

@@ -1,6 +1,6 @@
 # Smoke detector
 
-A round white smoke detector.
+A small white disc for the ceiling with a ring of slots, a red light and a test button.
 
 - **Size:** 0.11 m wide, 0.11 m deep, 0.04 m high.
 - **Origin:** on the ceiling in the middle; the item hangs down from z = 0.

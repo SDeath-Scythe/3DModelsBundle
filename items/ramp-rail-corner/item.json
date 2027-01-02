@@ -1,8 +1,8 @@
 {
  "key": "ramp-rail-corner",
- "title": "Ramp handrail, corner",
- "title_a": "The rail goes round",
- "title_b": "the landing",
+ "title": "Ramp handrail corner",
+ "title_a": "Ramp handrail corner",
+ "title_b": "round the landing",
  "accent": "#7c868d",
  "text": "A corner of the handrail for the landing. Two of them, one turned over, go round its three sides.",
  "hero": [

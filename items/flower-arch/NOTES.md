@@ -1,6 +1,6 @@
 # Flower arch
 
-A round arch with flowers for the couple.
+A round gold arch for the couple to stand in, with red, pink and white flowers and leaves climbing one side.
 
 - **Size:** 2.52 m wide, 0.72 m deep, 2.55 m high.
 - **Origin:** on the floor, in the middle.

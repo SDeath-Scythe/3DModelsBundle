@@ -1,6 +1,6 @@
-# Tilting mirror
+# Tilted bathroom mirror
 
-A bathroom mirror on two arms that lean it forward by 9 degrees.
+A bathroom mirror on two arms that lean it forward by 9 degrees, so that someone sitting down can see themselves.
 
 - **Size:** 0.60 m wide, 0.17 m deep, 0.81 m high.
 - **Origin:** in the middle of the mirror, on the wall at y = 0. Its lower edge can be 0.95 m above the floor.

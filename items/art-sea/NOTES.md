@@ -1,6 +1,6 @@
 # Calm sea painting
 
-A square painting of a calm sea in a deep white frame with a thin gold edge.
+A square painting of a quiet blue sea in a deep white frame with a thin gold edge. The picture is our own.
 
 - **Size:** 0.94 m wide, 0.05 m deep, 0.94 m high.
 - **Origin:** middle of the lower edge; the back is on y = 0.

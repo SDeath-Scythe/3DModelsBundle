@@ -1,6 +1,6 @@
 # Service entrance
 
-A wall section for the ground floor of the outside, 1.20 x 3.40 m, with a steel door, a canopy and a lamp. It takes the place of a `granite-wall`.
+A dark granite wall for the ground floor, 1.20 x 3.40 m, with a steel staff door, a small canopy and a lamp. It takes the place of a `granite-wall`.
 
 - **Size:** 1.20 m wide, 0.95 m deep, 3.40 m high.
 - **Origin:** on the ground floor's level, middle; the stone face is on y = 0.

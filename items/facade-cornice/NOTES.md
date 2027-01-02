@@ -1,6 +1,6 @@
-# Roof cornice with brackets
+# Roof cornice
 
-A deep white cornice on curved brackets for the top edge of a wall. It repeats side by side.
+A deep white cornice on curved brackets for the top edge of an outside wall. It repeats side by side.
 
 - **Size:** 2.40 m wide, 0.53 m deep, 0.67 m high.
 - **Origin:** the back is on y = 0 and it comes forward.

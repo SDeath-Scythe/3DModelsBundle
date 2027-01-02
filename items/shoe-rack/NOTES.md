@@ -1,6 +1,6 @@
-# Shoe rack
+# Shoe rack with a seat
 
-A shoe rack that is also a bench, with four pairs of shoes on its shelves.
+A light wood rack with four pairs of shoes on its two shelves and a green cushion on top, so it is also a bench.
 
 - **Size:** 1.00 m wide, 0.36 m deep, 0.51 m high.
 - **Origin:** on the floor, in the middle; faces the front.

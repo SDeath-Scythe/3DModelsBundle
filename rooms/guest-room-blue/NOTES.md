@@ -1,6 +1,6 @@
-# Hotel double room in blue
+# Double room in blue
 
-A bedroom and its bathroom in one model, put together only from the pieces in `items/`.
+The double room of `guest-room` in blue: the bed base, cushions, runner, armchairs, curtains and rug change colour, and a painting of the sea hangs on the wall. The bathroom is the same, put together only from the pieces in `items/`.
 
 - **Color set:** `blue` in `_shared/looks.py`. It changes the bed base, cushions, runner, armchairs, desk chair, curtains and rug, and nothing else. The wall art is the canvas `art-sea`.
 - **Size inside:** bedroom 4.80 x 4.80 m, bathroom 2.40 x 2.40 m, 2.70 m high.

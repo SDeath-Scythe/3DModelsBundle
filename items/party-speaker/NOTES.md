@@ -1,6 +1,6 @@
-# Party speaker
+# Loudspeaker on a stand
 
-A loudspeaker on a pole.
+A black loudspeaker on a tall pole with a round foot, for the music beside the stage.
 
 - **Size:** 0.50 m wide, 0.50 m deep, 2.00 m high.
 - **Origin:** on the floor, in the middle.

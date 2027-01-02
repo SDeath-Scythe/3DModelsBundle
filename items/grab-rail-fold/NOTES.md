@@ -1,6 +1,6 @@
 # Folding support rail
 
-A support rail that folds up against the wall, for the open side of a toilet.
+A white support rail for the open side of a toilet. It folds up against the wall so that a wheelchair can come close.
 
 - **Size:** 0.10 m wide, 0.77 m deep, 0.26 m high.
 - **Origin:** on the wall at y = 0, in the middle of the plate; the rail points to y -.

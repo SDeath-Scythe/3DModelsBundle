@@ -1,6 +1,6 @@
-# Wine bottle
+# Red wine bottle
 
-A bottle of red wine.
+A bottle of red wine in dark green glass, with a red foil top and a plain cream label. No brand.
 
 - **Size:** 0.07 m wide, 0.08 m deep, 0.30 m high.
 - **Origin:** on its foot, in the middle.

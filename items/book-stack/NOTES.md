@@ -1,6 +1,6 @@
 # Stack of books
 
-Four cloth bound books with a pair of reading glasses on top.
+Four cloth bound books in blue, cream, red and green with gold lines on the spines, and a pair of reading glasses on top.
 
 - **Size:** 0.28 m wide, 0.20 m deep, 0.18 m high.
 - **Origin:** on the table top, under the middle.

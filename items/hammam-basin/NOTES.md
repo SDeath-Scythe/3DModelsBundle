@@ -1,6 +1,6 @@
-# Hammam wash basin
+# Hammam basin
 
-A marble wash basin for a hammam, with a ribbed bowl, star tiles in an arch and a brass tap.
+A marble basin for washing in a hammam, with a ribbed bowl on a foot, an arch of blue star tiles behind it and a brass tap.
 
 - **Size:** 0.70 m wide, 0.62 m deep, 1.34 m high.
 - **Origin:** on the floor, middle; the back is on y = 0 and it comes forward into the room.

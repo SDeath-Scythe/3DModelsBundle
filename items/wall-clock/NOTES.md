@@ -1,6 +1,6 @@
-# Round wall clock
+# Wall clock
 
-A round wall clock with a steel rim.
+A round white clock with a steel rim and separate hands. Use a few in a row for world times.
 
 - **Size:** 0.30 m wide, 0.04 m deep, 0.30 m high.
 - **Origin:** middle of the dial; the back is on y = 0.

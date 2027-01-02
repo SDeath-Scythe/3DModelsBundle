@@ -1,6 +1,6 @@
 # Key card writer
 
-The small machine that writes a room's key card, with a card in its slot.
+The small dark machine on a reception desk that writes a room's key card, with a card halfway in its slot and a green light.
 
 - **Size:** 0.12 m wide, 0.25 m deep, 0.04 m high.
 - **Origin:** on the floor or table in the middle of the item.

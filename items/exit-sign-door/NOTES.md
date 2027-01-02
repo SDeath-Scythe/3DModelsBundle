@@ -1,6 +1,6 @@
-# Exit sign for over a door
+# Exit sign for above a door
 
-A lit green exit sign for right above a door, with the arrow pointing down.
+A lit green sign with a running figure for right above a door that leads out. Its arrow points down at the door.
 
 - **Size:** 0.38 m wide, 0.04 m deep, 0.20 m high.
 - **Origin:** middle of the plate; the back is on y = 0.

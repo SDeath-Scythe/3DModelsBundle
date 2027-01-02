@@ -1,4 +1,4 @@
-# Bathroom toiletries on a walnut tray
+# Toiletries tray
 
 Shampoo, conditioner and body lotion, a wrapped soap, a shower cap, a sewing kit and a jar of cotton pads on a walnut tray.
 

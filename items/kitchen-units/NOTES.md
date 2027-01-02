@@ -1,6 +1,6 @@
-# Kitchen run with sink and hob
+# Apartment kitchen
 
-A 2.4 m kitchen run in black gloss with silver lines: sink, hob, drawers, wall cupboards and a hood.
+A 2.4 m wide kitchen for an apartment in black gloss with silver lines: a sink, a hob, drawers, wall cupboards and a white hood.
 
 - **Size:** 2.40 m wide, 0.63 m deep, 2.69 m high.
 - **Origin:** on the floor, middle; the back is on y = 0.

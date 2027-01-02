@@ -1,6 +1,6 @@
 # Toy shelf
 
-A low shelf with boxes of toys.
+A low white shelf that children can reach, with six coloured boxes of toys, and a wooden train, a ring tower and a ball on top.
 
 - **Size:** 1.20 m wide, 0.37 m deep, 1.00 m high.
 - **Origin:** on the floor, middle; the back is on y = 0 and it comes forward into the room.

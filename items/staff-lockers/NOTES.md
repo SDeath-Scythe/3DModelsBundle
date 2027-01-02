@@ -1,6 +1,6 @@
 # Staff lockers
 
-Four steel lockers side by side.
+Four pale green steel lockers side by side, with air slots, number plates and latches. Every door opens, with a shelf and a rail behind it.
 
 - **Size:** 1.20 m wide, 0.52 m deep, 1.91 m high.
 - **Origin:** on the floor, middle; the back is on y = 0.

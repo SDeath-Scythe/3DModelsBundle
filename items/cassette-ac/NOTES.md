@@ -1,6 +1,6 @@
 # Ceiling air conditioner
 
-A square ceiling air conditioner with a grille and four air flaps. It covers one 60 cm ceiling tile.
+A square white air conditioner for an office ceiling, with a grille and four air flaps. It covers one 60 cm tile of `ceiling-grid`.
 
 - **Size:** 0.62 m wide, 0.62 m deep, 0.05 m high.
 - **Origin:** on the ceiling, z = 0; only the thin cover hangs below.

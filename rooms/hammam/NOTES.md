@@ -1,4 +1,4 @@
-# Hotel hammam
+# Hammam and steam room
 
 A hammam with a warm marble slab under a star dome and four basins against blue tiles, with the steam room behind its glass front, put together only from the pieces in `items/`.
 

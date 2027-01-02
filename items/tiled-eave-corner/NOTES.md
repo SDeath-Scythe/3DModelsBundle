@@ -1,6 +1,6 @@
-# Eave corner
+# Green tiled eave, inside corner
 
-The inside corner that joins two `tiled-eave` runs.
+The inside corner of the green tiled roof edge, where two `tiled-eave` runs meet along a tiled valley.
 
 - **Size:** 1.30 m wide, 1.30 m deep, 0.73 m high.
 - **Origin:** on the corner of the two wall faces, at the lowest edge.

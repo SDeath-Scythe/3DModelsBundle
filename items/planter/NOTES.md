@@ -1,6 +1,6 @@
-# Ribbed planter with plant
+# Plant in a ribbed pot
 
-A ribbed white pot with a gold band and a plant with striped leaves.
+A plant with long striped leaves in a ribbed white pot with a gold band, for lobbies, corridors and rooms.
 
 - **Size:** 0.70 m wide, 0.68 m deep, 0.92 m high.
 - **Origin:** on the floor in the middle of the item.

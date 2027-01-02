@@ -1,6 +1,6 @@
-# Chalk easel
+# Chalkboard easel
 
-A child's easel with a chalkboard.
+A low wood easel with a chalkboard on both sides and a ledge for the chalk, with a child's drawing on it.
 
 - **Size:** 0.60 m wide, 0.46 m deep, 1.10 m high.
 - **Origin:** on the floor, in the middle; the drawing looks to the front.

@@ -1,6 +1,6 @@
 # Steel work table
 
-A steel work table for a hotel kitchen.
+A stainless steel work table for a restaurant kitchen, with a raised back edge, a shelf below and round legs.
 
 - **Size:** 1.40 m wide, 0.70 m deep, 1.00 m high.
 - **Origin:** at the back, in the middle; the back is on y = 0 and it comes forward.

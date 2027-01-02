@@ -1,4 +1,4 @@
-# Hotel billiard room
+# Billiard room
 
 A billiard room with a pool table under a long lamp, a cue rack, two bar stools, and a corner with a leather sofa and two armchairs, put together only from the pieces in `items/`.
 

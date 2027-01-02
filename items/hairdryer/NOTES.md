@@ -1,6 +1,6 @@
-# Hairdryer with its wall unit
+# Wall hairdryer
 
-A white hairdryer in its wall holder, with a coiled cord and a black nozzle.
+A white hairdryer that hangs on its wall unit, with a coiled black cord and a flat black nozzle.
 
 - **Size:** 0.19 m wide, 0.13 m deep, 0.40 m high.
 - **Origin:** on the wall, middle of the holder; the back is on y = 0 and it comes forward into the room.

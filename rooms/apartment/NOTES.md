@@ -1,4 +1,4 @@
-# Hotel apartment lounge
+# Apartment living room and kitchen
 
 A living room with a sofa corner, a table for three and an open kitchen, put together only from the pieces in `items/`.
 

@@ -1,6 +1,6 @@
 # Kitchen store shelf
 
-Chrome wire shelves for a kitchen store, filled.
+Four chrome wire shelves for a kitchen store, filled with sacks, food boxes, tins, stacked bowls and pans.
 
 - **Size:** 1.21 m wide, 0.47 m deep, 1.80 m high.
 - **Origin:** at the back, in the middle; the back is on y = 0 and it comes forward.

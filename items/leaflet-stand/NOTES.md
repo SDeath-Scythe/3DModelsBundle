@@ -1,6 +1,6 @@
 # Leaflet stand
 
-A clear stand with four stacks of leaflets about trips.
+A clear stand with four stacks of leaflets about trips, for a reception desk. The covers are our own pictures.
 
 - **Size:** 0.24 m wide, 0.15 m deep, 0.28 m high.
 - **Origin:** on the floor or table in the middle of the item.

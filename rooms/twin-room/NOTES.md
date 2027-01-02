@@ -1,6 +1,6 @@
-# Hotel twin room with its bathroom
+# Twin room
 
-A bedroom with two single beds and its bathroom in one model, put together only from the pieces in `items/`. It shares its plan with `guest-room`.
+A bedroom with two single beds, each with its own headboard, and a bathroom with a glass shower, put together only from the pieces in `items/`. It shares its plan with `guest-room`.
 
 - **Color set:** `terracotta` in `_shared/looks.py`. The wall art is the framed arches, `art-arches`.
 - **Size inside:** bedroom 4.80 x 4.80 m, bathroom 2.40 x 2.40 m, 2.70 m high.

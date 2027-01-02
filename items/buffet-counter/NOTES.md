@@ -1,6 +1,6 @@
-# Breakfast buffet counter
+# Hot breakfast buffet
 
-A 2.4 m breakfast buffet with a red cloth, a marble top, three chafing dishes and a stack of plates.
+A buffet counter, 2.4 m long, with a marble top over a pleated red cloth, three steel chafing dishes that keep food hot, and a stack of plates.
 
 - **Size:** 2.41 m wide, 0.76 m deep, 1.21 m high.
 - **Origin:** on the floor in the middle of the item.

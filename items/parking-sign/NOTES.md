@@ -1,6 +1,6 @@
-# Parking sign
+# Guest parking sign
 
-A blue parking sign on a steel post, with an arrow panel for guests.
+A blue sign with a white P on a steel post, with a smaller panel and an arrow for guests.
 
 - **Size:** 0.50 m wide, 0.30 m deep, 2.44 m high.
 - **Origin:** on the ground, under the post. The sign faces the front.

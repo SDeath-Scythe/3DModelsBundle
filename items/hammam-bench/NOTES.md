@@ -1,6 +1,6 @@
 # Hammam bench
 
-A marble bench for a hammam, 1.60 m long, with star tiles in three pointed arches.
+A marble bench for the wall of a hammam, 1.60 m long, with blue star tiles in three pointed arches under the seat.
 
 - **Size:** 1.60 m wide, 0.46 m deep, 0.46 m high.
 - **Origin:** on the floor, middle; the back is on y = 0 and it comes forward into the room.

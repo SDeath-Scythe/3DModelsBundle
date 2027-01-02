@@ -1,6 +1,6 @@
-# Flat roof section
+# Flat roof
 
-A flat roof section in light concrete tiles. It repeats in both directions.
+A piece of flat roof, 2.4 x 4.8 m, in light concrete tiles. It repeats in both directions.
 
 - **Size:** 2.40 m wide, 4.80 m deep, 0.21 m high.
 - **Origin:** middle; the walking surface is z = 0 and it goes down from there.

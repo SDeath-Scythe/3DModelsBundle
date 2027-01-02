@@ -1,6 +1,6 @@
-# Studded door
+# Studded double door
 
-A cedar double door with brass studs and two knockers.
+A double cedar door with stars of brass studs, two ring knockers and long hinges. Both leaves swing open.
 
 - **Size:** 1.30 m wide, 0.20 m deep, 2.60 m high.
 - **Origin:** on the floor in the middle of the opening. It fits `courtyard-wall-door`.

@@ -1,6 +1,6 @@
-# Glass wall
+# Blue glass wall
 
-A wall of blue glass, one floor high and three panes across. Sections stack without a break.
+A wall of blue glass, one floor high and three panes across, for the front of a modern building. Sections stack without a break.
 
 - **Size:** 3.20 m wide, 0.15 m deep, 3.21 m high.
 - **Origin:** on the floor line z = 0, middle; the outer face of the wall is on y = 0 and looks to the front. The wall goes back from it.

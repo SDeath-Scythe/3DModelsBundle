@@ -1,6 +1,6 @@
 # Activity board
 
-A play board for the wall.
+A white board on the wall for small hands, with a clock to set, three gears to turn and beads on a wire.
 
 - **Size:** 1.03 m wide, 0.07 m deep, 0.63 m high.
 - **Origin:** on the wall: the back is on y = 0, the foot of the board on z = 0, in the middle.

@@ -1,6 +1,6 @@
 # Bedside reading lamp
 
-A small white wall spotlight for reading in bed.
+A small white spotlight on a curved arm, fixed to the wall beside a bed. The head turns to the page.
 
 - **Size:** 0.09 m wide, 0.15 m deep, 0.18 m high.
 - **Origin:** at the middle of the wall plate; the back is on y = 0 and it comes forward into the room.

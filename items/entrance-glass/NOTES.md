@@ -1,6 +1,6 @@
-# Glass hotel entrance
+# Sliding glass entrance
 
-A 2.4 m wide glass entrance with two doors, side panels and a glass strip on top.
+A 2.4 m wide glass wall in a dark bronze frame with two doors that open, side panels and a glass strip on top.
 
 - **Size:** 2.40 m wide, 0.14 m deep, 2.70 m high.
 - **Origin:** on the floor, middle; the room face of the frame is on y = 0.

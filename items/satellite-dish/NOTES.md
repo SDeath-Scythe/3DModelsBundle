@@ -1,6 +1,6 @@
 # Satellite dish
 
-A satellite dish for the roof.
+A white dish on a steel post with its receiver on an arm, for the television channels. The dish turns.
 
 - **Size:** 0.92 m wide, 0.84 m deep, 1.19 m high.
 - **Origin:** on the floor, in the middle; it looks to the front and up.

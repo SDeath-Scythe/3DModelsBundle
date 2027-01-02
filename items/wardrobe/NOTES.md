@@ -1,4 +1,4 @@
-# Hotel wardrobe
+# Wardrobe with sliding doors
 
 A walnut wardrobe with a sliding mirror door, a sliding wood door, a hanging rail and open shelves.
 

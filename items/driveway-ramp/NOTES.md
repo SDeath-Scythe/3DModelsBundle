@@ -1,4 +1,4 @@
-# Driveway over the pavement
+# Driveway across the pavement
 
 A lowered kerb of grooved concrete where cars cross the pavement, with a sloping brick side on both ends.
 

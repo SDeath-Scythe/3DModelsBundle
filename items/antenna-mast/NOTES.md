@@ -1,6 +1,6 @@
 # Antenna mast
 
-A mast with antennas for the roof.
+A thin steel mast with two antennas and a red lamp on top, held by three wires to blocks on the roof.
 
 - **Size:** 2.01 m wide, 2.04 m deep, 4.09 m high.
 - **Origin:** on the floor, in the middle.

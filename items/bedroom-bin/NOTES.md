@@ -1,6 +1,6 @@
-# Bedroom bin
+# Leather bedroom bin
 
-A small leather bin for a hotel bedroom.
+A small round bin in brown leather with a stitched edge, and a steel ring that holds the bag.
 
 - **Size:** 0.24 m wide, 0.24 m deep, 0.28 m high.
 - **Origin:** on the floor or table in the middle of the item.

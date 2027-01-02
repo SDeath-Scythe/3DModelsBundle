@@ -1,6 +1,6 @@
 # Corridor bin
 
-A slim steel corridor bin with an open top.
+A slim round bin in brushed steel with black rings and an open top, for corridors and lift lobbies.
 
 - **Size:** 0.26 m wide, 0.26 m deep, 0.60 m high.
 - **Origin:** on the floor in the middle of the item.

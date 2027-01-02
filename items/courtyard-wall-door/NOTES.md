@@ -1,6 +1,6 @@
-# Wall with a doorway
+# Courtyard wall with a doorway
 
-The same wall section with an opening and a carved frame for `studded-door`.
+The same wall as `courtyard-wall` with an opening for `studded-door`. A carved band and a strip of blue star tiles run round it.
 
 - **Size:** 1.80 m wide, 0.17 m deep, 3.60 m high.
 - **Origin:** on the floor in the middle of the opening; the front of the wall is on y = 0.

@@ -1,6 +1,6 @@
-# Generator
+# Standby generator
 
-A standby power generator.
+A standby generator in a closed green steel case on a black base, so the hotel keeps its lights when the city's power goes. The control panel opens.
 
 - **Size:** 3.07 m wide, 1.20 m deep, 1.91 m high.
 - **Origin:** on the floor, in the middle; the control panel looks to the front.

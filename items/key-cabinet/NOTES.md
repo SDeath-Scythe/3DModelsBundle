@@ -1,6 +1,6 @@
 # Key cabinet
 
-A wall cabinet with keys.
+A grey steel cabinet for the front office wall with the spare keys of the rooms on forty numbered hooks. The door closes.
 
 - **Size:** 0.58 m wide, 0.52 m deep, 0.55 m high.
 - **Origin:** on the wall: the back is on y = 0 and the foot on z = 0. It is built with its door open.

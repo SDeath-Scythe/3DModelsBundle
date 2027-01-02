@@ -1,6 +1,6 @@
 # Desert dunes painting
 
-A canvas of desert dunes at sunset in a slim oak frame, with a dark gap all round.
+A canvas of desert dunes at sunset in a slim oak frame, with a dark gap all round. The picture is our own.
 
 - **Size:** 1.24 m wide, 0.04 m deep, 0.84 m high.
 - **Origin:** middle of the lower edge; the back is on y = 0.

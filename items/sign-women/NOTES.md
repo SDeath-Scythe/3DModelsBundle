@@ -1,6 +1,6 @@
 # Women's toilet sign
 
-A round sign with a woman on it, for the toilet door.
+A dark door sign with round corners and a brass figure in a dress, for the door of the toilets.
 
 - **Size:** 0.16 m wide, 0.01 m deep, 0.22 m high.
 - **Origin:** on the wall, middle of the lowest point; the back is on y = 0 and it comes forward into the room.

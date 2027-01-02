@@ -1,6 +1,6 @@
-# Wide basin
+# Wide basin for wheelchair users
 
-A wide, shallow basin for someone sitting down: nothing stands below it and its tap has a long lever.
+A wide, shallow white basin that hangs on the wall with nothing below it, so a wheelchair fits under it. Its tap has a long lever.
 
 - **Size:** 0.70 m wide, 0.53 m deep, 0.42 m high.
 - **Origin:** on the wall at y = 0 and the floor at z = 0; the top is at 0.80 m.

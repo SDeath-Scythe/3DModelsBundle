@@ -1,6 +1,6 @@
 # Library ladder
 
-A walnut ladder with brass hooks for the rail and two wheels.
+A walnut ladder with six steps, two wheels, and brass hooks that slide along the rail of `bookcase`.
 
 - **Size:** 0.50 m wide, 0.54 m deep, 1.97 m high.
 - **Origin:** on the floor, under the hooks. Hang it on the rail of `bookcase`, 0.422 m in front of the wall.

@@ -1,6 +1,6 @@
 # Outside wall lamp
 
-A small dark wall lamp that shines up and down.
+A small black lamp in the shape of a tube that shines up and down, for columns and outside walls.
 
 - **Size:** 0.12 m wide, 0.18 m deep, 0.40 m high.
 - **Origin:** middle of the wall plate; the back is on y = 0.

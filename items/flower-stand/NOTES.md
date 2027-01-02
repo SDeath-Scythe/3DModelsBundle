@@ -1,6 +1,6 @@
-# Flower stand
+# Tall flower stand
 
-A tall stand with a ball of flowers.
+A slim gold stand with a full ball of red, pink and white flowers on top, for along the aisle and beside the stage.
 
 - **Size:** 0.57 m wide, 0.54 m deep, 1.59 m high.
 - **Origin:** on the floor, in the middle.

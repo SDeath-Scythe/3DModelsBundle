@@ -1,6 +1,6 @@
 # Exit sign
 
-A lit green exit sign with a running figure, a door and an arrow.
+A lit green sign that shows the way out with a running figure, a door and an arrow, for a wall or a corridor.
 
 - **Size:** 0.38 m wide, 0.04 m deep, 0.20 m high.
 - **Origin:** middle of the lower edge; the back is on y = 0.

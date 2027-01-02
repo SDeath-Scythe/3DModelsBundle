@@ -1,6 +1,6 @@
 # Office chair
 
-A blue office chair with arms on five castors.
+A blue padded office chair with arms on five wheels, for the meeting room and the offices. The seat turns.
 
 - **Size:** 0.59 m wide, 0.56 m deep, 0.95 m high.
 - **Origin:** on the floor in the middle of the item.

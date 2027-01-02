@@ -1,6 +1,6 @@
 # Sauna cabin
 
-A timber sauna cabin, 2.10 m wide and 1.80 m deep, with a glass front and door.
+A light timber cabin, 2.10 m wide and 1.80 m deep, with a glass front and a door that opens. `sauna-bench` and `sauna-heater` go inside.
 
 - **Size:** 2.16 m wide, 1.86 m deep, 2.15 m high.
 - **Origin:** on the floor in the middle of the item.

@@ -1,6 +1,6 @@
 # Crossroads
 
-A crossroads 13 m wide with stop lines, for four roads made of `road-straight`.
+A crossroads, 13 m wide, with stop lines and gutters. Roads made of `road-straight` join it on all four sides.
 
 - **Size:** 13.00 m wide, 13.00 m deep, 0.05 m high.
 - **Origin:** on the ground in the middle; the surface is z = 0.

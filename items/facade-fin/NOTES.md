@@ -1,4 +1,4 @@
-# Bronze fin for an outside wall
+# Bronze fin
 
 A slim bronze fin that stands out from a wall between windows, one floor high. Sections stack.
 

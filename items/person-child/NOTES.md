@@ -1,6 +1,6 @@
 # Child with a ball
 
-A standing child in a yellow top and a denim pinafore, holding a striped ball.
+A standing child with two ponytails in a yellow top and a denim pinafore, holding a striped ball.
 
 - **Size:** 0.39 m wide, 0.48 m deep, 1.14 m high.
 - **Origin:** on the floor, in the middle; faces the front.

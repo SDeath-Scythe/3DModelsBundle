@@ -1,6 +1,6 @@
 # Suitcase
 
-A hard suitcase on four wheels, with its handle up.
+A hard sage green suitcase with ribs, on four wheels, with its handle up. It goes with `person-guest-arriving`.
 
 - **Size:** 0.44 m wide, 0.24 m deep, 1.01 m high.
 - **Origin:** on the floor, in the middle; the ribbed side faces the front, the long handle is at the back.

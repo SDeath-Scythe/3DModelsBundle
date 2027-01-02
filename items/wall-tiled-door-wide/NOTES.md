@@ -1,6 +1,6 @@
 # Tiled wall with a wide door opening
 
-A tiled wall section with an opening 0.98 m wide and 2.09 m high, for `swing-door` and `fire-door`.
+A wall in white tiles with an opening 0.98 m wide and 2.09 m high, for `swing-door` and `fire-door`.
 
 - **Size:** 1.20 m wide, 0.12 m deep, 2.70 m high.
 - **Origin:** on the floor, middle; the tiled face is on y = 0.

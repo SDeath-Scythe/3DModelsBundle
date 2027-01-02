@@ -1,4 +1,4 @@
-# Waiter
+# Waiter with a tray
 
 A standing waiter in a waistcoat, bow tie and long apron, carrying a tray with three drinks.
 

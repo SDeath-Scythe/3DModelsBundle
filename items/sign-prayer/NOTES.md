@@ -1,6 +1,6 @@
 # Prayer room sign
 
-The door sign of the prayer room, in the style of the hotel's other signs.
+A dark door sign with a brass dome and crescent and the word PRAYER, for the door of the prayer room.
 
 - **Size:** 0.16 m wide, 0.01 m deep, 0.22 m high.
 - **Origin:** in the middle of the plate, on the wall at y = 0.

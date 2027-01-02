@@ -1,6 +1,6 @@
 # Round banquet table
 
-A round 1.5 m banquet table with a white top and a pleated gold skirt.
+A round table, 1.5 m across, with a white top and a pleated gold skirt down to the floor. Six chairs fit round it.
 
 - **Size:** 1.61 m wide, 1.61 m deep, 0.75 m high.
 - **Origin:** on the floor in the middle of the item.

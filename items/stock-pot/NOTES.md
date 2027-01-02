@@ -1,6 +1,6 @@
 # Stock pot
 
-A tall steel cooking pot with a lid and soup in it.
+A tall steel cooking pot with two handles and soup in it. The lid lifts.
 
 - **Size:** 0.41 m wide, 0.33 m deep, 0.32 m high.
 - **Origin:** on the floor or table in the middle of the item.

@@ -214,7 +214,11 @@ bash _shared/tools/make_item.sh double-bed headboard-double
 
 `NOTES.md` holds the item's size, its parts, where its origin is, what was guessed, and the check results.
 
-Then put the item's name in a group in `_shared/tools/make_list.py`, run that script, and take the item off the "Not done yet" part of `README.md`. The script writes the list from every item's `NOTES.md`, so its first line has to say what the item is.
+Then put the item's name in a group in `_shared/tools/make_list.py`, run that script, and take the item off the "Not done yet" part of `README.md`. The script writes the list from every item's `NOTES.md`: the heading is the item's name, and the line under it is the description.
+
+**The name** is what people call the thing, like "Cooker with six burners". It's the same in `NOTES.md` and in `title` in `item.json`, and no two items share one. The folder can keep a shorter name, because rooms find an item by its folder.
+
+**The description** is one or two full sentences. It says what the thing is, what it looks like (colour, material, how many parts), where it goes, and what opens or moves. Check it against the picture. The script stops if a name is used twice, if the two titles differ, or if a description is too short.
 
 Push each item as soon as it is finished, in a commit of its own:
 
@@ -306,7 +310,7 @@ Three settings in `item.json` are for buildings. `outside` keeps the sun on when
 - [ ] `check_item.py` says PASS
 - [ ] Reviewed by someone else, fix round done
 - [ ] HTML viewer made, tested and looked at
-- [ ] `NOTES.md` written, and the item is in the list in `README.md`
+- [ ] `NOTES.md` written, with the right name and a full description, and the item is in the list in `README.md`
 - [ ] Pushed
 
 If we change how we do a step, we change this file in the same push.

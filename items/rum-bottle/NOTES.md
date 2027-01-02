@@ -1,6 +1,6 @@
 # Rum bottle
 
-A short round rum bottle with a wax seal.
+A short round bottle of dark rum, closed with a cork and red wax, with a plain cream label. No brand.
 
 - **Size:** 0.10 m wide, 0.10 m deep, 0.23 m high.
 - **Origin:** on its foot, in the middle.

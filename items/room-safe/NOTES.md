@@ -1,6 +1,6 @@
 # Room safe
 
-A small grey steel safe with number keys, a display and a round handle.
+A small grey steel safe with number keys, a display and a round handle. Its door opens.
 
 - **Size:** 0.40 m wide, 0.39 m deep, 0.24 m high.
 - **Origin:** on the floor in the middle of the item.

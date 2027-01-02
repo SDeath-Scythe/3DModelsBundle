@@ -1,4 +1,4 @@
-# Hotel reception
+# Reception and lounge
 
 A reception with a desk, two lounge corners, a bar and a glass entrance, put together only from the pieces in `items/`.
 

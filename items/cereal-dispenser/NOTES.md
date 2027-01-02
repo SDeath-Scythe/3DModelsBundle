@@ -1,6 +1,6 @@
 # Cereal dispenser
 
-Three clear jars of cereal on a brass stand.
+Three clear jars of cereal with brass lids on a walnut and brass stand. A knob under each one lets the cereal out.
 
 - **Size:** 0.56 m wide, 0.24 m deep, 0.50 m high.
 - **Origin:** on the floor or table in the middle of the item.

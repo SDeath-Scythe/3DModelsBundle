@@ -1,6 +1,6 @@
 # Salad bowls
 
-Three white bowls of salad, hummus and vegetables on a walnut board.
+Three white bowls on a walnut board: a green salad, hummus with oil, and cut raw vegetables.
 
 - **Size:** 0.64 m wide, 0.22 m deep, 0.14 m high.
 - **Origin:** on the floor or table in the middle of the item.

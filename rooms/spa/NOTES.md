@@ -1,4 +1,4 @@
-# Hotel spa
+# Spa and massage room
 
 A spa room with a wooden sauna, two warm loungers and a desk, and a massage room for two beside it, put together only from the pieces in `items/`.
 

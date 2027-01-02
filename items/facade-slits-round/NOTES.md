@@ -1,6 +1,6 @@
-# Outside wall block with round top slits
+# Dark stone wall with round top slits
 
-The same dark stone block with round tops on the slits, for the top of a building. It rises above the roof.
+The same dark stone block as `facade-slits` with round tops on the slits, for the top of a building. It rises above the roof.
 
 - **Size:** 4.80 m wide, 0.52 m deep, 8.10 m high.
 - **Origin:** on the floor line z = 0, middle; the outer face of the wall is on y = 0 and looks to the front. The wall goes back from it.

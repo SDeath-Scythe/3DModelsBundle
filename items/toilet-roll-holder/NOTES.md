@@ -1,6 +1,6 @@
 # Toilet roll holder
 
-A chrome holder with a lid and a roll of paper.
+A roll of paper under a chrome lid that lifts. The first sheet is folded to a point, as hotels do.
 
 - **Size:** 0.17 m wide, 0.13 m deep, 0.19 m high.
 - **Origin:** at the back; the back is on y = 0 and the middle of the roll is at z = 0.

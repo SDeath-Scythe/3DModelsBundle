@@ -1,6 +1,6 @@
-# Washing place
+# Washing place for prayer
 
-A place to wash before prayer: a tap with a long handle at the height of someone sitting down, a low trough and a shelf with soap.
+A place to wash before prayer: star tiles, a brass tap with a long handle at the height of someone sitting down, a low stone trough and a shelf with soap.
 
 - **Size:** 0.80 m wide, 0.56 m deep, 1.26 m high.
 - **Origin:** on the floor, in the middle of the back; the wall is on y = 0.

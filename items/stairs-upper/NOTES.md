@@ -1,6 +1,6 @@
-# Stairs between floors
+# Stairs between upper floors
 
-Stairs that turn back on themselves, for a floor 3.20 m high: two flights of marble steps, a landing, and black railings with a wood handrail.
+Stairs that turn back on themselves for a floor 3.20 m high: two flights of marble steps, a landing, and black railings with a wood handrail.
 
 - **Size:** 2.41 m wide, 3.54 m deep, 4.19 m high.
 - **Origin:** on the floor, in the middle. The first step is at the front left, and you arrive at the front right, one floor up.

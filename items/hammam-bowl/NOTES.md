@@ -1,6 +1,6 @@
 # Hammam bowl
 
-A ribbed brass bowl for pouring water in a hammam, 21 cm across.
+A ribbed brass bowl with a raised middle, 21 cm across, for pouring warm water in a hammam.
 
 - **Size:** 0.21 m wide, 0.21 m deep, 0.06 m high.
 - **Origin:** under the middle of the bowl.

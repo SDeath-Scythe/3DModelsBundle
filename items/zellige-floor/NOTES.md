@@ -1,6 +1,6 @@
 # Star tile floor
 
-A 0.90 m square of floor in green and white star tiles. The pattern runs on into the next one.
+A square of floor, 0.90 x 0.90 m, in white, green, terracotta and black star tiles (zellige). The pattern runs on into the next square.
 
 - **Size:** 0.90 m wide, 0.90 m deep, 0.03 m high.
 - **Origin:** the middle of the top; the tiles go down from z = 0.

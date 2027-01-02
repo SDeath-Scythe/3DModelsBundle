@@ -1,6 +1,6 @@
-# Sauna bucket
+# Sauna bucket and ladle
 
-A wooden sauna bucket with brass hoops, a rope handle and a brass ladle.
+A wooden bucket of water with brass hoops and a rope handle, and a ladle to pour the water on the stones of `sauna-heater`.
 
 - **Size:** 0.36 m wide, 0.28 m deep, 0.49 m high.
 - **Origin:** on the floor in the middle of the item.

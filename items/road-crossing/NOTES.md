@@ -1,6 +1,6 @@
-# Zebra crossing
+# Road with a zebra crossing
 
-The same road with seven worn white bars for people to cross, and a stop line for each lane.
+The same road as `road-straight` with seven worn white bars for people to cross, and a stop line for each lane.
 
 - **Size:** 6.00 m wide, 7.60 m deep, 0.05 m high.
 - **Origin:** middle; the road surface is z = 0. It fits between two `road-straight`.

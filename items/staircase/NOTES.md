@@ -1,4 +1,4 @@
-# Staircase
+# Stairs for a 3 m floor
 
 Two flights of nine steps with a landing between them, metal bars and a wood hand rail. It climbs one floor of 3 m.
 

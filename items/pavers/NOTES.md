@@ -1,6 +1,6 @@
-# Outside pavers
+# Six-sided paving
 
-A square of grey six-sided pavers. It repeats in both directions.
+A square of ground, 2.4 x 2.4 m, in grey six-sided paving stones. It repeats in both directions.
 
 - **Size:** 2.40 m wide, 2.40 m deep, 0.06 m high.
 - **Origin:** middle; the walking surface is z = 0 and it goes down from there.

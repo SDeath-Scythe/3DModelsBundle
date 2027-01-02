@@ -1,6 +1,6 @@
 # Bread basket
 
-A woven basket with a cloth, rolls, croissants and flat bread.
+Round rolls, croissants and three flat breads on a linen cloth in a woven basket, for the breakfast buffet.
 
 - **Size:** 0.44 m wide, 0.30 m deep, 0.21 m high.
 - **Origin:** on the floor or table in the middle of the item.

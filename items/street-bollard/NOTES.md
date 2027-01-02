@@ -1,6 +1,6 @@
 # Street bollard
 
-A dark steel post with two light bands, to keep cars off the pavement.
+A short dark steel post with two light bands that keeps cars off the pavement.
 
 - **Size:** 0.19 m wide, 0.19 m deep, 0.89 m high.
 - **Origin:** on the ground in the middle of the item.

@@ -1,6 +1,6 @@
-# Tumbler
+# Glass of whisky with ice
 
-A short heavy glass with a drink and ice.
+A short heavy glass with cut lines round the foot, a measure of whisky and two ice cubes.
 
 - **Size:** 0.08 m wide, 0.08 m deep, 0.09 m high.
 - **Origin:** on its foot, in the middle.

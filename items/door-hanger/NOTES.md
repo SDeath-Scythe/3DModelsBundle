@@ -1,6 +1,6 @@
 # Do not disturb card
 
-A card for the door handle that says do not disturb.
+A teal card with a moon and the words DO NOT DISTURB in cream. A slit lets it slip over the door handle.
 
 - **Size:** 0.08 m wide, 0.00 m deep, 0.21 m high.
 - **Origin:** at the middle of the round hole; the back is on y = 0.

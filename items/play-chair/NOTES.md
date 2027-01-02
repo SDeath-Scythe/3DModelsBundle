@@ -1,6 +1,6 @@
-# Play chair
+# Bear chair for children
 
-A small chair with a bear's face.
+A small sturdy chair in blue whose back is a bear's head, on light wood legs. It goes with `play-table`.
 
 - **Size:** 0.34 m wide, 0.35 m deep, 0.58 m high.
 - **Origin:** on the floor, in the middle; it looks to the front.

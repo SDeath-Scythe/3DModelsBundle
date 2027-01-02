@@ -1,6 +1,6 @@
-# Dome camera
+# Ceiling security camera
 
-A security camera for the ceiling.
+A small white security camera behind a dark glass dome, for the ceilings of the lobby, the corridors and the lifts.
 
 - **Size:** 0.13 m wide, 0.13 m deep, 0.07 m high.
 - **Origin:** on the ceiling: it hangs down from z = 0.

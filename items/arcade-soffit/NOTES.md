@@ -1,6 +1,6 @@
 # Outside ceiling panel
 
-A cream ceiling panel for a covered walk, with two round lights. It repeats side by side.
+A ceiling panel of cream boards with two round lights, for a covered walk outside. It repeats side by side.
 
 - **Size:** 2.40 m wide, 1.40 m deep, 0.06 m high.
 - **Origin:** middle; the visible face is z = 0 and it goes up from there.

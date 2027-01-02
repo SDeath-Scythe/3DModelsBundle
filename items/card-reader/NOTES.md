@@ -1,6 +1,6 @@
 # Card payment machine
 
-A card payment machine on a slanted stand, with no brand on it.
+A card payment machine with a small lit screen, rubber keys and a slot, on a slanted steel stand. It carries no brand and lifts off.
 
 - **Size:** 0.09 m wide, 0.17 m deep, 0.13 m high.
 - **Origin:** on the floor or table in the middle of the item.

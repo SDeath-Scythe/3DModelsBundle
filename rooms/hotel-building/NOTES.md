@@ -1,6 +1,6 @@
 # Hotel building
 
-A nine floor hotel with a tenth floor on its roof, from the outside, put together only from the pieces in `items/`. It uses 52 kinds of piece, 919 in all.
+The whole hotel from the outside: nine floors in cream stone with dark granite at street level, and a tenth floor on the roof, put together only from the pieces in `items/`. It uses 52 kinds of piece, 919 in all.
 
 - **Size of the building:** 26.40 m wide, 17.80 m deep, 30.60 m to the roof terrace, and the roof floor stands on top of that. A floor is 3.20 m high and the ground floor is 5.00 m.
 - **Files:** `hotel-building.glb`, `hotel-building.html` (viewer), `scripts/build.py`, `renders/`, `hotel-building.json` (every piece used and how many times).

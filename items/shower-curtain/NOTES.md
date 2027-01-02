@@ -1,6 +1,6 @@
-# Shower curtain
+# Shower curtain on a corner rail
 
-A shower curtain on a corner rail for a shower of 1.20 by 1.20 m, drawn to the wall.
+A white curtain on a steel rail that goes round the corner of a shower of 1.20 by 1.20 m, shown drawn to the wall.
 
 - **Size:** 1.25 m wide, 1.23 m deep, 2.00 m high.
 - **Origin:** on the floor at the corner of the room, x = 0 and y = 0; the shower runs to x - and y -.

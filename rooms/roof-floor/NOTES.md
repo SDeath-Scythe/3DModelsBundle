@@ -1,4 +1,4 @@
-# Roof floor of the hotel
+# Roof floor with spa and playroom
 
 The whole roof floor: the spa, the massage room, the hammam and the steam room on one side, the playroom on the other, a lounge in front of the lifts that opens to the terrace, and changing rooms at the back, put together only from the pieces in `items/`.
 

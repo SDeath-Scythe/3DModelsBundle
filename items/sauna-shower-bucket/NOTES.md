@@ -1,6 +1,6 @@
-# Cold water bucket
+# Cold water bucket shower
 
-A wall bucket that tips cold water when the chain is pulled.
+A wooden bucket high on the wall that fills from a brass tap. Pull the chain after the sauna and it tips cold water over you.
 
 - **Size:** 0.52 m wide, 0.51 m deep, 1.11 m high.
 - **Origin:** under the middle; the back is on y = 0. Hang it so that the chain's handle is about 1.4 m above the floor.

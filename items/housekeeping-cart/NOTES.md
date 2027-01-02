@@ -1,6 +1,6 @@
 # Housekeeping cart
 
-A housekeeping cart with towels, bottles, small soaps and a red linen bag.
+The cart for cleaning the rooms: sheets, towels and paper on the shelves, small bottles on top, and a red bag at the end for used linen.
 
 - **Size:** 1.30 m wide, 0.52 m deep, 1.30 m high.
 - **Origin:** on the floor in the middle of the item.

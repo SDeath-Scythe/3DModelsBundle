@@ -1,6 +1,6 @@
-# Frying pan of vegetables
+# Frying pan with vegetables
 
-A black frying pan with sliced vegetables in it.
+A black frying pan with sliced peppers, courgettes and mushrooms in it, for the top of `gas-range`.
 
 - **Size:** 0.52 m wide, 0.29 m deep, 0.10 m high.
 - **Origin:** on the floor or table in the middle of the item; the handle points to +X.

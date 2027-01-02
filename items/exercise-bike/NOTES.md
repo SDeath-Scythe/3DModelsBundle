@@ -1,6 +1,6 @@
 # Exercise bike
 
-An upright gym bike in white with a black saddle and a small console.
+An upright white gym bike with a black saddle, foot straps and a small screen. The pedals turn.
 
 - **Size:** 0.49 m wide, 0.98 m deep, 1.25 m high.
 - **Origin:** on the floor in the middle of the item. The handlebar is at the front.

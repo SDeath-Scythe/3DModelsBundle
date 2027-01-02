@@ -1,6 +1,6 @@
-# Plaster ceiling cornice
+# Plaster cornice
 
-A 1.2 m ornate plaster cornice. It repeats along a wall.
+An ornate white plaster strip, 1.2 m long, for the line where the wall meets the ceiling. Lengths join end to end.
 
 - **Size:** 1.20 m wide, 0.12 m deep, 0.14 m high.
 - **Origin:** the back is on y = 0 and the top is z = 0, so it hangs from the ceiling.

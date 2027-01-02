@@ -1,6 +1,6 @@
-# Street
+# Street and town around the hotel
 
-The street in front of the hotel and the town around it, put together only from the pieces in `items/`. It uses 32 kinds of piece, 1,411 in all.
+The road, pavements and car park in front of the hotel, and the shops, houses, flats, mosque and hills around it, put together only from the pieces in `items/`. It uses 32 kinds of piece, 1,411 in all.
 
 - **Size:** 367.41 m wide and deep with the hills, 27.17 m high; the front street is about 114 m long. 6.2 MB, 770,324 triangles.
 - **Files:** `street.glb`, `street.html` (viewer), `scripts/build.py`, `renders/`, `street.json` (every piece used and how many times).

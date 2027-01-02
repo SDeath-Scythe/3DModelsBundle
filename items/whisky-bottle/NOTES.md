@@ -1,6 +1,6 @@
 # Whisky bottle
 
-A square whisky bottle, two thirds full.
+A heavy square bottle of amber whisky, two thirds full, with a wooden stopper and a plain paper label. No brand.
 
 - **Size:** 0.09 m wide, 0.09 m deep, 0.25 m high.
 - **Origin:** on its foot, in the middle.

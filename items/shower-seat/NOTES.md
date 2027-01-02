@@ -1,6 +1,6 @@
-# Shower seat
+# Folding shower seat
 
-A fold-down seat for a shower, 0.48 m high, with slats that let the water through.
+A white seat with slats on two steel legs, 0.48 m high, for washing while sitting down. It folds up against the wall.
 
 - **Size:** 0.40 m wide, 0.44 m deep, 0.54 m high.
 - **Origin:** on the wall at y = 0 and the floor at z = 0; the seat points to y -.

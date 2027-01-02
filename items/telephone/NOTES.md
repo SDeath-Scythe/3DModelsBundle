@@ -1,6 +1,6 @@
 # Room telephone
 
-A white hotel desk telephone with a coiled cord.
+A white desk telephone with a keypad, a handset on its cradle and a coiled cord, for a bedside table or a desk.
 
 - **Size:** 0.21 m wide, 0.25 m deep, 0.11 m high.
 - **Origin:** under the middle of the telephone.

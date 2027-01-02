@@ -1,6 +1,6 @@
-# Sparkling bottle
+# Sparkling wine bottle
 
-A bottle of sparkling wine.
+A bottle of sparkling wine in green glass, with gold foil and wire over the cork and a plain cream label. No brand.
 
 - **Size:** 0.09 m wide, 0.09 m deep, 0.31 m high.
 - **Origin:** on its foot, in the middle.

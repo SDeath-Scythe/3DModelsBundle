@@ -1,6 +1,6 @@
-# Range of rocky hills
+# Rocky hills
 
-A 120 m stretch of dry, bare hills for the horizon. Several can lap over each other.
+A stretch of dry, bare hills, 120 m long, for the horizon behind the town. Several can lap over each other.
 
 - **Size:** 120.00 m wide, 41.32 m deep, 18.82 m high.
 - **Origin:** on the ground in the middle. The side with the view is the front.

@@ -1,6 +1,6 @@
-# Star tile wall
+# Blue star tile wall band
 
-A 1.80 m long band of star tiles for the foot of a wall.
+Blue, green and white star tiles (zellige) for the lower part of a wall, 1.80 m wide and 1.20 m high, with a blue stepped border under a marble edge.
 
 - **Size:** 1.80 m wide, 0.05 m deep, 1.20 m high.
 - **Origin:** on the floor, middle; the back is on y = 0 and it comes forward into the room.

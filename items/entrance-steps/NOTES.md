@@ -1,6 +1,6 @@
 # Granite entrance steps
 
-Four dark granite steps up to a 0.80 m platform. It repeats side by side.
+Four dark granite steps with metal edges, 2.4 m wide, that go up to `granite-platform`. Repeat them for wider stairs.
 
 - **Size:** 2.40 m wide, 1.30 m deep, 0.64 m high.
 - **Origin:** the back is on y = 0 and the steps come forward and down to z = 0.

@@ -1,6 +1,6 @@
-# Round air diffuser
+# Round ceiling air vent
 
-A big round air vent with concentric rings.
+A big round white vent of rings one inside the other, where cool air comes out of the ceiling.
 
 - **Size:** 0.72 m wide, 0.72 m deep, 0.07 m high.
 - **Origin:** middle, on the ceiling line z = 0; the rings hang a little below.

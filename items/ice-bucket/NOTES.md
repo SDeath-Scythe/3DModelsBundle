@@ -1,6 +1,6 @@
 # Ice bucket
 
-An ice bucket with ice and tongs.
+A steel bucket with a brass band and brass handles, filled with ice, and tongs across the rim.
 
 - **Size:** 0.25 m wide, 0.20 m deep, 0.19 m high.
 - **Origin:** on its foot, in the middle.

@@ -1,6 +1,6 @@
-# Hotel middle floor
+# Events and leisure floor
 
-One floor for events on one side and free time on the other. On the right: an event hall with two double doors, set for a wedding with a stage, a dance floor and a DJ desk, a pantry behind it with a food lift from the kitchen, a prayer room beside the pantry, and a meeting room. On the left: a gym in the far corner, a billiard room, and toilets. The library is the lounge in the middle, across from the lifts. It is put together only from the pieces in `items/`.
+The floor for events and free time. The event hall set for a wedding, its pantry, the prayer room and a meeting room are on the right. The gym, the billiard room and the toilets are on the left, and the library is the lounge in the middle, across from the lifts.
 
 - **Size inside:** 25.1 x 16.7 m, 2.70 m high. The corridor is 1.80 m wide.
 - **Files:** `middle-floor.glb`, `middle-floor.html` (viewer), `scripts/build.py`, `renders/`, `middle-floor.json` (every piece used and how many times).

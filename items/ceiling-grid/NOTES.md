@@ -1,4 +1,4 @@
-# Office ceiling section
+# Office ceiling with round lights
 
 A 2.4 m square of office ceiling: 60 cm tiles in a white metal grid with two round lights. It repeats in both directions.
 

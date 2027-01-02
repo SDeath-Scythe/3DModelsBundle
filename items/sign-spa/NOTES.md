@@ -1,6 +1,6 @@
 # Spa sign
 
-A dark door sign with a lotus in brass and the word SPA.
+A dark door sign with a brass lotus and the word SPA, for the door of the spa.
 
 - **Size:** 0.16 m wide, 0.02 m deep, 0.22 m high.
 - **Origin:** at the middle of the plate; the back is on y = 0.

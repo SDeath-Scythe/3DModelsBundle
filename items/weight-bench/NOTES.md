@@ -1,6 +1,6 @@
 # Weight bench
 
-A padded weight bench with its back tipped up and four foam leg rollers.
+A black padded bench on a silver frame, with its back tipped up and four foam rollers to hold the legs.
 
 - **Size:** 0.57 m wide, 1.29 m deep, 0.94 m high.
 - **Origin:** on the floor in the middle of the item. The leg rollers are at the front.

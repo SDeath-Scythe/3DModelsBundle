@@ -1,6 +1,6 @@
 # Juice dispenser
 
-Two clear tanks of juice on a steel stand, each with its own tap.
+Two clear tanks of orange and red hibiscus juice on a steel stand, each with its own tap and a lid that lifts off.
 
 - **Size:** 0.48 m wide, 0.38 m deep, 0.58 m high.
 - **Origin:** under the stand, middle.

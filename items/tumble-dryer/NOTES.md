@@ -1,6 +1,6 @@
 # Tumble dryer
 
-A white tumble dryer with a glass door you can open.
+A white dryer that matches `washing-machine`, with a dark round door, a steel drum and a water drawer. The door and the drawer open. No brand.
 
 - **Size:** 0.60 m wide, 0.66 m deep, 0.85 m high.
 - **Origin:** on the floor in the middle of the item.

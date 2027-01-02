@@ -1,6 +1,6 @@
-# Billiard lamp
+# Pool table lamp
 
-A long lamp with three green shades, for over the pool table.
+A brass bar with three green glass shades, hung on two chains, to light `pool-table` from above.
 
 - **Size:** 1.18 m wide, 0.34 m deep, 1.05 m high.
 - **Origin:** on the ceiling, z = 0; it hangs down from there.

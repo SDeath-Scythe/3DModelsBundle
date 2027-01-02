@@ -1,6 +1,6 @@
-# Corridor end wall
+# Corridor end wall with a mirror
 
-A 1.8 m wide wall that closes a corridor, with a dark framed mirror.
+A wall, 1.8 m wide, that closes the end of a corridor, with a tall mirror in a dark frame.
 
 - **Size:** 1.80 m wide, 0.15 m deep, 2.78 m high.
 - **Origin:** on the floor, middle; the room face is on y = 0.

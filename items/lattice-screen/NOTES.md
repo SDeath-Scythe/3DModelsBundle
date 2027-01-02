@@ -1,6 +1,6 @@
-# Lattice window
+# Lattice window box
 
-A cedar window box with a star lattice that hangs on a wall.
+A cedar window box that hangs on a wall, closed with a star lattice (mashrabiya). Its two small shutters open.
 
 - **Size:** 1.22 m wide, 0.31 m deep, 1.68 m high.
 - **Origin:** middle of the lower edge; the back is on y = 0 and it comes forward into the room.

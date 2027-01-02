@@ -1,6 +1,6 @@
 # Hammam dome
 
-A plaster dome with star shaped colored glass, seen from inside and from the roof. Its square rim is 2.60 m wide.
+A plaster dome with star shaped windows of coloured glass for the roof of a hammam, made to be seen from inside and from above. Its square rim is 2.60 m wide.
 
 - **Size:** 2.60 m wide, 2.60 m deep, 1.30 m high.
 - **Origin:** under the middle of the dome. Hang the rim's underside, 5 cm up, on the ceiling.

@@ -1,6 +1,6 @@
-# Bronze star screen for an outside wall
+# Bronze star screen
 
-A bronze star screen on a dark board, 1.2 m wide and one floor high. Sections stack.
+A bronze screen of stars on a dark board, 1.2 m wide and one floor high, to hang in front of a plain outside wall. Sections stack.
 
 - **Size:** 1.19 m wide, 0.16 m deep, 3.19 m high.
 - **Origin:** the back is on y = 0 and it comes forward.

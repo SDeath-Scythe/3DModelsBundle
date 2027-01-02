@@ -1,6 +1,6 @@
 # Seated guest with a phone
 
-A seated guest in an olive shirt and sand trousers, reading a phone.
+A seated guest in an olive shirt and sand trousers, reading a phone. Made to sit on the lobby and library chairs.
 
 - **Size:** 0.61 m wide, 0.87 m deep, 1.35 m high.
 - **Origin:** on the floor, under the middle of the seat; faces the front. Made for a seat 0.44 m high.

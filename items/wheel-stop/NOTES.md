@@ -1,6 +1,6 @@
 # Wheel stop
 
-A black rubber block with yellow marks, for the end of a parking space.
+A low black rubber block with yellow marks that stops the wheels at the end of a parking space.
 
 - **Size:** 1.81 m wide, 0.15 m deep, 0.10 m high.
 - **Origin:** on the floor in the middle of the item.

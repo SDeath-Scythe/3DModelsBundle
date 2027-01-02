@@ -1,6 +1,6 @@
-# Bathroom basin on a pedestal
+# Pedestal basin
 
-A white pedestal basin with a chrome mixer tap.
+A white ceramic basin on its pedestal, with a chrome mixer tap. The lever of the tap lifts.
 
 - **Size:** 0.56 m wide, 0.45 m deep, 0.98 m high.
 - **Origin:** on the floor, middle; the back is on y = 0.

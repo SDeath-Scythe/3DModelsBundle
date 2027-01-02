@@ -1,4 +1,4 @@
-# White bathrobe on its hanger
+# Bathrobe on a hanger
 
 A white terry robe on a wooden hanger, with a shawl collar, two pockets, turned up cuffs and a tied belt.
 

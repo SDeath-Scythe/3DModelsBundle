@@ -1,6 +1,6 @@
-# Bud vase
+# Vase with a rose
 
-A small white vase with one red rose.
+A small white vase with one red rose, for the middle of a restaurant table.
 
 - **Size:** 0.10 m wide, 0.07 m deep, 0.23 m high.
 - **Origin:** under the vase, middle.

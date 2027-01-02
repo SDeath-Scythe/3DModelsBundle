@@ -1,6 +1,6 @@
 # Granite platform
 
-A raised platform section in dark granite. It repeats side by side.
+A raised platform in dark granite, 2.4 by 2.4 m and 80 cm high, for a terrace or the floor in front of an entrance. It repeats side by side.
 
 - **Size:** 2.40 m wide, 2.40 m deep, 0.80 m high.
 - **Origin:** on the ground, middle of the front edge; the front is on y = 0. The walking surface is z = 0.80.

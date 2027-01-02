@@ -1,6 +1,6 @@
 # Hood dishwasher
 
-A hotel dishwasher with a hood that lifts over a rack of plates.
+A restaurant dishwasher: the hood lifts, and a rack of plates slides through from one side to the other.
 
 - **Size:** 0.78 m wide, 0.82 m deep, 1.62 m high.
 - **Origin:** at the back, in the middle; the back is on y = 0 and it comes forward.

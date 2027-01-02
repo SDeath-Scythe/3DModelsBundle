@@ -1,6 +1,6 @@
 # Ramp, upper half
 
-The second run of the ramp in dark granite: it starts at 0.40 m and climbs to 0.80 m over 4.80 m.
+The second half of the wheelchair ramp in dark granite: it starts at 0.40 m and climbs to 0.80 m over 4.80 m, with the same rough strips and kerbs as `ramp-run`.
 
 - **Size:** 1.32 m wide, 4.80 m deep, 0.88 m high.
 - **Origin:** on the floor; the low edge is on y = 0 in the middle of the lane, and the ramp climbs towards y +.

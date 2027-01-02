@@ -1,6 +1,6 @@
 # Cooked breakfast
 
-A white plate with a cooked breakfast on it.
+A white plate with two fried eggs, grilled tomatoes, cucumber, white cheese, olives, beans and a piece of flat bread.
 
 - **Size:** 0.28 m wide, 0.28 m deep, 0.05 m high.
 - **Origin:** on the floor or table in the middle of the item.

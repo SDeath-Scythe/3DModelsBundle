@@ -1,6 +1,6 @@
-# Outside wall section with a framed window
+# Outside wall with a deep framed window
 
-An outside wall section, one floor high, with one square window in a deep stepped frame. It repeats side by side.
+An outside wall, one floor high, with one square window in a deep stepped frame. It repeats side by side.
 
 - **Size:** 4.00 m wide, 0.34 m deep, 3.20 m high.
 - **Origin:** on the floor line z = 0, middle; the outer face of the wall is on y = 0 and looks to the front. The wall goes back from it.

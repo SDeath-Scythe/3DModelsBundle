@@ -1,4 +1,4 @@
-# Spa counter
+# Spa reception desk
 
 The reception desk of the spa, 1.60 m wide, with wood strips, a marble top and brass lines.
 

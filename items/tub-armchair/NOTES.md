@@ -1,6 +1,6 @@
-# Hotel tub armchair
+# Tub armchair
 
-A green velvet tub armchair with small brown wood feet.
+A round-backed armchair in green velvet with a loose seat cushion, piped edges and small brown wood feet.
 
 - **Size:** 0.74 m wide, 0.76 m deep, 0.78 m high.
 - **Origin:** on the floor in the middle of the item.

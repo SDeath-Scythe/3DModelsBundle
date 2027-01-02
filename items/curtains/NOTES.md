@@ -1,6 +1,6 @@
-# Curtains and sheers
+# Curtains with sheers
 
-Pleated grey drapes with tassel tie-backs, sheers and a ceiling rail.
+Pleated grey curtains tied back with tassels, with light white sheers behind them, all on one ceiling rail.
 
 - **Size:** 2.40 m wide, 0.25 m deep, 2.69 m high.
 - **Origin:** on the floor, middle; the back is on y = 0 and it comes forward into the room.

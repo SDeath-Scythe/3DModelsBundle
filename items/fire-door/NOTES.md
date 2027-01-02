@@ -1,6 +1,6 @@
 # Fire door
 
-A grey steel fire door with a red push bar, a narrow window and a door closer.
+A grey steel door with a tall narrow window, a red push bar on one side, a lever on the other and a closer on top. It swings open.
 
 - **Size:** 1.03 m wide, 0.19 m deep, 2.12 m high.
 - **Origin:** on the floor in the middle of the item. The push bar faces the front. In a wall, put it 0.06 m back, so the frame closes the opening.

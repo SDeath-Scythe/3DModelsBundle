@@ -1,6 +1,6 @@
-# Bathroom pedal bin
+# Pedal bin
 
-A small steel pedal bin for a hotel bathroom.
+A small brushed steel bin for a bathroom, with a black foot and a pedal in front. The lid opens.
 
 - **Size:** 0.17 m wide, 0.23 m deep, 0.27 m high.
 - **Origin:** on the floor or table in the middle of the item.

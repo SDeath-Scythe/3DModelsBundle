@@ -1,6 +1,6 @@
 # Prayer times board
 
-A board with the times of the five daily prayers, in Arabic and in English, and a clock at the top.
+A dark board in a walnut frame with the times of the five daily prayers in Arabic and in English, and a clock at the top. The times are only examples.
 
 - **Size:** 0.60 m wide, 0.04 m deep, 0.86 m high.
 - **Origin:** in the middle of the board, on the wall at y = 0.

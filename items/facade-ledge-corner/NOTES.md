@@ -1,4 +1,4 @@
-# Corner piece for the outside wall ledge
+# Double ledge, corner
 
 The corner of `facade-ledge`: the double ledge turns 90 degrees round a building.
 

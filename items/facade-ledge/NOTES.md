@@ -1,6 +1,6 @@
-# Double ledge for an outside wall
+# Double ledge
 
-A double white ledge with a dark neck that runs along a wall between floors. It repeats side by side, and `facade-ledge-corner` turns it round a corner.
+A double white ledge with a dark neck that runs along an outside wall between floors. It repeats side by side, and `facade-ledge-corner` turns it round a corner.
 
 - **Size:** 3.00 m wide, 0.51 m deep, 0.48 m high.
 - **Origin:** the back is on y = 0 and it comes forward. The top ledge is 0.48 m above z = 0.

@@ -1,6 +1,6 @@
-# Towels
+# Stack of towels
 
-Three folded white towels with two rolled ones on top.
+Three folded white towels with two rolled ones on top, for a shelf or the end of a bed.
 
 - **Size:** 0.41 m wide, 0.32 m deep, 0.26 m high.
 - **Origin:** on the floor in the middle of the item.

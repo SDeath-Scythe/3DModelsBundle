@@ -2,9 +2,11 @@
 """Writes the model list in README.md from each model's NOTES.md.
 
 Run from the repo root after adding a model: python3 _shared/tools/make_list.py
-Put a new item's name in GROUPS first. A model without notes or a viewer is left out. The part from "## Not done yet" on is
+Put a new item's name in GROUPS first. A model without notes or a viewer is left out. The name
+in the list is the heading of NOTES.md, and the description is the line under it. The part from "## Not done yet" on is
 written by hand, and this script keeps it as it is.
 """
+import json
 import pathlib
 import re
 import sys
@@ -68,19 +70,36 @@ GROUPS = [
     ("Power, roof machines and cameras", "generator fuel-tank solar-panel satellite-dish antenna-mast rooftop-cooler dome-camera bullet-camera camera-screen"),
     ("Front office", "office-desk filing-cabinet office-printer key-cabinet shift-board"),
 ]
-NAMES = {"ramp-run": "Ramp, lower run", "ramp-run-high": "Ramp, upper run", "ramp-rail": "Ramp handrail", "ramp-rail-corner": "Ramp handrail corner", "basin-wide": "Basin with room for knees", "mirror-tilt": "Tilted mirror",
-         "grab-rail-fold": "Folding grab rail", "sign-access": "Accessible sign", "mihrab-panel": "Prayer niche", "sign-prayer": "Prayer room sign", "prayer-clock": "Prayer times clock", "shower-floor": "Shower floor without a step",
-         "person-receptionist": "Receptionist", "person-waiter": "Waiter", "person-guest-dishdasha": "Guest in a dishdasha", "person-guest-abaya": "Guest in an abaya", "person-guest-arriving": "Guest arriving", "person-guest-phone": "Seated guest with a phone",
-         "person-guest-coffee": "Seated guest with a coffee", "person-child": "Child with a ball",
-         "ceiling-grid-led": "Ceiling grid with LED panels", "cassette-ac": "Cassette AC", "tv": "TV", "split-ac": "Split AC", "headboard-double": "Double headboard", "headboard-twin": "Twin headboard"}
 ROOMS = "hotel-building street ground-floor middle-floor bedroom-floor roof-floor lift-lobby guest-room guest-room-blue guest-room-terracotta twin-room accessible-room apartment corridor reception restaurant meeting-room gym billiard-room event-hall wedding-hall hammam spa playroom library laundry-room courtyard prayer-room".split()
+
+
+def named(folder):
+    """a model's name and description: the heading of its NOTES.md and the line under it"""
+    lines = [l.strip() for l in (folder / "NOTES.md").read_text().splitlines() if l.strip()]
+    return lines[0].lstrip("# "), lines[1]
+
+
+def check(folders):
+    """every name is used once, is the same in the viewer, and has a real description"""
+    seen, wrong = {}, []
+    for folder in folders:
+        name, about = named(folder)
+        if name.lower() in seen:
+            wrong.append(f"{folder.name} and {seen[name.lower()]} are both called {name}")
+        seen[name.lower()] = folder.name
+        if json.loads((folder / "item.json").read_text())["title"] != name:
+            wrong.append(f"{folder.name}: the title in item.json isn't {name}")
+        if len(about) < 40 or not about.endswith("."):
+            wrong.append(f"{folder.name}: the description is too short or isn't a full sentence")
+    if wrong:
+        sys.exit("\n".join(wrong))
 
 
 def row(folder):
     key = folder.name
     text = (folder / "NOTES.md").read_text()
-    body = [l.strip() for l in text.splitlines() if l.strip() and not l.startswith("#")]
-    about = body[0].replace(", put together only from the pieces in `items/`", "")
+    name, about = named(folder)
+    about = about.replace(", put together only from the pieces in `items/`", "")
     size = re.search(r"^- \*\*Size[^:]*:\*\* (.+)$", text, re.M).group(1)
     size = re.split(r"\. (?=[A-Z])", size)[0].rstrip(".")
     pic = sorted((folder / "renders").glob("01_*.jpg"))[0].relative_to(ROOT)
@@ -88,10 +107,9 @@ def row(folder):
     for ext in ("glb", "html"):
         if not (folder / f"{key}.{ext}").exists():
             sys.exit(f"{key} has no {ext} file")
-    name = NAMES.get(key, key.replace("-", " ").capitalize())
     size = size[0].upper() + size[1:]
     return (f'| <a href="{base}"><img src="{pic.as_posix()}" width="170" alt="{name}"></a> | **[{name}]({base})**<br>'
-            f"{about}<br>{size}.<br>[Viewer]({base}/{key}.html) or [GLB file]({base}/{key}.glb) |")
+            f"{about}<br>{size}.<br>Folder `{key}`: [Viewer]({base}/{key}.html) or [GLB file]({base}/{key}.glb) |")
 
 
 def ready(kind):
@@ -116,6 +134,7 @@ def main():
             print(f"{name} left out, not finished yet:", *sorted(set(want) - ready(name)))
     listed = [k for k in listed if k in ready("items")]
     rooms_done = [k for k in ROOMS if k in ready("rooms")]
+    check([ROOT / "items" / k for k in listed] + [ROOT / "rooms" / k for k in rooms_done])
     groups = [(t, [k for k in keys.split() if k in listed]) for t, keys in GROUPS]
     groups = [(t, keys) for t, keys in groups if keys]
     readme = ROOT / "README.md"

@@ -1,6 +1,6 @@
-# Hotel prayer room
+# Prayer room
 
-A small prayer room with a place to wash, put together only from the pieces in `items/`.
+A small prayer room with a green carpet in rows, a tiled niche that shows the direction to face, a prayer times board, a shoe rack, and a place to wash next to it, put together only from the pieces in `items/`.
 
 - **Size inside:** 3.06 x 7.32 m, 2.70 m high, with sixteen places on the carpet.
 - **Files:** `prayer-room.glb`, `prayer-room.html` (viewer), `scripts/build.py`, `renders/`, `prayer-room.json` (every piece used and how many times).

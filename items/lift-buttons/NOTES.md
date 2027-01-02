@@ -1,6 +1,6 @@
 # Lift call buttons
 
-A steel plate with an up and a down button. The up button is lit.
+A steel plate for the wall beside a lift, with an up and a down button. The up button is lit.
 
 - **Size:** 0.09 m wide, 0.01 m deep, 0.22 m high.
 - **Origin:** middle of the lower edge; the back is on y = 0.

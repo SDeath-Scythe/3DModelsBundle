@@ -1,6 +1,6 @@
-# Stepped tray ceiling
+# Stepped ceiling with hidden light
 
-A 3.6 m stepped ceiling with warm cove light, beams and downlights.
+A 3.6 m square of stepped ceiling for a lobby, with beams, round downlights and a strip of warm light hidden in the step.
 
 - **Size:** 3.60 m wide, 3.60 m deep, 0.30 m high.
 - **Origin:** middle; the lowest face is z = 0 and it goes up from there.

@@ -1,6 +1,6 @@
 # Filing cabinet
 
-A steel cabinet for paper files.
+A white steel cabinet with four drawers and name labels. The top drawer opens and holds paper folders.
 
 - **Size:** 0.46 m wide, 0.62 m deep, 1.32 m high.
 - **Origin:** on the floor, in the middle.

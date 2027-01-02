@@ -1,6 +1,6 @@
-# Warm lounger
+# Heated stone lounger
 
-A heated lounger for the spa, 1.85 m long, in glass mosaic with a neck pillow.
+A warm stone lounger in one long curve, 1.85 m long, covered in turquoise and white glass mosaic, with a neck pillow.
 
 - **Size:** 0.66 m wide, 1.88 m deep, 0.83 m high.
 - **Origin:** on the floor in the middle; the head is at the far end.

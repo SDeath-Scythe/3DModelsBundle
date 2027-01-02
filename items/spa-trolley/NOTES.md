@@ -1,6 +1,6 @@
 # Spa trolley
 
-A walnut and brass trolley with towels, oils and hot stones.
+A walnut and brass trolley on wheels with rolled towels, small bottles of oil and a bowl of warm stones, for the massage room.
 
 - **Size:** 0.66 m wide, 0.41 m deep, 0.93 m high.
 - **Origin:** on the floor in the middle of the item.

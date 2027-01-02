@@ -1,6 +1,6 @@
-# Quilted lobby chair
+# Quilted tub chair
 
-A lobby tub chair with a diamond quilted shell and a light seat.
+A tub chair for the lobby in tan leather, quilted in diamonds on the outside, with a cream seat cushion and thin black legs.
 
 - **Size:** 0.77 m wide, 0.73 m deep, 0.76 m high.
 - **Origin:** on the floor in the middle of the item.

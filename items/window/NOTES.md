@@ -1,6 +1,6 @@
-# Hotel window
+# Sliding window
 
-A grey aluminium sliding window with two sashes.
+A grey aluminium window with a fixed pane and a pane that slides open. It fits the opening of `wall-window`.
 
 - **Size:** 1.80 m wide, 0.09 m deep, 1.68 m high.
 - **Origin:** middle of the lower edge of the opening. It fits `wall-window` at 0.60 m above the floor.

@@ -1,6 +1,6 @@
 # Hot buffet food
 
-Three steel pans of hot food that fit the chafing dishes on the buffet.
+Three steel pans of food: rice with almonds, scrambled eggs with tomatoes, and grilled vegetables. They fit the chafing dishes of `buffet-counter`.
 
 - **Size:** 1.69 m wide, 0.33 m deep, 0.06 m high.
 - **Origin:** in the middle; the rims of the pans are on z = 0.

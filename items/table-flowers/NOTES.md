@@ -1,6 +1,6 @@
-# Table flowers
+# Table flowers with candles
 
-Flowers and candles for the middle of a table.
+A low gold bowl of red, pink and white flowers with three candles in glass, for the middle of each round table.
 
 - **Size:** 0.43 m wide, 0.42 m deep, 0.25 m high.
 - **Origin:** on the table, in the middle.

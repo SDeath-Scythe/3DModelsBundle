@@ -1,6 +1,6 @@
-# Hand shower set
+# Hand shower with mixer
 
-A slide rail with a hand shower, hose and wall mixer.
+A chrome slide rail with a hand shower, a hose and a wall mixer with two knobs.
 
 - **Size:** 0.32 m wide, 0.22 m deep, 1.36 m high.
 - **Origin:** on the floor under the rail; the back is on y = 0.

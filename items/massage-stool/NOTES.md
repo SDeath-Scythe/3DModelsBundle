@@ -1,6 +1,6 @@
 # Massage stool
 
-A round stool on five wheels for the massage room.
+A low round stool on five wheels with a cream padded seat and a steel foot ring, for the person who gives the massage.
 
 - **Size:** 0.45 m wide, 0.43 m deep, 0.55 m high.
 - **Origin:** on the floor in the middle of the item.

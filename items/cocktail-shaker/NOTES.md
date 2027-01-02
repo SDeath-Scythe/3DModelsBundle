@@ -1,6 +1,6 @@
 # Cocktail shaker
 
-A cocktail shaker in three parts.
+A polished steel shaker in three parts with thin brass rings. The top lifts off and shows the strainer.
 
 - **Size:** 0.09 m wide, 0.09 m deep, 0.25 m high.
 - **Origin:** on its foot, in the middle.

@@ -1,6 +1,6 @@
-# Sliding door
+# Sliding bathroom door
 
-A door that slides along the wall on a steel track, for an opening of 0.98 m, with a long upright handle.
+A light wood door that slides along the wall on a steel track, with a long upright handle. It closes an opening of 0.98 m, wide enough for a wheelchair.
 
 - **Size:** 2.16 m wide, 0.13 m deep, 2.27 m high.
 - **Origin:** on the floor, in the middle of the opening; the wall is on y = 0.

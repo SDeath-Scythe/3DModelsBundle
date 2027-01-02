@@ -1,6 +1,6 @@
 # Double bed
 
-A hotel double divan bed: two velvet base halves, a mattress, a white duvet, a runner tied in a fan bow, two white pillows and two velvet cushions.
+A hotel double bed: a green velvet base in two halves, a mattress, a white duvet, a runner tied in a fan bow, two white pillows and two velvet cushions.
 
 - **Size:** base 1.80 x 1.98 m, mattress top at 0.61 m, 1.13 m to the top of the cushions. The duvet hangs 0.06 m outside the base at the sides and foot and about 0.08 m at the two foot corners.
 - **Origin:** on the floor in the middle of the bed. The foot faces the front (three.js +Z). The headboard face goes at 1.00 m behind the origin.

@@ -1,6 +1,6 @@
-# Corner pier
+# Arcade corner pillar
 
-The square corner of an arcade, with star tiles at the foot and plaster above.
+The square pillar at the corner where two rows of arches meet, with blue star tiles at the foot and plaster above.
 
 - **Size:** 0.58 m wide, 0.58 m deep, 3.96 m high.
 - **Origin:** on the floor in the middle of the pier.

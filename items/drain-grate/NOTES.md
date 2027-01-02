@@ -1,6 +1,6 @@
-# Drain grate
+# Road drain
 
-A cast iron road drain with eleven bars over a dark pit.
+A cast iron grate with eleven bars over a dark pit, for the gutter at the side of a road.
 
 - **Size:** 0.60 m wide, 0.30 m deep, 0.04 m high.
 - **Origin:** middle; the top of the frame is a little above the road surface at z = 0.

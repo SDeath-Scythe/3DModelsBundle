@@ -1,6 +1,6 @@
 # Service steps
 
-Steps with a landing for a side door 80 cm above the ground. They go down to the right, seen from outside.
+Concrete steps with a landing and a steel railing, for a side door 80 cm above the ground. They go down to the right, seen from outside.
 
 - **Size:** 2.66 m wide, 1.20 m deep, 1.77 m high.
 - **Origin:** on the ground, in the middle of the door; the back is on y = 0.

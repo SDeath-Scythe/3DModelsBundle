@@ -1,6 +1,6 @@
 # Granite column
 
-A square column clad in polished dark granite slabs.
+A square column clad in polished dark granite, 1 m wide and 3.4 m high, for the front of the ground floor.
 
 - **Size:** 1.00 m wide, 1.00 m deep, 3.40 m high.
 - **Origin:** on the floor in the middle of the item.

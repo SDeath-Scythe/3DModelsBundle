@@ -1,6 +1,6 @@
-# Back bar
+# Back bar shelves
 
-The wall behind a bar counter with lit shelves for bottles.
+The wall behind a bar counter: a low walnut cabinet with a marble top, two glass shelves with warm light for the bottles, and a dark mirror.
 
 - **Size:** 2.42 m wide, 0.41 m deep, 2.25 m high.
 - **Origin:** on the floor, middle; the back is on y = 0 and it comes forward into the room.

@@ -1,6 +1,6 @@
-# Tufted three seat sofa
+# Three seat sofa
 
-A three seat sofa with a button tufted back.
+A grey sofa for three with a buttoned back, wide arms and short dark feet, for an apartment or a lounge.
 
 - **Size:** 2.06 m wide, 0.84 m deep, 0.84 m high.
 - **Origin:** on the floor in the middle of the item.

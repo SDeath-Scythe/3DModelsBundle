@@ -1,6 +1,6 @@
 # Food lift
 
-A small lift for plates, in a casing 90 x 90 cm that stands in a corner from floor to ceiling. Use one on every floor it serves, one above the other.
+A small lift for plates in a white casing, 90 x 90 cm, that stands in a corner from floor to ceiling. Use one on every floor it serves, one above the other.
 
 - **Size:** 0.90 m wide, 1.03 m deep, 2.70 m high.
 - **Origin:** on the floor in the middle of the casing. The hatch is the front.

@@ -1,6 +1,6 @@
-# Swing door
+# Kitchen swing door
 
-A kitchen door with a round window that swings both ways.
+A pale grey kitchen door with a round window, steel kick plates and a push plate. It has no handle and swings both ways.
 
 - **Size:** 1.03 m wide, 0.15 m deep, 2.12 m high.
 - **Origin:** on the floor in the middle of the frame, half way through a 12 cm wall. It fits `wall-door`.

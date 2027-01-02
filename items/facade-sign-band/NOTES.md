@@ -1,4 +1,4 @@
-# Entrance wall with a sign
+# Entrance wall with a HOTEL sign
 
 The wall over an entrance with white boards and a sign that says HOTEL. Change the letters to any name.
 

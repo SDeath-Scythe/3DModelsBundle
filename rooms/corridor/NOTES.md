@@ -1,6 +1,6 @@
-# Hotel corridor
+# Bedroom corridor
 
-A straight corridor with four room doors, put together only from the pieces in `items/`.
+A straight corridor with four room doors, a stone floor with a dark border and a ceiling with a raised middle, put together only from the pieces in `items/`.
 
 - **Size inside:** 1.80 m wide, 9.60 m long, 2.70 m high.
 - **Files:** `corridor.glb`, `corridor.html` (viewer), `scripts/build.py`, `renders/`, `corridor.json` (every piece used and how many times).

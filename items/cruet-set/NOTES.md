@@ -1,6 +1,6 @@
-# Cruet set
+# Salt and pepper set
 
-Salt, pepper and toothpicks in a small steel stand with a carrying ring.
+Salt, pepper and toothpicks in a small oval steel stand with a ring to lift it by.
 
 - **Size:** 0.15 m wide, 0.09 m deep, 0.16 m high.
 - **Origin:** under the stand, middle.

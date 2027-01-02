@@ -1,6 +1,6 @@
-# Shop window section
+# Shop window
 
-A shop window section: blue glass in a silver frame on a granite foot. It repeats side by side.
+A tall window for the ground floor: blue glass in a silver frame on a dark granite foot. It repeats side by side.
 
 - **Size:** 2.40 m wide, 0.20 m deep, 3.40 m high.
 - **Origin:** on the floor, middle; the outer face is on y = 0.

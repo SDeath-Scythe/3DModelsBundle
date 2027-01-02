@@ -1,6 +1,6 @@
-# Sloping canopy over a window
+# Window canopy
 
-A pair of white boards with dark undersides over a window, one level and one sloping.
+Two white boards with dark undersides that stand out above a window, one level and one sloping.
 
 - **Size:** 4.00 m wide, 0.74 m deep, 0.78 m high.
 - **Origin:** the back is on y = 0 and it comes forward. Flip it for the other side of a building.

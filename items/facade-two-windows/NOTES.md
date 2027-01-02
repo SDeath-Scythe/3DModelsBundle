@@ -1,6 +1,6 @@
-# Outside wall section with two windows
+# Outside wall with two windows
 
-An outside wall section, two floors high, with a dark stone panel in a white edge that holds two small windows.
+An outside wall, two floors high, with a dark stone panel in a white edge that holds two small windows, one above the other.
 
 - **Size:** 4.00 m wide, 0.40 m deep, 6.40 m high.
 - **Origin:** on the floor line z = 0, middle; the outer face of the wall is on y = 0 and looks to the front. The wall goes back from it.

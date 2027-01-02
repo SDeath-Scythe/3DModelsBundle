@@ -1,6 +1,6 @@
-# Bathroom toilet
+# Toilet
 
-A close coupled toilet with a slim cistern, seat and lid.
+A white ceramic toilet with a slim cistern on its back, two flush buttons, a seat and a lid that opens.
 
 - **Size:** 0.39 m wide, 0.65 m deep, 0.78 m high.
 - **Origin:** on the floor, middle; the back is on y = 0.

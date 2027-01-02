@@ -1,6 +1,6 @@
-# Hotel double room with its bathroom
+# Double room in green
 
-A bedroom and its bathroom in one model, put together only from the pieces in `items/`.
+A bedroom with a double bed, a wardrobe, a desk, a minibar and two armchairs in green, and its own bathroom with a glass shower, put together only from the pieces in `items/`. This is the basic room that the other two colours are made from.
 
 - **Size inside:** bedroom 4.80 x 4.80 m, bathroom 2.40 x 2.40 m, 2.70 m high.
 - **Files:** `guest-room.glb`, `guest-room.html` (viewer), `scripts/build.py`, `renders/`, `guest-room.json` (every piece used and how many times).

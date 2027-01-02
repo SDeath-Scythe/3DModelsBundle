@@ -1,6 +1,6 @@
-# Wall TV for a hotel room
+# Wall television
 
-A slim flat television on a wall bracket.
+A slim flat television with a thin black edge, on a bracket that holds it close to the wall.
 
 - **Size:** 0.97 m wide, 0.06 m deep, 0.57 m high.
 - **Origin:** middle of the lower edge of the screen; the back is on y = 0 and it comes forward into the room.

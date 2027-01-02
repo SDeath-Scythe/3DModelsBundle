@@ -1,6 +1,6 @@
 # Bar stool
 
-A bar stool with a low curved back and a foot rail.
+A high stool with a dark padded seat, a low curved back, dark wood legs and a steel foot rail. It goes with `bar-counter`.
 
 - **Size:** 0.48 m wide, 0.44 m deep, 0.98 m high.
 - **Origin:** on the floor in the middle of the item.

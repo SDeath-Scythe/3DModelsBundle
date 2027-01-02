@@ -1,6 +1,6 @@
 # Fire sprinkler
 
-A fire sprinkler head with a red glass bulb.
+The head of a fire sprinkler for the ceiling: a white ring and a small frame that holds a red glass bulb.
 
 - **Size:** 0.08 m wide, 0.08 m deep, 0.05 m high.
 - **Origin:** on the ceiling in the middle; the item hangs down from z = 0.

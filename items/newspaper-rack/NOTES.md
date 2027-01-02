@@ -1,6 +1,6 @@
 # Newspaper rack
 
-A walnut rack with four newspapers over brass rods.
+A walnut stand with four brass rods and a newspaper over each one. The newspaper is made up.
 
 - **Size:** 0.57 m wide, 0.45 m deep, 1.02 m high.
 - **Origin:** on the floor in the middle of the item.

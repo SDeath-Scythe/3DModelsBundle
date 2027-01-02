@@ -1,6 +1,6 @@
-# Staff sign
+# Staff only sign
 
-A dark door sign with a brass key and the words STAFF ONLY.
+A dark door sign with a brass key and the words STAFF ONLY, for the doors that guests don't use.
 
 - **Size:** 0.16 m wide, 0.01 m deep, 0.22 m high.
 - **Origin:** middle of the plate; the back is on y = 0.

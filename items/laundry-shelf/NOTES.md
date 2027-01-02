@@ -1,6 +1,6 @@
-# Laundry shelf
+# Linen shelf
 
-A steel wire shelf with clean sheets, towels, soap and baskets.
+Four chrome wire shelves with folded white sheets and towels, soap, paper rolls and two baskets, for the laundry and the linen room.
 
 - **Size:** 1.21 m wide, 0.46 m deep, 1.81 m high.
 - **Origin:** on the floor in the middle of the item.

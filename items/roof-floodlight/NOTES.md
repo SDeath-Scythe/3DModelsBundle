@@ -1,6 +1,6 @@
 # Roof floodlight
 
-A floodlight on a short pole for a roof edge.
+A black floodlight on a short pole for the edge of a roof, to light the front of the building. The lamp head tilts.
 
 - **Size:** 0.40 m wide, 0.23 m deep, 0.93 m high.
 - **Origin:** on the floor in the middle of the item.

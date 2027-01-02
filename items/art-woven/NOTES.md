@@ -1,6 +1,6 @@
-# Woven wall hanging
+# Woven wool wall hanging
 
-A woven wool wall hanging on an oak stick, with a diamond, braids and long tassels.
+Cream wool on an oak stick, with a diamond, braids and long tassels cut to a point.
 
 - **Size:** 0.80 m wide, 0.04 m deep, 1.04 m high.
 - **Origin:** middle of the lower edge; the back is on y = 0.

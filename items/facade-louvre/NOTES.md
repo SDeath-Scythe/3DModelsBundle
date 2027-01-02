@@ -1,6 +1,6 @@
-# Outside wall section with white boards
+# Outside wall with white boards
 
-An outside wall section of white horizontal boards between two white uprights, over a dark back. It repeats upward.
+An outside wall of white horizontal boards between two white uprights, over a dark back. It repeats upward.
 
 - **Size:** 1.20 m wide, 0.37 m deep, 3.20 m high.
 - **Origin:** on the floor line z = 0, middle; the outer face of the wall is on y = 0 and looks to the front. The wall goes back from it.

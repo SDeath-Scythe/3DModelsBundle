@@ -1,6 +1,6 @@
 # Stone ball on a plinth
 
-A carved stone ball on a square granite plinth.
+A carved cream stone ball on a square dark granite plinth. Put one at each side of the entrance steps.
 
 - **Size:** 0.52 m wide, 0.52 m deep, 1.35 m high.
 - **Origin:** on the floor in the middle of the item.

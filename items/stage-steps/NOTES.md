@@ -1,6 +1,6 @@
 # Stage steps
 
-Two carpeted steps up to `stage`, with a metal rail on one side.
+Two steps in dark carpet with metal edges up to `stage`, with a metal rail on one side.
 
 - **Size:** 0.94 m wide, 0.56 m deep, 1.15 m high.
 - **Origin:** on the floor, middle of the back edge, which goes against the stage.

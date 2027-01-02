@@ -1,6 +1,6 @@
-# Granite wall section
+# Granite wall
 
-A wall section clad in polished dark granite. It repeats side by side.
+An outside wall for the ground floor in polished dark granite, 1.2 m wide and 3.4 m high. It repeats side by side.
 
 - **Size:** 1.20 m wide, 0.25 m deep, 3.40 m high.
 - **Origin:** on the floor, middle; the stone face is on y = 0.

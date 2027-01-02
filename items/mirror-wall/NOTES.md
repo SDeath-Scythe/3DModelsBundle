@@ -1,4 +1,4 @@
-# Mirror wall
+# Gym mirror wall
 
 A gym wall section with wood boards below, a big mirror above and a double socket. It repeats side by side.
 

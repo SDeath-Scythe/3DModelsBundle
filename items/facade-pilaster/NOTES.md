@@ -1,6 +1,6 @@
-# White pillar for an outside wall
+# White stone pillar for a front
 
-A tall white stone pillar in front of a wall, one floor high. Sections stack without a break.
+A tall white stone pillar that stands against an outside wall, one floor high. Sections stack without a break.
 
 - **Size:** 1.60 m wide, 0.80 m deep, 3.20 m high.
 - **Origin:** on the floor line z = 0, middle; the outer face of the wall is on y = 0 and looks to the front. The wall goes back from it.

@@ -1,6 +1,6 @@
 # Hand dryer
 
-A brushed steel hand dryer with a small blue light.
+A rounded case in brushed steel with an air outlet underneath, a small blue light and three waves of air on the front.
 
 - **Size:** 0.27 m wide, 0.15 m deep, 0.33 m high.
 - **Origin:** on the wall, middle of the lowest point; the back is on y = 0 and it comes forward into the room.

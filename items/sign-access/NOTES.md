@@ -1,6 +1,6 @@
-# Access sign
+# Accessible sign
 
-A door sign for the rooms and ways that work with a wheelchair, in the style of the hotel's other signs.
+A dark door sign with a brass wheelchair figure and the word ACCESS, for the rooms and ways that work with a wheelchair.
 
 - **Size:** 0.16 m wide, 0.01 m deep, 0.22 m high.
 - **Origin:** in the middle of the plate, on the wall at y = 0.

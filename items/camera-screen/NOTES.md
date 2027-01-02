@@ -1,6 +1,6 @@
-# Camera screen
+# Security camera screen
 
-A screen with the pictures of the security cameras.
+A black wall screen with the pictures of six security cameras, such as the front door, the lift and the car park, for the front office.
 
 - **Size:** 1.10 m wide, 0.05 m deep, 0.64 m high.
 - **Origin:** on the wall: the back is on y = 0 and the middle of the screen on z = 0.

@@ -1,4 +1,4 @@
-# Hotel gym
+# Gym
 
 A gym with two treadmills, a cross trainer, a bike, a bench, dumbbells and a mirror along the whole back wall, put together only from the pieces in `items/`.
 

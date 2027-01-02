@@ -1,6 +1,6 @@
 # Bath mat
 
-A white terry bath mat with a woven border.
+A white terry cotton mat with a sand coloured border, for the floor in front of the shower.
 
 - **Size:** 0.75 m wide, 0.48 m deep, 0.01 m high.
 - **Origin:** in the middle, lying on the floor; the long side is along X.

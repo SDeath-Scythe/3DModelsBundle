@@ -1,6 +1,6 @@
 # Sauna heater
 
-An electric sauna heater with stones on top and a wooden guard rail.
+A black electric heater with a pile of stones on top, and a wooden rail round it so that nobody leans on it.
 
 - **Size:** 0.56 m wide, 0.46 m deep, 0.81 m high.
 - **Origin:** on the floor in the middle of the item.

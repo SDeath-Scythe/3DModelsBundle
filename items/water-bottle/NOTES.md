@@ -1,6 +1,6 @@
 # Water bottle
 
-A small clear water bottle with a blue cap and a plain label.
+A small clear bottle of water with a blue cap and a plain blue label, for meeting and event tables.
 
 - **Size:** 0.06 m wide, 0.06 m deep, 0.19 m high.
 - **Origin:** middle of the bottom.

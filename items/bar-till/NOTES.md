@@ -1,6 +1,6 @@
-# Bar till
+# Till
 
-A till with a touch screen, a printer and a cash drawer.
+A black till for the bar with a touch screen and a receipt printer on top of the cash drawer. The drawer opens.
 
 - **Size:** 0.41 m wide, 0.42 m deep, 0.37 m high.
 - **Origin:** on the counter, in the middle; the staff stand in front of it.

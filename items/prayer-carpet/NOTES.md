@@ -1,6 +1,6 @@
-# Prayer carpet
+# Prayer carpet for two
 
-A prayer carpet with two places side by side in our own pattern. Set side by side and in rows it fills a room.
+A green prayer carpet with two places side by side under pointed arches, in our own pattern. Side by side and in rows it fills a room.
 
 - **Size:** 1.20 m wide, 1.20 m deep, 0.01 m high.
 - **Origin:** on the floor, in the middle; the side to face is y +.

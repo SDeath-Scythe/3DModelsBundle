@@ -1,4 +1,4 @@
-# Hotel event hall
+# Event hall
 
 An event hall with a low stage, a head table, a speaker's stand, a screen, and four round tables with six chairs each, put together only from the pieces in `items/`.
 

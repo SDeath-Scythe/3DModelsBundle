@@ -1,6 +1,6 @@
-# Street lamp
+# Car park lamp
 
-A 5 m car park lamp with two flat light heads.
+A dark lamp post, 5 m high, with two flat light heads that point to both sides, for a car park.
 
 - **Size:** 1.77 m wide, 0.46 m deep, 5.15 m high.
 - **Origin:** on the ground, middle of the foot.

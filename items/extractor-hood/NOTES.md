@@ -1,6 +1,6 @@
 # Kitchen hood
 
-The steel hood over the range, with filters and two lamps.
+The long steel hood that hangs over `gas-range`, with three grease filters that come out and two lamps underneath.
 
 - **Size:** 1.60 m wide, 0.96 m deep, 0.42 m high.
 - **Origin:** at the back, in the middle; the back is on y = 0 and the lower edge on z = 0.

@@ -1,6 +1,6 @@
-# Tiled wall with door opening
+# Tiled wall with a bathroom door opening
 
-A 1.2 m tiled bathroom wall section with an opening for `bathroom-door`.
+A bathroom wall, 1.2 m wide, in the same white wave tiles as `wall-tiled`, with an opening for `bathroom-door`.
 
 - **Size:** 1.20 m wide, 0.12 m deep, 2.70 m high.
 - **Origin:** on the floor in the middle of the opening; the tile face is on y = 0.

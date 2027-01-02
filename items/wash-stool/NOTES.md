@@ -1,6 +1,6 @@
-# Washing stool
+# Stone washing stool
 
-A round stone stool to sit on at the washing place.
+A round stool of pale stone with a thin brass ring, to sit on at `wash-station`.
 
 - **Size:** 0.34 m wide, 0.34 m deep, 0.40 m high.
 - **Origin:** on the floor, in the middle.

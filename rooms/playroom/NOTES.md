@@ -1,4 +1,4 @@
-# Hotel playroom
+# Children's playroom
 
 A playroom for children with a play house, a ball pit, a tunnel, low tables, building blocks and a toy shelf, put together only from the pieces in `items/`.
 

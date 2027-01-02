@@ -1,4 +1,4 @@
-# Carved frieze
+# Carved plaster band
 
 A 1.80 m long carved plaster band that lies on top of the arches, carved on both sides.
 

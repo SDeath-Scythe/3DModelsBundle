@@ -1,6 +1,6 @@
-# Welcome board
+# Wedding welcome board
 
-A welcome board on an easel for the door of the hall.
+A white board on a gold easel that says WELCOME to our wedding, with flowers on one corner, for the door of the hall.
 
 - **Size:** 0.63 m wide, 0.60 m deep, 1.53 m high.
 - **Origin:** on the floor, in the middle.

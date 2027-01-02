@@ -1,6 +1,6 @@
-# Solar panel
+# Solar panels
 
-Two solar panels for a flat roof.
+Two dark blue solar panels on a tilted frame for a flat roof, held down by concrete blocks so nothing is drilled into the roof.
 
 - **Size:** 2.28 m wide, 1.68 m deep, 0.89 m high.
 - **Origin:** on the floor, in the middle; the panels look to the front.

@@ -1,6 +1,6 @@
-# Floral wall art panel
+# Floral wall panel
 
-A framed floral panel. The picture is our own pattern, built from flat shapes.
+A framed panel of flowers in blue, rose, green and gold, for corridors. The picture is our own, built from flat shapes.
 
 - **Size:** 0.60 m wide, 0.03 m deep, 0.90 m high.
 - **Origin:** middle of the lower edge; the back is on y = 0.

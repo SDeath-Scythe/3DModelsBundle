@@ -1,6 +1,6 @@
 # Marble feature wall
 
-A 2.4 m feature wall of three tall marble slabs.
+A feature wall, 2.4 m wide, of three tall marble slabs with grey veins, for behind a reception desk or in a lobby.
 
 - **Size:** 2.40 m wide, 0.12 m deep, 2.70 m high.
 - **Origin:** on the floor, middle; the stone face is on y = 0.

@@ -1,6 +1,6 @@
-# Outside wall section with three windows
+# Outside wall with three windows
 
-An outside wall section, one floor high, with three small windows in one white stone surround and three bronze lines under it. It repeats side by side.
+An outside wall, one floor high, with three small windows in one white stone surround and three bronze lines under it. It repeats side by side.
 
 - **Size:** 4.80 m wide, 0.41 m deep, 3.20 m high.
 - **Origin:** on the floor line z = 0, middle; the outer face of the wall is on y = 0 and looks to the front. The wall goes back from it.

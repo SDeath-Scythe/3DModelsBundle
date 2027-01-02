@@ -1,6 +1,6 @@
 # Prayer niche
 
-A niche for the front wall of a prayer room, which shows the direction to face: pointed arches one inside the other around a field of tiles.
+The niche (mihrab) for the front wall of a prayer room, which shows the direction to face: pointed arches one inside the other round a field of blue, white and green star tiles.
 
 - **Size:** 1.45 m wide, 0.23 m deep, 2.56 m high.
 - **Origin:** on the wall at y = 0 and the floor at z = 0, in the middle.

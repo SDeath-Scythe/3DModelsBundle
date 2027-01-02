@@ -1,6 +1,6 @@
 # Kitchen tool rail
 
-A steel wall rail with six kitchen tools on hooks.
+A steel rail for a kitchen wall with six tools on hooks: two ladles, a skimmer, a spatula, a whisk and tongs.
 
 - **Size:** 0.90 m wide, 0.15 m deep, 0.42 m high.
 - **Origin:** at the back, in the middle of the rail; the back is on y = 0.

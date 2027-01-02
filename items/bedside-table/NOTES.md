@@ -1,6 +1,6 @@
-# Hotel bedside table
+# Bedside table
 
-A walnut bedside table with one drawer.
+A walnut bedside table with one drawer that slides open, a silver bar handle and an open shelf below.
 
 - **Size:** 0.46 m wide, 0.45 m deep, 0.52 m high.
 - **Origin:** on the floor in the middle of the item.

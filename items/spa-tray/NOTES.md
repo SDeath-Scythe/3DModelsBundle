@@ -1,6 +1,6 @@
 # Spa tray
 
-A wooden tray with hot stones, a candle, a flower and a bottle of oil.
+A small walnut tray with three stacked black stones, a lit candle, a white flower and a bottle of oil.
 
 - **Size:** 0.34 m wide, 0.17 m deep, 0.11 m high.
 - **Origin:** under the middle of the tray.

@@ -1,6 +1,6 @@
 # Skirted meeting table
 
-A white table with a pleated burgundy skirt on three sides. The staff side is open.
+A long white table with a pleated burgundy skirt on three sides. The side where people sit is open.
 
 - **Size:** 1.85 m wide, 0.82 m deep, 0.75 m high.
 - **Origin:** on the floor in the middle of the item.

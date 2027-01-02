@@ -1,6 +1,6 @@
-# Hotel headboard for a single bed
+# Headboard for a single bed
 
-A 1.62 m walnut wall panel for one single bed. Use one behind each bed.
+A walnut wall panel, 1.62 m wide, for behind one single bed, with the same aluminium strips, sockets and switches as `headboard-double`. Use one behind each bed.
 
 - **Size:** 1.62 m wide, 0.07 m deep, 1.17 m high.
 - **Origin:** on the floor, middle, the back is on y = 0 and it comes forward into the room. Put it 1.035 m behind the bed's origin.

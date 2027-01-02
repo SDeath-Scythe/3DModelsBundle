@@ -1,6 +1,6 @@
-# Foam mat
+# Foam puzzle mat
 
-A soft mat of foam squares.
+A soft mat of nine coloured foam squares that lock together like a puzzle, so small children can sit and fall safely.
 
 - **Size:** 1.50 m wide, 1.50 m deep, 0.01 m high.
 - **Origin:** on the floor, in the middle.

@@ -1,6 +1,6 @@
-# Hotel luggage cart
+# Brass luggage cart
 
-A brass luggage cart with a hanging rail, a carpeted deck and four wheels.
+The porter's brass cart with two tall hoops, a hanging rail for clothes, a red carpeted deck and four wheels.
 
 - **Size:** 1.10 m wide, 0.62 m deep, 1.85 m high.
 - **Origin:** on the floor in the middle of the item.

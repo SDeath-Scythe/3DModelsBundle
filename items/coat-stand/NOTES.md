@@ -1,6 +1,6 @@
-# Hotel coat stand
+# Coat stand
 
-A standing coat rack.
+A tall brown wood stand on curved legs, with two rows of hooks for coats, hats and bags.
 
 - **Size:** 0.34 m wide, 0.34 m deep, 1.78 m high.
 - **Origin:** on the floor in the middle of the item.

@@ -1,6 +1,6 @@
-# Two-lane road section
+# Straight road
 
-A stretch of two lane road with a dashed line in the middle, edge lines and a gutter on both sides. It repeats end to end.
+A stretch of two-lane road with a dashed line in the middle, edge lines and a gutter on both sides. It repeats end to end.
 
 - **Size:** 12.00 m wide, 7.60 m deep, 0.05 m high.
 - **Origin:** middle; the road surface is z = 0 and it goes down from there. The road runs left to right.

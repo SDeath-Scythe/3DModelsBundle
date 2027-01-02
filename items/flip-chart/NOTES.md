@@ -1,6 +1,6 @@
 # Flip chart
 
-A white flip chart on three metal legs, with a pen tray and one sheet partly turned.
+A white board with a paper pad on three metal legs, with a pen tray, three pens and one sheet partly turned.
 
 - **Size:** 0.87 m wide, 0.82 m deep, 1.83 m high.
 - **Origin:** on the floor in the middle of the item.

@@ -1,6 +1,6 @@
 # Coffee table
 
-A low dark wood coffee table with a shelf.
+A low, dark wood coffee table with four square legs and a shelf below the top, for in front of `sofa`.
 
 - **Size:** 1.10 m wide, 0.60 m deep, 0.42 m high.
 - **Origin:** on the floor in the middle of the item.

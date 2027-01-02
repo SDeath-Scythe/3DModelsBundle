@@ -1,6 +1,6 @@
-# Stage drape
+# Stage backdrop
 
-A cloth wall with small lights for behind the stage.
+A wall of soft white drapes in a gold frame, tied back in the middle, with small lights between the folds, for behind the couple.
 
 - **Size:** 3.00 m wide, 0.44 m deep, 2.23 m high.
 - **Origin:** on the floor, in the middle; it looks to the front.

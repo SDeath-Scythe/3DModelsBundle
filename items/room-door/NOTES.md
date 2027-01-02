@@ -1,6 +1,6 @@
 # Hotel room door
 
-The bedroom entrance door: orange wood leaf, frame, lever handles, spy hole, lock and hinges.
+The entrance door of a bedroom: an orange wood leaf that opens in its frame, with a key card lock, lever handles, a spy hole and hinges.
 
 - **Size:** 1.06 m wide, 0.19 m deep, 2.13 m high.
 - **Origin:** on the floor in the middle of the frame, half way through a 12 cm wall. The corridor side is the front. It fits `wall-door`.

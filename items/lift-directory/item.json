@@ -1,10 +1,10 @@
 {
  "key": "lift-directory",
- "title": "Lift directory board",
+ "title": "Floor directory",
  "title_a": "Lift directory",
  "title_b": "what is on each floor",
  "accent": "#c8a45c",
- "text": "A dark board in a brass frame that says what is on each floor: reception, events and leisure, and the bedrooms.",
+ "text": "A dark board in a brass frame that says what is on each floor: reception, events and leisure, the bedrooms, and the spa.",
  "hero": [
   -0.45,
   0.15,

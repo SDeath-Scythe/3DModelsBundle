@@ -1,4 +1,4 @@
-# Hotel reception desk
+# Reception desk
 
 A 3 m reception desk in vertical wood panels with a raised stone counter. The staff side has a lower work top, drawers and a shelf.
 

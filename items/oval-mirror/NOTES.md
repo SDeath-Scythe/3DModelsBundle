@@ -1,6 +1,6 @@
-# Oval mirror
+# Oval wall mirror
 
-An oval wall mirror in a dark green frame with a gold line.
+An oval wall mirror in a dark green frame with a gold line. It suits a hall, a corridor or a bathroom.
 
 - **Size:** 0.58 m wide, 0.03 m deep, 0.66 m high.
 - **Origin:** on the wall, middle of the lowest point; the back is on y = 0 and it comes forward into the room.

@@ -1,6 +1,6 @@
-# Plain outside wall section
+# Plain outside wall
 
-A plain outside wall section in cream stone, 1.2 m wide and one floor high. Put `facade-plain-shifted` to the right of it and the stones run on.
+An outside wall in cream stone without a window, 1.2 m wide and one floor high. Put `facade-plain-shifted` to the right of it and the stones run on.
 
 - **Size:** 1.20 m wide, 0.25 m deep, 3.20 m high.
 - **Origin:** on the floor line z = 0, middle; the outer face of the wall is on y = 0 and looks to the front. The wall goes back from it.

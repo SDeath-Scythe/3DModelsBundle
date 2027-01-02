@@ -1,6 +1,6 @@
 # Brown woven wall hanging
 
-A brown woven panel with a round medallion, in a dark brown wood frame, hung on its corner. The pattern is our own.
+A square woven panel in brown and cream with a round medallion, in a dark brown wood frame, hung on its corner. The pattern is our own.
 
 - **Size:** 0.79 m wide, 0.03 m deep, 0.79 m high.
 - **Origin:** on the wall, middle of the lowest point; the back is on y = 0 and it comes forward into the room.

@@ -1,6 +1,6 @@
 # Head table
 
-A long table with a white top and a pleated red skirt on three sides. The back is open.
+A long table for the people of honour at an event, with a white top and a pleated red skirt on three sides. The back is open.
 
 - **Size:** 1.92 m wide, 0.82 m deep, 0.75 m high.
 - **Origin:** on the floor in the middle of the item.

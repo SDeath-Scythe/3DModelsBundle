@@ -1,4 +1,4 @@
-# Kettle tray
+# Tea and coffee tray
 
 A wood tray with a steel kettle, two cups with saucers and spoons, and a box of tea, coffee and sugar.
 

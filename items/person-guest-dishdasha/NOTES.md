@@ -1,6 +1,6 @@
 # Guest in a dishdasha
 
-A standing guest in a long white dishdasha, an embroidered cap and sandals.
+A standing guest in a long white dishdasha, an embroidered cap and sandals, with the hands behind the back.
 
 - **Size:** 0.70 m wide, 0.48 m deep, 1.73 m high.
 - **Origin:** on the floor, in the middle; faces the front.

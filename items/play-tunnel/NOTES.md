@@ -1,6 +1,6 @@
-# Play tunnel
+# Crawl tunnel
 
-A soft tunnel for small children.
+A soft tunnel to crawl through, made of five thick foam rings in red, white, blue and green.
 
 - **Size:** 1.50 m wide, 0.71 m deep, 0.71 m high.
 - **Origin:** on the floor, in the middle; it runs from left to right.
