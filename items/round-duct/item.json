@@ -1,0 +1,25 @@
+{
+ "key": "round-duct",
+ "title": "Round air duct",
+ "title_a": "Round air duct",
+ "title_b": "for an open ceiling",
+ "accent": "#9a5b34",
+ "text": "Hangs from two straps below the bare ceiling. Sections join in one long line.",
+ "swatches": [
+  {
+   "label": "Duct",
+   "material": "paint_white",
+   "colors": [
+    "#f1efea",
+    "#2b2b2c",
+    "#b9babb",
+    "#a9b0a2"
+   ]
+  }
+ ],
+ "hero": [
+  -0.9,
+  -0.3,
+  1
+ ]
+}

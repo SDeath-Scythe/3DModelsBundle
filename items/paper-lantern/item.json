@@ -1,0 +1,34 @@
+{
+ "key": "paper-lantern",
+ "title": "Paper lantern",
+ "title_a": "Paper lantern",
+ "title_b": "with thin ribs",
+ "accent": "#9a5b34",
+ "text": "White paper on twelve thin ribs, softly lit from inside.",
+ "swatches": [
+  {
+   "label": "Paper",
+   "material": "paper_lit",
+   "colors": [
+    "#fbf4e6",
+    "#ffd9a0",
+    "#e9b9a0",
+    "#cfe0d8"
+   ]
+  },
+  {
+   "label": "Ribs",
+   "material": "wood_rib",
+   "colors": [
+    "#7c4a36",
+    "#2b2b2c",
+    "#d9b98a"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  -0.1,
+  1
+ ]
+}

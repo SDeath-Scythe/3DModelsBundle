@@ -1,0 +1,33 @@
+{
+ "key": "niche-wall",
+ "title": "Arched niche wall",
+ "title_a": "Arched niche",
+ "title_b": "in rough plaster",
+ "accent": "#9a5b34",
+ "text": "A tall recess with a thin line of warm light round its back.",
+ "swatches": [
+  {
+   "label": "Plaster",
+   "material": "plaster_rough",
+   "colors": [
+    "#ffe3bd",
+    "#ffffff",
+    "#d9b79a",
+    "#c9d2c4"
+   ]
+  },
+  {
+   "label": "Light",
+   "material": "light_warm",
+   "colors": [
+    "#ffd9a0",
+    "#fff4e2"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.1,
+  1
+ ]
+}

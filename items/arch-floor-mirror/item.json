@@ -1,0 +1,25 @@
+{
+ "key": "arch-floor-mirror",
+ "title": "Arched floor mirror",
+ "title_a": "Arched mirror",
+ "title_b": "that leans on the wall",
+ "accent": "#9a5b34",
+ "text": "Tall enough to see your whole outfit, in a thin brass edge.",
+ "swatches": [
+  {
+   "label": "Frame",
+   "material": "metal_brass",
+   "colors": [
+    "#b08d57",
+    "#2b2b2c",
+    "#f1efea",
+    "#b9babb"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.1,
+  1
+ ]
+}

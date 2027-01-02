@@ -1,0 +1,34 @@
+{
+ "key": "dome-lamp",
+ "title": "White dome lamp",
+ "title_a": "White dome lamp",
+ "title_b": "hung off level",
+ "accent": "#9a5b34",
+ "text": "A smooth, uneven dome. Hang three of them at different heights.",
+ "swatches": [
+  {
+   "label": "Shade",
+   "material": "shade_plaster",
+   "colors": [
+    "#f1ece0",
+    "#cfc6b4",
+    "#2f2f30",
+    "#b98a72"
+   ]
+  },
+  {
+   "label": "Cord",
+   "material": "paint_black",
+   "colors": [
+    "#2b2b2c",
+    "#b08d57",
+    "#f1efea"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  -0.1,
+  1
+ ]
+}

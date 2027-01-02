@@ -1,0 +1,66 @@
+{
+ "key": "service-station",
+ "title": "Waiter station",
+ "title_a": "Waiter station",
+ "title_b": "plates and glasses at hand",
+ "accent": "#9a5b34",
+ "text": "Open the doors and the top drawer. Plates, glasses and menus are ready above.",
+ "swatches": [
+  {
+   "label": "Oak",
+   "material": "wood_oak",
+   "colors": [
+    "#f2ead8",
+    "#8a5a3c",
+    "#e9e9e6",
+    "#5b6a5c"
+   ]
+  },
+  {
+   "label": "Top",
+   "material": "stone_grey",
+   "colors": [
+    "#d9d5cc",
+    "#3a3a3c",
+    "#b98a72"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.3,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Open the doors",
+   "back": "Close the doors",
+   "node": "door_left",
+   "turn": [
+    0,
+    -90,
+    0
+   ],
+   "also": [
+    {
+     "node": "door_right",
+     "turn": [
+      0,
+      90,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Open the top drawer",
+   "back": "Close the top drawer",
+   "node": "drawer_1",
+   "slide": [
+    0,
+    0,
+    0.26
+   ]
+  }
+ ]
+}

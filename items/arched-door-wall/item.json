@@ -1,0 +1,56 @@
+{
+ "key": "arched-door-wall",
+ "title": "Arched door wall",
+ "title_a": "Arched glass door",
+ "title_b": "with two leaves",
+ "accent": "#9a5b34",
+ "text": "Both leaves swing open. Fixed glass fills the arch beside and above them.",
+ "swatches": [
+  {
+   "label": "Frame",
+   "material": "frame_white",
+   "colors": [
+    "#f4f2ec",
+    "#2b2b2c",
+    "#7d5b38",
+    "#a9b0a2"
+   ]
+  },
+  {
+   "label": "Limewash",
+   "material": "limewash_grey",
+   "colors": [
+    "#ffffff",
+    "#f3d9c4",
+    "#cfd8e0"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.1,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Open the doors",
+   "back": "Close the doors",
+   "node": "door_left",
+   "turn": [
+    0,
+    -80,
+    0
+   ],
+   "also": [
+    {
+     "node": "door_right",
+     "turn": [
+      0,
+      80,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

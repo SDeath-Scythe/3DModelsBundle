@@ -233,3 +233,43 @@ def arc_path(w, d, z, lean=0, n=8, y0=0.0, zf=None, square=2.6):
 def flat(w, h, r=.006, n=4, rot=0.0):
     """Outline of a board w x h with round edges, turned by rot, for sweep()."""
     c, s = math.cos(rot), math.sin(rot); return [(x * c - y * s, x * s + y * c) for x, y in rounded_rect(w, h, min(r, w / 2 - 1e-4, h / 2 - 1e-4), n)]
+
+
+def arch_pts(a, z0, zs, n=28, x=0):
+    """Outline of an opening 2a wide with a round top: up from z0, round above zs, and down again."""
+    return [(x - a, z0)] + [(x - a * math.cos(math.pi * i / n), zs + a * math.sin(math.pi * i / n)) for i in range(n + 1)] + [(x + a, z0)]
+
+
+def arch_band(name, a, b, z0, zs, y0, y1, root, m, n=28, **k):
+    """A flat band that runs up, round an arch and down: a inside and b outside, half the width each. It is open at the foot."""
+    P, Q = arch_pts(a, z0, zs, n), arch_pts(b, z0, zs, n); bm = bmesh.new()
+    R = [[bm.verts.new(v) for v in ((p[0], y0, p[1]), (q[0], y0, q[1]), (q[0], y1, q[1]), (p[0], y1, p[1]))] for p, q in zip(P, Q)]
+    for s, t in zip(R, R[1:]):
+        for i in range(4): bm.faces.new((s[i], s[(i + 1) % 4], t[(i + 1) % 4], t[i]))
+    bm.faces.new(R[0]); bm.faces.new(R[-1]); bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    return from_bm(name, bm, root, m, smooth=40, **k)
+
+
+def lime_wall(w, root, h=WALL_H, t=.12, arches=(), holes=(), m=None):
+    """A section of inside wall with the limewash picture laid so that it runs on into the next section. arches and holes = outlines and rectangles to cut out."""
+    import facade
+    ob = facade.wall("wall", w, h, root, m or lime(), holes, y0=0, y1=t, uv=2.4)
+    return facade.cut(ob, arches, -.05, t + .05) if arches else ob
+
+
+def turned(name, prof, root, m, n=64, loc=(0, 0, 0), axis="z", reps=(1, 1), swap=False, smooth=40, **k):
+    """A turned part whose picture runs once (or reps[0] times) round it without a break; the seam is at the back. prof closes on itself when its last point is its first."""
+    bm = bmesh.new(); uv = bm.loops.layers.uv.new("UVMap"); closed = prof[0] == prof[-1]; P = prof[:-1] if closed else prof
+    A = [math.pi / 2 + 2 * math.pi * i / n for i in range(n)]; D = [0]
+    for p, q in zip(prof, prof[1:]): D.append(D[-1] + math.dist(p, q))
+    def at(r, z, t): p = (r * math.cos(t), r * math.sin(t), z); return p if axis == "z" else (p[0], p[2], p[1]) if axis == "y" else (p[2], p[0], p[1])
+    V = [[bm.verts.new(at(r, z, t)) for t in A] if r > 1e-6 else [bm.verts.new(at(0, z, 0))] * n for r, z in P]
+    for a in range(len(prof) - 1):
+        b = (a + 1) % len(P)
+        for i in range(n):
+            j = (i + 1) % n; c = [(V[a][i], i, a), (V[a][j], i + 1, a), (V[b][j], i + 1, a + 1), (V[b][i], i, a + 1)]
+            c = [q for e, q in enumerate(c) if q[0] not in [w[0] for w in c[:e]]]
+            if len(c) < 3: continue
+            f = bm.faces.new([q[0] for q in c])
+            for l, q in zip(f.loops, c): u = (q[1] / n * reps[0], D[q[2]] / D[-1] * reps[1]); l[uv].uv = u[::-1] if swap else u
+    return from_bm(name, bm, root, m, loc=loc, smooth=smooth, keep_uv=True, **k)

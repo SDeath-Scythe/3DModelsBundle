@@ -2,7 +2,7 @@
 
 A two-floor restaurant with a terrace, a courtyard and a roof deck, made from separate pieces that are all in [items](../items).
 
-**49 of 115 new pieces are done.** It also uses 71 pieces that were already in this repo.
+**69 of 115 new pieces are done.** It also uses 71 pieces that were already in this repo.
 
 ![Blueprint](blueprint/blueprint.jpg)
 
@@ -77,30 +77,30 @@ A two-floor restaurant with a terrace, a courtyard and a roof deck, made from se
 | ✅ | [High chair](../items/high-chair) | Wooden chair with a tray for a small child |
 | ✅ | [Round stool](../items/round-stool) | Small padded stool |
 
-### Lounge walls, floor and lights (0 of 20)
+### Lounge walls, floor and lights (20 of 20)
 
 | Done | Piece | What it is |
 |---|---|---|
-| ⬜ | Limewash wall | Warm grey wall section, 3.9 m high |
-| ⬜ | Ribbed wall | Cream wall section with upright ribs |
-| ⬜ | Arched niche wall | Rough plaster wall with a lit arch set into it |
-| ⬜ | Arched window wall | Wall with a white-framed arched window |
-| ⬜ | Arched door wall | Wall with a white arched double glass door |
-| ⬜ | Porthole wall | Partition with round openings |
-| ⬜ | Open doorway wall | Wall section with a plain opening |
-| ⬜ | Plaster column | Square grey column |
-| ⬜ | Long wall grille | Slim air grille for high on the wall |
-| ⬜ | Arched floor mirror | Tall mirror that leans on the wall |
-| ⬜ | Polished concrete floor | Floor section with fine cracks and a soft shine |
-| ⬜ | Round air duct | White duct section for an open ceiling |
-| ⬜ | Duct outlet | Round air outlet under the duct |
-| ⬜ | Sheer curtain | Light cream curtain on a ceiling rail |
-| ⬜ | Marble and globe lamp | Glass globe under a marble cylinder |
-| ⬜ | Paper lantern | Large round paper lamp |
-| ⬜ | White dome lamp | Wide white metal shade |
-| ⬜ | Leaf lamp | Glowing fabric lamp made of petals |
-| ⬜ | Large leafy pot plant | Split-leaf plant in a pale pot |
-| ⬜ | Waiter station | Cabinet with shelves for plates, glasses and menus |
+| ✅ | [Limewash wall](../items/limewash-wall) | Warm grey wall section, 3.9 m high |
+| ✅ | [Ribbed wall](../items/ribbed-wall) | Cream wall section with upright ribs |
+| ✅ | [Arched niche wall](../items/niche-wall) | Rough plaster wall with a lit arch set into it |
+| ✅ | [Arched window wall](../items/arched-window-wall) | Wall with a white-framed arched window |
+| ✅ | [Arched door wall](../items/arched-door-wall) | Wall with a white arched double glass door |
+| ✅ | [Porthole wall](../items/porthole-wall) | Partition with round openings |
+| ✅ | [Open doorway wall](../items/open-doorway-wall) | Wall section with a plain opening |
+| ✅ | [Plaster column](../items/plaster-column) | Square grey column |
+| ✅ | [Long wall grille](../items/wall-grille) | Slim air grille for high on the wall |
+| ✅ | [Arched floor mirror](../items/arch-floor-mirror) | Tall mirror that leans on the wall |
+| ✅ | [Polished concrete floor](../items/concrete-floor) | Floor section with fine cracks and a soft shine |
+| ✅ | [Round air duct](../items/round-duct) | White duct section for an open ceiling |
+| ✅ | [Duct outlet](../items/duct-outlet) | Round air outlet under the duct |
+| ✅ | [Sheer curtain](../items/sheer-curtain) | Light cream curtain on a slim wall rail |
+| ✅ | [Marble and globe lamp](../items/marble-globe-lamp) | Glass globe under a marble cylinder |
+| ✅ | [Paper lantern](../items/paper-lantern) | Large round paper lamp |
+| ✅ | [White dome lamp](../items/dome-lamp) | Wide white metal shade |
+| ✅ | [Leaf lamp](../items/leaf-lamp) | Glowing fabric in the shape of one long leaf |
+| ✅ | [Large leafy pot plant](../items/monstera-pot) | Split-leaf plant in a pale pot |
+| ✅ | [Waiter station](../items/service-station) | Cabinet with shelves for plates, glasses and menus |
 
 ### Courtyard (0 of 10)
 

@@ -1,0 +1,25 @@
+{
+ "key": "plaster-column",
+ "title": "Plaster column",
+ "title_a": "Plaster column",
+ "title_b": "square",
+ "accent": "#9a5b34",
+ "text": "Square and plain, with a fine shadow gap at the floor.",
+ "swatches": [
+  {
+   "label": "Limewash",
+   "material": "limewash_grey",
+   "colors": [
+    "#ffffff",
+    "#f3d9c4",
+    "#cfd8e0",
+    "#e9e2d2"
+   ]
+  }
+ ],
+ "hero": [
+  -0.7,
+  0.1,
+  1
+ ]
+}

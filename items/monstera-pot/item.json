@@ -1,0 +1,35 @@
+{
+ "key": "monstera-pot",
+ "title": "Large leafy pot plant",
+ "title_a": "Split-leaf plant",
+ "title_b": "in a pale pot",
+ "accent": "#9a5b34",
+ "text": "Fifteen big split leaves on long stems.",
+ "swatches": [
+  {
+   "label": "Leaves",
+   "material": "leaf_green",
+   "colors": [
+    "#3f6b35",
+    "#5f7f3c",
+    "#2f5540",
+    "#7a8f4a"
+   ]
+  },
+  {
+   "label": "Pot",
+   "material": "plaster_white",
+   "colors": [
+    "#e9e3d6",
+    "#b98a72",
+    "#2f2f30",
+    "#c9c9c6"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.25,
+  1
+ ]
+}

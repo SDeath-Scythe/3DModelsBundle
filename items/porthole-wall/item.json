@@ -1,0 +1,34 @@
+{
+ "key": "porthole-wall",
+ "title": "Porthole wall",
+ "title_a": "Porthole wall",
+ "title_b": "with round openings",
+ "accent": "#9a5b34",
+ "text": "Five round openings of different sizes let light and views through.",
+ "swatches": [
+  {
+   "label": "Plaster",
+   "material": "plaster_white",
+   "colors": [
+    "#f0eee8",
+    "#d9c9ae",
+    "#a9b0a2",
+    "#b98a72"
+   ]
+  },
+  {
+   "label": "Rims",
+   "material": "wood_oak",
+   "colors": [
+    "#f2ead8",
+    "#8a5a3c",
+    "#2b2b2c"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.1,
+  1
+ ]
+}

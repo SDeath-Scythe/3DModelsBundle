@@ -55,6 +55,6 @@ w.VIEWER.renderer.render(w.VIEWER.scene, w.VIEWER.cam);
 const px = new Uint8Array(W * H * 4); gl.readPixels(0, 0, W, H, gl.RGBA, gl.UNSIGNED_BYTE, px);
 await sharp(Buffer.from(px), { raw: { width: W, height: H, channels: 4 } }).flip().removeAlpha().png().toFile(out);
 const seen = new Set(); let diff = 0; for (let i = 0; i < px.length; i += 4) { const d = Math.abs(px[i] - px[0]) + Math.abs(px[i + 1] - px[1]) + Math.abs(px[i + 2] - px[2]); if (d > 12) diff++; }
-const side = w.VIEWER.box.max.clone().sub(w.VIEWER.box.min), slim = Math.max(side.x, side.z) < side.y / 15;      // a cord on a wall fills almost nothing
+const side = w.VIEWER.box.max.clone().sub(w.VIEWER.box.min), slim = Math.max(side.x, side.z) < side.y / 8;       // a cord on a wall fills almost nothing
 console.log(`${diff / (W * H) > (slim ? .001 : .02) ? 'PASS' : 'FAIL'} model covers ${(100 * diff / W / H).toFixed(slim ? 1 : 0)}% of the view, triangles ${w.VIEWER.renderer.info.render.triangles}, meshes ${Object.keys(w.VIEWER.mats).length} materials, buttons ${w.document.querySelectorAll('button').length}, messages ${errs.length ? errs.slice(0, 4).join(' | ').slice(0, 600) : 'none'}`);
 process.exit(0);

@@ -170,10 +170,10 @@ new GLTFLoader().parse(bytes(M.glb), '', g => {
     const row = document.createElement('div'); row.className = 'row';
     const l = document.createElement('span'); l.textContent = s.label; row.append(l);
     const m = mats[s.material]; if (!m) continue;
-    const orig = m.color.clone(), so = m.sheenColor && m.sheenColor.clone();
+    const orig = m.color.clone(), so = m.sheenColor && m.sheenColor.clone(); const eo = m.emissive && m.emissive.getHex() ? m.emissive.clone() : null;                       // a part that gives light changes its light too
     s.colors.forEach((c, i) => {
       const b = document.createElement('button'); b.className = 'dot'; b.style.background = (s.show || s.colors)[i]; b.title = b.style.background; b.setAttribute('aria-label', s.label + ' ' + c); b.setAttribute('aria-pressed', i === 0);
-      b.onclick = () => { if (i === 0) { m.color.copy(orig); so && m.sheenColor.copy(so); } else { m.color.set(c); so && m.sheenColor.set(c); } row.querySelectorAll('.dot').forEach(x => x.setAttribute('aria-pressed', x === b)); };
+      b.onclick = () => { if (i === 0) { m.color.copy(orig); so && m.sheenColor.copy(so); eo && m.emissive.copy(eo); } else { m.color.set(c); so && m.sheenColor.set(c); eo && m.emissive.set(c); } row.querySelectorAll('.dot').forEach(x => x.setAttribute('aria-pressed', x === b)); };
       row.append(b);
     });
     sw.append(row);

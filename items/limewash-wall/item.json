@@ -1,0 +1,25 @@
+{
+ "key": "limewash-wall",
+ "title": "Limewash wall",
+ "title_a": "Limewash wall",
+ "title_b": "one section",
+ "accent": "#9a5b34",
+ "text": "Warm grey-green with soft clouds, as the brush left it.",
+ "swatches": [
+  {
+   "label": "Limewash",
+   "material": "limewash_grey",
+   "colors": [
+    "#ffffff",
+    "#f3d9c4",
+    "#cfd8e0",
+    "#e9e2d2"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.1,
+  1
+ ]
+}

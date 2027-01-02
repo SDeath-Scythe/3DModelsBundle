@@ -1,0 +1,25 @@
+{
+ "key": "sheer-curtain",
+ "title": "Sheer curtain",
+ "title_a": "Sheer curtain",
+ "title_b": "on a slim rail",
+ "accent": "#9a5b34",
+ "text": "Thin enough for daylight, full enough to hide the street.",
+ "swatches": [
+  {
+   "label": "Curtain",
+   "material": "cloth_sheer",
+   "colors": [
+    "#f2ebdd",
+    "#ffffff",
+    "#d8c3a5",
+    "#b9c2b4"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.1,
+  1
+ ]
+}

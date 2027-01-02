@@ -71,11 +71,11 @@ arch-floor-mirror|Arched floor mirror|tall mirror that leans on the wall
 concrete-floor|Polished concrete floor|floor section with fine cracks and a soft shine
 round-duct|Round air duct|white duct section for an open ceiling
 duct-outlet|Duct outlet|round air outlet under the duct
-sheer-curtain|Sheer curtain|light cream curtain on a ceiling rail
+sheer-curtain|Sheer curtain|light cream curtain on a slim wall rail
 marble-globe-lamp|Marble and globe lamp|glass globe under a marble cylinder
 paper-lantern|Paper lantern|large round paper lamp
 dome-lamp|White dome lamp|wide white metal shade
-leaf-lamp|Leaf lamp|glowing fabric lamp made of petals
+leaf-lamp|Leaf lamp|glowing fabric in the shape of one long leaf
 monstera-pot|Large leafy pot plant|split-leaf plant in a pale pot
 service-station|Waiter station|cabinet with shelves for plates, glasses and menus"""),
  ('Courtyard', """
