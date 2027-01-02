@@ -631,4 +631,9 @@ A hotel in 3D, made of **388 separate pieces**. The pieces are put together into
 
 ## Not done yet
 
-Nothing at the moment: every model picked so far is done. Walk through them in [the walkthrough](walkthrough).
+Picked and on the way, in this order. Each one goes up as soon as it's ready.
+
+- **People:** a receptionist, a waiter and a few guests.
+- **Wheelchair access:** a ramp beside the entrance steps, and a bedroom with a wider bathroom.
+- **Prayer room:** carpet, qibla sign, shoe rack and a washing area.
+- **Sound in the walkthrough:** the fountain, quiet lobby music and the lift bell.

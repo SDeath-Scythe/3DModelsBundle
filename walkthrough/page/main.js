@@ -2,6 +2,7 @@
 import * as THREE from './lib/three.module.min.js';
 import { Hotel, Ground, heightOf, kindOf, turnDoor, LEVELS, ALL, PLATFORM } from './hotel.js';
 import { DUSK, lampLight } from './light.js';
+import { guide } from './tour.js';
 
 const $ = id => document.getElementById(id), clamp = (v, a, b) => Math.min(b, Math.max(a, v)), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, touch = matchMedia('(hover: none), (pointer: coarse)').matches;
 const plain = (() => { try { const g = window.GL_OPTS?.context || document.createElement('canvas').getContext('webgl2'), x = g.getExtension('WEBGL_debug_renderer_info'), n = String(g.getParameter(x ? x.UNMASKED_RENDERER_WEBGL : g.RENDERER)); if (!window.GL_OPTS) g.getExtension('WEBGL_lose_context')?.loseContext(); return /swiftshader|llvmpipe|software|basic render/i.test(n); } catch { return false; } })();      // the browser draws without a graphics card
@@ -58,7 +59,7 @@ const S = { mode: 'over', pick: null, level: 0, F: null, ground: null, x: 0, y: 
 const O = { yaw: .55, pitch: .36, far: 1, at: new THREE.Vector3(0, 13, 0), to: null, idle: 0 };
 const redraw = (n = 2) => { S.dirty = Math.max(S.dirty, n); }; hotel.changed = redraw;
 let W = 1, H = 1, ratio = plain ? .6 : 1, slow = 16, rest = 0;
-function size() { W = innerWidth; H = innerHeight; renderer.setPixelRatio(Math.min(dense, Math.sqrt(3.7e6 / (W * H))) * ratio); renderer.setSize(W, H, false); cam.aspect = W / H; frame(); redraw(); }
+function size() { W = innerWidth; H = innerHeight; renderer.setPixelRatio(Math.min(dense, Math.sqrt(3.7e6 / (W * H))) * ratio); renderer.setSize(W, H, false); cam.aspect = W / H; frame(); if (S.tour) tour.frame(); redraw(); }
 const START = () => hotel.grid.street ? [-6, -35, .17] : [0, -20.4, 0], EYE = 1.62, near = new THREE.Vector3();
 
 // ---- the hotel from outside
@@ -114,7 +115,7 @@ function see() {                                                          // dra
 function doors(dt) {
   let moving = false; const F = S.F;
   for (const d of F.doors) {
-    const lift = d.key === 'lift-doors', far = Math.hypot(S.x - d.x, S.y - d.y), before = d.open; if (S.ride && lift) d.want = S.ride.open && d.i === S.ride.door ? 1 : 0; else d.want = far < (d.open > 0 ? 2.3 : 1.75) || (S.path.length && far < 2.6 && S.path.some(p => Math.hypot(p[0] - d.x, p[1] - d.y) < 1)) ? 1 : 0;
+    const lift = d.key === 'lift-doors', far = Math.hypot(S.x - d.x, S.y - d.y), before = d.open; if (S.tour) d.want = 0; else if (S.ride && lift) d.want = S.ride.open && d.i === S.ride.door ? 1 : 0; else d.want = far < (d.open > 0 ? 2.3 : 1.75) || (S.path.length && far < 2.6 && S.path.some(p => Math.hypot(p[0] - d.x, p[1] - d.y) < 1)) ? 1 : 0;
     if (lift && !S.ride && d.want && S.y > d.y + .15 && S.y < d.y + 1.7 && Math.abs(S.x - d.x) < .85) d.want = 1;
     d.open = clamp(d.open + Math.sign(d.want - d.open) * dt / (calm ? .01 : .5), 0, 1); if (Math.abs(d.want - d.open) < .001) d.open = d.want; if (d.open !== before) { turnDoor(d); moving = true; }
   } return moving;
@@ -139,11 +140,12 @@ function here() {                                                         // the
   if (S.ride) return; if (/^lift_/.test(cell)) add('Pick a floor', lift); if (cell === 'stairs' || cell === 'staff_stairs') { if (S.level < 9) add(`Up to ${say[S.level + 1].toLowerCase()}`, () => climb(1)); if (S.level > 0) add(`Down to ${say[S.level - 1].toLowerCase()}`, () => climb(-1)); }
   if (tv) add(lit(tv) ? 'Turn off the TV' : 'Turn on the TV', () => turnTv(tv)); if (cell === 'outside') add('Go inside', () => go(0, -4)); if (/^lift_/.test(cell) && !S.stay) lift();
 }
+const shut = level => { for (const d of holds.get(kindOf(level)).doors) { d.open = d.want = 0; turnDoor(d); } };
 
 // ---- lift and stairs
 const sleep = ms => new Promise(r => setTimeout(r, calm ? Math.min(ms, 60) : ms));
 async function change(level) { const kind = kindOf(level); let F = holds.get(kind); if (!F) { F = await bring(kind, level); put(F, level); F.group.visible = false; } return F; }
-function swap(level) { const { x, y, yaw, pitch } = S, ride = S.ride; for (const d of holds.get(kindOf(level)).doors) { d.open = d.want = 0; turnDoor(d); } enter(level, x, y, yaw); S.pitch = pitch; S.ride = ride; const p = S.ground.near(S.x, S.y); if (p) [S.x, S.y] = p; }
+function swap(level) { const { x, y, yaw, pitch } = S, ride = S.ride; shut(level); enter(level, x, y, yaw); S.pitch = pitch; S.ride = ride; const p = S.ground.near(S.x, S.y); if (p) [S.x, S.y] = p; }
 async function ride(level) {
   close(); if (level === S.level) return; const cell = S.F.info.zones[S.zone]?.cell; if (!/^lift_/.test(cell || '')) return; const i = S.F.doors.findIndex(d => d.key === 'lift-doors' && Math.abs(d.x - S.x) < .9), D = S.F.doors[i]; S.path = []; S.ride = { door: i, open: false }; S.shown = ''; redraw();
   try {
@@ -172,13 +174,14 @@ function spot(F, i) {                                                     // the
   const z = F.info.zones[i], G = F.ground ||= new Ground(F.info, F.kind === 'ground' ? hotel.grid : null), cx = (z.x0 + z.x1) / 2, cy = (z.y0 + z.y1) / 2; let best = null, d = -99; for (let x = z.x0 + .3; x < z.x1 - .25; x += .2) for (let y = z.y0 + .3; y < z.y1 - .25; y += .2) if (G.free(x, y) && G.free(x + .1, y) && G.free(x, y + .1)) { const l = Math.hypot(x - cx, y - cy), door = Math.min(9, ...F.doors.map(q => Math.hypot(x - q.x, y - q.y))), ux = (cx - x) / (l || 1), uy = (cy - y) / (l || 1), tight = [[.4, 0], [.7, 0], [1, 0], [1, .3], [1, -.3], [.8, .7], [.8, -.7], [1.2, .9], [1.2, -.9], [1.4, 0], [1.4, .45], [1.4, -.45]].filter(([t, q]) => t < l && !G.free(x + ux * t - uy * q, y + uy * t + ux * q)).length, e = l - .5 * tight - 2 * Math.max(0, 2 - door); if (e > d) { d = e; best = [x, y]; } } return best || G.near(cx, cy, 4) || [cx, cy];
 }
 $('go').onclick = async () => { const n = S.pick; if (n === null || n === 0) { try { if (!holds.has('ground')) { loading('Opening the doors'); put(await hotel.floor('ground'), 0); loaded(); } enter(0, ...START()); S.pitch = .24; hint(touch ? 'Drag to look, use the round pad to walk, or tap the floor' : 'Drag to look, walk with W A S D, or click the floor'); } catch (e) { fail(e); } } else if (holds.has(kindOf(n))) { enter(n, 0, 1.6, 0); stand(S.F.info.zones.findIndex(z => z.cell === 'lobby')); S.yaw = Math.PI; hint('Tap the floor to walk, or open Rooms'); } };
+const tour = guide({ S, cam, size: () => [W, H], calm, change, enter, leave, shut, near: (x, y) => S.ground.near(x, y, 4), sleep, redraw, hint, fail }); $('start').onclick = tour.start;
 { const f = $('floors'); for (const n of ['all', ...LEVELS]) { const b = document.createElement('button'); b.dataset.n = n; b.textContent = n === 'all' ? 'Whole hotel' : n || 'G'; if (n !== 'all') b.setAttribute('aria-label', say[n]); b.onclick = () => show(n === 'all' ? null : n).catch(fail); f.append(b); } }
 
 // ---- fingers, mouse and keys. The view turns to the side you drag to; the button with two arrows turns that round, for who prefers to pull the picture along.
 let way = 1; try { if (localStorage.getItem('hotel-drag') === 'pull') way = -1; } catch {}
 $('flip').onclick = () => { way = -way; try { localStorage.setItem('hotel-drag', way < 0 ? 'pull' : 'turn'); } catch {} $('flip').setAttribute('aria-pressed', String(way < 0)); hint(way < 0 ? 'Dragging now pulls the picture along' : 'You now look to the side you drag to'); }; $('flip').setAttribute('aria-pressed', String(way < 0));
 const ray = new THREE.Raycaster(), P = new THREE.Vector2(), fingers = new Map(); let gone = 0, gap = 0;
-canvas.addEventListener('pointerdown', e => { try { canvas.setPointerCapture(e.pointerId); } catch {} fingers.set(e.pointerId, [e.clientX, e.clientY]); if (fingers.size === 1) gone = 0; else gone = 99; gap = 0; S.held = true; O.idle = -1e9; canvas.focus({ preventScroll: true }); });
+canvas.addEventListener('pointerdown', e => { try { canvas.setPointerCapture(e.pointerId); } catch {} fingers.set(e.pointerId, [e.clientX, e.clientY]); if (fingers.size === 1) gone = 0; else gone = 99; gap = 0; S.held = true; if (S.tour) tour.pause(); O.idle = -1e9; canvas.focus({ preventScroll: true }); });
 canvas.addEventListener('pointermove', e => {
   const l = fingers.get(e.pointerId); if (!l) return; const dx = e.clientX - l[0], dy = e.clientY - l[1]; l[0] = e.clientX; l[1] = e.clientY; gone += Math.abs(dx) + Math.abs(dy);
   if (fingers.size === 2 && S.mode === 'over') { const [a, b] = [...fingers.values()], g = Math.hypot(a[0] - b[0], a[1] - b[1]); if (gap) O.far = clamp(O.far * gap / g, .3, 1.35); gap = g; O.to = null; redraw(); return; }
@@ -189,10 +192,10 @@ canvas.addEventListener('wheel', e => { e.preventDefault(); if (S.mode === 'over
 function tap(px, py) {
   P.set(px / W * 2 - 1, 1 - py / H * 2); ray.setFromCamera(P, cam); const o = ray.ray.origin, d = ray.ray.direction;
   if (S.mode === 'over') { if (S.pick === null || !holds.has(kindOf(S.pick))) return; const t = (heightOf(S.pick) + .4 - o.y) / d.y; if (t < 0) return; const x = o.x + d.x * t, y = -(o.z + d.z * t), F = holds.get(kindOf(S.pick)), G = F.ground ||= new Ground(F.info, S.pick === 0 ? hotel.grid : null), i = F.info.zones.findIndex(z => x > z.x0 - .06 && x < z.x1 + .06 && y > z.y0 - .06 && y < z.y1 + .06); if (i < 0) return; const p = G.near(x, y, 2) || spot(F, i), z = F.info.zones[i]; enter(S.pick, p[0], p[1], Math.atan2((z.x0 + z.x1) / 2 - p[0], (z.y0 + z.y1) / 2 - p[1])); hint(touch ? 'Drag to look, use the round pad to walk, or tap the floor' : 'Drag to look, walk with W A S D, or click the floor'); return; }
-  if (S.ride) return; if (S.zone >= 0) { const hit = ray.intersectObjects(S.F.tvs.filter(t => t.m.parent.visible).map(t => t.m), false)[0]; if (hit && hit.distance < 7) { turnTv(S.F.tvs.find(t => t.m === hit.object)); return; } }
+  if (S.ride || S.tour) return; if (S.zone >= 0) { const hit = ray.intersectObjects(S.F.tvs.filter(t => t.m.parent.visible).map(t => t.m), false)[0]; if (hit && hit.distance < 7) { turnTv(S.F.tvs.find(t => t.m === hit.object)); return; } }
   const base = heightOf(S.level); for (const h of S.level === 0 && S.y < -8 ? [0, -PLATFORM] : [0]) { const t = (base + h - o.y) / d.y; if (d.y < -.02 && t > 0 && t < (S.zone < 0 ? 45 : 26)) { const x = o.x + d.x * t, y = -(o.z + d.z * t); if ((h === 0 && S.level === 0 && y < -8.9)) continue; go(x, y); return; } }
 }
-addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey) return; const k = e.key.toLowerCase(); if (k === 'escape') { if (!$('sheet').hidden) close(); else if (S.mode === 'walk') leave(); return; } if (S.mode === 'walk' && (/^(w|a|s|d|shift)$/.test(k) || (k.startsWith('arrow') && document.activeElement?.tagName !== 'BUTTON'))) { S.keys.add(k); if (k.startsWith('arrow')) e.preventDefault(); redraw(); } });
+addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey) return; const k = e.key.toLowerCase(); if (S.tour && !(k === ' ' && document.activeElement?.tagName === 'BUTTON') && tour.key(k)) { e.preventDefault(); return; } if (k === 'escape') { if (!$('sheet').hidden) close(); else if (S.mode === 'walk') leave(); return; } if (S.mode === 'walk' && (/^(w|a|s|d|shift)$/.test(k) || (k.startsWith('arrow') && document.activeElement?.tagName !== 'BUTTON'))) { S.keys.add(k); if (k.startsWith('arrow')) e.preventDefault(); redraw(); } });
 addEventListener('keyup', e => S.keys.delete(e.key.toLowerCase())); addEventListener('blur', () => { S.keys.clear(); S.stick = [0, 0]; }); addEventListener('resize', size);
 { const s = $('stick'), dot = s.firstElementChild; let id = null; const at = e => { const r = s.getBoundingClientRect(), x = (e.clientX - r.left) / r.width * 2 - 1, y = (e.clientY - r.top) / r.height * 2 - 1, l = Math.max(1, Math.hypot(x, y) / .8); S.stick = [x / l, y / l].map(v => Math.abs(v) < .12 ? 0 : v); dot.style.transform = `translate(${x / l * 40}px, ${y / l * 40}px)`; hint(''); redraw(); }, off = e => { if (e.pointerId !== id) return; id = null; S.stick = [0, 0]; dot.style.transform = ''; };
   s.addEventListener('pointerdown', e => { id = e.pointerId; try { s.setPointerCapture(id); } catch {} at(e); e.preventDefault(); }); s.addEventListener('pointermove', e => { if (e.pointerId === id) at(e); }); s.addEventListener('pointerup', off); s.addEventListener('pointercancel', off); }
@@ -217,7 +220,7 @@ function draw(now) {
     if (shade && now - shade > 160 && !O.to) { shade = 0; renderer.shadowMap.needsUpdate = true; redraw(); }      // new shadows once the houses have settled
     if (S.dirty <= 0) return; placeOver();
   } else {
-    let on = false; for (let t = dt; t > 0; t -= .04) on = step(Math.min(t, .04)) || on; if (turning !== null) { const a = Math.atan2(Math.sin(turning - S.yaw), Math.cos(turning - S.yaw)); S.yaw += a * Math.min(1, dt * 5); S.pitch *= 1 - Math.min(1, dt * 5); if (Math.abs(a) < .01) turning = null; on = true; }
+    let on = false; for (let t = dt; t > 0; t -= .04) on = step(Math.min(t, .04)) || on; if (S.tour) on = tour.tick(dt) || on; if (turning !== null) { const a = Math.atan2(Math.sin(turning - S.yaw), Math.cos(turning - S.yaw)); S.yaw += a * Math.min(1, dt * 5); S.pitch *= 1 - Math.min(1, dt * 5); if (Math.abs(a) < .01) turning = null; on = true; }
     const z = zoneAt(S.F, S.x, S.y), was = S.zone; S.zone = z; if (doors(dt)) on = true; if (on || z !== was) redraw(); if (S.dirty <= 0) return; see(); here(); placeWalk();
   }
   S.dirty--; drawn = true; sky.position.copy(cam.position); const both = [hotel.outside, hotel.road].filter(g => g?.visible); cam.updateMatrixWorld(); view.setFromProjectionMatrix(turned.multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse));
@@ -228,8 +231,8 @@ function draw(now) {
 (async () => {
   size(); loading('Building the hotel', 2.4e6); placeOver(); requestAnimationFrame(draw);
   const first = g => { g.children.forEach(m => { m.renderOrder = 5; }); scene.add(g); };
-  first(await hotel.building()); await show(null); if (hotel.grid.street) first(await hotel.street()); await Promise.all(hotel.wait); lamps(); await show(null); loaded(); $('go').disabled = false; S.busy = false;
-  window.HOTEL = { S, ready, quality: r => { ratio = r; rest = -1e9; size(); }, O, hotel, holds, scene, cam, renderer, enter, show, stand, spot, go, ride, climb, tap, Ground, THREE, kindOf, zoneAt, draw, evening };
+  first(await hotel.building()); await show(null); if (hotel.grid.street) first(await hotel.street()); await Promise.all(hotel.wait); lamps(); await show(null); loaded(); $('go').disabled = $('start').disabled = false; S.busy = false;
+  window.HOTEL = { S, ready, quality: r => { ratio = r; rest = -1e9; size(); }, O, hotel, holds, scene, cam, renderer, enter, show, stand, spot, go, ride, climb, tap, Ground, THREE, kindOf, zoneAt, draw, evening, tour };
   const g = await hotel.floor('ground'); await Promise.all(hotel.wait); ready.add('ground');                     // the lobby behind the windows comes in while you look at the outside
   if (S.mode === 'over') { const to = O.to; if (!holds.has('ground')) put(g, 0); await show(S.pick); O.to = to; } else if (!holds.has('ground')) { put(g, 0); g.group.visible = false; } await warm(g.group);
   for (const k of window.NO_AHEAD ? [] : ['middle', 'bedroom', 'roof']) { await sleep(300); const F = await hotel.floor(k); await Promise.all(hotel.wait); await warm(F.group); ready.add(k); }      // the other floors come in while you look around, so that the lift doesn't have to wait
