@@ -1,0 +1,25 @@
+{
+ "key": "shower-curtain",
+ "title": "Shower curtain",
+ "title_a": "A curtain",
+ "title_b": "instead of glass",
+ "accent": "#7b8a93",
+ "text": "A white curtain on a steel rail that goes round the corner, so that there is no glass and no step in the way.",
+ "hero": [
+  -1,
+  0.25,
+  0.9
+ ],
+ "swatches": [
+  {
+   "label": "Curtain",
+   "material": "curtain_white",
+   "colors": [
+    "#eef0ee",
+    "#8fb0ad",
+    "#c9b08f"
+   ]
+  }
+ ],
+ "moves": []
+}

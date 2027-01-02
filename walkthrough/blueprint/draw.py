@@ -9,7 +9,7 @@ import plan as P                                                                
 
 FONTS = Path(__file__).resolve().parents[1] / 'page' / 'fonts'
 S = 2                                                  # drawn at twice the size, then shrunk
-W, PX = 2400, 80
+W, PX = 2640, 80
 BG, PAPER, INK, SOFT, LINE = '#F4F1EC', '#FFFFFF', '#2A2622', '#857D74', '#D9D2C8'
 ACC, TINT, WAY, ROOM = '#B4552D', '#F6DFD3', '#EFEBE4', '#FBF8F3'
 FILL = {'guest': PAPER, 'room': ROOM, 'way': WAY, 'staff': TINT}
@@ -142,7 +142,7 @@ class Floor:
                 self.box(m - .9, -8.78, m + .9, -8.44, '#CFE0E6')
             else:
                 self.box(u[0], -8.78, u[1], -8.44, '#CFE0E6')
-            if u not in (P.U1, P.C) and front < -8 and not (self.f is P.MIDDLE and u == P.U2):
+            if u not in (P.U1, P.C) and front < -8 and not (self.f is P.MIDDLE and u in (P.U2, P.U4)):
                 self.box(m - .9, 8.44, m + .9, 8.78, '#CFE0E6')
 
     def roof_shell(self):
@@ -249,6 +249,10 @@ def ground(f):
     f.label(10.1, 3.9, 'Kitchen', '35 m²', ACC, 32)
     f.label(-1.35, 2.35, 'Lift lobby', '', INK, 28)
     tag(f, 2.6, -8.3, 'Main entrance', INK)
+    # the ramp beside the steps: two runs of 1 in 12 and a landing to turn on
+    f.item(-14.4, -10.22, -9.6, -8.9, 0, '#E3DDD3'); f.item(-14.4, -11.54, -9.6, -10.22, 0, '#E3DDD3'); f.item(-15.9, -11.54, -14.4, -8.9, 0, '#D3CABD'); f.item(-9.6, -10.22, -8.1, -8.9, 0, '#D3CABD')
+    f.dots([(-9.6, -10.88), (-15.15, -10.88), (-15.15, -9.56), (-8.85, -9.56), (-8.85, -8.75), (-1.0, -8.75)], INK)
+    f.label(-12.0, -10.22, 'Ramp', '1 in 12', INK, 28, '#E3DDD3')
     f.label(.1, 17.35, 'Moroccan courtyard', '159 m²', INK, 36, '#E3ECE6')
 
 
@@ -295,18 +299,21 @@ def middle(f):
     for y in (3.5, 4.4, 5.3, 6.2):
         f.item(3.75, y - .22, 4.2, y + .22, .12, '#F3EFE8'); f.item(6.2, y - .22, 6.65, y + .22, .12, '#F3EFE8')
     f.wc(-7.62, -5.28, 2.74, 7.52); f.wc(-5.16, -2.82, 2.74, 7.52)
-    f.item(12.0, 1.7, 12.45, 6.6); f.item(7.84, 2.0, 8.3, 6.4); f.item(9.4, 7.7, 11.8, 8.24)
+    f.item(8.8, 2.4, 9.3, 6.4)
+    for i in range(4):                                              # the prayer room: carpet, niche, screen, two places to wash, shoes
+        for j in range(4): f.item(9.50 + .765 * i, 3.32 + 1.255 * j, 10.22 + .765 * i, 4.53 + 1.255 * j, .2, '#CFE0D6')
+    f.item(10.3, 8.12, 11.72, 8.34, .04, '#F3EFE8'); f.item(9.5, 2.98, 10.7, 3.24, .03); f.item(9.5, 1.15, 9.95, 1.9, .06, '#FFFFFF'); f.item(9.5, 2.0, 9.95, 2.75, .06, '#FFFFFF'); f.item(12.15, 1.7, 12.5, 2.8, .05, '#DCD2C4')
     f.lift(*P.FOOD_LIFT, ACC)
     f.core('Staff\nroom')
     f.doors()
-    f.dots([(0, 2.6), (0, .2)], INK); f.dots([(-11.34, 0), (8.4, 0)], INK)
-    for x, y in ((-11.34, -1.6), (-5.22, -1.6), (4.6, -1.6), (8.4, -1.6), (7.02, 1.6)):
+    f.dots([(0, 2.6), (0, .2)], INK); f.dots([(-11.34, 0), (11.7, 0)], INK)
+    for x, y in ((-11.34, -1.6), (-5.22, -1.6), (4.6, -1.6), (8.4, -1.6), (7.02, 1.6), (11.7, 1.6)):
         f.dots([(x, 0), (x, y)], INK)
     f.dots([(0, 1.82), (-3.6, 1.82)], INK)
-    f.dots([(8.2, 7.0), (10.2, 6.6), (10.2, .3)], ACC)
+    f.dots([(8.2, 7.0), (8.4, 6.4), (8.4, .3)], ACC)
     f.label(-10.6, -3.7, 'Gym', '35 m²'); f.label(-5.2, -4.2, 'Billiard\nroom', '35 m²')
     f.label(0, -7.45, 'Library lounge', ''); f.label(7.3, -2.35, 'Event hall', '71 m²')
-    f.label(5.22, 2.35, 'Meeting room', '35 m²', INK, 30); f.label(10.2, 4.1, 'Event\npantry', '', ACC, 32)
+    f.label(5.22, 2.35, 'Meeting room', '35 m²', INK, 30); f.label(8.55, 1.95, 'Pantry', '', ACC, 24); f.label(11.02, 5.6, 'Prayer\nroom', '22 m²', INK, 30)
     f.label(-5.22, 2.2, 'Toilets', '', INK, 28); f.label(-6.35, 4.95, 'Men', '', INK, 26); f.label(-3.9, 4.95, 'Women', '', INK, 26)
     f.label(-1.35, 2.35, 'Lift lobby', '', INK, 28)
 
@@ -327,10 +334,17 @@ def bedroom(f, x0, front, bath_left):
     it(a, 4.2, a + .7, 6.4, .04, '#DCD2C4'); it(2.0, 7.2, 2.8, 8.0, .2, '#F3EFE8')
 
 
+def accessible(f, x0):
+    """Room 05, for a wheelchair: a wide bathroom behind a sliding door, and a circle of 1.50 m to turn in."""
+    f.box(x0 + 2.4, 1.02, x0 + 4.8, 4.68, '#EDF1F1', '#8E857B', 3)
+    f.item(x0 + 3.6, 1.1, x0 + 4.75, 2.25, .05, '#DDE6E6'); f.item(x0 + 2.55, 1.1, x0 + 3.05, 1.75, .18, '#FFFFFF'); f.item(x0 + 4.1, 4.0, x0 + 4.75, 4.4, .15, '#FFFFFF')
+    f.bed(x0 + 2.6, 5.85, x0 + 4.7, 7.5, 'r'); f.item(x0 + .05, 2.4, x0 + .6, 4.2, .04, '#DCD2C4'); f.item(x0 + .1, 5.0, x0 + .6, 6.2, .04, '#DCD2C4')
+
+
 def bedrooms(f):
     f.shell()
     bedroom(f, -12.54, True, True); bedroom(f, -7.62, True, True)
-    bedroom(f, -7.62, False, False); bedroom(f, 2.82, False, False); bedroom(f, 7.74, False, False)
+    bedroom(f, -7.62, False, False); accessible(f, 2.82); bedroom(f, 7.74, False, False)
     # the apartment: a living room with a kitchen, then the bedroom with its bathroom by the corridor
     f.item(2.87, -3.4, 3.45, -1.1, .04, '#DCD2C4'); f.item(4.75, -3.19, 5.55, -2.39, .05)
     for x, y in ((5.15, -2.2), (5.15, -3.38), (4.56, -2.79), (5.74, -2.79)):
@@ -404,7 +418,7 @@ def sheet(out):
     ph = (P.OUT[3] - P.OUT[1]) * PX
     head, gap, foot = 470, 320, 672
     more = (P.COURT_OUT[3] - P.OUT[3]) * PX                                                 # the courtyard behind the ground floor
-    tops = [head + 150 + (more if i == 0 else more + i * (ph + gap)) for i in range(4)]
+    tops = [head + 150 + (more if i == 0 else more + 170 + i * (ph + gap)) for i in range(4)]         # 170: the ramp in front of the ground floor
     H = int(tops[-1] + ph + foot)
     s = Sheet(H)
     left = (W - (P.OUT[2] - P.OUT[0]) * PX) / 2
@@ -437,6 +451,9 @@ def sheet(out):
              'Laundry: off the guest floor, next to the service lift',
              'Staff stairs and service lift: new, so carts never meet guests',
              'Event hall and meeting room: together, with a pantery above the kitchen',
+             'Prayer room: on floor 1, in half of the old pantry, with its own place to wash',
+             'Room 05: for a guest in a wheelchair, the back room nearest the lifts',
+             'Ramp: beside the entrance steps, 1 in 12, with a landing to turn on',
              'Gym: in the far corner, away from the meeting room',
              'Toilets: on every public floor, a few steps from the lifts']
     notes[5] = notes[5].replace('pantery', 'pantry')

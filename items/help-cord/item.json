@@ -1,0 +1,25 @@
+{
+ "key": "help-cord",
+ "title": "Help cord",
+ "title_a": "Help is",
+ "title_b": "one pull away",
+ "accent": "#c8261f",
+ "text": "A red cord from a box high on the wall, with one handle at hand height and one near the floor, for someone who has fallen.",
+ "hero": [
+  -0.5,
+  0.1,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Cord",
+   "material": "plastic_red",
+   "colors": [
+    "#c8261f",
+    "#e07b28",
+    "#2f5f8a"
+   ]
+  }
+ ],
+ "moves": []
+}

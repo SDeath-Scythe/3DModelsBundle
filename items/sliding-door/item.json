@@ -1,0 +1,45 @@
+{
+ "key": "sliding-door",
+ "title": "Sliding door",
+ "title_a": "A wide door",
+ "title_b": "that slides aside",
+ "accent": "#b07f4c",
+ "text": "A wide wooden door on a steel track, for the bathroom of the wheelchair room. It needs no space to swing.",
+ "hero": [
+  -0.6,
+  0.25,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_honey",
+   "colors": [
+    "#ffffff",
+    "#b08a66",
+    "#7c5f4a"
+   ]
+  },
+  {
+   "label": "Metal",
+   "material": "steel_satin",
+   "colors": [
+    "#c9ccce",
+    "#2c2f33",
+    "#b89a5a"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Slide it open",
+   "back": "Slide it shut",
+   "node": "leaf",
+   "slide": [
+    1.03,
+    0,
+    0
+   ]
+  }
+ ]
+}

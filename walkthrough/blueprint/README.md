@@ -19,6 +19,10 @@ Where every room of the hotel goes, floor by floor. The floors in `rooms/` are p
 - **The roof is shared, but not mixed.** The spa fills the quiet end, next to the staff lift that brings its towels. The playroom is
   at the other end, past the lifts. The machines stand on the open roof behind a staff door, where nobody hears them.
 - **Every public floor has toilets near the lifts.**
+- **A guest in a wheelchair gets everywhere.** A ramp of 1 in 12 stands beside the entrance steps, with a flat landing where it
+  turns. Room 05, the back room nearest the lifts, has a wide bathroom with a sliding door and a shower without a step.
+- **The prayer room is on floor 1, away from the music of the gym.** It takes half of the old pantry, has its own place to wash,
+  and no window, so nobody looks in. Which wall the niche is on must be set from the true direction at the real hotel.
 - **Two ways out.** The guest stairs are in the middle and the staff stairs at one end. Upstairs both have an exit sign over
   the door, and anyone can push through them.
 

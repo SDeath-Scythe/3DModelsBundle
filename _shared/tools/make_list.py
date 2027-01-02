@@ -14,6 +14,8 @@ KEEP = "## Not done yet"
 
 GROUPS = [
     ("People", "person-receptionist person-waiter person-guest-dishdasha person-guest-abaya person-guest-arriving person-guest-phone person-guest-coffee person-child suitcase"),
+    ("Wheelchair access", "ramp-run ramp-run-high ramp-landing ramp-rail ramp-rail-corner sign-access wheelchair sliding-door basin-wide mirror-tilt grab-rail grab-rail-fold shower-floor shower-seat shower-curtain help-cord"),
+    ("Prayer room", "prayer-carpet mihrab-panel qibla-sign prayer-clock shoe-rack wash-station wash-stool book-stand sign-prayer"),
     ("Beds and bedroom furniture", "double-bed single-bed headboard-double headboard-twin bedside-table wardrobe desk "
      "round-table tub-armchair coat-stand"),
     ("Bedroom fittings and decoration", "curtains rug wall-hanging-red wall-hanging-brown oval-mirror reading-lamp telephone tv split-ac light-switch key-card-switch"),
@@ -66,10 +68,12 @@ GROUPS = [
     ("Power, roof machines and cameras", "generator fuel-tank solar-panel satellite-dish antenna-mast rooftop-cooler dome-camera bullet-camera camera-screen"),
     ("Front office", "office-desk filing-cabinet office-printer key-cabinet shift-board"),
 ]
-NAMES = {"person-receptionist": "Receptionist", "person-waiter": "Waiter", "person-guest-dishdasha": "Guest in a dishdasha", "person-guest-abaya": "Guest in an abaya", "person-guest-arriving": "Guest arriving", "person-guest-phone": "Seated guest with a phone",
+NAMES = {"ramp-run": "Ramp, lower run", "ramp-run-high": "Ramp, upper run", "ramp-rail": "Ramp handrail", "ramp-rail-corner": "Ramp handrail corner", "basin-wide": "Basin with room for knees", "mirror-tilt": "Tilted mirror",
+         "grab-rail-fold": "Folding grab rail", "sign-access": "Accessible sign", "mihrab-panel": "Prayer niche", "sign-prayer": "Prayer room sign", "prayer-clock": "Prayer times clock", "shower-floor": "Shower floor without a step",
+         "person-receptionist": "Receptionist", "person-waiter": "Waiter", "person-guest-dishdasha": "Guest in a dishdasha", "person-guest-abaya": "Guest in an abaya", "person-guest-arriving": "Guest arriving", "person-guest-phone": "Seated guest with a phone",
          "person-guest-coffee": "Seated guest with a coffee", "person-child": "Child with a ball",
          "ceiling-grid-led": "Ceiling grid with LED panels", "cassette-ac": "Cassette AC", "tv": "TV", "split-ac": "Split AC", "headboard-double": "Double headboard", "headboard-twin": "Twin headboard"}
-ROOMS = "hotel-building street ground-floor middle-floor bedroom-floor roof-floor lift-lobby guest-room guest-room-blue guest-room-terracotta twin-room apartment corridor reception restaurant meeting-room gym billiard-room event-hall wedding-hall hammam spa playroom library laundry-room courtyard".split()
+ROOMS = "hotel-building street ground-floor middle-floor bedroom-floor roof-floor lift-lobby guest-room guest-room-blue guest-room-terracotta twin-room accessible-room apartment corridor reception restaurant meeting-room gym billiard-room event-hall wedding-hall hammam spa playroom library laundry-room courtyard prayer-room".split()
 
 
 def row(folder):
@@ -125,6 +129,7 @@ def main():
            "- **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in "
            "your browser.",
            *(["- **To walk through the whole hotel:** see [the walkthrough](walkthrough)."] if (ROOT / "walkthrough/README.md").exists() else []),
+           *(["- **To hear the sounds of the hotel:** see [the sounds](sounds)."] if (ROOT / "sounds/README.md").exists() else []),
            "- **To use a model on a website:** take its GLB file.",
            "- **To make a new one:** follow [How we make the models](HOW-WE-MAKE-MODELS.md).", "",
            "## Contents", "",

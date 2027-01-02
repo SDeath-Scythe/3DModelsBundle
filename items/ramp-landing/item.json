@@ -1,0 +1,25 @@
+{
+ "key": "ramp-landing",
+ "title": "Ramp landing",
+ "title_a": "Room to turn round",
+ "title_b": "between the two halves",
+ "accent": "#4d5a63",
+ "text": "The flat place where the ramp turns back, 2.64 m wide and 1.50 m deep, with a kerb on three sides.",
+ "hero": [
+  -0.7,
+  0.8,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Stone",
+   "material": "granite_dark",
+   "colors": [
+    "#ffffff",
+    "#b9a68c",
+    "#8d8f92"
+   ]
+  }
+ ],
+ "moves": []
+}

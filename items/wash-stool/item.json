@@ -1,0 +1,25 @@
+{
+ "key": "wash-stool",
+ "title": "Washing stool",
+ "title_a": "A stone stool",
+ "title_b": "to sit and wash",
+ "accent": "#a08a66",
+ "text": "A round stool of pale stone with a thin brass ring, to sit on at the washing place.",
+ "hero": [
+  -0.5,
+  0.5,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Ring",
+   "material": "brass_brushed",
+   "colors": [
+    "#c8a45c",
+    "#c9ccce",
+    "#6b4a34"
+   ]
+  }
+ ],
+ "moves": []
+}

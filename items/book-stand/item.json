@@ -1,0 +1,34 @@
+{
+ "key": "book-stand",
+ "title": "Book stand",
+ "title_a": "A wooden stand",
+ "title_b": "for a holy book",
+ "accent": "#1f4d3d",
+ "text": "Two crossed walnut boards that hold a closed green book. The cover carries a gold star and no writing.",
+ "hero": [
+  -0.6,
+  0.6,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Book",
+   "material": "book_green",
+   "colors": [
+    "#1f4d3d",
+    "#5a1f2a",
+    "#20365c"
+   ]
+  },
+  {
+   "label": "Wood",
+   "material": "wood_walnut",
+   "colors": [
+    "#ffffff",
+    "#d8b48c",
+    "#8a7a70"
+   ]
+  }
+ ],
+ "moves": []
+}

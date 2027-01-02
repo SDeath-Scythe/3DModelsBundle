@@ -58,12 +58,12 @@ MIDDLE = {
         ('Event hall', 2.82, -8.34, 12.54, -1.02, 'guest'),
         ('Hall', -7.62, 1.02, -2.82, 2.62, 'guest'),
         ('Men', -7.62, 2.74, -5.28, 7.52, 'guest'), ('Women', -5.16, 2.74, -2.82, 7.52, 'guest'),
-        ('Meeting room', 2.82, 1.02, 7.62, 8.34, 'guest'), ('Event pantry', 7.74, 1.02, 12.54, 8.34, 'staff')],
+        ('Meeting room', 2.82, 1.02, 7.62, 8.34, 'guest'), ('Event pantry', 7.74, 1.02, 9.36, 8.34, 'staff'), ('Prayer room', 9.48, 1.02, 12.54, 8.34, 'guest')],
     'open': [(-2.7, -.96, 2.7, -.96), (-2.7, .96, 2.7, .96)],
     'doors': CORE_DOORS + [
         (-11.34, -.96, 'h', .9, 'guest'), (-5.22, -.96, 'h', .9, 'guest'), (4.6, -.96, 'h', 1.6, 'guest'),
         (8.4, -.96, 'h', 1.6, 'guest'), (-2.76, 1.82, 'v', .9, 'guest'), (-6.45, 2.68, 'h', .9, 'guest'),
-        (-3.99, 2.68, 'h', .9, 'guest'), (7.02, .96, 'h', .9, 'guest'), (10.6, .96, 'h', 1.2, 'staff')],
+        (-3.99, 2.68, 'h', .9, 'guest'), (7.02, .96, 'h', .9, 'guest'), (8.55, .96, 'h', .9, 'staff'), (11.7, .96, 'h', .9, 'guest')],
 }
 BEDROOMS = {
     'title': 'Floors 2 to 8', 'about': 'Five bedrooms and an apartment', 'front': -8.34,

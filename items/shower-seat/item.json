@@ -1,0 +1,46 @@
+{
+ "key": "shower-seat",
+ "title": "Shower seat",
+ "title_a": "A seat in the shower",
+ "title_b": "that folds away",
+ "accent": "#8a949a",
+ "text": "A white seat with slats on two legs. It folds up against the wall when nobody needs it.",
+ "hero": [
+  -0.7,
+  0.5,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Slats",
+   "material": "plastic_white",
+   "colors": [
+    "#f3f3ef",
+    "#b98a5c",
+    "#5d6b73"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Fold it up",
+   "back": "Fold it down",
+   "node": "seat",
+   "turn": [
+    -86,
+    0,
+    0
+   ],
+   "also": [
+    {
+     "node": "legs",
+     "turn": [
+      86,
+      0,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "key": "wash-station",
+ "title": "Washing place",
+ "title_a": "A place to wash",
+ "title_b": "before prayer",
+ "accent": "#1f3f80",
+ "text": "A tiled wall with a tap at sitting height and a low stone trough with a drain. It repeats side by side.",
+ "hero": [
+  -0.6,
+  0.4,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Metal",
+   "material": "brass_brushed",
+   "colors": [
+    "#c8a45c",
+    "#dfe1e3",
+    "#2c2f33"
+   ]
+  }
+ ],
+ "moves": []
+}

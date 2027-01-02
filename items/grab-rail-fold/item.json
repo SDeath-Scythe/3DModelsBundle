@@ -1,0 +1,36 @@
+{
+ "key": "grab-rail-fold",
+ "title": "Folding support rail",
+ "title_a": "A rail beside",
+ "title_b": "the toilet",
+ "accent": "#8a949a",
+ "text": "A white support rail on the open side of the toilet. It folds up so that a wheelchair can come close.",
+ "hero": [
+  -1,
+  0.35,
+  0.8
+ ],
+ "swatches": [
+  {
+   "label": "Rail",
+   "material": "rail_white",
+   "colors": [
+    "#f4f4f1",
+    "#2f4f6b",
+    "#c9ccce"
+   ]
+  }
+ ],
+ "moves": [
+  {
+   "label": "Fold it up",
+   "back": "Fold it down",
+   "node": "arm",
+   "turn": [
+    -84,
+    0,
+    0
+   ]
+  }
+ ]
+}

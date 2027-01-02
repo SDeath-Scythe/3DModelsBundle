@@ -1,0 +1,25 @@
+{
+ "key": "basin-wide",
+ "title": "Wide basin",
+ "title_a": "A wide basin",
+ "title_b": "with room for knees",
+ "accent": "#6f8a86",
+ "text": "A shallow basin that hangs on the wall with free space below, and a tap with a long lever.",
+ "hero": [
+  -0.55,
+  0.45,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Metal",
+   "material": "metal_chrome",
+   "colors": [
+    "#dfe1e3",
+    "#c8a45c",
+    "#2c2f33"
+   ]
+  }
+ ],
+ "moves": []
+}

@@ -1,0 +1,25 @@
+{
+ "key": "ramp-rail",
+ "title": "Ramp handrail",
+ "title_a": "Two heights",
+ "title_b": "one smooth rail",
+ "accent": "#7c868d",
+ "text": "A steel handrail for one run of the ramp, at 0.90 m and 0.65 m, with ends that turn back so that no sleeve is caught.",
+ "hero": [
+  -1,
+  0.35,
+  0.8
+ ],
+ "swatches": [
+  {
+   "label": "Steel",
+   "material": "steel_satin",
+   "colors": [
+    "#c9ccce",
+    "#2c2f33",
+    "#b89a5a"
+   ]
+  }
+ ],
+ "moves": []
+}

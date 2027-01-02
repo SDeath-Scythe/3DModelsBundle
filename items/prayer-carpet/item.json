@@ -1,0 +1,25 @@
+{
+ "key": "prayer-carpet",
+ "title": "Prayer carpet",
+ "title_a": "Two places",
+ "title_b": "side by side",
+ "accent": "#2c5a55",
+ "text": "A soft green carpet with two prayer places on 1.20 by 1.20 m. It repeats in rows to fill a room.",
+ "hero": [
+  -0.35,
+  1.1,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Tint",
+   "material": "carpet_prayer",
+   "colors": [
+    "#ffffff",
+    "#c9b0a0",
+    "#a9b4d0"
+   ]
+  }
+ ],
+ "moves": []
+}

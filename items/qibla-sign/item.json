@@ -1,0 +1,25 @@
+{
+ "key": "qibla-sign",
+ "title": "Qibla sign",
+ "title_a": "This way",
+ "title_b": "to pray",
+ "accent": "#b08a3c",
+ "text": "A dark plate with a brass arrow and the word qibla in Arabic and in English.",
+ "hero": [
+  -0.35,
+  0.15,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Metal",
+   "material": "brass_brushed",
+   "colors": [
+    "#c8a45c",
+    "#c9ccce",
+    "#f3f0e8"
+   ]
+  }
+ ],
+ "moves": []
+}

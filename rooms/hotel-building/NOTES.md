@@ -11,6 +11,7 @@ A nine floor hotel with a tenth floor on its roof, from the outside, put togethe
 - **Roof floor:** a plain warm storey set back from the edge, with a terrace in front of it. It holds the spa and the playroom; the rooms themselves are in `rooms/roof-floor`.
 - **Machines:** solar panels lie on top. Coolers, water tanks, satellite dishes and an antenna mast stand behind a staff door on the right, where guests do not see them. The generator and its fuel tank stand on the ground at the back left, and cameras watch the corners and doors.
 - **Moving parts:** both entrance doors and the shuttle's side door slide open on a tap in the viewer, and the two service doors swing in.
+- **Ramp:** beside the entrance steps on the left, two runs of 1 in 12 that are 1.32 m wide, with a landing to turn on, double handrails on both sides and the wheelchair sign. The parking sign and the wheel stops stand further out to leave it free.
 - **Service doors:** `staff_entrance` on the left side and `supply_door` on the right side, each with its steps. They stand where the ground floor has its staff hall and its kitchen.
 - **To change the size:** the sections repeat. More floors is one number in `scripts/build.py`. More width needs more sections in each row.
 

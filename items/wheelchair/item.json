@@ -1,0 +1,34 @@
+{
+ "key": "wheelchair",
+ "title": "Wheelchair",
+ "title_a": "A wheelchair",
+ "title_b": "to borrow at the desk",
+ "accent": "#2b4260",
+ "text": "A folding wheelchair with a dark blue seat, push rims and foot rests. The big wheels are their own parts.",
+ "hero": [
+  -0.8,
+  0.45,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Seat",
+   "material": "seat_blue",
+   "colors": [
+    "#2b4260",
+    "#6b2f33",
+    "#2c2f33"
+   ]
+  },
+  {
+   "label": "Frame",
+   "material": "steel_satin",
+   "colors": [
+    "#c9ccce",
+    "#2c2f33",
+    "#8f2f2a"
+   ]
+  }
+ ],
+ "moves": []
+}

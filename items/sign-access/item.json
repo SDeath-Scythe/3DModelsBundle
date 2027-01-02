@@ -1,0 +1,25 @@
+{
+ "key": "sign-access",
+ "title": "Access sign",
+ "title_a": "This way",
+ "title_b": "for wheelchairs",
+ "accent": "#b08a3c",
+ "text": "A dark plate with a brass figure in a wheelchair, for the ramp and for the room with the wide bathroom.",
+ "hero": [
+  -0.4,
+  0.15,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Metal",
+   "material": "brass_brushed",
+   "colors": [
+    "#c8a45c",
+    "#c9ccce",
+    "#f3f0e8"
+   ]
+  }
+ ],
+ "moves": []
+}

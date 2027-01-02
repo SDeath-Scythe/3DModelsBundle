@@ -1,0 +1,128 @@
+{
+ "key": "accessible-room",
+ "title": "Hotel accessible room",
+ "title_a": "Accessible room",
+ "title_b": "with a wide bathroom",
+ "accent": "#3a6ea5",
+ "text": "A double room for a guest in a wheelchair: a sliding door, a shower without a step, rails beside the toilet and a basin with room for knees.",
+ "hero": [
+  -0.55,
+  0.75,
+  1
+ ],
+ "swatches": [],
+ "moves": [
+  {
+   "label": "Open the bathroom",
+   "back": "Close the bathroom",
+   "node": "sliding-door_1/leaf",
+   "slide": [
+    1.03,
+    0,
+    0
+   ]
+  },
+  {
+   "label": "Fold up the toilet rail",
+   "back": "Fold down the toilet rail",
+   "node": "grab-rail-fold_1/arm",
+   "turn": [
+    -84,
+    0,
+    0
+   ]
+  },
+  {
+   "label": "Open the door",
+   "back": "Close the door",
+   "node": "room-door_1/door_leaf",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  }
+ ],
+ "cutaway": {
+  "wall_back": [
+   0,
+   0,
+   -1
+  ],
+  "wall_front": [
+   0,
+   0,
+   1
+  ],
+  "wall_left": [
+   -1,
+   0,
+   0
+  ],
+  "wall_right": [
+   1,
+   0,
+   0
+  ],
+  "ceiling": [
+   0,
+   1,
+   0
+  ]
+ },
+ "exposure": 0.82,
+ "inside": [
+  {
+   "label": "From the door",
+   "eye": [
+    3.3,
+    1.35,
+    1.2
+   ],
+   "look": [
+    -2.2,
+    0.9,
+    -0.3
+   ]
+  },
+  {
+   "label": "Beside the bed",
+   "eye": [
+    -3.1,
+    1.6,
+    1.9
+   ],
+   "look": [
+    0.3,
+    0.7,
+    -1.5
+   ]
+  },
+  {
+   "label": "Bathroom",
+   "eye": [
+    3.2,
+    1.6,
+    -0.25
+   ],
+   "look": [
+    0.9,
+    0.7,
+    -2.1
+   ]
+  },
+  {
+   "label": "Shower",
+   "eye": [
+    0.45,
+    1.6,
+    -0.4
+   ],
+   "look": [
+    3.1,
+    0.9,
+    -2.0
+   ]
+  }
+ ]
+}

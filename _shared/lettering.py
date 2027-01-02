@@ -5,7 +5,9 @@ from hotelkit import *
 def letters(name, text, size, root, m, loc=(0, 0, 0), wrap=None, rot=(90, 0, 0), spacing=1.1, flat=False, res=3, **k):
     """A line of text as a thin sheet, centred on loc and facing -Y. wrap = radius of an upright bottle that it bends around (loc is the bottle's axis).
     flat = lying down, facing up. res = smoothness of the curves, 12 for big letters."""
-    cu = bpy.data.curves.new(name, "FONT"); cu.body = text; cu.size = size; cu.align_x = "CENTER"; cu.align_y = "CENTER"; cu.space_character = spacing; cu.resolution_u = res
+    cu = bpy.data.curves.new(name, "FONT"); cu.body = text
+    if k.get("font"): cu.font = bpy.data.fonts.load(k["font"], check_existing=True)
+    cu.size = size; cu.align_x = "CENTER"; cu.align_y = "CENTER"; cu.space_character = spacing; cu.resolution_u = res
     tmp = bpy.data.objects.new("tmp", cu); bpy.context.scene.collection.objects.link(tmp)
     me = bpy.data.meshes.new_from_object(tmp.evaluated_get(bpy.context.evaluated_depsgraph_get()))
     bm = bmesh.new(); bm.from_mesh(me); bpy.data.objects.remove(tmp); bpy.data.meshes.remove(me)

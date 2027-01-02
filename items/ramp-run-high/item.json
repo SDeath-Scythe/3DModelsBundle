@@ -1,0 +1,25 @@
+{
+ "key": "ramp-run-high",
+ "title": "Ramp, upper half",
+ "title_a": "The ramp goes on",
+ "title_b": "up to the door",
+ "accent": "#4d5a63",
+ "text": "The second half of the ramp: from 0.40 m to 0.80 m high, solid below, as wide and as gentle as the first.",
+ "hero": [
+  -0.9,
+  0.5,
+  0.9
+ ],
+ "swatches": [
+  {
+   "label": "Strips",
+   "material": "strip_grip",
+   "colors": [
+    "#8c9196",
+    "#c9a46a",
+    "#e3e1da"
+   ]
+  }
+ ],
+ "moves": []
+}

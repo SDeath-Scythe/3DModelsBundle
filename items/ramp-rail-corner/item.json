@@ -1,0 +1,25 @@
+{
+ "key": "ramp-rail-corner",
+ "title": "Ramp handrail, corner",
+ "title_a": "The rail goes round",
+ "title_b": "the landing",
+ "accent": "#7c868d",
+ "text": "A corner of the handrail for the landing. Two of them, one turned over, go round its three sides.",
+ "hero": [
+  0.9,
+  0.5,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Steel",
+   "material": "steel_satin",
+   "colors": [
+    "#c9ccce",
+    "#2c2f33",
+    "#b89a5a"
+   ]
+  }
+ ],
+ "moves": []
+}

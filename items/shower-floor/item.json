@@ -1,0 +1,25 @@
+{
+ "key": "shower-floor",
+ "title": "Level shower floor",
+ "title_a": "A shower",
+ "title_b": "with no step",
+ "accent": "#6f8a86",
+ "text": "A rough tiled floor of 1.20 by 1.20 m, level with the room, with a steel grate along the back for the water.",
+ "hero": [
+  -0.6,
+  0.9,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Tiles",
+   "material": "tile_rough",
+   "colors": [
+    "#aeb4b2",
+    "#8fa6a0",
+    "#cbb79a"
+   ]
+  }
+ ],
+ "moves": []
+}

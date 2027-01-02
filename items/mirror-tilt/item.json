@@ -1,0 +1,25 @@
+{
+ "key": "mirror-tilt",
+ "title": "Tilting mirror",
+ "title_a": "A mirror",
+ "title_b": "that leans to you",
+ "accent": "#7c868d",
+ "text": "A bathroom mirror that leans forward, so that someone sitting down can see themselves.",
+ "hero": [
+  -0.7,
+  0.2,
+  1
+ ],
+ "swatches": [
+  {
+   "label": "Steel",
+   "material": "steel_satin",
+   "colors": [
+    "#c9ccce",
+    "#2c2f33",
+    "#b89a5a"
+   ]
+  }
+ ],
+ "moves": []
+}

@@ -122,8 +122,20 @@ for s in (-1, 1):
     for i in range(3): sec("entrance-steps", s * (1.2 + 2.4 * i), -Y, 0, 0, "entrance", 2.4)
     R.put("stone-ball-plinth", s * 7.55, -Y - .60, 0, 0, "entrance")
     R.put("planter", s * 1.95, BACK - .38, P, 0, "entrance")
-    for x in (9.2, 11.2): sec("terrace-railing", s * x, -Y + .12, P, 0, "entrance", 2.4, 2 / 2.4)
+    for x in (9.2, 11.2):
+        if s * x != -9.2: sec("terrace-railing", s * x, -Y + .12, P, 0, "entrance", 2.4, 2 / 2.4)
     sec("terrace-railing", s * (X - .12), (BACK - Y + 1) / 2, P, 90, "entrance", 2.4, 1.36 / 2.4)
+# the ramp, 1 in 12, for wheelchairs, prams and suitcases: up along the front to the left, round the landing and back to the platform beside the steps
+T0, T1, W = -9.60, -8.10, 1.32; E = T0 - 4.80                      # the landing at the top runs from T0 to T1, both runs from T0 to E
+R.put("granite-platform", (T0 + T1) / 2, -Y - W, 0, 0, "entrance").scale = (1.5 / 2.4, W / 2.4, 1)
+R.put("ramp-run-high", E, -Y - W / 2, 0, -90, "entrance"); R.put("ramp-run", T0, -Y - 1.5 * W, 0, 90, "entrance"); R.put("ramp-landing", E, -Y - W, 0, 90, "entrance")
+for y in (-Y - .03, -Y - W + .03): R.put("ramp-rail", E, y, .40, -90, "entrance")
+for y in (-Y - W - .03, -Y - 2 * W + .03): R.put("ramp-rail", T0, y, 0, 90, "entrance")
+R.put("ramp-rail-corner", E - 1.47, -Y - 2 * W + .03, .46, 0, "entrance")
+R.put("ramp-rail-corner", E - 1.47, -Y - .03, .46, -90, "entrance").scale = (W / 1.5, 1.5 / W, 1)
+sec("terrace-railing", (T0 + T1) / 2, -Y - W + .05, P, 0, "entrance", 2.4, 1.5 / 2.4); sec("terrace-railing", T1 - .05, -Y - W / 2, P, 90, "entrance", 2.4, 1.2 / 2.4)
+sec("terrace-railing", T0 - .30, -Y + .12, P, 0, "entrance", 2.4, .6 / 2.4)
+R.put("sign-access", -8.45, -Y - W, .46, 0, "entrance")
 # a small lobby, so there is something to see through the glass doors
 LB = BACK + .16
 for x in (-1.2, 1.2):
@@ -161,8 +173,8 @@ for s in (-1, 1):
 
 # ---- car park: the shuttle waits with its door towards the hotel, and two parking places are on the other side
 R.put("shuttle-van", 10.6, -Y - 5.4, 0, -90, "car_park")
-for x in (-14.2, -11.5): R.put("wheel-stop", x, -Y - 3.0, 0, 0, "car_park")
-R.put("parking-sign", -12.85, -Y - 2.1, 0, 0, "car_park")
+for x in (-14.2, -11.5): R.put("wheel-stop", x, -Y - 3.9, 0, 0, "car_park")
+R.put("parking-sign", -12.85, -Y - 3.0, 0, 0, "car_park")
 for x in (-15.8, 15.8): R.put("street-lamp", x, -Y - 8.0, 0, 0, "car_park")
 R.put("barrier-gate", 7.2, -Y - 13.4, 0, 0, "car_park")
 
@@ -181,5 +193,6 @@ finish_room(a, R, {
     "11_side_door": dict(eye=(-23.5, -4.5, 2.6), look=(-13.2, 3.2, 1.9), lens=28),
     "13_generator": dict(eye=(-15.5, 17.5, 2.6), look=(-9.3, 9.6, 1.1), lens=28),
     "14_roof_terrace": dict(eye=(-17, -22, 38), look=(-.5, -3.6, 28.6), lens=36),
+    "16_ramp": dict(eye=(-5.6, -17.6, 3.3), look=(-11.9, -9.6, .7), lens=27),
     "15_machines_on_the_roof": dict(eye=(20, 17, 37.5), look=(8.2, 1.2, 31), lens=34),
 }, lamps=[dict(loc=(0, LB + 2.0, P + 2.60), size=(3, 3), power=320)], exposure=-.42, sky=.85, outside=True, max_mb=40)
