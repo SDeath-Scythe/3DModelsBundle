@@ -1,0 +1,180 @@
+# Restaurant
+
+A two-floor restaurant with a terrace, a courtyard and a roof deck, made from separate pieces that are all in [items](../items).
+
+**0 of 112 new pieces are done.** It also uses 71 pieces that were already in this repo.
+
+![Blueprint](blueprint/blueprint.jpg)
+
+## New pieces
+
+### Front of the building (0 of 20)
+
+| Done | Piece | What it is |
+|---|---|---|
+| ⬜ | White frame section | Plastered surround that runs along the top of the upper floor, with a line of light inside it |
+| ⬜ | White frame side | The same surround going up the side of the glass front |
+| ⬜ | White frame corner | Where the top and the side of the surround meet |
+| ⬜ | Frameless glass pane | Floor-to-ceiling blue-tinted pane with a thin black joint |
+| ⬜ | Slatted street canopy | Red-brown slats in a deep steel frame, hung from the wall over the terrace |
+| ⬜ | Building letters | Raised letters that read RESTAURANT |
+| ⬜ | Diamond relief panel | White wall panel with a raised diamond lattice |
+| ⬜ | Dark-framed shop window | Wide fixed window for the ground floor |
+| ⬜ | Folding glass wall | Glass leaves that fold aside to open the lounge to the terrace |
+| ⬜ | Glass entrance doors | Two tall glass leaves with long steel pull bars |
+| ⬜ | Stone terrace step | One light-grey step, 15 cm high |
+| ⬜ | Large terrace tiles | Floor section of big light-grey tiles |
+| ⬜ | Long grass planter | Low stone planter with tall grasses and white pebbles |
+| ⬜ | Ground uplight | Small round light set in the paving |
+| ⬜ | Terrace ceiling panel | White ceiling section with small downlights |
+| ⬜ | White outside wall | Plain plastered wall section with a base line and a soft joint |
+| ⬜ | White outside corner | Corner piece for the outside wall |
+| ⬜ | Rain pipe | Square metal pipe with wall brackets |
+| ⬜ | Menu stand | Lit stand by the entrance that holds the menu |
+| ⬜ | Wire cage lamp | Open geometric lamp for under the canopy |
+
+### Terrace furniture (0 of 7)
+
+| Done | Piece | What it is |
+|---|---|---|
+| ⬜ | Rattan block armchair | Low woven armchair with white cushions |
+| ⬜ | Rattan two-seat sofa | Low woven sofa with white cushions |
+| ⬜ | Slatted square table | Teak slats on a white centre foot |
+| ⬜ | White-legged square table | Wood top on a thin white frame |
+| ⬜ | Cordless table lamp | Small white mushroom lamp |
+| ⬜ | Napkin box | Wooden box with paper napkins |
+| ⬜ | Wall speaker | Small outdoor speaker on a bracket |
+
+### Tables (0 of 8)
+
+| Done | Piece | What it is |
+|---|---|---|
+| ⬜ | Round white table | Small round top on one wide foot |
+| ⬜ | Long white table | Rounded ends on ribbed legs, seats twelve |
+| ⬜ | Cloud table | Low white table with a wavy outline |
+| ⬜ | Ribbed drum table | Round wood top on a fluted drum |
+| ⬜ | Three-post table | Round wood top on three thick posts |
+| ⬜ | Round plank table | Outdoor table with a planked round top |
+| ⬜ | Wall-hung table | Square top fixed to the wall, with one leg |
+| ⬜ | Long oval table | White oval table for the private room |
+
+### Chairs and seats (0 of 11)
+
+| Done | Piece | What it is |
+|---|---|---|
+| ⬜ | Doughnut chair | Round woolly seat with a ring-shaped back |
+| ⬜ | Low-back wooden armchair | Dark wood with a padded seat |
+| ⬜ | Curved oak armchair | Bent wooden back with a padded seat |
+| ⬜ | Bubble armchair | Chunky white woolly armchair |
+| ⬜ | Wishbone chair | Wood with a woven cord seat and a Y-shaped back |
+| ⬜ | Rope chair | White metal frame with a grey rope back |
+| ⬜ | Booth sofa | Grey padded bench on a white base |
+| ⬜ | Long wall bench | Cream bench section with padded back rolls |
+| ⬜ | Wall bench end | Rounded end for the long bench |
+| ⬜ | High chair | Wooden chair with a tray for a small child |
+| ⬜ | Round stool | Small padded stool |
+
+### Lounge walls, floor and lights (0 of 20)
+
+| Done | Piece | What it is |
+|---|---|---|
+| ⬜ | Limewash wall | Warm grey wall section, 3.9 m high |
+| ⬜ | Ribbed wall | Cream wall section with upright ribs |
+| ⬜ | Arched niche wall | Rough plaster wall with a lit arch set into it |
+| ⬜ | Arched window wall | Wall with a white-framed arched window |
+| ⬜ | Arched door wall | Wall with a white arched double glass door |
+| ⬜ | Porthole wall | Partition with round openings |
+| ⬜ | Open doorway wall | Wall section with a plain opening |
+| ⬜ | Plaster column | Square grey column |
+| ⬜ | Long wall grille | Slim air grille for high on the wall |
+| ⬜ | Arched floor mirror | Tall mirror that leans on the wall |
+| ⬜ | Polished concrete floor | Floor section with fine cracks and a soft shine |
+| ⬜ | Round air duct | White duct section for an open ceiling |
+| ⬜ | Duct outlet | Round air outlet under the duct |
+| ⬜ | Sheer curtain | Light cream curtain on a ceiling rail |
+| ⬜ | Marble and globe lamp | Glass globe under a marble cylinder |
+| ⬜ | Paper lantern | Large round paper lamp |
+| ⬜ | White dome lamp | Wide white metal shade |
+| ⬜ | Leaf lamp | Glowing fabric lamp made of petals |
+| ⬜ | Large leafy pot plant | Split-leaf plant in a pale pot |
+| ⬜ | Waiter station | Cabinet with shelves for plates, glasses and menus |
+
+### Courtyard (0 of 10)
+
+| Done | Piece | What it is |
+|---|---|---|
+| ⬜ | White courtyard wall | High plastered outside wall with a cap |
+| ⬜ | Folding fabric roof | Pleated cream fabric that hangs between two tracks |
+| ⬜ | Tree with fairy lights | Tree in a round bed of pebbles |
+| ⬜ | Hanging ivy | Trailing greens for high on a wall |
+| ⬜ | Hanging star | Small lit star |
+| ⬜ | Stacked-stone fountain | Water running over layers of stone |
+| ⬜ | Curved stage | Low white stage with a rounded front |
+| ⬜ | Lit arch | Arch of light that stands on the stage, in three sizes |
+| ⬜ | Microphone stand | Microphone on a round-foot stand |
+| ⬜ | Round rug | Cream woven rug |
+
+### Counter (0 of 10)
+
+| Done | Piece | What it is |
+|---|---|---|
+| ⬜ | Ribbed order counter | Counter section with upright ribs and a stone top |
+| ⬜ | Order counter corner | Corner piece for the counter |
+| ⬜ | Cake display case | Lit glass case with shelves |
+| ⬜ | QR menu stand | Small table stand with a made-up code |
+| ⬜ | Syrup bottles | Row of bottles with pumps |
+| ⬜ | Stacked cups | Cups ready beside the coffee machine |
+| ⬜ | Open wall shelf | Wood shelf on hidden brackets |
+| ⬜ | Blender | Jug blender for smoothies |
+| ⬜ | Citrus press | Hand press for orange juice |
+| ⬜ | Bill tray | Small tray with a bill folder |
+
+### Tableware (0 of 13)
+
+| Done | Piece | What it is |
+|---|---|---|
+| ⬜ | Speckled cup | Stoneware cup without a handle |
+| ⬜ | Stoneware jug | Small jug for sauce or milk |
+| ⬜ | Oak serving board | Board with a stepped edge |
+| ⬜ | Speckled plate | Stoneware plate with a dark rim |
+| ⬜ | Wide-rim bowl | Deep bowl for pasta |
+| ⬜ | Black plate | Flat matt plate |
+| ⬜ | Small metal pail | Bucket for chips |
+| ⬜ | Gold-handled pan | Small pan for eggs |
+| ⬜ | Ribbed glass | Short drinking glass with upright ribs |
+| ⬜ | Glass teapot | Clear teapot with tea and mint |
+| ⬜ | Rolled cutlery | Knife and fork in a tied napkin |
+| ⬜ | Bulb vase | White round vase with flowers |
+| ⬜ | Dried-stem vase | Tall vase with pampas stems |
+
+### Food and drinks (0 of 10)
+
+| Done | Piece | What it is |
+|---|---|---|
+| ⬜ | French toast | Thick toast with berries and cream |
+| ⬜ | Turkish eggs | Poached eggs on yoghurt with chilli butter |
+| ⬜ | Chocolate fondant | Small cake with ice cream |
+| ⬜ | Corn ribs | Curled grilled corn with a dip |
+| ⬜ | Pasta | Creamy pasta in a wide bowl |
+| ⬜ | Loaded fries | Fries with sauce and herbs |
+| ⬜ | Eggs Benedict | Eggs on muffins with hollandaise |
+| ⬜ | Orange juice | Tall glass with a straw |
+| ⬜ | Latte | Cup of coffee with a leaf drawn in the milk |
+| ⬜ | Iced coffee | Tall glass with ice and milk |
+
+### Rooftop (0 of 3)
+
+| Done | Piece | What it is |
+|---|---|---|
+| ⬜ | Deck boards | Floor section of brown boards |
+| ⬜ | White roof edge | Low outside wall with a cap |
+| ⬜ | Slatted screen | Orange-brown slats between black posts |
+
+## Pieces it takes from the rest of the repo
+
+- **People:** [person-waiter](../items/person-waiter), [person-guest-dishdasha](../items/person-guest-dishdasha), [person-guest-abaya](../items/person-guest-abaya), [person-guest-phone](../items/person-guest-phone), [person-guest-coffee](../items/person-guest-coffee), [person-child](../items/person-child)
+- **Counter and tables:** [bar-till](../items/bar-till), [card-reader](../items/card-reader), [coffee-machine](../items/coffee-machine), [back-bar](../items/back-bar), [bottle-fridge](../items/bottle-fridge), [drink-menu](../items/drink-menu), [tumbler-glass](../items/tumbler-glass), [juice-dispenser](../items/juice-dispenser), [plate-setting](../items/plate-setting), [cup-and-saucer](../items/cup-and-saucer), [cruet-set](../items/cruet-set), [bud-vase](../items/bud-vase), [water-bottle](../items/water-bottle)
+- **Kitchen:** [gas-range](../items/gas-range), [extractor-hood](../items/extractor-hood), [steel-table](../items/steel-table), [pot-sink](../items/pot-sink), [steel-fridge](../items/steel-fridge), [pass-dishwasher](../items/pass-dishwasher), [serving-pass](../items/serving-pass), [wire-shelf](../items/wire-shelf), [stock-pot](../items/stock-pot), [frying-pan](../items/frying-pan), [utensil-rail](../items/utensil-rail), [chopping-board](../items/chopping-board), [swing-door](../items/swing-door)
+- **Toilets:** [toilet](../items/toilet), [basin-wide](../items/basin-wide), [mirror-tilt](../items/mirror-tilt), [hand-dryer](../items/hand-dryer), [pedal-bin](../items/pedal-bin), [sign-men](../items/sign-men), [sign-women](../items/sign-women), [sign-access](../items/sign-access), [grab-rail](../items/grab-rail), [wall-tiled](../items/wall-tiled), [wall-tiled-door](../items/wall-tiled-door)
+- **Stairs, safety and air:** [stairs-ground](../items/stairs-ground), [exit-sign](../items/exit-sign), [fire-extinguisher](../items/fire-extinguisher), [smoke-detector](../items/smoke-detector), [bullet-camera](../items/bullet-camera), [dome-camera](../items/dome-camera), [light-switch](../items/light-switch), [party-speaker](../items/party-speaker), [roof-box](../items/roof-box), [rooftop-cooler](../items/rooftop-cooler), [water-tank](../items/water-tank), [flat-roof](../items/flat-roof)
+- **Street:** [road-straight](../items/road-straight), [kerb](../items/kerb), [pavement](../items/pavement), [pavers](../items/pavers), [street-lamp](../items/street-lamp), [street-bollard](../items/street-bollard), [litter-bin](../items/litter-bin), [flat-house](../items/flat-house), [flat-house-b](../items/flat-house-b), [house-terrace](../items/house-terrace), [shop-row](../items/shop-row), [office-block](../items/office-block), [flats-block](../items/flats-block), [mosque](../items/mosque), [city-bus](../items/city-bus), [parking-bays](../items/parking-bays)

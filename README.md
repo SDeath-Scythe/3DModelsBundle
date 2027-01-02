@@ -686,4 +686,4 @@ A hotel in 3D, made of **422 separate pieces**. The pieces are put together into
 
 ## Not done yet
 
-Nothing is left on the list right now. Everything above is built, and the [walkthrough](walkthrough) holds all of it.
+The hotel is finished. Next comes a **restaurant** with a terrace, a courtyard and a roof deck: [see its blueprint and the list of its pieces](restaurant), with what is done and what is not.
