@@ -1,0 +1,33 @@
+{
+ "key": "eggs-benedict",
+ "title": "Eggs Benedict",
+ "title_a": "Eggs Benedict",
+ "title_b": "with hollandaise",
+ "accent": "#9a5b34",
+ "text": "Muffin, ham, egg and sauce, twice.",
+ "swatches": [
+  {
+   "label": "Plate",
+   "material": "stoneware_black",
+   "colors": [
+    "#29292c",
+    "#f3f0e8",
+    "#5b6b5c"
+   ]
+  },
+  {
+   "label": "Hollandaise",
+   "material": "sauce_yellow",
+   "colors": [
+    "#f3c94b",
+    "#f7e3a1",
+    "#e58a1f"
+   ]
+  }
+ ],
+ "hero": [
+  -0.4,
+  0.6,
+  1
+ ]
+}

@@ -2,7 +2,7 @@
 
 A two-floor restaurant with a terrace, a courtyard and a roof deck, made from separate pieces that are all in [items](../items).
 
-**89 of 115 new pieces are done.** It also uses 71 pieces that were already in this repo.
+**115 of 115 new pieces are done.** It also uses 71 pieces that were already in this repo.
 
 ![Blueprint](blueprint/blueprint.jpg)
 
@@ -132,46 +132,46 @@ A two-floor restaurant with a terrace, a courtyard and a roof deck, made from se
 | ✅ | [Citrus press](../items/citrus-press) | Hand press for orange juice |
 | ✅ | [Bill tray](../items/bill-tray) | Small tray with a bill folder |
 
-### Tableware (0 of 13)
+### Tableware (13 of 13)
 
 | Done | Piece | What it is |
 |---|---|---|
-| ⬜ | Speckled cup | Stoneware cup without a handle |
-| ⬜ | Stoneware jug | Small jug for sauce or milk |
-| ⬜ | Oak serving board | Board with a stepped edge |
-| ⬜ | Speckled plate | Stoneware plate with a dark rim |
-| ⬜ | Wide-rim bowl | Deep bowl for pasta |
-| ⬜ | Black plate | Flat matt plate |
-| ⬜ | Small metal pail | Bucket for chips |
-| ⬜ | Gold-handled pan | Small pan for eggs |
-| ⬜ | Ribbed glass | Short drinking glass with upright ribs |
-| ⬜ | Glass teapot | Clear teapot with tea and mint |
-| ⬜ | Rolled cutlery | Knife and fork in a tied napkin |
-| ⬜ | Bulb vase | White round vase with flowers |
-| ⬜ | Dried-stem vase | Tall vase with pampas stems |
+| ✅ | [Speckled cup](../items/speckled-cup) | Stoneware cup without a handle |
+| ✅ | [Stoneware jug](../items/stoneware-jug) | Tall jug with a handle and a pinched spout |
+| ✅ | [Oak serving board](../items/serving-board) | Board with a stepped edge |
+| ✅ | [Speckled plate](../items/speckled-plate) | Stoneware plate with a dark rim |
+| ✅ | [Wide-rim bowl](../items/pasta-bowl) | Deep bowl for pasta |
+| ✅ | [Black plate](../items/black-plate) | Flat matt plate |
+| ✅ | [Small metal pail](../items/chip-pail) | Bucket for chips |
+| ✅ | [Gold-handled pan](../items/gold-pan) | Small pan for eggs |
+| ✅ | [Ribbed glass](../items/ribbed-glass) | Short drinking glass with upright ribs |
+| ✅ | [Glass teapot](../items/glass-teapot) | Clear teapot with tea and mint |
+| ✅ | [Rolled cutlery](../items/napkin-cutlery) | Knife and fork in a tied napkin |
+| ✅ | [Bulb vase](../items/bulb-vase) | White round vase with flowers |
+| ✅ | [Dried-stem vase](../items/dried-stems-vase) | Tall vase with pampas stems |
 
-### Food and drinks (0 of 10)
-
-| Done | Piece | What it is |
-|---|---|---|
-| ⬜ | French toast | Thick toast with berries and cream |
-| ⬜ | Turkish eggs | Poached eggs on yoghurt with chilli butter |
-| ⬜ | Chocolate fondant | Small cake with ice cream |
-| ⬜ | Corn ribs | Curled grilled corn with a dip |
-| ⬜ | Pasta | Creamy pasta in a wide bowl |
-| ⬜ | Loaded fries | Fries with sauce and herbs |
-| ⬜ | Eggs Benedict | Eggs on muffins with hollandaise |
-| ⬜ | Orange juice | Tall glass with a straw |
-| ⬜ | Latte | Cup of coffee with a leaf drawn in the milk |
-| ⬜ | Iced coffee | Tall glass with ice and milk |
-
-### Rooftop (0 of 3)
+### Food and drinks (10 of 10)
 
 | Done | Piece | What it is |
 |---|---|---|
-| ⬜ | Deck boards | Floor section of brown boards |
-| ⬜ | White roof edge | Low outside wall with a cap |
-| ⬜ | Slatted screen | Orange-brown slats between black posts |
+| ✅ | [French toast](../items/french-toast) | Thick toast with berries and cream |
+| ✅ | [Turkish eggs](../items/turkish-eggs) | Poached eggs on yoghurt with chilli butter |
+| ✅ | [Chocolate fondant](../items/chocolate-fondant) | Small cake with ice cream |
+| ✅ | [Corn ribs](../items/corn-ribs) | Curled grilled corn with a dip |
+| ✅ | [Pasta](../items/pasta-dish) | Creamy pasta in a wide bowl |
+| ✅ | [Loaded fries](../items/loaded-fries) | Fries with sauce and herbs |
+| ✅ | [Eggs Benedict](../items/eggs-benedict) | Eggs on muffins with hollandaise |
+| ✅ | [Orange juice](../items/orange-juice) | Tall glass with a straw |
+| ✅ | [Latte](../items/latte) | Cup of coffee with a leaf drawn in the milk |
+| ✅ | [Iced coffee](../items/iced-coffee) | Tall glass with ice and milk |
+
+### Rooftop (3 of 3)
+
+| Done | Piece | What it is |
+|---|---|---|
+| ✅ | [Deck boards](../items/roof-deck) | Floor section of brown boards |
+| ✅ | [White roof edge](../items/white-parapet) | Low outside wall with a cap |
+| ✅ | [Slatted screen](../items/slatted-screen) | Orange-brown slats between black posts |
 
 ## Pieces it takes from the rest of the repo
 

@@ -1,0 +1,24 @@
+{
+ "key": "latte",
+ "title": "Latte",
+ "title_a": "Latte",
+ "title_b": "with a leaf in the milk",
+ "accent": "#9a5b34",
+ "text": "The leaf is poured, not painted: milk foam on coffee.",
+ "swatches": [
+  {
+   "label": "Cup and saucer",
+   "material": "stoneware_speckled",
+   "colors": [
+    "#aab39f",
+    "#e3d8c3",
+    "#c98f7a"
+   ]
+  }
+ ],
+ "hero": [
+  -0.35,
+  0.8,
+  1
+ ]
+}

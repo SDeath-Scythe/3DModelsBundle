@@ -1,0 +1,33 @@
+{
+ "key": "napkin-cutlery",
+ "title": "Rolled cutlery",
+ "title_a": "Rolled cutlery",
+ "title_b": "in a tied napkin",
+ "accent": "#9a5b34",
+ "text": "One roll for each seat.",
+ "swatches": [
+  {
+   "label": "Napkin",
+   "material": "linen_cream",
+   "colors": [
+    "#e9e0cf",
+    "#8d9a84",
+    "#5b5a58"
+   ]
+  },
+  {
+   "label": "Cutlery",
+   "material": "steel_brushed",
+   "colors": [
+    "#b9babb",
+    "#c89d52",
+    "#2a2a2c"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.7,
+  1
+ ]
+}

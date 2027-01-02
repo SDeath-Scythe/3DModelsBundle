@@ -1,0 +1,33 @@
+{
+ "key": "stoneware-jug",
+ "title": "Stoneware jug",
+ "title_a": "Stoneware jug",
+ "title_b": "with a square handle",
+ "accent": "#9a5b34",
+ "text": "It brings the coffee to the table on the oak board.",
+ "swatches": [
+  {
+   "label": "Glaze",
+   "material": "stoneware_speckled",
+   "colors": [
+    "#e0d4bd",
+    "#aab39f",
+    "#f3efe7"
+   ]
+  },
+  {
+   "label": "Bare clay",
+   "material": "clay_bare",
+   "colors": [
+    "#cbb694",
+    "#b98d6a",
+    "#8c8378"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.35,
+  1
+ ]
+}

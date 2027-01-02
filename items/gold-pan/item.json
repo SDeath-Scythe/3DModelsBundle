@@ -1,0 +1,33 @@
+{
+ "key": "gold-pan",
+ "title": "Gold-handled pan",
+ "title_a": "Gold-handled pan",
+ "title_b": "small, for eggs",
+ "accent": "#9a5b34",
+ "text": "Eggs come to the table in the pan they were baked in.",
+ "swatches": [
+  {
+   "label": "Pan",
+   "material": "stoneware_black",
+   "colors": [
+    "#29292c",
+    "#7c2f27",
+    "#e9e5dc"
+   ]
+  },
+  {
+   "label": "Handles",
+   "material": "metal_gold",
+   "colors": [
+    "#c89d52",
+    "#b9babb",
+    "#b0694a"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.5,
+  1
+ ]
+}

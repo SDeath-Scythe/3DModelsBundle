@@ -1,0 +1,42 @@
+{
+ "key": "bulb-vase",
+ "title": "Bulb vase",
+ "title_a": "Bulb vase",
+ "title_b": "with white dried flowers",
+ "accent": "#9a5b34",
+ "text": "It stands in the middle of the long table.",
+ "swatches": [
+  {
+   "label": "Vase",
+   "material": "ceramic_matt",
+   "colors": [
+    "#efece5",
+    "#c98f7a",
+    "#3a3b3d"
+   ]
+  },
+  {
+   "label": "Blossom",
+   "material": "blossom_white",
+   "colors": [
+    "#f4f0e8",
+    "#e9c9c2",
+    "#d8c48a"
+   ]
+  },
+  {
+   "label": "Sprigs",
+   "material": "sprig_wine",
+   "colors": [
+    "#6b2f36",
+    "#8a6a3f",
+    "#55683f"
+   ]
+  }
+ ],
+ "hero": [
+  -0.4,
+  0.2,
+  1
+ ]
+}

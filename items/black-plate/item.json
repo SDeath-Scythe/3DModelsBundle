@@ -1,0 +1,24 @@
+{
+ "key": "black-plate",
+ "title": "Black plate",
+ "title_a": "Black plate",
+ "title_b": "flat and matt",
+ "accent": "#9a5b34",
+ "text": "Bright food stands out on it.",
+ "swatches": [
+  {
+   "label": "Glaze",
+   "material": "stoneware_black",
+   "colors": [
+    "#29292c",
+    "#e9e5dc",
+    "#5b6b5c"
+   ]
+  }
+ ],
+ "hero": [
+  -0.4,
+  0.6,
+  1
+ ]
+}

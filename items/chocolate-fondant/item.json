@@ -1,0 +1,33 @@
+{
+ "key": "chocolate-fondant",
+ "title": "Chocolate fondant",
+ "title_a": "Chocolate fondant",
+ "title_b": "with ice cream",
+ "accent": "#9a5b34",
+ "text": "Warm chocolate runs out at the front.",
+ "swatches": [
+  {
+   "label": "Cake",
+   "material": "cake_dark",
+   "colors": [
+    "#38221a",
+    "#7c4a2c",
+    "#7d2b2b"
+   ]
+  },
+  {
+   "label": "Ice cream",
+   "material": "ice_vanilla",
+   "colors": [
+    "#f6e8c4",
+    "#e7a3a8",
+    "#b9c9a0"
+   ]
+  }
+ ],
+ "hero": [
+  -0.4,
+  0.6,
+  1
+ ]
+}

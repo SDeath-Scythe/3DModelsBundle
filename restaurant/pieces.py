@@ -102,7 +102,7 @@ citrus-press|Citrus press|hand press for orange juice
 bill-tray|Bill tray|small tray with a bill folder"""),
  ('Tableware', """
 speckled-cup|Speckled cup|stoneware cup without a handle
-stoneware-jug|Stoneware jug|small jug for sauce or milk
+stoneware-jug|Stoneware jug|tall jug with a handle and a pinched spout
 serving-board|Oak serving board|board with a stepped edge
 speckled-plate|Speckled plate|stoneware plate with a dark rim
 pasta-bowl|Wide-rim bowl|deep bowl for pasta

@@ -1,0 +1,36 @@
+{
+ "key": "iced-coffee",
+ "title": "Iced coffee",
+ "title_a": "Iced coffee",
+ "title_b": "with ice and milk",
+ "accent": "#9a5b34",
+ "text": "The coffee sinks into the milk in streaks. The straw lifts out.",
+ "swatches": [
+  {
+   "label": "Straw",
+   "material": "straw_black",
+   "colors": [
+    "#232324",
+    "#f6f1e6",
+    "#2f7d76"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.35,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Lift the straw",
+   "back": "Put it back",
+   "node": "straw_lift",
+   "slide": [
+    0.0144,
+    0.14,
+    -0.0098
+   ]
+  }
+ ]
+}

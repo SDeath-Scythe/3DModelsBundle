@@ -1,0 +1,33 @@
+{
+ "key": "turkish-eggs",
+ "title": "Turkish eggs",
+ "title_a": "Turkish eggs",
+ "title_b": "with yoghurt and chilli butter",
+ "accent": "#9a5b34",
+ "text": "One egg is cut, so the yolk runs.",
+ "swatches": [
+  {
+   "label": "Bowl",
+   "material": "stoneware_speckled",
+   "colors": [
+    "#efeae0",
+    "#aab39f",
+    "#8f8d88"
+   ]
+  },
+  {
+   "label": "Chilli butter",
+   "material": "chilli_butter",
+   "colors": [
+    "#c2440f",
+    "#a62b12",
+    "#d9791b"
+   ]
+  }
+ ],
+ "hero": [
+  -0.4,
+  0.75,
+  1
+ ]
+}

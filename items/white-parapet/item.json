@@ -1,0 +1,24 @@
+{
+ "key": "white-parapet",
+ "title": "White roof edge",
+ "title_a": "White roof edge",
+ "title_b": "a low wall with a cap",
+ "accent": "#9a5b34",
+ "text": "Thick enough to put a glass on. It repeats side by side.",
+ "swatches": [
+  {
+   "label": "Plaster",
+   "material": "render_white",
+   "colors": [
+    "#f2f0ea",
+    "#d9cbb2",
+    "#c9c6bf"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.45,
+  1
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "corn-ribs",
+ "title": "Corn ribs",
+ "title_a": "Corn ribs",
+ "title_b": "with a dip",
+ "accent": "#9a5b34",
+ "text": "Corn cut lengthways curls up on the grill.",
+ "swatches": [
+  {
+   "label": "Corn",
+   "material": "corn_yellow",
+   "colors": [
+    "#eeb52c",
+    "#f4d879",
+    "#d98a1e"
+   ]
+  },
+  {
+   "label": "Dip",
+   "material": "sauce_pink",
+   "colors": [
+    "#e59a78",
+    "#f3ead2",
+    "#a9b55a"
+   ]
+  }
+ ],
+ "hero": [
+  -0.4,
+  0.7,
+  1
+ ]
+}

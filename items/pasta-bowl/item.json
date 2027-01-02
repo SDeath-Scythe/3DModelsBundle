@@ -1,0 +1,24 @@
+{
+ "key": "pasta-bowl",
+ "title": "Wide-rim bowl",
+ "title_a": "Wide-rim bowl",
+ "title_b": "for pasta",
+ "accent": "#9a5b34",
+ "text": "A deep well in a wide rim that stays clean.",
+ "swatches": [
+  {
+   "label": "Glaze",
+   "material": "stoneware_speckled",
+   "colors": [
+    "#f2eee6",
+    "#aab39f",
+    "#3a3b3d"
+   ]
+  }
+ ],
+ "hero": [
+  -0.4,
+  0.6,
+  1
+ ]
+}

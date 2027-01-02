@@ -1,0 +1,45 @@
+{
+ "key": "orange-juice",
+ "title": "Orange juice",
+ "title_a": "Orange juice",
+ "title_b": "with a straw",
+ "accent": "#9a5b34",
+ "text": "A slice of orange sits on the rim. The straw lifts out.",
+ "swatches": [
+  {
+   "label": "Juice",
+   "material": "juice_orange",
+   "colors": [
+    "#fb9a0c",
+    "#e2574c",
+    "#9fbf4a"
+   ]
+  },
+  {
+   "label": "Stripes",
+   "material": "stripe_teal",
+   "colors": [
+    "#2f7d76",
+    "#c9412a",
+    "#2a2a2c"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.35,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Lift the straw",
+   "back": "Put it back",
+   "node": "straw_lift",
+   "slide": [
+    0.0313,
+    0.14,
+    0.0075
+   ]
+  }
+ ]
+}

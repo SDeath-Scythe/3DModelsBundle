@@ -1,0 +1,33 @@
+{
+ "key": "speckled-cup",
+ "title": "Speckled cup",
+ "title_a": "Speckled cup",
+ "title_b": "stoneware, no handle",
+ "accent": "#9a5b34",
+ "text": "It is widest low down, where the glaze stops and the bare clay begins.",
+ "swatches": [
+  {
+   "label": "Glaze",
+   "material": "stoneware_speckled",
+   "colors": [
+    "#e3d8c3",
+    "#aab39f",
+    "#f3efe7"
+   ]
+  },
+  {
+   "label": "Bare clay",
+   "material": "clay_bare",
+   "colors": [
+    "#c9b290",
+    "#b98d6a",
+    "#8c8378"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.45,
+  1
+ ]
+}

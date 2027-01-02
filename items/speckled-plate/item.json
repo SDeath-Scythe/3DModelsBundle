@@ -1,0 +1,33 @@
+{
+ "key": "speckled-plate",
+ "title": "Speckled plate",
+ "title_a": "Speckled plate",
+ "title_b": "with a dark rim",
+ "accent": "#9a5b34",
+ "text": "The glaze thins out on the lip, so the brown clay shows.",
+ "swatches": [
+  {
+   "label": "Glaze",
+   "material": "stoneware_speckled",
+   "colors": [
+    "#f0ece3",
+    "#aab39f",
+    "#c9b290"
+   ]
+  },
+  {
+   "label": "Rim",
+   "material": "rim_brown",
+   "colors": [
+    "#5d4737",
+    "#2c2a29",
+    "#a8794f"
+   ]
+  }
+ ],
+ "hero": [
+  -0.4,
+  0.6,
+  1
+ ]
+}

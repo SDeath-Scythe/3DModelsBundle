@@ -1,0 +1,33 @@
+{
+ "key": "pasta-dish",
+ "title": "Pasta",
+ "title_a": "Pasta",
+ "title_b": "creamy, in a wide bowl",
+ "accent": "#9a5b34",
+ "text": "Tagliatelle turned into a nest, with shaved parmesan on top.",
+ "swatches": [
+  {
+   "label": "Pasta",
+   "material": "pasta_cream",
+   "colors": [
+    "#f0d9a0",
+    "#e9c77a",
+    "#c8d09a"
+   ]
+  },
+  {
+   "label": "Bowl",
+   "material": "stoneware_speckled",
+   "colors": [
+    "#f2eee6",
+    "#aab39f",
+    "#3a3b3d"
+   ]
+  }
+ ],
+ "hero": [
+  -0.4,
+  0.7,
+  1
+ ]
+}

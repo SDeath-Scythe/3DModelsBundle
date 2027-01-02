@@ -1,0 +1,24 @@
+{
+ "key": "serving-board",
+ "title": "Oak serving board",
+ "title_a": "Oak serving board",
+ "title_b": "with a stepped edge",
+ "accent": "#9a5b34",
+ "text": "A foot at each end leaves room for fingers under it.",
+ "swatches": [
+  {
+   "label": "Oak",
+   "material": "wood_oak",
+   "colors": [
+    "#f0e4ca",
+    "#c79f6c",
+    "#6d4a32"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.45,
+  1
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "slatted-screen",
+ "title": "Slatted screen",
+ "title_a": "Slatted screen",
+ "title_b": "between black posts",
+ "accent": "#9a5b34",
+ "text": "It stands on the low wall and hides the neighbours.",
+ "swatches": [
+  {
+   "label": "Boards",
+   "material": "wood_orange",
+   "colors": [
+    "#ffffff",
+    "#a98f7e",
+    "#7a5a48"
+   ]
+  },
+  {
+   "label": "Posts",
+   "material": "metal_black",
+   "colors": [
+    "#1d1d1e",
+    "#f1efea",
+    "#5b2d27"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.35,
+  1
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "key": "loaded-fries",
+ "title": "Loaded fries",
+ "title_a": "Loaded fries",
+ "title_b": "with sauce and herbs",
+ "accent": "#9a5b34",
+ "text": "Fries under orange sauce, white sauce, herbs and crisp onions.",
+ "swatches": [
+  {
+   "label": "Bowl",
+   "material": "stoneware_speckled",
+   "colors": [
+    "#a5a39e",
+    "#efeae0",
+    "#3a3b3d"
+   ]
+  },
+  {
+   "label": "Sauce",
+   "material": "sauce_orange",
+   "colors": [
+    "#e58a1f",
+    "#c9412a",
+    "#e8b84c"
+   ]
+  }
+ ],
+ "hero": [
+  -0.4,
+  0.7,
+  1
+ ]
+}

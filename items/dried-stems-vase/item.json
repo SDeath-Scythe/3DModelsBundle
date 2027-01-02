@@ -1,0 +1,33 @@
+{
+ "key": "dried-stems-vase",
+ "title": "Dried-stem vase",
+ "title_a": "Dried-stem vase",
+ "title_b": "with pampas plumes",
+ "accent": "#9a5b34",
+ "text": "The plumes need no water and last for years.",
+ "swatches": [
+  {
+   "label": "Clay",
+   "material": "clay_terracotta",
+   "colors": [
+    "#c98f72",
+    "#efece5",
+    "#3a3b3d"
+   ]
+  },
+  {
+   "label": "Plumes",
+   "material": "plume_cream",
+   "colors": [
+    "#e2cfa9",
+    "#f1e9da",
+    "#c9a0a0"
+   ]
+  }
+ ],
+ "hero": [
+  -0.4,
+  0.2,
+  1
+ ]
+}

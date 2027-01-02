@@ -1,0 +1,33 @@
+{
+ "key": "french-toast",
+ "title": "French toast",
+ "title_a": "French toast",
+ "title_b": "with berries and cream",
+ "accent": "#9a5b34",
+ "text": "Thick brioche under chopped pistachio, with vanilla ice cream beside it.",
+ "swatches": [
+  {
+   "label": "Plate",
+   "material": "china_white",
+   "colors": [
+    "#f3f0e8",
+    "#29292c",
+    "#aab39f"
+   ]
+  },
+  {
+   "label": "Ice cream",
+   "material": "ice_vanilla",
+   "colors": [
+    "#f6e8c4",
+    "#7a4a30",
+    "#e7a3a8"
+   ]
+  }
+ ],
+ "hero": [
+  -0.4,
+  0.7,
+  1
+ ]
+}

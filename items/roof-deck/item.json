@@ -1,0 +1,24 @@
+{
+ "key": "roof-deck",
+ "title": "Deck boards",
+ "title_a": "Deck boards",
+ "title_b": "brown, for the roof",
+ "accent": "#9a5b34",
+ "text": "Twelve rows with staggered joints. Sections fit together on every side.",
+ "swatches": [
+  {
+   "label": "Boards",
+   "material": "wood_deck",
+   "colors": [
+    "#ab9c78",
+    "#e0c6ae",
+    "#7a6a60"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.6,
+  1
+ ]
+}

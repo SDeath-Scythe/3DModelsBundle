@@ -1,0 +1,45 @@
+{
+ "key": "chip-pail",
+ "title": "Small metal pail",
+ "title_a": "Small metal pail",
+ "title_b": "a bucket for chips",
+ "accent": "#9a5b34",
+ "text": "The chips come in it. The wire handle folds down.",
+ "swatches": [
+  {
+   "label": "Steel",
+   "material": "steel_brushed",
+   "colors": [
+    "#b9babb",
+    "#c89d52",
+    "#3a3b3d"
+   ]
+  },
+  {
+   "label": "Paper",
+   "material": "paper_cream",
+   "colors": [
+    "#efe3cb",
+    "#ffffff",
+    "#2f2f30"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.45,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Fold the handle down",
+   "back": "Lift the handle",
+   "node": "handle_turn",
+   "turn": [
+    130,
+    0,
+    0
+   ]
+  }
+ ]
+}

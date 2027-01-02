@@ -1,0 +1,45 @@
+{
+ "key": "glass-teapot",
+ "title": "Glass teapot",
+ "title_a": "Glass teapot",
+ "title_b": "with tea and mint",
+ "accent": "#9a5b34",
+ "text": "The mint shows through the tea. The lid lifts off.",
+ "swatches": [
+  {
+   "label": "Tea",
+   "material": "tea_amber",
+   "colors": [
+    "#d08a00",
+    "#6b2c10",
+    "#9aa33a"
+   ]
+  },
+  {
+   "label": "Lid rim",
+   "material": "steel_brushed",
+   "colors": [
+    "#b9babb",
+    "#c89d52",
+    "#232324"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.4,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Lift the lid",
+   "back": "Put it back",
+   "node": "lid",
+   "slide": [
+    0,
+    0.055,
+    0
+   ]
+  }
+ ]
+}
