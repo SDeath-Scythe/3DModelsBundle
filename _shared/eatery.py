@@ -28,6 +28,7 @@ walnut = lambda c="#ffffff": mat("wood_walnut", c, .42, tex="wood_walnut.jpg", n
 teak = lambda c="#a98f7e": mat("wood_teak", c, .58, tex="wood_honey.jpg")
 lime = lambda c="#ffffff": mat("limewash_grey", c, .90, tex="limewash.jpg")
 beton = lambda c="#ffffff": mat("concrete_polished", c, .30, tex="concrete.jpg", coat=.25)
+sheer = lambda al=.06: mat("glass_thin", "#b4c2c0", .03, alpha=al)                                      # clear glass with something to see behind it
 clay = lambda c="#efe9de": mat("stoneware_speckled", c, .38, tex="speckle.jpg", coat=.2)            # cups, jugs and plates
 
 _lathe = lathe
@@ -161,7 +162,36 @@ def pebbles(name, x0, x1, y0, y1, z, r, n, root, m, seed=1, keep=None, sub=1):
         if sub == 1:
             for v in b.verts: v.co *= rnd.uniform(.97, 1.03)
         bm_join(bm, b, Matrix.Translation((x, y, z + rnd.uniform(-.2, .35) * r)) @ Matrix.Rotation(rnd.uniform(0, 6.3), 4, "Z") @ Matrix.Rotation(rnd.uniform(-.4, .4), 4, "X") @ Matrix.Diagonal((s * 1.25, s, s * .7, 1)))
-    return from_bm(name, bm, root, m, smooth=180)
+    return one_uv(bm, name, root, m, smooth=180)
+
+
+def stones(name, x0, x1, y0, y1, z, r, root, m, seed=1, keep=None, gap=1.9, layers=2, tries=9000):
+    """A bed of flat rounded stones of about radius r that lie beside each other. gap = smallest distance between two middles, in radii; the second layer fills the holes."""
+    rnd = random.Random(seed); bm = bmesh.new(); first = []
+    for l in range(layers):
+        g = gap * r * (1 if l == 0 else 1.45); cell = {}; k = 9
+        for _ in range(tries):
+            x, y = rnd.uniform(x0, x1), rnd.uniform(y0, y1); c = (int(x // g), int(y // g))
+            if keep and not keep(x, y): continue
+            if any((x - p) ** 2 + (y - q) ** 2 < g * g for i in (-1, 0, 1) for j in (-1, 0, 1) for p, q in cell.get((c[0] + i, c[1] + j), ())): continue
+            if l and any((x - p) ** 2 + (y - q) ** 2 < (1.30 * r) ** 2 for p, q in first): continue
+            if not l: first.append((x, y))
+            cell.setdefault(c, []).append((x, y)); s = r * rnd.uniform(.85, 1.15); w, h = s * rnd.uniform(.72, .95), s * rnd.uniform(.42, .58); a = rnd.uniform(0, 6.3); zz = z + l * r * .50; lean = rnd.uniform(-.14, .14)
+            M = Matrix.Translation((x, y, zz)) @ Matrix.Rotation(a, 4, "Z") @ Matrix.Rotation(lean, 4, "X"); f = [rnd.uniform(.93, 1.07) for _ in range(k)]
+            R = [[bm.verts.new(M @ Vector((s * q * f[i] * math.cos(6.2832 * i / k), w * q * f[i] * math.sin(6.2832 * i / k), h * u))) for i in range(k)] for q, u in ((.86, -.45), (1, .05), (.78, .68))]; top_ = bm.verts.new(M @ Vector((0, 0, h)))
+            for A, B in zip(R, R[1:]):
+                for i in range(k): bm.faces.new((A[i], A[(i + 1) % k], B[(i + 1) % k], B[i]))
+            for i in range(k): bm.faces.new((R[-1][i], R[-1][(i + 1) % k], top_))
+            bm.faces.new(R[0][::-1])
+    return one_uv(bm, name, root, m, smooth=75)
+
+
+def one_uv(bm, name, root, m, s=1.0, **k):
+    """Small plain parts such as leaves, stones and lights: one place in the picture for each corner keeps the file small."""
+    lay = bm.loops.layers.uv.get("UVMap") or bm.loops.layers.uv.new("UVMap")
+    for f in bm.faces:
+        for l in f.loops: c = l.vert.co; l[lay].uv = (c.x / s + c.z * .31 / s, c.y / s + c.z * .83 / s)
+    return from_bm(name, bm, root, m, keep_uv=True, **k)
 
 
 def blades(bm, c, n, h, lean, w, rnd, seg=4, spread=.05):
@@ -273,3 +303,37 @@ def turned(name, prof, root, m, n=64, loc=(0, 0, 0), axis="z", reps=(1, 1), swap
             f = bm.faces.new([q[0] for q in c])
             for l, q in zip(f.loops, c): u = (q[1] / n * reps[0], D[q[2]] / D[-1] * reps[1]); l[uv].uv = u[::-1] if swap else u
     return from_bm(name, bm, root, m, loc=loc, smooth=smooth, keep_uv=True, **k)
+
+
+def aim(ob, p, d):
+    """Turns a part that was drawn upright so that it points along d from the place p."""
+    ob.data.transform(Matrix.Translation(p) @ Vector(d).to_track_quat("Z", "Y").to_matrix().to_4x4()); return ob
+
+
+def wrap(ob, r):
+    """Bends a flat part that faces the front round an upright cylinder of radius r."""
+    for v in ob.data.vertices: a, q = v.co.x / r, r - v.co.y; v.co = Vector((q * math.sin(a), -q * math.cos(a), v.co.z))
+    return ob
+
+
+LONG = [(0, 0), (.20, .16), (.52, .21), (.82, .11), (1, 0)]                                      # outlines of half a leaf: how far along, how far out
+IVY = [(0, 0), (-.06, .30), (.20, .52), (.36, .27), (.64, .33), (1, 0)]
+
+
+def bm_leaf(bm, p, out, L, shape=LONG, fold=.10, bend=.12, twist=0.0):
+    """One leaf that starts at p and points along out. It folds along the middle and its tip bends down."""
+    d = Vector(out).normalized(); s = d.cross(Vector((0, 0, 1))); s = s.normalized() if s.length > 1e-3 else Vector((1, 0, 0)); s = Matrix.Rotation(twist, 3, d) @ s; u = s.cross(d); u = u if u.z > 0 else -u; p = Vector(p)
+    at = lambda a, b: p + d * a * L + s * b * L + u * L * (fold * abs(b) * 2 - bend * a * a)
+    mid = bm.verts.new(at(.42, 0)); R = [bm.verts.new(at(a, b)) for a, b in shape] + [bm.verts.new(at(a, -b)) for a, b in shape[-2:0:-1]]
+    for i in range(len(R)): bm.faces.new((mid, R[i], R[(i + 1) % len(R)]))
+
+
+def rib_line(path, pitch, depth, seg=6):
+    """Half-round ribs along a path: path(s) gives the place and the outward direction s metres along. Starts and ends in a groove."""
+    def line(length):
+        n = round(length / pitch); o = []
+        for i in range(n):
+            for j in range(seg + (i == n - 1)):
+                u = j / seg * 2 - 1; p, d = path((i + j / seg) * length / n); o.append(tuple(Vector(p) - Vector(d) * depth * (1 - math.sqrt(max(0, 1 - (u * .97) ** 2)))))
+        return o
+    return line

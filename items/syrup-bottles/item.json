@@ -1,0 +1,71 @@
+{
+ "key": "syrup-bottles",
+ "title": "Syrup bottles",
+ "title_a": "Syrup bottles",
+ "title_b": "four, each with a pump",
+ "accent": "#9a5b34",
+ "text": "Vanilla, caramel, hazelnut and rose. The pumps press down.",
+ "swatches": [
+  {
+   "label": "Label",
+   "material": "paper_white",
+   "colors": [
+    "#f6efe0",
+    "#ffffff",
+    "#d9c3a0"
+   ]
+  },
+  {
+   "label": "Pumps",
+   "material": "pump_black",
+   "colors": [
+    "#232324",
+    "#b9babb",
+    "#c8a24a"
+   ]
+  }
+ ],
+ "hero": [
+  -0.4,
+  0.3,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Press the pumps",
+   "back": "Let them go",
+   "node": "pump_1",
+   "slide": [
+    0,
+    -0.02,
+    0
+   ],
+   "also": [
+    {
+     "node": "pump_2",
+     "slide": [
+      0,
+      -0.02,
+      0
+     ]
+    },
+    {
+     "node": "pump_3",
+     "slide": [
+      0,
+      -0.02,
+      0
+     ]
+    },
+    {
+     "node": "pump_4",
+     "slide": [
+      0,
+      -0.02,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

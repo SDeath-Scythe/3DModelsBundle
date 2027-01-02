@@ -1,0 +1,56 @@
+{
+ "key": "blender",
+ "title": "Blender",
+ "title_a": "Blender",
+ "title_b": "for shakes and iced drinks",
+ "accent": "#9a5b34",
+ "text": "The jug lifts off and the dial turns.",
+ "swatches": [
+  {
+   "label": "Base",
+   "material": "body_black",
+   "colors": [
+    "#232325",
+    "#d8d3c8",
+    "#8a2f2a",
+    "#5d6f5a"
+   ]
+  },
+  {
+   "label": "Jug",
+   "material": "glass_thin",
+   "colors": [
+    "#b4c2c0",
+    "#d8c9a8",
+    "#9fb4b8"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.3,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Lift the jug",
+   "back": "Put it back",
+   "node": "jug",
+   "slide": [
+    0,
+    0.16,
+    0
+   ]
+  },
+  {
+   "label": "Turn the dial",
+   "back": "Turn it back",
+   "node": "dial",
+   "turn": [
+    0,
+    0,
+    -90
+   ]
+  }
+ ]
+}

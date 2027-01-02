@@ -1,0 +1,34 @@
+{
+ "key": "order-counter",
+ "title": "Ribbed order counter",
+ "title_a": "Order counter",
+ "title_b": "upright ribs and a stone top",
+ "accent": "#9a5b34",
+ "text": "One section of 1.2 m, with shelves on the staff side.",
+ "swatches": [
+  {
+   "label": "Ribs",
+   "material": "paint_white",
+   "colors": [
+    "#ece6da",
+    "#c9b296",
+    "#8f9a8a",
+    "#5b2d27"
+   ]
+  },
+  {
+   "label": "Top",
+   "material": "stone_grey",
+   "colors": [
+    "#d9d4ca",
+    "#3c3a38",
+    "#efe9df"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.35,
+  1
+ ]
+}

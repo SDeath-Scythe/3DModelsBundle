@@ -1,0 +1,33 @@
+{
+ "key": "cup-stack",
+ "title": "Stacked cups",
+ "title_a": "Stacked cups",
+ "title_b": "three towers and the saucers",
+ "accent": "#9a5b34",
+ "text": "They wait beside the coffee machine.",
+ "swatches": [
+  {
+   "label": "Sand cups",
+   "material": "cup_sand",
+   "colors": [
+    "#cdb596",
+    "#2f2f30",
+    "#b9babb"
+   ]
+  },
+  {
+   "label": "Sage cups",
+   "material": "cup_sage",
+   "colors": [
+    "#9aa590",
+    "#c98f7a",
+    "#5d6f86"
+   ]
+  }
+ ],
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ]
+}

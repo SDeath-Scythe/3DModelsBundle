@@ -4,7 +4,7 @@ Metres, Z up, item stands on z=0, centred in plan, front faces Blender -Y
 (which becomes +Z in three.js). Every item is one root empty with named parts.
 """
 import bpy, bmesh, math, os, sys, json, argparse, random
-from mathutils import Vector, Matrix, noise
+from mathutils import Vector, Matrix, Euler, noise
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TEX = os.path.join(HERE, "textures")
@@ -614,7 +614,8 @@ def outward(*names):
 
 def finish(a, details, exposure=-0.35, hero=None, views=None, lift=0):
     """details: {'02_closeup_x': dict(direction=, box=((lo),(hi)), lens=)}. Saves .blend, GLB, renders.
-    lift floats a wall or ceiling item above the studio floor, in item radii."""
+    lift floats a wall or ceiling item above the studio floor, in item radii.
+    A view with pose=(0,) shows the item after the first move in its item.json."""
     sc = bpy.context.scene
     key = sc["item"]
     lo, hi = bounds()
@@ -632,7 +633,9 @@ def finish(a, details, exposure=-0.35, hero=None, views=None, lift=0):
         V["01_hero_three_quarter"]["direction"] = hero
     V.update(details)
     V.update(views or {})
-    cams = {k: camera(k, lo, hi, **v) for k, v in sorted(V.items())}
+    global POSES
+    POSES = {k: v["pose"] for k, v in V.items() if "pose" in v}
+    cams = {k: camera(k, lo, hi, **{i: j for i, j in v.items() if i != "pose"}) for k, v in sorted(V.items())}
     sc.camera = cams["01_hero_three_quarter"]
     glb = os.path.join(a.out, key + ".glb")
     lc = bpy.context.view_layer.layer_collection.children[key]
@@ -648,6 +651,19 @@ def finish(a, details, exposure=-0.35, hero=None, views=None, lift=0):
     json.dump(dict(key=key, w=round(d.x, 3), d=round(d.y, 3), h=round(d.z, 3), tris=tris), open(os.path.join(a.out, key + ".json"), "w"))
     if not a.no_render:
         render(a)
+
+
+POSES = {}
+
+
+def posed(a, moves):
+    """Put moving parts where the moves of item.json take them (that file uses y up). Returns what puts them back."""
+    M = json.load(open(os.path.join(a.out, "item.json")))["moves"]; old = []
+    for m in [p for i in moves for p in [M[i]] + M[i].get("also", [])]:
+        o = bpy.data.objects[m["node"]]; old.append((o, o.location.copy(), o.rotation_euler.copy()))
+        if "slide" in m: x, y, z = m["slide"]; o.location += o.rotation_euler.to_matrix() @ Vector((x, -z, y)) if o.parent is None else Vector((x, -z, y))
+        if "turn" in m: x, y, z = (math.radians(q) for q in m["turn"]); o.rotation_euler = (o.rotation_euler.to_matrix() @ Euler((x, -z, y)).to_matrix()).to_euler()
+    return old
 
 
 def render(a):
@@ -674,11 +690,13 @@ def render(a):
     for k, c in cams.items():
         if want and not any(k.startswith(v) for v in want):
             continue
+        old = posed(a, POSES[k]) if k in POSES else []
         sc.camera = c
         sc.render.image_settings.file_format = "JPEG"
         sc.render.image_settings.quality = 92
         sc.render.filepath = os.path.join(rd, k + ".jpg")
         bpy.ops.render.render(write_still=True)
+        for o, l, r in old: o.location, o.rotation_euler = l, r
     if not want:
         montage(rd)
 

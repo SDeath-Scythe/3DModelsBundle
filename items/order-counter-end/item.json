@@ -1,0 +1,34 @@
+{
+ "key": "order-counter-end",
+ "title": "Order counter corner",
+ "title_a": "Counter corner",
+ "title_b": "the ribs run round",
+ "accent": "#9a5b34",
+ "text": "It joins two lines of counter with a soft quarter round.",
+ "swatches": [
+  {
+   "label": "Ribs",
+   "material": "paint_white",
+   "colors": [
+    "#ece6da",
+    "#c9b296",
+    "#8f9a8a",
+    "#5b2d27"
+   ]
+  },
+  {
+   "label": "Top",
+   "material": "stone_grey",
+   "colors": [
+    "#d9d4ca",
+    "#3c3a38",
+    "#efe9df"
+   ]
+  }
+ ],
+ "hero": [
+  -1,
+  0.45,
+  1
+ ]
+}

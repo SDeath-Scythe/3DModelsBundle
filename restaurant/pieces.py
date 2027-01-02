@@ -82,13 +82,13 @@ service-station|Waiter station|cabinet with shelves for plates, glasses and menu
 garden-wall|White courtyard wall|high plastered outside wall with a cap
 folding-roof|Folding fabric roof|pleated cream fabric that hangs between two tracks
 lit-tree|Tree with fairy lights|tree in a round bed of pebbles
-hanging-ivy|Hanging ivy|trailing greens for high on a wall
+hanging-ivy|Hanging ivy|ivy strands that hang from a wire between two ceiling hooks
 star-lamp|Hanging star|small lit star
 stacked-fountain|Stacked-stone fountain|water running over layers of stone
 round-stage|Curved stage|low white stage with a rounded front
 arch-light|Lit arch|arch of light that stands on the stage, in three sizes
 microphone-stand|Microphone stand|microphone on a round-foot stand
-round-rug|Round rug|cream woven rug"""),
+round-rug|Round rug|cream rope rug with a sand-colored ring"""),
  ('Counter', """
 order-counter|Ribbed order counter|counter section with upright ribs and a stone top
 order-counter-end|Order counter corner|corner piece for the counter

@@ -1,0 +1,34 @@
+{
+ "key": "star-lamp",
+ "title": "Hanging star",
+ "title_a": "Hanging star",
+ "title_b": "a thin outline of light",
+ "accent": "#9a5b34",
+ "text": "Only the outline glows, on a fine cord.",
+ "swatches": [
+  {
+   "label": "Light",
+   "material": "light_warm",
+   "colors": [
+    "#fff1d6",
+    "#ffd9a0",
+    "#ffc0a0",
+    "#bfe0ff"
+   ]
+  },
+  {
+   "label": "Frame",
+   "material": "paint_white",
+   "colors": [
+    "#f1efea",
+    "#c8a24a",
+    "#2a2a2b"
+   ]
+  }
+ ],
+ "hero": [
+  -0.45,
+  -0.1,
+  1
+ ]
+}

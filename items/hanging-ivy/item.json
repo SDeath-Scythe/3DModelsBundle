@@ -1,0 +1,25 @@
+{
+ "key": "hanging-ivy",
+ "title": "Hanging ivy",
+ "title_a": "Hanging ivy",
+ "title_b": "green strands from a wire",
+ "accent": "#9a5b34",
+ "text": "It hangs from a wire on two hooks, above the tables.",
+ "swatches": [
+  {
+   "label": "Leaves",
+   "material": "leaf_green",
+   "colors": [
+    "#4f7a36",
+    "#7f9a4a",
+    "#3a5a34",
+    "#c9d6a0"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  -0.1,
+  1
+ ]
+}

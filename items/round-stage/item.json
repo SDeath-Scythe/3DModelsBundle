@@ -1,0 +1,34 @@
+{
+ "key": "round-stage",
+ "title": "Curved stage",
+ "title_a": "Curved stage",
+ "title_b": "low, with a round front",
+ "accent": "#9a5b34",
+ "text": "Two people fit, with a guitar. One curved step leads up.",
+ "swatches": [
+  {
+   "label": "Sides",
+   "material": "plaster_white",
+   "colors": [
+    "#f0eee8",
+    "#d8b7a4",
+    "#a9b0a2",
+    "#3a3a3c"
+   ]
+  },
+  {
+   "label": "Top",
+   "material": "stone_grey",
+   "colors": [
+    "#aaa69d",
+    "#ffffff",
+    "#8a5a3c"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.5,
+  1
+ ]
+}

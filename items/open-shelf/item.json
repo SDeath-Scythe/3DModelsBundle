@@ -1,0 +1,37 @@
+{
+ "key": "open-shelf",
+ "title": "Open wall shelf",
+ "title_a": "Open wall shelf",
+ "title_b": "oak, with nothing to see below",
+ "accent": "#9a5b34",
+ "text": "One board. Put cups, glasses and plants on it.",
+ "swatches": [
+  {
+   "label": "Board",
+   "material": "wood_oak",
+   "colors": [
+    "#c79f6c",
+    "#7a4f32",
+    "#3a2f28",
+    "#e4d3b6"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  -0.1,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Slide the board off",
+   "back": "Slide it back",
+   "node": "board_part",
+   "slide": [
+    0,
+    0,
+    0.2
+   ]
+  }
+ ]
+}

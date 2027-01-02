@@ -2,7 +2,7 @@
 
 A two-floor restaurant with a terrace, a courtyard and a roof deck, made from separate pieces that are all in [items](../items).
 
-**69 of 115 new pieces are done.** It also uses 71 pieces that were already in this repo.
+**89 of 115 new pieces are done.** It also uses 71 pieces that were already in this repo.
 
 ![Blueprint](blueprint/blueprint.jpg)
 
@@ -102,35 +102,35 @@ A two-floor restaurant with a terrace, a courtyard and a roof deck, made from se
 | ✅ | [Large leafy pot plant](../items/monstera-pot) | Split-leaf plant in a pale pot |
 | ✅ | [Waiter station](../items/service-station) | Cabinet with shelves for plates, glasses and menus |
 
-### Courtyard (0 of 10)
+### Courtyard (10 of 10)
 
 | Done | Piece | What it is |
 |---|---|---|
-| ⬜ | White courtyard wall | High plastered outside wall with a cap |
-| ⬜ | Folding fabric roof | Pleated cream fabric that hangs between two tracks |
-| ⬜ | Tree with fairy lights | Tree in a round bed of pebbles |
-| ⬜ | Hanging ivy | Trailing greens for high on a wall |
-| ⬜ | Hanging star | Small lit star |
-| ⬜ | Stacked-stone fountain | Water running over layers of stone |
-| ⬜ | Curved stage | Low white stage with a rounded front |
-| ⬜ | Lit arch | Arch of light that stands on the stage, in three sizes |
-| ⬜ | Microphone stand | Microphone on a round-foot stand |
-| ⬜ | Round rug | Cream woven rug |
+| ✅ | [White courtyard wall](../items/garden-wall) | High plastered outside wall with a cap |
+| ✅ | [Folding fabric roof](../items/folding-roof) | Pleated cream fabric that hangs between two tracks |
+| ✅ | [Tree with fairy lights](../items/lit-tree) | Tree in a round bed of pebbles |
+| ✅ | [Hanging ivy](../items/hanging-ivy) | Ivy strands that hang from a wire between two ceiling hooks |
+| ✅ | [Hanging star](../items/star-lamp) | Small lit star |
+| ✅ | [Stacked-stone fountain](../items/stacked-fountain) | Water running over layers of stone |
+| ✅ | [Curved stage](../items/round-stage) | Low white stage with a rounded front |
+| ✅ | [Lit arch](../items/arch-light) | Arch of light that stands on the stage, in three sizes |
+| ✅ | [Microphone stand](../items/microphone-stand) | Microphone on a round-foot stand |
+| ✅ | [Round rug](../items/round-rug) | Cream rope rug with a sand-colored ring |
 
-### Counter (0 of 10)
+### Counter (10 of 10)
 
 | Done | Piece | What it is |
 |---|---|---|
-| ⬜ | Ribbed order counter | Counter section with upright ribs and a stone top |
-| ⬜ | Order counter corner | Corner piece for the counter |
-| ⬜ | Cake display case | Lit glass case with shelves |
-| ⬜ | QR menu stand | Small table stand with a made-up code |
-| ⬜ | Syrup bottles | Row of bottles with pumps |
-| ⬜ | Stacked cups | Cups ready beside the coffee machine |
-| ⬜ | Open wall shelf | Wood shelf on hidden brackets |
-| ⬜ | Blender | Jug blender for smoothies |
-| ⬜ | Citrus press | Hand press for orange juice |
-| ⬜ | Bill tray | Small tray with a bill folder |
+| ✅ | [Ribbed order counter](../items/order-counter) | Counter section with upright ribs and a stone top |
+| ✅ | [Order counter corner](../items/order-counter-end) | Corner piece for the counter |
+| ✅ | [Cake display case](../items/cake-case) | Lit glass case with shelves |
+| ✅ | [QR menu stand](../items/qr-stand) | Small table stand with a made-up code |
+| ✅ | [Syrup bottles](../items/syrup-bottles) | Row of bottles with pumps |
+| ✅ | [Stacked cups](../items/cup-stack) | Cups ready beside the coffee machine |
+| ✅ | [Open wall shelf](../items/open-shelf) | Wood shelf on hidden brackets |
+| ✅ | [Blender](../items/blender) | Jug blender for smoothies |
+| ✅ | [Citrus press](../items/citrus-press) | Hand press for orange juice |
+| ✅ | [Bill tray](../items/bill-tray) | Small tray with a bill folder |
 
 ### Tableware (0 of 13)
 

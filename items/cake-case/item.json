@@ -1,0 +1,47 @@
+{
+ "key": "cake-case",
+ "title": "Cake display case",
+ "title_a": "Cake case",
+ "title_b": "glass, warm light, sliding doors",
+ "accent": "#9a5b34",
+ "text": "Cakes, tarts and croissants. The doors slide at the back.",
+ "swatches": [
+  {
+   "label": "Base",
+   "material": "paint_white",
+   "colors": [
+    "#ece6da",
+    "#3a3a3c",
+    "#c9b296",
+    "#8f9a8a"
+   ]
+  },
+  {
+   "label": "Berries",
+   "material": "cake_berry",
+   "colors": [
+    "#a8324a",
+    "#5a3320",
+    "#e0a94a",
+    "#7f9a4a"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.35,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Slide a door open",
+   "back": "Close the door",
+   "node": "door_left",
+   "slide": [
+    0.545,
+    0,
+    0
+   ]
+  }
+ ]
+}

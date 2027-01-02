@@ -1,0 +1,34 @@
+{
+ "key": "qr-stand",
+ "title": "QR menu stand",
+ "title_a": "QR menu stand",
+ "title_b": "clear, with a white card",
+ "accent": "#9a5b34",
+ "text": "The code is a made-up pattern, so it opens nothing.",
+ "swatches": [
+  {
+   "label": "Print",
+   "material": "print_ink",
+   "colors": [
+    "#8a3b2a",
+    "#1f1f20",
+    "#3d5a46",
+    "#2c4a6a"
+   ]
+  },
+  {
+   "label": "Card",
+   "material": "paper_white",
+   "colors": [
+    "#fbf9f4",
+    "#efe3cf",
+    "#2a2a2b"
+   ]
+  }
+ ],
+ "hero": [
+  -0.45,
+  0.35,
+  1
+ ]
+}

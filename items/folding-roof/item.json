@@ -1,0 +1,34 @@
+{
+ "key": "folding-roof",
+ "title": "Folding fabric roof",
+ "title_a": "Folding roof",
+ "title_b": "cream cloth on two tracks",
+ "accent": "#9a5b34",
+ "text": "The cloth hangs over bars and folds together at the back.",
+ "swatches": [
+  {
+   "label": "Fabric",
+   "material": "canvas_cream",
+   "colors": [
+    "#efe8d6",
+    "#ffffff",
+    "#cdb79a",
+    "#a9b0a2"
+   ]
+  },
+  {
+   "label": "Tracks",
+   "material": "paint_white",
+   "colors": [
+    "#f1efea",
+    "#3a3a3c",
+    "#b9babb"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  -0.45,
+  1
+ ]
+}

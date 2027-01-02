@@ -1,0 +1,46 @@
+{
+ "key": "bill-tray",
+ "title": "Bill tray",
+ "title_a": "Bill tray",
+ "title_b": "with the receipt and two mints",
+ "accent": "#9a5b34",
+ "text": "The folder opens to show the receipt.",
+ "swatches": [
+  {
+   "label": "Folder",
+   "material": "leather_green",
+   "colors": [
+    "#33443a",
+    "#5b2d27",
+    "#2a2a2b",
+    "#c19a6b"
+   ]
+  },
+  {
+   "label": "Tray",
+   "material": "wood_oak",
+   "colors": [
+    "#c79f6c",
+    "#7a4f32",
+    "#3a2f28"
+   ]
+  }
+ ],
+ "hero": [
+  -0.45,
+  0.7,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Open the folder",
+   "back": "Close the folder",
+   "node": "cover",
+   "turn": [
+    0,
+    0,
+    154
+   ]
+  }
+ ]
+}

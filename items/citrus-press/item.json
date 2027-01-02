@@ -1,0 +1,55 @@
+{
+ "key": "citrus-press",
+ "title": "Citrus press",
+ "title_a": "Citrus press",
+ "title_b": "one pull for each half orange",
+ "accent": "#9a5b34",
+ "text": "The lever brings the bell down onto the cone.",
+ "swatches": [
+  {
+   "label": "Frame",
+   "material": "frame_cream",
+   "colors": [
+    "#e7dcc6",
+    "#2a2a2b",
+    "#8a2f2a",
+    "#7f8f7a"
+   ]
+  },
+  {
+   "label": "Bell and bowl",
+   "material": "steel_brushed",
+   "colors": [
+    "#b9babb",
+    "#c8a24a"
+   ]
+  }
+ ],
+ "hero": [
+  -0.75,
+  0.3,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Pull the lever",
+   "back": "Lift the lever",
+   "node": "lever",
+   "turn": [
+    62,
+    0,
+    0
+   ],
+   "also": [
+    {
+     "node": "ram",
+     "slide": [
+      0,
+      -0.074,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

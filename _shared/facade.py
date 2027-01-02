@@ -65,10 +65,10 @@ def window(prefix, x0, x1, z0, z1, root, nx=1, nz=1, y=.12, b=.045, parent=None,
     box(f"{prefix}_glass", (x1 - x0 - 2 * b + .012, .012, z1 - z0 - 2 * b + .012), ((x0 + x1) / 2, y + .040, (z0 + z1) / 2), root, g, bevel=0, parent=parent)
 
 
-def cut(ob, shapes, y0, y1):
-    """Cut shapes ([(x, z), ...] outlines) right through a wall."""
+def cut(ob, shapes, y0, y1, plane="xz"):
+    """Cut shapes ([(x, z), ...] outlines) right through a wall. With plane="xy" the shapes lie flat and the cut runs upwards."""
     bm = bmesh.new()
-    for s in shapes: bm_prism(bm, s, y0, y1)
+    for s in shapes: bm_prism(bm, s, y0, y1, plane=plane)
     bmesh.ops.recalc_face_normals(bm, faces=bm.faces); box_uv(bm, 1.2)
     me = bpy.data.meshes.new("cutter"); bm.to_mesh(me); bm.free()
     c = bpy.data.objects.new("cutter", me); bpy.context.scene.collection.objects.link(c)

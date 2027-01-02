@@ -1,0 +1,34 @@
+{
+ "key": "arch-light",
+ "title": "Lit arch",
+ "title_a": "Lit arches",
+ "title_b": "three sizes, one behind the other",
+ "accent": "#9a5b34",
+ "text": "The smallest stands at the back. Together they frame the stage.",
+ "swatches": [
+  {
+   "label": "Light",
+   "material": "light_warm",
+   "colors": [
+    "#ffe2b8",
+    "#ffffff",
+    "#ffb56b",
+    "#9fd0ff"
+   ]
+  },
+  {
+   "label": "Frame",
+   "material": "paint_white",
+   "colors": [
+    "#f1efea",
+    "#2a2a2b",
+    "#c8a24a"
+   ]
+  }
+ ],
+ "hero": [
+  -0.55,
+  0.15,
+  1
+ ]
+}

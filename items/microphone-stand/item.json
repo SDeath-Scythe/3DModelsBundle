@@ -1,0 +1,45 @@
+{
+ "key": "microphone-stand",
+ "title": "Microphone stand",
+ "title_a": "Microphone stand",
+ "title_b": "ready for live evenings",
+ "accent": "#9a5b34",
+ "text": "The arm tilts on its joint. The cable winds down the stand.",
+ "swatches": [
+  {
+   "label": "Stand",
+   "material": "metal_black",
+   "colors": [
+    "#1d1d1e",
+    "#b9babb",
+    "#8a6a3a"
+   ]
+  },
+  {
+   "label": "Grille",
+   "material": "steel_brushed",
+   "colors": [
+    "#9a9c9e",
+    "#c8a24a",
+    "#3a3a3c"
+   ]
+  }
+ ],
+ "hero": [
+  -0.35,
+  0.2,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Lower the arm",
+   "back": "Raise the arm",
+   "node": "arm",
+   "turn": [
+    0,
+    0,
+    -28
+   ]
+  }
+ ]
+}

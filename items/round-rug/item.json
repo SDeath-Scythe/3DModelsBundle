@@ -1,0 +1,35 @@
+{
+ "key": "round-rug",
+ "title": "Round rug",
+ "title_a": "Round rug",
+ "title_b": "wound from cream rope",
+ "accent": "#9a5b34",
+ "text": "2 m across, for the floor in front of the stage or a corner of the lounge.",
+ "swatches": [
+  {
+   "label": "Wool",
+   "material": "wool_loop",
+   "colors": [
+    "#f0e9db",
+    "#cdb79a",
+    "#a9b0a2",
+    "#c98f7a"
+   ]
+  },
+  {
+   "label": "Ring",
+   "material": "wool_ring",
+   "colors": [
+    "#cdb08a",
+    "#8f9a8a",
+    "#5b2d27",
+    "#2a2a2b"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.75,
+  1
+ ]
+}

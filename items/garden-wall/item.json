@@ -1,0 +1,34 @@
+{
+ "key": "garden-wall",
+ "title": "White courtyard wall",
+ "title_a": "Courtyard wall",
+ "title_b": "high and white",
+ "accent": "#9a5b34",
+ "text": "One section of 2.4 m. Sections side by side make the whole courtyard.",
+ "swatches": [
+  {
+   "label": "Plaster",
+   "material": "render_white",
+   "colors": [
+    "#eeebe4",
+    "#e2d3bd",
+    "#d6d8d2",
+    "#d9b9a2"
+   ]
+  },
+  {
+   "label": "Cap",
+   "material": "stone_grey",
+   "colors": [
+    "#d3cfc7",
+    "#8f8b84",
+    "#b98a72"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.1,
+  1
+ ]
+}

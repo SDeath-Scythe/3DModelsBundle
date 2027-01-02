@@ -1,0 +1,44 @@
+{
+ "key": "lit-tree",
+ "title": "Tree with fairy lights",
+ "title_a": "Tree with lights",
+ "title_b": "in a round pebble bed",
+ "accent": "#9a5b34",
+ "text": "Strings of small warm lights run along the branches.",
+ "swatches": [
+  {
+   "label": "Leaves",
+   "material": "leaf_green",
+   "colors": [
+    "#3d5a30",
+    "#6f8a3c",
+    "#8a9a4a",
+    "#b0623a"
+   ]
+  },
+  {
+   "label": "Lights",
+   "material": "light_warm",
+   "colors": [
+    "#ffd9a0",
+    "#ffffff",
+    "#ffb56b",
+    "#9fd0ff"
+   ]
+  },
+  {
+   "label": "Pebbles",
+   "material": "stone_pebble",
+   "colors": [
+    "#dcd6ca",
+    "#8f8b84",
+    "#b9a184"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.12,
+  1
+ ]
+}
