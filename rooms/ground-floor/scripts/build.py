@@ -50,6 +50,9 @@ def ground(R):
         # the middle of the hall
         R.put("rug", 0, -2.35); R.put("round-table", 0, -2.35, .014); R.put("bud-vase", 0, -2.35, .735)
         R.put("tea-trolley", XL + .45, -4.75, 0, 90)
+        # people: a receptionist, a guest who has just arrived, one who waits and one with a phone
+        R.put("person-receptionist", X - .48, .02); R.put("person-guest-arriving", X - .30, -1.62, 0, 172); R.put("suitcase", X - .66, -1.72, 0, 172)
+        R.put("person-guest-dishdasha", 1.55, -1.75, 0, -52); R.put("person-guest-phone", -7.15 + .62, -2.45 - .105)
         # entrance
         R.put("luggage-cart", 2.05, -4.95, 0, 90)
         R.put("floor-bin", 1.45, -6.05)
@@ -73,6 +76,7 @@ def ground(R):
             for y in (-4.94, -2.42):
                 if (x, y) == (11.40, -2.42): continue
                 laid_table(R, x, y, k, k in (1, 2, 5)); k += 1
+        R.put("person-waiter", 7.88, -1.42, 0, 12); R.put("person-guest-coffee", 6.70, -4.94 + .52)
         R.put("drinks-station", XR - .305, -1.75, 0, -90)
         R.put("coffee-machine", XR - .32, -1.34, .9003, -90); R.put("juice-dispenser", XR - .30, -2.00, .9003, -90)
     # ---- behind the back wall
