@@ -1,0 +1,25 @@
+{
+ "key": "long-table",
+ "title": "Long white table",
+ "title_a": "Long white table",
+ "title_b": "for twelve",
+ "accent": "#9a5b34",
+ "text": "Round ends, on ribbed white drums, 3.6 m long.",
+ "swatches": [
+  {
+   "label": "Table",
+   "material": "paint_white",
+   "colors": [
+    "#f1efea",
+    "#d9cdb8",
+    "#2b2b2c",
+    "#a9b0a2"
+   ]
+  }
+ ],
+ "hero": [
+  -0.7,
+  0.55,
+  1
+ ]
+}

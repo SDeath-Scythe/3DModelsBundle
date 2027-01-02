@@ -1,0 +1,43 @@
+{
+ "key": "booth-sofa",
+ "title": "Booth sofa",
+ "title_a": "Booth sofa",
+ "title_b": "for two",
+ "accent": "#9a5b34",
+ "text": "Two of them face each other at the window tables.",
+ "swatches": [
+  {
+   "label": "Cover",
+   "material": "canvas_grey",
+   "colors": [
+    "#a9a7a2",
+    "#ece7dc",
+    "#7d8f80",
+    "#b9694f"
+   ]
+  },
+  {
+   "label": "Loose cushions",
+   "material": "canvas_taupe",
+   "colors": [
+    "#8f857c",
+    "#ece7dc",
+    "#b9694f",
+    "#4b5560"
+   ]
+  },
+  {
+   "label": "Base",
+   "material": "paint_white",
+   "colors": [
+    "#f1efea",
+    "#6b5240"
+   ]
+  }
+ ],
+ "hero": [
+  -0.75,
+  0.5,
+  1
+ ]
+}

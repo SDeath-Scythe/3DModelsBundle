@@ -1,0 +1,34 @@
+{
+ "key": "wall-table",
+ "title": "Wall-hung table",
+ "title_a": "Wall-hung table",
+ "title_b": "fixed on one side",
+ "accent": "#9a5b34",
+ "text": "One thin post, so the seats slide in from both sides.",
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_walnut",
+   "colors": [
+    "#ffffff",
+    "#d9a27e",
+    "#f6e2c6",
+    "#8a8078"
+   ]
+  },
+  {
+   "label": "Post",
+   "material": "metal_black",
+   "colors": [
+    "#1d1d1e",
+    "#f1efea",
+    "#b08a4e"
+   ]
+  }
+ ],
+ "hero": [
+  -0.8,
+  0.5,
+  1
+ ]
+}

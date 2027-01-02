@@ -1,0 +1,34 @@
+{
+ "key": "niche-bench-end",
+ "title": "Wall bench end",
+ "title_a": "Wall bench end",
+ "title_b": "with a round corner",
+ "accent": "#9a5b34",
+ "text": "Closes the long bench on its right side.",
+ "swatches": [
+  {
+   "label": "Cover",
+   "material": "canvas_cream",
+   "colors": [
+    "#ece7dc",
+    "#a9a7a2",
+    "#7d8f80",
+    "#b9694f"
+   ]
+  },
+  {
+   "label": "Base",
+   "material": "plaster_white",
+   "colors": [
+    "#f0eee8",
+    "#bdbab4",
+    "#6b5240"
+   ]
+  }
+ ],
+ "hero": [
+  0.8,
+  0.5,
+  1
+ ]
+}

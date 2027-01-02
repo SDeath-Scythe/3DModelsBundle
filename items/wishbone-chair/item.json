@@ -1,0 +1,35 @@
+{
+ "key": "wishbone-chair",
+ "title": "Wishbone chair",
+ "title_a": "Wishbone chair",
+ "title_b": "with a cord seat",
+ "accent": "#9a5b34",
+ "text": "Bent wood, a Y-shaped back and a seat of woven cord.",
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_walnut",
+   "colors": [
+    "#ffffff",
+    "#d9a27e",
+    "#f6e2c6",
+    "#4a4340"
+   ]
+  },
+  {
+   "label": "Cord",
+   "material": "paper_cord",
+   "colors": [
+    "#dfd0b0",
+    "#b59a6c",
+    "#efe9dc",
+    "#3a3835"
+   ]
+  }
+ ],
+ "hero": [
+  -0.75,
+  0.5,
+  1
+ ]
+}

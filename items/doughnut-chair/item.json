@@ -1,0 +1,35 @@
+{
+ "key": "doughnut-chair",
+ "title": "Doughnut chair",
+ "title_a": "Doughnut chair",
+ "title_b": "with a ring for a back",
+ "accent": "#9a5b34",
+ "text": "A round woolly back with a small hole, on dark wood.",
+ "swatches": [
+  {
+   "label": "Wool",
+   "material": "wool_loop",
+   "colors": [
+    "#f3efe6",
+    "#cdb79a",
+    "#8f9a8a",
+    "#c98f7a"
+   ]
+  },
+  {
+   "label": "Wood",
+   "material": "wood_walnut",
+   "colors": [
+    "#ffffff",
+    "#d9a27e",
+    "#f6e2c6",
+    "#4a4340"
+   ]
+  }
+ ],
+ "hero": [
+  -0.7,
+  0.45,
+  1
+ ]
+}

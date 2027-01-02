@@ -1,0 +1,25 @@
+{
+ "key": "bubble-chair",
+ "title": "Bubble armchair",
+ "title_a": "Bubble armchair",
+ "title_b": "soft all over",
+ "accent": "#9a5b34",
+ "text": "Back, arms and legs are one thick padded band.",
+ "swatches": [
+  {
+   "label": "Wool",
+   "material": "wool_loop",
+   "colors": [
+    "#f3efe6",
+    "#cdb79a",
+    "#8f9a8a",
+    "#c98f7a"
+   ]
+  }
+ ],
+ "hero": [
+  -0.75,
+  0.5,
+  1
+ ]
+}

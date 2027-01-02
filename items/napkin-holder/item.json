@@ -1,0 +1,34 @@
+{
+ "key": "napkin-holder",
+ "title": "Napkin holder",
+ "title_a": "Napkin holder",
+ "title_b": "with folded napkins",
+ "accent": "#9a5b34",
+ "text": "Paper napkins folded to triangles, one for each table.",
+ "swatches": [
+  {
+   "label": "Holder",
+   "material": "ceramic_white",
+   "colors": [
+    "#f6f5f1",
+    "#c2a88a",
+    "#3a3a3b",
+    "#b9c0b2"
+   ]
+  },
+  {
+   "label": "Napkins",
+   "material": "paper_white",
+   "colors": [
+    "#fbfaf5",
+    "#e5d8c2",
+    "#b9694f"
+   ]
+  }
+ ],
+ "hero": [
+  -0.7,
+  0.45,
+  1
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "key": "slatted-table",
+ "title": "Slatted square table",
+ "title_a": "Slatted table",
+ "title_b": "on a white centre foot",
+ "accent": "#9a5b34",
+ "text": "Teak slats in a wide edge, 75 cm square.",
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_teak",
+   "colors": [
+    "#76675c",
+    "#a98f7e",
+    "#f2ead8",
+    "#c9a079"
+   ]
+  },
+  {
+   "label": "Foot",
+   "material": "paint_white",
+   "colors": [
+    "#f1efea",
+    "#1d1d1e",
+    "#5b2d27",
+    "#8f9a8a"
+   ]
+  }
+ ],
+ "hero": [
+  -0.7,
+  0.6,
+  1
+ ]
+}

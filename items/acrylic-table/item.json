@@ -1,0 +1,34 @@
+{
+ "key": "acrylic-table",
+ "title": "Floating oak table",
+ "title_a": "Floating oak table",
+ "title_b": "on clear panels",
+ "accent": "#9a5b34",
+ "text": "The legs are clear acrylic, so the top seems to hang in the air.",
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_oak",
+   "colors": [
+    "#f2ead8",
+    "#c9a079",
+    "#a07c5c",
+    "#ffffff"
+   ]
+  },
+  {
+   "label": "Panels",
+   "material": "acrylic_clear",
+   "colors": [
+    "#e6f1f2",
+    "#cfe2ea",
+    "#e9d8c4"
+   ]
+  }
+ ],
+ "hero": [
+  -0.7,
+  0.45,
+  1
+ ]
+}

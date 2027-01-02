@@ -1,0 +1,35 @@
+{
+ "key": "low-back-chair",
+ "title": "Low-back walnut armchair",
+ "title_a": "Low-back armchair",
+ "title_b": "in dark walnut",
+ "accent": "#9a5b34",
+ "text": "One bent board is the back and both arms.",
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_walnut",
+   "colors": [
+    "#b39a8c",
+    "#ffffff",
+    "#f6e2c6",
+    "#4a4340"
+   ]
+  },
+  {
+   "label": "Seat",
+   "material": "leather_dark",
+   "colors": [
+    "#4a3c34",
+    "#8a5a3c",
+    "#2a2a2b",
+    "#8f9a8a"
+   ]
+  }
+ ],
+ "hero": [
+  0.75,
+  0.5,
+  -1
+ ]
+}

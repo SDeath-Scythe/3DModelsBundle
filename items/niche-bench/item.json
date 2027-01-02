@@ -1,0 +1,34 @@
+{
+ "key": "niche-bench",
+ "title": "Long wall bench",
+ "title_a": "Wall bench",
+ "title_b": "a 1.2 m section",
+ "accent": "#9a5b34",
+ "text": "Sections stand side by side along the arched niches.",
+ "swatches": [
+  {
+   "label": "Cover",
+   "material": "canvas_cream",
+   "colors": [
+    "#ece7dc",
+    "#a9a7a2",
+    "#7d8f80",
+    "#b9694f"
+   ]
+  },
+  {
+   "label": "Base",
+   "material": "plaster_white",
+   "colors": [
+    "#f0eee8",
+    "#bdbab4",
+    "#6b5240"
+   ]
+  }
+ ],
+ "hero": [
+  -0.7,
+  0.5,
+  1
+ ]
+}

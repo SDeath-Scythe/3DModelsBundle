@@ -1,0 +1,25 @@
+{
+ "key": "cloud-table",
+ "title": "Cloud table",
+ "title_a": "Cloud table",
+ "title_b": "with a wavy outline",
+ "accent": "#9a5b34",
+ "text": "No corners at all, for four.",
+ "swatches": [
+  {
+   "label": "Table",
+   "material": "paint_white",
+   "colors": [
+    "#f1efea",
+    "#d9cdb8",
+    "#d8b7a4",
+    "#a9b0a2"
+   ]
+  }
+ ],
+ "hero": [
+  -0.7,
+  0.7,
+  1
+ ]
+}

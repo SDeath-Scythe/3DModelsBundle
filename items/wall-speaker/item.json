@@ -1,0 +1,46 @@
+{
+ "key": "wall-speaker",
+ "title": "Wall speaker",
+ "title_a": "Wall speaker",
+ "title_b": "small, for outside",
+ "accent": "#9a5b34",
+ "text": "Turns on its bracket to face the tables.",
+ "swatches": [
+  {
+   "label": "Box",
+   "material": "plastic_grey",
+   "colors": [
+    "#cfccc5",
+    "#f1efea",
+    "#1d1d1e",
+    "#5b2d27"
+   ]
+  },
+  {
+   "label": "Grille",
+   "material": "metal_grille",
+   "colors": [
+    "#b5b2ab",
+    "#e5e2da",
+    "#2a2a2b"
+   ]
+  }
+ ],
+ "hero": [
+  -0.8,
+  0.1,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Turn to the side",
+   "back": "Turn to the front",
+   "node": "speaker",
+   "turn": [
+    0,
+    32,
+    0
+   ]
+  }
+ ]
+}

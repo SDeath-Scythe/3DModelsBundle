@@ -2,7 +2,7 @@
 
 A two-floor restaurant with a terrace, a courtyard and a roof deck, made from separate pieces that are all in [items](../items).
 
-**21 of 115 new pieces are done.** It also uses 71 pieces that were already in this repo.
+**49 of 115 new pieces are done.** It also uses 71 pieces that were already in this repo.
 
 ![Blueprint](blueprint/blueprint.jpg)
 
@@ -34,48 +34,48 @@ A two-floor restaurant with a terrace, a courtyard and a roof deck, made from se
 | ✅ | [Menu stand](../items/menu-lectern) | Lit stand by the entrance that holds the menu |
 | ✅ | [Wire cage lamp](../items/cage-pendant) | Open geometric lamp for under the canopy |
 
-### Terrace furniture (0 of 7)
+### Terrace furniture (7 of 7)
 
 | Done | Piece | What it is |
 |---|---|---|
-| ⬜ | Rattan lounge chair | Low woven chair without arms, with white cushions |
-| ⬜ | Rattan two-seat sofa | Low woven sofa with white cushions |
-| ⬜ | Slatted square table | Teak slats on a white centre foot |
-| ⬜ | White-legged square table | Wood top on a thin white frame |
-| ⬜ | Cordless table lamp | Small white mushroom lamp |
-| ⬜ | Napkin holder | White holder with two curved sides and folded napkins |
-| ⬜ | Wall speaker | Small outdoor speaker on a bracket |
+| ✅ | [Rattan lounge chair](../items/rattan-lounge-chair) | Low woven chair without arms, with white cushions |
+| ✅ | [Rattan two-seat sofa](../items/rattan-sofa) | Low woven sofa with white cushions |
+| ✅ | [Slatted square table](../items/slatted-table) | Teak slats on a white centre foot |
+| ✅ | [White-legged square table](../items/white-leg-table) | Wood top on a thin white frame |
+| ✅ | [Cordless table lamp](../items/cordless-lamp) | Small white mushroom lamp |
+| ✅ | [Napkin holder](../items/napkin-holder) | White holder with two curved sides and folded napkins |
+| ✅ | [Wall speaker](../items/wall-speaker) | Small outdoor speaker on a bracket |
 
-### Tables (0 of 9)
-
-| Done | Piece | What it is |
-|---|---|---|
-| ⬜ | Round white table | Small round top on one wide foot |
-| ⬜ | Long white table | Rounded ends on ribbed legs, seats twelve |
-| ⬜ | Cloud table | White dining table with a wavy outline on three thick legs |
-| ⬜ | Ribbed drum table | Round wood top on a fluted drum |
-| ⬜ | Three-post table | Round wood top on three thick posts |
-| ⬜ | Round plank table | Outdoor table with a planked round top |
-| ⬜ | Wall-hung table | Square top fixed to the wall, with one leg |
-| ⬜ | Long oval table | White oval table for the private room |
-| ⬜ | Floating oak table | Thick oak top on clear panels |
-
-### Chairs and seats (0 of 12)
+### Tables (9 of 9)
 
 | Done | Piece | What it is |
 |---|---|---|
-| ⬜ | Doughnut chair | Round woolly seat with a ring-shaped back |
-| ⬜ | Low-back walnut armchair | Dark wood with a padded seat |
-| ⬜ | Curved oak armchair | Bent wooden back with a padded seat |
-| ⬜ | Bubble armchair | Chunky white woolly armchair |
-| ⬜ | Wishbone chair | Wood with a woven cord seat and a Y-shaped back |
-| ⬜ | Padded ring-back chair | Round seat with a thick padded roll for a back |
-| ⬜ | Rope-back chair | White metal frame with a grey rope back |
-| ⬜ | Booth sofa | Grey padded bench on a white base |
-| ⬜ | Long wall bench | Cream bench section with padded back rolls |
-| ⬜ | Wall bench end | Rounded end for the long bench |
-| ⬜ | High chair | Wooden chair with a tray for a small child |
-| ⬜ | Round stool | Small padded stool |
+| ✅ | [Round white table](../items/pedestal-table) | Small round top on one wide foot |
+| ✅ | [Long white table](../items/long-table) | Rounded ends on ribbed legs, seats twelve |
+| ✅ | [Cloud table](../items/cloud-table) | White dining table with a wavy outline on three thick legs |
+| ✅ | [Ribbed drum table](../items/ribbed-drum-table) | Round wood top on a fluted drum |
+| ✅ | [Three-post table](../items/three-post-table) | Round wood top on three thick posts |
+| ✅ | [Round plank table](../items/plank-table) | Outdoor table with a planked round top |
+| ✅ | [Wall-hung table](../items/wall-table) | Square top fixed to the wall, with one leg |
+| ✅ | [Long oval table](../items/oval-table) | White oval table for the private room |
+| ✅ | [Floating oak table](../items/acrylic-table) | Thick oak top on clear panels |
+
+### Chairs and seats (12 of 12)
+
+| Done | Piece | What it is |
+|---|---|---|
+| ✅ | [Doughnut chair](../items/doughnut-chair) | Round woolly seat with a ring-shaped back |
+| ✅ | [Low-back walnut armchair](../items/low-back-chair) | Dark wood with a padded seat |
+| ✅ | [Curved oak armchair](../items/curved-oak-chair) | Bent wooden back with a padded seat |
+| ✅ | [Bubble armchair](../items/bubble-chair) | Chunky white woolly armchair |
+| ✅ | [Wishbone chair](../items/wishbone-chair) | Wood with a woven cord seat and a Y-shaped back |
+| ✅ | [Padded ring-back chair](../items/roll-back-chair) | Round seat with a thick padded roll for a back |
+| ✅ | [Rope-back chair](../items/rope-chair) | White metal frame with a grey rope back |
+| ✅ | [Booth sofa](../items/booth-sofa) | Grey padded bench on a white base |
+| ✅ | [Long wall bench](../items/niche-bench) | Cream bench section with padded back rolls |
+| ✅ | [Wall bench end](../items/niche-bench-end) | Rounded end for the long bench |
+| ✅ | [High chair](../items/high-chair) | Wooden chair with a tray for a small child |
+| ✅ | [Round stool](../items/round-stool) | Small padded stool |
 
 ### Lounge walls, floor and lights (0 of 20)
 

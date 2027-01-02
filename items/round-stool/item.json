@@ -1,0 +1,35 @@
+{
+ "key": "round-stool",
+ "title": "Round stool",
+ "title_a": "Round stool",
+ "title_b": "in looped wool",
+ "accent": "#9a5b34",
+ "text": "An extra seat or a place for a bag.",
+ "swatches": [
+  {
+   "label": "Wool",
+   "material": "wool_loop",
+   "colors": [
+    "#f3efe6",
+    "#cdb79a",
+    "#8f9a8a",
+    "#c98f7a"
+   ]
+  },
+  {
+   "label": "Base",
+   "material": "wood_oak",
+   "colors": [
+    "#f2ead8",
+    "#c9a079",
+    "#a07c5c",
+    "#6b5240"
+   ]
+  }
+ ],
+ "hero": [
+  -0.7,
+  0.5,
+  1
+ ]
+}

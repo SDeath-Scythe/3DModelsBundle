@@ -1,0 +1,34 @@
+{
+ "key": "cordless-lamp",
+ "title": "Cordless table lamp",
+ "title_a": "Cordless lamp",
+ "title_b": "one on every table",
+ "accent": "#9a5b34",
+ "text": "Charged by day, lit on the tables at night.",
+ "swatches": [
+  {
+   "label": "Lamp",
+   "material": "paint_white",
+   "colors": [
+    "#f1efea",
+    "#1d1d1e",
+    "#b08a4e",
+    "#7d8f80"
+   ]
+  },
+  {
+   "label": "Light",
+   "material": "light_warm",
+   "colors": [
+    "#ffe2b8",
+    "#ffffff",
+    "#ffb25e"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.4,
+  1
+ ]
+}

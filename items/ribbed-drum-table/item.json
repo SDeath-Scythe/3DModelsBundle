@@ -1,0 +1,25 @@
+{
+ "key": "ribbed-drum-table",
+ "title": "Ribbed drum table",
+ "title_a": "Ribbed drum table",
+ "title_b": "round, in walnut",
+ "accent": "#9a5b34",
+ "text": "One ribbed drum carries the top, so no leg is in the way.",
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_walnut",
+   "colors": [
+    "#ffffff",
+    "#d9a27e",
+    "#f6e2c6",
+    "#8a8078"
+   ]
+  }
+ ],
+ "hero": [
+  -0.7,
+  0.55,
+  1
+ ]
+}

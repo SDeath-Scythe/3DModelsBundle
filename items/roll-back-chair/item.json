@@ -1,0 +1,35 @@
+{
+ "key": "roll-back-chair",
+ "title": "Padded ring-back chair",
+ "title_a": "Ring-back chair",
+ "title_b": "woolly, on oak legs",
+ "accent": "#9a5b34",
+ "text": "A fat woolly roll goes round the back and the arms.",
+ "swatches": [
+  {
+   "label": "Wool",
+   "material": "wool_loop",
+   "colors": [
+    "#f3efe6",
+    "#cdb79a",
+    "#8f9a8a",
+    "#c98f7a"
+   ]
+  },
+  {
+   "label": "Wood",
+   "material": "wood_oak",
+   "colors": [
+    "#f2ead8",
+    "#c9a079",
+    "#a07c5c",
+    "#6b5240"
+   ]
+  }
+ ],
+ "hero": [
+  0.75,
+  0.5,
+  -1
+ ]
+}

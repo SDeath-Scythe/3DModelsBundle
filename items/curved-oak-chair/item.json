@@ -1,0 +1,35 @@
+{
+ "key": "curved-oak-chair",
+ "title": "Curved oak armchair",
+ "title_a": "Curved oak armchair",
+ "title_b": "with a bent back",
+ "accent": "#9a5b34",
+ "text": "One wide oak band is the back and both arms.",
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_oak",
+   "colors": [
+    "#f2ead8",
+    "#c9a079",
+    "#a07c5c",
+    "#6b5240"
+   ]
+  },
+  {
+   "label": "Seat",
+   "material": "canvas_grey",
+   "colors": [
+    "#a9a7a2",
+    "#ece7dc",
+    "#7d8f80",
+    "#b9694f"
+   ]
+  }
+ ],
+ "hero": [
+  0.75,
+  0.5,
+  -1
+ ]
+}

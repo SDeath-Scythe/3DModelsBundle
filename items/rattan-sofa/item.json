@@ -1,0 +1,35 @@
+{
+ "key": "rattan-sofa",
+ "title": "Rattan two-seat sofa",
+ "title_a": "Rattan sofa",
+ "title_b": "for two",
+ "accent": "#9a5b34",
+ "text": "Dark woven cane with white cushions, for the lounge and the terrace.",
+ "swatches": [
+  {
+   "label": "Cane",
+   "material": "rattan_brown",
+   "colors": [
+    "#ffffff",
+    "#c9b8a6",
+    "#6b6460",
+    "#f0d7b0"
+   ]
+  },
+  {
+   "label": "Cushions",
+   "material": "canvas_cream",
+   "colors": [
+    "#ece7dc",
+    "#9aa39a",
+    "#c98f6b",
+    "#4b5560"
+   ]
+  }
+ ],
+ "hero": [
+  -0.7,
+  0.5,
+  1
+ ]
+}

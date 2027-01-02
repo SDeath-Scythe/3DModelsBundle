@@ -1,0 +1,46 @@
+{
+ "key": "high-chair",
+ "title": "High chair",
+ "title_a": "High chair",
+ "title_b": "for a small child",
+ "accent": "#9a5b34",
+ "text": "With a tray that lifts off, a foot rest and a strap.",
+ "swatches": [
+  {
+   "label": "Wood",
+   "material": "wood_oak",
+   "colors": [
+    "#f2ead8",
+    "#c9a079",
+    "#a07c5c",
+    "#6b5240"
+   ]
+  },
+  {
+   "label": "Tray",
+   "material": "paint_white",
+   "colors": [
+    "#f1efea",
+    "#a9b0a2",
+    "#d8b7a4"
+   ]
+  }
+ ],
+ "hero": [
+  -0.75,
+  0.5,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Lift the tray off",
+   "back": "Put the tray back",
+   "node": "tray",
+   "slide": [
+    0,
+    0.12,
+    0.16
+   ]
+  }
+ ]
+}
