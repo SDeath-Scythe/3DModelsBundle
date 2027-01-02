@@ -3,7 +3,7 @@
  "w": 20.48,
  "d": 15.1,
  "h": 7.15,
- "tris": 1840428,
+ "tris": 1852098,
  "items": {
   "wall-plain": 151,
   "skirting": 167,
@@ -92,6 +92,8 @@
   "activity-board": 1,
   "rocking-horse": 1,
   "chalk-easel": 1,
+  "person-child": 1,
+  "person-guest-abaya": 1,
   "steam-room-front": 1,
   "zellige-dado": 11,
   "zellige-floor": 41,
