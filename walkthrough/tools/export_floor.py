@@ -50,7 +50,7 @@ if which == "roof":                                        # the terrace in fron
 R.put("sign-digits", 0, -40, -60, 0, "furniture", name="spare_digits")
 bpy.context.view_layer.update()
 
-DOORS = {"room-door": ("door_leaf",), "bathroom-door": ("door_leaf",), "fire-door": ("door_leaf",), "swing-door": ("door_leaf",), "hall-door": ("door_leaf_left", "door_leaf_right"), "lift-doors": ("leaf_left", "leaf_right"), "sliding-entrance": ("door_left", "door_right"), "studded-door": ("leaf_left", "leaf_right"), "steam-room-front": ("door",)}
+DOORS = {"room-door": ("door_leaf",), "bathroom-door": ("door_leaf",), "sliding-door": ("leaf",), "fire-door": ("door_leaf",), "swing-door": ("door_leaf",), "hall-door": ("door_leaf_left", "door_leaf_right"), "lift-doors": ("leaf_left", "leaf_right"), "sliding-entrance": ("door_left", "door_right"), "studded-door": ("leaf_left", "leaf_right"), "steam-room-front": ("door",)}
 FIXED = ("wall-plain", "wall-door", "wall-door-narrow", "wall-door-double", "wall-end", "wall-marble", "wall-tiled", "wall-tiled-door", "wall-tiled-door-wide", "wall-window", "wall-wood", "floor-corridor", "floor-lobby", "floor-room", "floor-wood",
          "ceiling-corridor", "ceiling-grid", "ceiling-grid-led", "ceiling-room", "ceiling-tray", "courtyard-wall", "courtyard-wall-door", "zellige-floor", "terracotta-floor", "beam-ceiling")
 roots = [o for o in R.root.children_recursive if o.get("item")]

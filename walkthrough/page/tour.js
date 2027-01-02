@@ -8,10 +8,12 @@ export const STOPS = [
   [0, 'Courtyard', 'Carved arches, hand cut tiles and a fountain, open to the sky.', [3.4, 11.6, -1.6, 18.5], [1.8, 11.3, -1.4, 19.5], .0],
   [1, 'Library', 'Floor to ceiling books and deep armchairs, above the street.', [1.9, -2.0, -.3, -8], [1.2, -2.4, 1.0, -8], -.05],
   [1, 'Event hall', 'Set for a wedding here. It also seats a conference or a dinner.', [3.6, -2.0, 11.5, -6.2], [4.1, -2.3, 12.5, -4.6], -.05],
+  [1, 'Prayer room', 'A carpet with a place for each person, and somewhere to wash by the door.', [11.1, 2.2, 11.0, 8], [11.0, 3.1, 11.0, 8], -.06],
   [2, 'Bedroom', 'A king size bed, a desk and a bathroom of its own, in three colours.', [-8.3, -3.9, -12, -7.2], [-8.5, -4.6, -12.5, -6.2], -.07],
   [2, 'Apartment', 'A living room with a kitchen, and a bedroom behind its own door.', [3.3, -1.6, 7, -7.6], [3.4, -2.6, 6.2, -8], -.06],
+  [2, 'Accessible bedroom', 'A wide path round the bed, and a shower without a step behind a sliding door.', [3.2, 5.7, 6.6, 6.5], [3.1, 7.1, 6.6, 5.0], -.09],
   [9, 'Hammam', 'Warm marble, painted tiles and steam, under a dome with coloured glass.', [-5.2, 1.5, -5.2, 5.6], [-5.2, 2.0, -5.4, 5.6], .06],
-  [9, 'Playroom', 'Soft floors, a tunnel and a ball pit, while the grown ups use the spa next door.', [3.3, -1.6, 7.3, -6], [3.6, -2.2, 7, -4.6], -.09],
+  [9, 'Playroom', 'Soft floors, a playhouse and a tunnel, while the grown ups use the spa next door.', [6.5, -5.75, 4.3, -2.4], [5.3, -5.85, 4.9, -2.4], -.13],
   [0, 'That was the tour', 'Now look around by yourself. Every door opens and the lift goes to every floor.', [4, -27, 0, 0], [9, -34, 0, 0], .2],
 ];
 const LONG = 9, ease = t => t * t * (3 - 2 * t), $ = id => document.getElementById(id);

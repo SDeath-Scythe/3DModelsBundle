@@ -3,6 +3,7 @@ import * as THREE from './lib/three.module.min.js';
 import { Hotel, Ground, heightOf, kindOf, turnDoor, LEVELS, ALL, PLATFORM } from './hotel.js';
 import { DUSK, lampLight } from './light.js';
 import { guide } from './tour.js';
+import { sounds } from './sound.js';
 
 const $ = id => document.getElementById(id), clamp = (v, a, b) => Math.min(b, Math.max(a, v)), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, touch = matchMedia('(hover: none), (pointer: coarse)').matches;
 const plain = (() => { try { const g = window.GL_OPTS?.context || document.createElement('canvas').getContext('webgl2'), x = g.getExtension('WEBGL_debug_renderer_info'), n = String(g.getParameter(x ? x.UNMASKED_RENDERER_WEBGL : g.RENDERER)); if (!window.GL_OPTS) g.getExtension('WEBGL_lose_context')?.loseContext(); return /swiftshader|llvmpipe|software|basic render/i.test(n); } catch { return false; } })();      // the browser draws without a graphics card
@@ -10,12 +11,12 @@ const dense = Math.min(devicePixelRatio || 1, 1.5), canvas = $('c'), renderer = 
 renderer.toneMapping = THREE.AgXToneMapping; renderer.toneMappingExposure = 1.5; renderer.shadowMap.enabled = true; renderer.shadowMap.type = touch || plain ? THREE.PCFShadowMap : THREE.PCFSoftShadowMap; renderer.shadowMap.autoUpdate = false;
 const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(40, 1, .06, 700), hotel = new Hotel(renderer); hotel.sharp = plain ? 1 : touch ? 2 : 4;
 const PLACES = { lobby: 'Lift lobby', stairs_way: 'Way to the stairs', courtyard_way: 'Way to the courtyard', toilets_hall: 'Hall to the toilets', toilet_men: "Men's toilets", toilet_women: "Women's toilets", staff_stairs: 'Staff stairs', terrace: 'Roof terrace', massage: 'Massage room', playroom: 'Children\'s playroom', roof_lounge: 'Roof lounge', lift_1: 'Left lift', lift_2: 'Right lift', lift_3: 'Service lift' };      // other places are called what the plan calls them
-const ABOUT = ['Reception and restaurant, a Moroccan courtyard behind the lifts, and the kitchen, laundry and staff hall', 'Library, meeting room, event hall, gym and billiard room', ...Array(7).fill('Five bedrooms and an apartment'), 'Spa, hammam, massage room and a children\'s playroom, with a terrace in front'];
+const ABOUT = ['Reception and restaurant, a Moroccan courtyard behind the lifts, and the kitchen, laundry and staff hall', 'Library, meeting room, event hall, prayer room, gym and billiard room', ...Array(7).fill('Five bedrooms, one of them for a guest in a wheelchair, and an apartment'), 'Spa, hammam, massage room and a children\'s playroom, with a terrace in front'];
 const say = { 0: 'Ground floor' }; for (let n = 1; n < 9; n++) say[n] = `Floor ${n}`; say[9] = 'Roof floor';
 const own = (F, i) => F.info.zones.map((z, k) => [z, k]).filter(([z]) => z.cell === F.info.zones[i].cell).map(q => q[1]);      // the parts of one room, the room itself first
 function nameOf(F, i, level) {
   const z = F.info.zones[i], t = PLACES[z.cell], m = z.cell.match(/^room_(\d+)$/); if (t) return t;
-  if (m) { const part = own(F, i).indexOf(i), bath = z.x1 - z.x0 < 2.5 && Math.abs(z.x1 - z.x0 - z.y1 + z.y0) < .05, big = own(F, i).length > 3; return `${big ? 'Apartment' : 'Room'} ${level}${m[1]}${bath ? ', bathroom' : big ? part ? ', bedroom' : ', living room' : ''}`; }
+  if (m) { const part = own(F, i).indexOf(i), bath = z.x1 - z.x0 < 2.5 && Math.abs(z.x1 - z.x0 - z.y1 + z.y0) < .05, big = own(F, i).length > 3; return `${big ? 'Apartment' : 'Room'} ${level}${m[1]}${bath || m[1] === '05' && part === 2 ? ', bathroom' : big ? part ? ', bedroom' : ', living room' : ''}`; }
   const w = z.cell.replace(/_/g, ' '); return w[0].toUpperCase() + w.slice(1);
 }
 
@@ -117,7 +118,7 @@ function doors(dt) {
   for (const d of F.doors) {
     const lift = d.key === 'lift-doors', far = Math.hypot(S.x - d.x, S.y - d.y), before = d.open; if (S.tour) d.want = 0; else if (S.ride && lift) d.want = S.ride.open && d.i === S.ride.door ? 1 : 0; else d.want = far < (d.open > 0 ? 2.3 : 1.75) || (S.path.length && far < 2.6 && S.path.some(p => Math.hypot(p[0] - d.x, p[1] - d.y) < 1)) ? 1 : 0;
     if (lift && !S.ride && d.want && S.y > d.y + .15 && S.y < d.y + 1.7 && Math.abs(S.x - d.x) < .85) d.want = 1;
-    d.open = clamp(d.open + Math.sign(d.want - d.open) * dt / (calm ? .01 : .5), 0, 1); if (Math.abs(d.want - d.open) < .001) d.open = d.want; if (d.open !== before) { turnDoor(d); moving = true; }
+    d.open = clamp(d.open + Math.sign(d.want - d.open) * dt / (calm ? .01 : .5), 0, 1); if (Math.abs(d.want - d.open) < .001) d.open = d.want; if (d.open !== before) { turnDoor(d); moving = true; if (lift && !before && far < 3) sound.bell(); }
   } return moving;
 }
 function step(dt) {
@@ -167,6 +168,10 @@ let got = 0, need = 1; hotel.onBytes = n => { got += n; $('bar').style.width = `
 function loading(t, all = 3.2e6) { got = 0; need = all; $('load-say').textContent = t; $('bar').style.width = '0'; $('load').hidden = false; } function loaded() { $('load').hidden = true; }
 function fail(e) { loaded(); $('err-say').textContent = 'Something did not load. Check your connection and try again.'; $('err').hidden = false; console.error(e); }
 for (const b of document.querySelectorAll('.eve-switch')) b.onclick = () => evening(!S.eve);
+const sound = sounds(() => S.mode === 'walk' && S.F ? { level: S.level, cell: S.zone < 0 ? 'outside' : S.F.info.zones[S.zone]?.cell || '', x: S.x, y: S.y } : null);
+function heard() { for (const b of document.querySelectorAll('.snd')) { const t = sound.on ? 'Turn the sound off' : 'Turn the sound on'; b.classList.toggle('loud', sound.on); b.setAttribute('aria-label', t); b.title = t; } }
+for (const b of document.querySelectorAll('.snd')) b.onclick = async () => { const p = sound.turn(!sound.on); heard(); try { await p; } catch { hint('The sound did not load. Try again.'); } heard(); sound.tick(); };
+setInterval(() => sound.tick(), 250);
 $('shut').onclick = close; $('leave').onclick = leave;
 $('rooms').onclick = () => sheet(say[S.level], b => { b.className = 'rooms'; S.F.info.zones.forEach((z, i) => { if (/^lift_|_way$|stairs$|^toilets_hall$/.test(z.cell) || (own(S.F, i)[0] !== i)) return; const e = document.createElement('button'); e.textContent = nameOf(S.F, i, S.level).split(',')[0]; if (own(S.F, i).includes(S.zone)) e.setAttribute('aria-pressed', 'true'); e.onclick = () => { stand(i); close(); }; b.append(e); }); }, 'Pick a room to stand in it.');
 function stand(i) { const z = S.F.info.zones[i], p = spot(S.F, i); S.path = []; [S.x, S.y] = p; S.yaw = Math.atan2((z.x0 + z.x1) / 2 - p[0], (z.y0 + z.y1) / 2 - p[1]); S.pitch = -.06; S.shown = ''; redraw(4); }
@@ -232,7 +237,7 @@ function draw(now) {
   size(); loading('Building the hotel', 2.4e6); placeOver(); requestAnimationFrame(draw);
   const first = g => { g.children.forEach(m => { m.renderOrder = 5; }); scene.add(g); };
   first(await hotel.building()); await show(null); if (hotel.grid.street) first(await hotel.street()); await Promise.all(hotel.wait); lamps(); await show(null); loaded(); $('go').disabled = $('start').disabled = false; S.busy = false;
-  window.HOTEL = { S, ready, quality: r => { ratio = r; rest = -1e9; size(); }, O, hotel, holds, scene, cam, renderer, enter, show, stand, spot, go, ride, climb, tap, Ground, THREE, kindOf, zoneAt, draw, evening, tour };
+  window.HOTEL = { S, ready, quality: r => { ratio = r; rest = -1e9; size(); }, O, hotel, holds, scene, cam, renderer, enter, show, stand, spot, go, ride, climb, tap, Ground, THREE, kindOf, zoneAt, draw, evening, tour, sound };
   const g = await hotel.floor('ground'); await Promise.all(hotel.wait); ready.add('ground');                     // the lobby behind the windows comes in while you look at the outside
   if (S.mode === 'over') { const to = O.to; if (!holds.has('ground')) put(g, 0); await show(S.pick); O.to = to; } else if (!holds.has('ground')) { put(g, 0); g.group.visible = false; } await warm(g.group);
   for (const k of window.NO_AHEAD ? [] : ['middle', 'bedroom', 'roof']) { await sleep(300); const F = await hotel.floor(k); await Promise.all(hotel.wait); await warm(F.group); ready.add(k); }      // the other floors come in while you look around, so that the lift doesn't have to wait

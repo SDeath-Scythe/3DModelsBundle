@@ -31,6 +31,7 @@ if __name__ == "__main__":
         "08_apartment_bedroom": dict(eye=(12.0, -4.3, 1.6), look=(8.1, -7.2, .85), lens=17),
         "09_lounge": dict(eye=(2.3, 2.9, 1.6), look=(-.6, -6.5, .9), lens=19),
         "11_linen_room": dict(eye=(-9.6, 1.3, 1.6), look=(-8.5, 6.4, 1.0), lens=16),
+        "12_accessible_bedroom": dict(eye=(3.2, 5.4, 1.6), look=(6.9, 7.0, .8), lens=16),
         "10_top_down": dict(eye=(0, 0, 36), look=(0, .01, 0), lens=42, hide=("ceiling",)),
     }, lamps=lamps + [dict(loc=(1.8, 4.6, 2.90), size=(.8, 1.2), power=30), dict(loc=(1.8, 7.09, 2.90), size=(1.0, 1.4), power=45)]
         + [dict(loc=(x, 4.2, 2.20), size=(.8, .8), power=9) for x in LIFTS]

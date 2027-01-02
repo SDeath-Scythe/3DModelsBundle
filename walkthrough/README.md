@@ -8,7 +8,7 @@ One page with the whole hotel in it. You see it from outside, open any floor fro
 
 <img src="pictures/04_evening.jpg" width="700" alt="The hotel in the evening, with lit windows">
 
-<img src="pictures/13_guided_tour.jpg" width="700" alt="The twelve stops of the guided tour">
+<img src="pictures/13_guided_tour.jpg" width="700" alt="The fourteen stops of the guided tour">
 
 <img src="pictures/02_floor.jpg" width="700" alt="A bedroom floor with the top off">
 
@@ -27,7 +27,10 @@ One page with the whole hotel in it. You see it from outside, open any floor fro
 <img src="pictures/07_evening_inside.jpg" width="700" alt="The restaurant in the evening">
 
 - **Guided tour:** Start the tour shows the best rooms one after another, each with a short text. You can pause, go back or forward, or stop at any room and walk on from there. The stops are a list at the top of `page/tour.js`: change a line there to change a text or what the camera looks at.
-- **Floors:** the ground floor (reception with its bar, restaurant, kitchen, toilets, laundry, front office, and a Moroccan courtyard behind the stairs, open to the sky), floor 1 (library, event hall set for a wedding with its pantry, meeting room, gym, billiard room, toilets, staff room), floors 2 to 8 (five bedrooms, an apartment and a linen room on each) and the roof floor (hammam, spa, kids' playroom, a lounge and a terrace over the town, with the hotel's machines outside behind a staff door). Floors 2 to 8 are the same model with their own room numbers. Every room stands where the [blueprint](blueprint/README.md) puts it, and the staff have their own stairs and lift all the way up.
+- **Floors:** the ground floor (reception with its bar, restaurant, kitchen, toilets, laundry, front office, and a Moroccan courtyard behind the stairs, open to the sky), floor 1 (library, event hall set for a wedding with its pantry, meeting room, prayer room, gym, billiard room, toilets, staff room), floors 2 to 8 (five bedrooms, one of them for a guest in a wheelchair, an apartment and a linen room on each) and the roof floor (hammam, spa, kids' playroom, a lounge and a terrace over the town, with the hotel's machines outside behind a staff door). Floors 2 to 8 are the same model with their own room numbers. Every room stands where the [blueprint](blueprint/README.md) puts it, and the staff have their own stairs and lift all the way up.
+- **People:** a receptionist, a waiter and guests stand or sit on the ground floor and in the playroom. They don't move.
+- **For a wheelchair:** a ramp beside the entrance steps, and room 05 on every bedroom floor.
+- **Sound:** the button with the loudspeaker turns on the fountain, quiet lobby music and the bell of the lift. It starts off. The files are in `page/sounds`, made by our own code (see `sounds/` in this repo).
 - **Outside:** the road with its crossing, the shops across it, the car park, and the streets of houses on every side with hills behind, all from `rooms/street`. You see the town from the windows upstairs too. In the view from outside, a house that stands in the way sinks into the ground.
 - **Evening:** the button with the moon turns the day into evening. Windows, shops and street lamps light up. Inside, the ceiling lamps go down, the bedside lamps come on and the televisions show a picture. The button turns it back to daylight.
 - **Televisions:** in a room with one, a button turns it on or off, by day too. You can also tap the screen.

@@ -71,7 +71,8 @@ for (const it of info.items) {
 const b64 = a => Buffer.from(a.buffer, a.byteOffset, a.byteLength).toString('base64'), clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const dirs = [...Array(28)].map((_, i) => { const u = (i + .5) / 28, a = i * 2.39996323, r = Math.sqrt(u); return [Math.cos(a) * r, Math.sin(a) * r, Math.sqrt(1 - u)]; });
 const AS_IT_IS = new Set(['kerb', 'street-bollard', 'drain-grate', 'driveway-ramp', 'pavement', 'road-crossing', 'road-straight', 'road-junction', 'parking-bays', 'pavement-corner', 'yard-slab', 'car-park-lane']), SMALL = new Set(['taxi-sign', 'crossing-sign', 'bus-shelter', 'hotel-totem', 'litter-bin', 'flagpole']);      // on the street you stand right beside these
-const LESS = { 'plate-setting': 1, 'dining-chair': 1, 'bud-vase': 1, 'cruet-set': 1, 'ceiling-light': 1, 'ceiling-tray': 1, planter: 1, curtains: 1, bathrobe: 1, 'lounge-chair': 1, 'art-woven': 3, 'flower-arch': 1.15, 'flower-stand': 1.3, 'welcome-board': 1.4, 'housekeeping-cart': 1.6, 'laundry-shelf': 1.6 };      // things that may lose a little more
+const FINE = { 'prayer-clock': .12, 'qibla-sign': .2, 'sign-prayer': .3, 'wash-station': .35 };      // small letters and taps that must stay readable
+const LESS = { 'plate-setting': 1, 'dining-chair': 1, 'bud-vase': 1, 'cruet-set': 1, 'ceiling-light': 1, 'ceiling-tray': 1, planter: 1, curtains: 1, bathrobe: 1, 'lounge-chair': 1, 'art-woven': 3, 'flower-arch': 1.15, 'flower-stand': 1.3, 'welcome-board': 1.4, 'housekeeping-cart': 1.6, 'laundry-shelf': 1.6, 'bottle-fridge': 1.3, 'wire-shelf': 1.3, 'garnish-tray': 1.2, 'drinks-station': 1, 'hot-dishes': 1, 'lattice-screen': 1 };      // things that may lose a little more
 const TOPS = new Set(['pavers', 'flat-roof']);                            // of these only the top can be seen
 const OUTSIDE = k => /^facade-|^glass-curtain/.test(k) && !/-(corner|end|crown)$|^facade-(slits|cornice)/.test(k);      // nobody sees the back of an outside wall, except above the roof terrace
 const often = new Map(); for (const p of places) often.set(p.id, (often.get(p.id) || 0) + 1);
@@ -102,7 +103,7 @@ for (const S of shapes.values()) {
     if (idx.length > 240 && !AS_IT_IS.has(S.key)) {                                           // small round things lose corners that nobody sees
       const box = new THREE.Box3().setFromArray(o.pos), size = box.getSize(new THREE.Vector3()).length(), at = new Float32Array(n * 6);
       for (let i = 0; i < n; i++) { for (let k = 0; k < 3; k++) at[6 * i + k] = o.nor[3 * i + k]; at[6 * i + 3] = o.rgb[4 * i] / 255; at[6 * i + 4] = o.uv[2 * i]; at[6 * i + 5] = o.uv[2 * i + 1]; }
-      const many = LESS[S.key] || (often.get(S.id) || 1) > 12, far = inside ? clamp(.0015 + .003 * size, .002, .006) * (many ? 1.5 * (LESS[S.key] || 1) : 1) : SMALL.has(S.key) ? .003 : .012, nw = many ? .08 : .12;      // how far a corner may move: 2 mm on a cup, 6 mm on a wall
+      const many = LESS[S.key] || (often.get(S.id) || 1) > 12, far = inside ? clamp(.0015 + .003 * size, .002, .006) * (FINE[S.key] || 1) * (many ? 1.5 * (LESS[S.key] || 1) : 1) : SMALL.has(S.key) ? .003 : .012, nw = many ? .08 : .12;      // how far a corner may move: 2 mm on a cup, 6 mm on a wall
       idx = MeshoptSimplifier.simplifyWithAttributes(idx, o.pos, 3, at, 6, [nw, nw, nw, .5, .3, .3], null, 36, Math.min(.04, far / size), ['Permissive', 'Prune'])[0]; o.idx = idx;
     }
     made.push(o);

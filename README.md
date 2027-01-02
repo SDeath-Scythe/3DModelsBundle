@@ -686,4 +686,4 @@ A hotel in 3D, made of **422 separate pieces**. The pieces are put together into
 
 ## Not done yet
 
-- **In the walkthrough:** the people, the ramp, the accessible bedroom, the prayer room and the sound are ready on their own and go into the walkthrough together, in its next update.
+Nothing is left on the list right now. Everything above is built, and the [walkthrough](walkthrough) holds all of it.

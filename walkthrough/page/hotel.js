@@ -149,7 +149,7 @@ const T = new THREE.Matrix4();
 export function turnDoor(d) {                                               // d.open runs from 0 to 1
   const e = d.open * d.open * (3 - 2 * d.open);
   for (const l of d.leaves) {
-    if (d.key === 'lift-doors') T.makeTranslation((l.side ? 1 : -1) * .46 * e, 0, 0); else if (d.key === 'sliding-entrance') T.makeTranslation((l.side ? 1 : -1) * .5 * e, 0, 0); else T.makeRotationY((l.side ? -1 : 1) * (d.turn ?? 1) * 80 * Math.PI / 180 * e);
+    if (d.key === 'lift-doors') T.makeTranslation((l.side ? 1 : -1) * .46 * e, 0, 0); else if (d.key === 'sliding-door') T.makeTranslation(1.03 * e, 0, 0); else if (d.key === 'sliding-entrance') T.makeTranslation((l.side ? 1 : -1) * .5 * e, 0, 0); else T.makeRotationY((l.side ? -1 : 1) * (d.turn ?? 1) * 80 * Math.PI / 180 * e);
     l.m.multiplyMatrices(l.rest, T);
   }
 }
@@ -158,7 +158,7 @@ export function turnDoor(d) {                                               // d
 export class Ground {
   constructor(info, outside) { this.a = open(info.grid); this.o = outside ? open(outside) : null; const G = info.grid; this.x0 = outside ? outside.x : G.x; this.y0 = outside ? outside.y : G.y; this.nx = Math.ceil(((outside ? outside.x + outside.nx * outside.step : G.x + G.nx * G.step) - this.x0) / .1); this.ny = Math.ceil((G.y + G.ny * G.step - this.y0) / .1); }
   free(x, y) { if (this.o) { if (Math.abs(x) < .62 && y > -7.15 && y < -5.9) return true; if (y < -6.5) return look(this.o, x, y); } return look(this.a, x, y); }
-  height(x, y) { if (!this.o || y > this.o.steps.y1) return 0; const { y0, y1 } = this.o.steps; return y < y0 ? -PLATFORM : -PLATFORM * (y1 - y) / (y1 - y0); }
+  height(x, y) { if (!this.o) return 0; for (const [a, b, c, d, p, q] of this.o.ramps || []) if (x >= a && x <= b && y >= c && y <= d) return p + (q - p) * (x - a) / (b - a) - PLATFORM; if (y > this.o.steps.y1) return 0; const { y0, y1 } = this.o.steps; return y < y0 ? -PLATFORM : -PLATFORM * (y1 - y) / (y1 - y0); }
   near(x, y, far = 1.5) { if (this.free(x, y)) return [x, y]; for (let r = .1; r < far; r += .1) for (let k = 0; k < 16; k++) { const a = k * Math.PI / 8, p = [x + r * Math.cos(a), y + r * Math.sin(a)]; if (this.free(...p)) return p; } return null; }
   clear(ax, ay, bx, by) { const l = Math.hypot(bx - ax, by - ay), n = Math.ceil(l / .06); for (let i = 1; i <= n; i++) if (!this.free(ax + (bx - ax) * i / n, ay + (by - ay) * i / n)) return false; return true; }
   path(ax, ay, bx, by) {                                                    // the shortest way round the furniture, as a few straight lines

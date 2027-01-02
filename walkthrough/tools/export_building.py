@@ -97,5 +97,6 @@ from PIL import Image
 Image.fromarray((seen * 150 + np.clip(h, 0, 1) * 100).astype(np.uint8)[::-1]).save(os.path.join(out, "walk.png"))
 json.dump(dict(floor="building", rise=3.2, zones=[dict(cell="outside", x0=-20, x1=20, y0=-20, y1=20, h=40)], doors=[], items=items, see=[],
                grid=dict(street=not ALONE, x=x0, y=y0, step=STEP, nx=nx, ny=ny, free=base64.b64encode(np.packbits(seen, bitorder="little").tobytes()).decode(),
-                         steps=dict(y0=round(float(y0 + STEP * min(j for j in range(ny) if y0 + STEP * j > -Y - 3 and h[j, nx // 2] > .05)), 2), y1=round(float(y0 + STEP * min(j for j in range(ny) if h[j, nx // 2] > P - .05)), 2)))), open(os.path.join(out, "floor.json"), "w"))
+                         steps=dict(y0=round(float(y0 + STEP * min(j for j in range(ny) if y0 + STEP * j > -Y - 3 and h[j, nx // 2] > .05)), 2), y1=round(float(y0 + STEP * min(j for j in range(ny) if h[j, nx // 2] > P - .05)), 2)),
+                         ramps=[[-15.9, -14.4, -Y - 2.64, -Y, .4, .4], [-14.4, -9.6, -Y - 1.32, -Y, .4, P], [-14.4, -9.6, -Y - 2.64, -Y - 1.32, .4, 0], [-9.6, -8.1, -Y - 1.32, -Y, P, P]])), open(os.path.join(out, "floor.json"), "w"))
 print("BUILDING_DONE")
