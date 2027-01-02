@@ -1,0 +1,33 @@
+{
+ "key": "ground-uplight",
+ "title": "Ground uplight",
+ "title_a": "Ground light",
+ "title_b": "set in the paving",
+ "accent": "#9a5b34",
+ "text": "Shines up at the grasses and the wall.",
+ "swatches": [
+  {
+   "label": "Light",
+   "material": "light_warm",
+   "colors": [
+    "#ffd9a0",
+    "#fff4e2",
+    "#9fd0ff"
+   ]
+  },
+  {
+   "label": "Ring",
+   "material": "steel_brushed",
+   "colors": [
+    "#b9babb",
+    "#1d1d1e",
+    "#b08a4e"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.8,
+  1
+ ]
+}

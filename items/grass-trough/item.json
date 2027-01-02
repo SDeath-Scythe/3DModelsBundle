@@ -1,0 +1,42 @@
+{
+ "key": "grass-trough",
+ "title": "Long grass planter",
+ "title_a": "Grass planter",
+ "title_b": "at the edge of the terrace",
+ "accent": "#9a5b34",
+ "text": "Tall grasses in a bed of white pebbles, 2.4 m long.",
+ "swatches": [
+  {
+   "label": "Grass",
+   "material": "leaf_green",
+   "colors": [
+    "#84883f",
+    "#6d8b3f",
+    "#b59a5b"
+   ]
+  },
+  {
+   "label": "Stone",
+   "material": "stone_grey",
+   "colors": [
+    "#bdbab4",
+    "#eeebe4",
+    "#8c8f92"
+   ]
+  },
+  {
+   "label": "Pebbles",
+   "material": "pebble_white",
+   "colors": [
+    "#efece5",
+    "#b9b1a5",
+    "#4a4a4b"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.4,
+  1
+ ]
+}

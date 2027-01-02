@@ -1,0 +1,34 @@
+{
+ "key": "cage-pendant",
+ "title": "Wire cage lamp",
+ "title_a": "Wire cage lamp",
+ "title_b": "for under the canopy",
+ "accent": "#9a5b34",
+ "text": "Hangs in threes over the terrace tables.",
+ "swatches": [
+  {
+   "label": "Cage",
+   "material": "metal_black",
+   "colors": [
+    "#1d1d1e",
+    "#b08a4e",
+    "#5b2d27",
+    "#eeebe4"
+   ]
+  },
+  {
+   "label": "Bulb",
+   "material": "light_warm",
+   "colors": [
+    "#ffd9a0",
+    "#fff4e2",
+    "#ffb25e"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.1,
+  1
+ ]
+}

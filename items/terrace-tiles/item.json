@@ -1,0 +1,34 @@
+{
+ "key": "terrace-tiles",
+ "title": "Large terrace tiles",
+ "title_a": "Terrace tiles",
+ "title_b": "in pale grey",
+ "accent": "#9a5b34",
+ "text": "Nine tiles of 80 cm with fine joints.",
+ "swatches": [
+  {
+   "label": "Tiles",
+   "material": "stone_grey",
+   "colors": [
+    "#bdbab4",
+    "#d8c6a6",
+    "#8c8f92",
+    "#3f4144"
+   ]
+  },
+  {
+   "label": "Joints",
+   "material": "grout_grey",
+   "colors": [
+    "#8f8b84",
+    "#c9c3b6",
+    "#55534f"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.9,
+  1
+ ]
+}

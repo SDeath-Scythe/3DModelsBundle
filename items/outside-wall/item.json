@@ -1,0 +1,25 @@
+{
+ "key": "outside-wall",
+ "title": "White outside wall",
+ "title_a": "Outside wall",
+ "title_b": "in white plaster",
+ "accent": "#9a5b34",
+ "text": "One floor high. Fine shadow lines keep the big white wall from looking flat.",
+ "swatches": [
+  {
+   "label": "Plaster",
+   "material": "render_white",
+   "colors": [
+    "#eeebe4",
+    "#d9c9ae",
+    "#b9b4ab",
+    "#8d4a38"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.15,
+  1
+ ]
+}

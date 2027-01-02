@@ -70,6 +70,10 @@ GROUPS = [
     ("Power, roof machines and cameras", "generator fuel-tank solar-panel satellite-dish antenna-mast rooftop-cooler dome-camera bullet-camera camera-screen"),
     ("Front office", "office-desk filing-cabinet office-printer key-cabinet shift-board"),
 ]
+sys.path.insert(0, str(ROOT / "restaurant"))
+import pieces  # noqa: E402  the restaurant's list: key, name and description of each piece
+RESTAURANT = [(f"Restaurant: {t[0].lower() + t[1:]}", pieces.rows(r)) for t, r in pieces.SETS]
+GROUPS += [(t, " ".join(k for k, *_ in r if (ROOT / "items" / k / "NOTES.md").exists())) for t, r in RESTAURANT]
 ROOMS = "hotel-building street ground-floor middle-floor bedroom-floor roof-floor lift-lobby guest-room guest-room-blue guest-room-terracotta twin-room accessible-room apartment corridor reception restaurant meeting-room gym billiard-room event-hall wedding-hall hammam spa playroom library laundry-room courtyard prayer-room".split()
 
 
@@ -143,8 +147,8 @@ def main():
 
     rooms = "Rooms and building"
     out = ["# 3D models bundle", "",
-           f"A hotel in 3D, made of **{len(listed)} separate pieces**. The pieces are put together into "
-           f"**{len(rooms_done) - 2} rooms, a hotel building and the town around it**, and you can use them again for other places.", "",
+           f"A hotel and a restaurant in 3D, made of **{len(listed)} separate pieces**. The pieces are put together into "
+           f"**{len(rooms_done) - 2} rooms, a hotel building and the town around it**, and you can use them again for other places. The restaurant is being built: [what is done so far](restaurant).", "",
            "- **To see a model turn in 3D:** open its viewer link, press GitHub's download button, and open the file in "
            "your browser.",
            *(["- **To walk through the whole hotel:** see [the walkthrough](walkthrough)."] if (ROOT / "walkthrough/README.md").exists() else []),

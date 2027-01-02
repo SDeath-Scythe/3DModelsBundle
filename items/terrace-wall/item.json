@@ -1,0 +1,24 @@
+{
+ "key": "terrace-wall",
+ "title": "Low terrace wall",
+ "title_a": "Terrace wall",
+ "title_b": "with a stone cap",
+ "accent": "#9a5b34",
+ "text": "Goes round the sides of the raised terrace.",
+ "swatches": [
+  {
+   "label": "Stone",
+   "material": "stone_grey",
+   "colors": [
+    "#bdbab4",
+    "#eeebe4",
+    "#8c8f92"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.35,
+  1
+ ]
+}

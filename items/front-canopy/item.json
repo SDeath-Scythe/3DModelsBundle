@@ -1,0 +1,35 @@
+{
+ "key": "front-canopy",
+ "title": "Slatted street canopy",
+ "title_a": "Slatted canopy",
+ "title_b": "over the terrace",
+ "accent": "#9a5b34",
+ "text": "Red-brown slats in a deep steel frame. Sections bolt to the wall side by side.",
+ "swatches": [
+  {
+   "label": "Steel frame",
+   "material": "steel_maroon",
+   "colors": [
+    "#5b2d27",
+    "#2b2b2c",
+    "#7a7f78",
+    "#ece8df"
+   ]
+  },
+  {
+   "label": "Slats",
+   "material": "wood_slat",
+   "colors": [
+    "#a06a58",
+    "#c9805c",
+    "#9a8a7c",
+    "#7a6a5e"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  -0.5,
+  1
+ ]
+}

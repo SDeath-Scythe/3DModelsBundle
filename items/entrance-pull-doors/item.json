@@ -1,0 +1,73 @@
+{
+ "key": "entrance-pull-doors",
+ "title": "Glass entrance doors",
+ "title_a": "Entrance doors",
+ "title_b": "with long pull bars",
+ "accent": "#9a5b34",
+ "text": "Two tall glass leaves. They open inwards.",
+ "swatches": [
+  {
+   "label": "Pull bars",
+   "material": "steel_brushed",
+   "colors": [
+    "#b9babb",
+    "#1d1d1e",
+    "#b08a4e"
+   ]
+  },
+  {
+   "label": "Frame",
+   "material": "metal_black",
+   "colors": [
+    "#1d1d1e",
+    "#5b2d27",
+    "#8a8d8f"
+   ]
+  },
+  {
+   "label": "Wall",
+   "material": "render_white",
+   "colors": [
+    "#eeebe4",
+    "#d9c9ae",
+    "#b9b4ab"
+   ]
+  },
+  {
+   "label": "Glass",
+   "material": "glass_clear",
+   "colors": [
+    "#dfeaea",
+    "#a9c4cc",
+    "#c8c2a8"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.2,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Open the left door",
+   "back": "Close the left door",
+   "node": "door_left",
+   "turn": [
+    0,
+    80,
+    0
+   ]
+  },
+  {
+   "label": "Open the right door",
+   "back": "Close the right door",
+   "node": "door_right",
+   "turn": [
+    0,
+    -80,
+    0
+   ]
+  }
+ ]
+}

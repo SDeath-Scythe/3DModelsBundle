@@ -1,0 +1,25 @@
+{
+ "key": "front-letters",
+ "title": "Building letters",
+ "title_a": "Building letters",
+ "title_b": "that read RESTAURANT",
+ "accent": "#9a5b34",
+ "text": "Solid red-brown letters, 70 cm high. Change the word in the script.",
+ "swatches": [
+  {
+   "label": "Letters",
+   "material": "letter_maroon",
+   "colors": [
+    "#6e3a31",
+    "#1f1f20",
+    "#b08a4e",
+    "#f3efe6"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.1,
+  1
+ ]
+}

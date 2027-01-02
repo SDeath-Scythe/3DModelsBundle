@@ -2,72 +2,75 @@
 
 A two-floor restaurant with a terrace, a courtyard and a roof deck, made from separate pieces that are all in [items](../items).
 
-**0 of 112 new pieces are done.** It also uses 71 pieces that were already in this repo.
+**21 of 115 new pieces are done.** It also uses 71 pieces that were already in this repo.
 
 ![Blueprint](blueprint/blueprint.jpg)
 
 ## New pieces
 
-### Front of the building (0 of 20)
+### Front of the building (21 of 21)
 
 | Done | Piece | What it is |
 |---|---|---|
-| ⬜ | White frame section | Plastered surround that runs along the top of the upper floor, with a line of light inside it |
-| ⬜ | White frame side | The same surround going up the side of the glass front |
-| ⬜ | White frame corner | Where the top and the side of the surround meet |
-| ⬜ | Frameless glass pane | Floor-to-ceiling blue-tinted pane with a thin black joint |
-| ⬜ | Slatted street canopy | Red-brown slats in a deep steel frame, hung from the wall over the terrace |
-| ⬜ | Building letters | Raised letters that read RESTAURANT |
-| ⬜ | Diamond relief panel | White wall panel with a raised diamond lattice |
-| ⬜ | Dark-framed shop window | Wide fixed window for the ground floor |
-| ⬜ | Folding glass wall | Glass leaves that fold aside to open the lounge to the terrace |
-| ⬜ | Glass entrance doors | Two tall glass leaves with long steel pull bars |
-| ⬜ | Stone terrace step | One light-grey step, 15 cm high |
-| ⬜ | Large terrace tiles | Floor section of big light-grey tiles |
-| ⬜ | Long grass planter | Low stone planter with tall grasses and white pebbles |
-| ⬜ | Ground uplight | Small round light set in the paving |
-| ⬜ | Terrace ceiling panel | White ceiling section with small downlights |
-| ⬜ | White outside wall | Plain plastered wall section with a base line and a soft joint |
-| ⬜ | White outside corner | Corner piece for the outside wall |
-| ⬜ | Rain pipe | Square metal pipe with wall brackets |
-| ⬜ | Menu stand | Lit stand by the entrance that holds the menu |
-| ⬜ | Wire cage lamp | Open geometric lamp for under the canopy |
+| ✅ | [White frame section](../items/front-frame) | Plastered surround that runs along the top of the upper floor, with a line of light inside it |
+| ✅ | [White frame side](../items/front-frame-side) | The same surround going up the side of the glass front |
+| ✅ | [White frame corner](../items/front-frame-corner) | Where the top and the side of the surround meet |
+| ✅ | [Frameless glass pane](../items/front-glass) | Floor-to-ceiling blue-tinted pane with a thin black joint |
+| ✅ | [Slatted street canopy](../items/front-canopy) | Red-brown slats in a deep steel frame, hung from the wall over the terrace |
+| ✅ | [Building letters](../items/front-letters) | Raised letters that read RESTAURANT |
+| ✅ | [Diamond relief panel](../items/diamond-panel) | White wall panel with a raised diamond lattice |
+| ✅ | [Dark-framed shop window](../items/shop-window-dark) | Wide fixed window for the ground floor |
+| ✅ | [Folding glass wall](../items/folding-glass) | Glass leaves that fold aside to open the lounge to the terrace |
+| ✅ | [Glass entrance doors](../items/entrance-pull-doors) | Two tall glass leaves with long steel pull bars |
+| ✅ | [Stone terrace step](../items/terrace-step) | One light-grey step, 15 cm high |
+| ✅ | [Large terrace tiles](../items/terrace-tiles) | Floor section of big light-grey tiles |
+| ✅ | [Long grass planter](../items/grass-trough) | Low stone planter with tall grasses and white pebbles |
+| ✅ | [Ground uplight](../items/ground-uplight) | Small round light set in the paving |
+| ✅ | [Terrace ceiling panel](../items/soffit-panel) | White ceiling section with small downlights |
+| ✅ | [White outside wall](../items/outside-wall) | Plastered wall section divided into large fields by fine shadow lines |
+| ✅ | [White outside corner](../items/outside-corner) | Corner piece for the outside wall |
+| ✅ | [Red wall pipe](../items/rain-pipe) | Red water pipe that runs up the outside wall, with a valve |
+| ✅ | [Low terrace wall](../items/terrace-wall) | Pale stone wall that closes the side of the terrace |
+| ✅ | [Menu stand](../items/menu-lectern) | Lit stand by the entrance that holds the menu |
+| ✅ | [Wire cage lamp](../items/cage-pendant) | Open geometric lamp for under the canopy |
 
 ### Terrace furniture (0 of 7)
 
 | Done | Piece | What it is |
 |---|---|---|
-| ⬜ | Rattan block armchair | Low woven armchair with white cushions |
+| ⬜ | Rattan lounge chair | Low woven chair without arms, with white cushions |
 | ⬜ | Rattan two-seat sofa | Low woven sofa with white cushions |
 | ⬜ | Slatted square table | Teak slats on a white centre foot |
 | ⬜ | White-legged square table | Wood top on a thin white frame |
 | ⬜ | Cordless table lamp | Small white mushroom lamp |
-| ⬜ | Napkin box | Wooden box with paper napkins |
+| ⬜ | Napkin holder | White holder with two curved sides and folded napkins |
 | ⬜ | Wall speaker | Small outdoor speaker on a bracket |
 
-### Tables (0 of 8)
+### Tables (0 of 9)
 
 | Done | Piece | What it is |
 |---|---|---|
 | ⬜ | Round white table | Small round top on one wide foot |
 | ⬜ | Long white table | Rounded ends on ribbed legs, seats twelve |
-| ⬜ | Cloud table | Low white table with a wavy outline |
+| ⬜ | Cloud table | White dining table with a wavy outline on three thick legs |
 | ⬜ | Ribbed drum table | Round wood top on a fluted drum |
 | ⬜ | Three-post table | Round wood top on three thick posts |
 | ⬜ | Round plank table | Outdoor table with a planked round top |
 | ⬜ | Wall-hung table | Square top fixed to the wall, with one leg |
 | ⬜ | Long oval table | White oval table for the private room |
+| ⬜ | Floating oak table | Thick oak top on clear panels |
 
-### Chairs and seats (0 of 11)
+### Chairs and seats (0 of 12)
 
 | Done | Piece | What it is |
 |---|---|---|
 | ⬜ | Doughnut chair | Round woolly seat with a ring-shaped back |
-| ⬜ | Low-back wooden armchair | Dark wood with a padded seat |
+| ⬜ | Low-back walnut armchair | Dark wood with a padded seat |
 | ⬜ | Curved oak armchair | Bent wooden back with a padded seat |
 | ⬜ | Bubble armchair | Chunky white woolly armchair |
 | ⬜ | Wishbone chair | Wood with a woven cord seat and a Y-shaped back |
-| ⬜ | Rope chair | White metal frame with a grey rope back |
+| ⬜ | Padded ring-back chair | Round seat with a thick padded roll for a back |
+| ⬜ | Rope-back chair | White metal frame with a grey rope back |
 | ⬜ | Booth sofa | Grey padded bench on a white base |
 | ⬜ | Long wall bench | Cream bench section with padded back rolls |
 | ⬜ | Wall bench end | Rounded end for the long bench |

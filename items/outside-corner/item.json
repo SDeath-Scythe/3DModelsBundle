@@ -1,0 +1,25 @@
+{
+ "key": "outside-corner",
+ "title": "White outside corner",
+ "title_a": "Outside corner",
+ "title_b": "in white plaster",
+ "accent": "#9a5b34",
+ "text": "Closes the corner between two outside walls.",
+ "swatches": [
+  {
+   "label": "Plaster",
+   "material": "render_white",
+   "colors": [
+    "#eeebe4",
+    "#d9c9ae",
+    "#b9b4ab",
+    "#8d4a38"
+   ]
+  }
+ ],
+ "hero": [
+  0.7,
+  0.15,
+  1
+ ]
+}

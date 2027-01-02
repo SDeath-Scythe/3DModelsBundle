@@ -1,0 +1,25 @@
+{
+ "key": "terrace-step",
+ "title": "Stone terrace step",
+ "title_a": "Terrace step",
+ "title_b": "in pale stone",
+ "accent": "#9a5b34",
+ "text": "15 cm high. Four of them lead up from the street.",
+ "swatches": [
+  {
+   "label": "Stone",
+   "material": "stone_grey",
+   "colors": [
+    "#bdbab4",
+    "#d8c6a6",
+    "#8c8f92",
+    "#3f4144"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.5,
+  1
+ ]
+}

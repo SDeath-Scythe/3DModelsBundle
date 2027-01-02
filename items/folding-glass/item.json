@@ -1,0 +1,85 @@
+{
+ "key": "folding-glass",
+ "title": "Folding glass wall",
+ "title_a": "Folding glass wall",
+ "title_b": "between lounge and terrace",
+ "accent": "#9a5b34",
+ "text": "Four clear leaves that fold away in pairs and open the room to the terrace.",
+ "swatches": [
+  {
+   "label": "Rails",
+   "material": "metal_black",
+   "colors": [
+    "#1d1d1e",
+    "#5b2d27",
+    "#8a8d8f",
+    "#efece5"
+   ]
+  },
+  {
+   "label": "Wall",
+   "material": "render_white",
+   "colors": [
+    "#eeebe4",
+    "#d9c9ae",
+    "#b9b4ab"
+   ]
+  },
+  {
+   "label": "Glass",
+   "material": "glass_clear",
+   "colors": [
+    "#dfeaea",
+    "#a9c4cc",
+    "#c8c2a8"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.2,
+  1
+ ],
+ "moves": [
+  {
+   "label": "Fold the left pair",
+   "back": "Close the left pair",
+   "node": "leaf_1",
+   "turn": [
+    0,
+    82,
+    0
+   ],
+   "also": [
+    {
+     "node": "leaf_2",
+     "turn": [
+      0,
+      -164,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Fold the right pair",
+   "back": "Close the right pair",
+   "node": "leaf_4",
+   "turn": [
+    0,
+    -82,
+    0
+   ],
+   "also": [
+    {
+     "node": "leaf_3",
+     "turn": [
+      0,
+      164,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -20,35 +20,38 @@ terrace-tiles|Large terrace tiles|floor section of big light-grey tiles
 grass-trough|Long grass planter|low stone planter with tall grasses and white pebbles
 ground-uplight|Ground uplight|small round light set in the paving
 soffit-panel|Terrace ceiling panel|white ceiling section with small downlights
-outside-wall|White outside wall|plain plastered wall section with a base line and a soft joint
+outside-wall|White outside wall|plastered wall section divided into large fields by fine shadow lines
 outside-corner|White outside corner|corner piece for the outside wall
-rain-pipe|Rain pipe|square metal pipe with wall brackets
+rain-pipe|Red wall pipe|red water pipe that runs up the outside wall, with a valve
+terrace-wall|Low terrace wall|pale stone wall that closes the side of the terrace
 menu-lectern|Menu stand|lit stand by the entrance that holds the menu
 cage-pendant|Wire cage lamp|open geometric lamp for under the canopy"""),
  ('Terrace furniture', """
-rattan-armchair|Rattan block armchair|low woven armchair with white cushions
+rattan-lounge-chair|Rattan lounge chair|low woven chair without arms, with white cushions
 rattan-sofa|Rattan two-seat sofa|low woven sofa with white cushions
 slatted-table|Slatted square table|teak slats on a white centre foot
 white-leg-table|White-legged square table|wood top on a thin white frame
 cordless-lamp|Cordless table lamp|small white mushroom lamp
-napkin-box|Napkin box|wooden box with paper napkins
+napkin-holder|Napkin holder|white holder with two curved sides and folded napkins
 wall-speaker|Wall speaker|small outdoor speaker on a bracket"""),
  ('Tables', """
 pedestal-table|Round white table|small round top on one wide foot
 long-table|Long white table|rounded ends on ribbed legs, seats twelve
-cloud-table|Cloud table|low white table with a wavy outline
+cloud-table|Cloud table|white dining table with a wavy outline on three thick legs
 ribbed-drum-table|Ribbed drum table|round wood top on a fluted drum
 three-post-table|Three-post table|round wood top on three thick posts
 plank-table|Round plank table|outdoor table with a planked round top
 wall-table|Wall-hung table|square top fixed to the wall, with one leg
-oval-table|Long oval table|white oval table for the private room"""),
+oval-table|Long oval table|white oval table for the private room
+acrylic-table|Floating oak table|thick oak top on clear panels"""),
  ('Chairs and seats', """
 doughnut-chair|Doughnut chair|round woolly seat with a ring-shaped back
-low-back-chair|Low-back wooden armchair|dark wood with a padded seat
+low-back-chair|Low-back walnut armchair|dark wood with a padded seat
 curved-oak-chair|Curved oak armchair|bent wooden back with a padded seat
 bubble-chair|Bubble armchair|chunky white woolly armchair
 wishbone-chair|Wishbone chair|wood with a woven cord seat and a Y-shaped back
-rope-chair|Rope chair|white metal frame with a grey rope back
+roll-back-chair|Padded ring-back chair|round seat with a thick padded roll for a back
+rope-chair|Rope-back chair|white metal frame with a grey rope back
 booth-sofa|Booth sofa|grey padded bench on a white base
 niche-bench|Long wall bench|cream bench section with padded back rolls
 niche-bench-end|Wall bench end|rounded end for the long bench

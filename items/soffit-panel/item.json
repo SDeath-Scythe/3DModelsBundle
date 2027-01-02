@@ -1,0 +1,33 @@
+{
+ "key": "soffit-panel",
+ "title": "Terrace ceiling panel",
+ "title_a": "Terrace ceiling",
+ "title_b": "with four lights",
+ "accent": "#9a5b34",
+ "text": "The underside of the upper floor, over the terrace.",
+ "swatches": [
+  {
+   "label": "Plaster",
+   "material": "render_white",
+   "colors": [
+    "#eeebe4",
+    "#d9c9ae",
+    "#b9b4ab"
+   ]
+  },
+  {
+   "label": "Light",
+   "material": "light_warm",
+   "colors": [
+    "#ffd9a0",
+    "#fff4e2",
+    "#9fd0ff"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  -0.9,
+  1
+ ]
+}

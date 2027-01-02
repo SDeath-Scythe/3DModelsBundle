@@ -1,0 +1,25 @@
+{
+ "key": "rain-pipe",
+ "title": "Red wall pipe",
+ "title_a": "Wall pipe",
+ "title_b": "in red",
+ "accent": "#9a5b34",
+ "text": "The fire water pipe on the side of the building.",
+ "swatches": [
+  {
+   "label": "Paint",
+   "material": "paint_red",
+   "colors": [
+    "#b5322a",
+    "#8f8b84",
+    "#eeebe4",
+    "#2b2b2c"
+   ]
+  }
+ ],
+ "hero": [
+  -0.6,
+  0.2,
+  1
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "key": "shop-window-dark",
+ "title": "Dark-framed shop window",
+ "title_a": "Shop window",
+ "title_b": "in a dark frame",
+ "accent": "#9a5b34",
+ "text": "Three tall panes set back in a white wall.",
+ "swatches": [
+  {
+   "label": "Frame",
+   "material": "metal_black",
+   "colors": [
+    "#1d1d1e",
+    "#5b2d27",
+    "#8a8d8f",
+    "#efece5"
+   ]
+  },
+  {
+   "label": "Wall",
+   "material": "render_white",
+   "colors": [
+    "#eeebe4",
+    "#d9c9ae",
+    "#b9b4ab"
+   ]
+  },
+  {
+   "label": "Glass",
+   "material": "glass_shop_clear",
+   "colors": [
+    "#a9bcc0",
+    "#7fb0c6",
+    "#6f7c70"
+   ]
+  }
+ ],
+ "hero": [
+  -0.5,
+  0.2,
+  1
+ ]
+}
